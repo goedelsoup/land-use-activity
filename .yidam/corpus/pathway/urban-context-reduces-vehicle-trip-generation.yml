@@ -13,6 +13,9 @@ description: |
   residents. The two are not the same measure, and an effect on one is not an effect on
   the other. [inference]
   Clifton et al. found ITE's suburban-dominated rates over-predict at Portland's urban sites, so how far trips fall depends on the setting, which moderates the effect. [verified]
+  The study's smart-growth factor is significant only on the pooled 114-site sample, not on the
+  50 California sites alone. See
+  [the significance finding](../finding/handy-2013-smart-growth-factor-significance-depends-on-sample.yml). [verified]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
@@ -37,6 +40,18 @@ properties:
       segment: Portland convenience markets, restaurants and drinking places
       claim_tag: verified
       source: clifton-2015-adjusting-ite-for-urban-context
+    - sign: negative
+      magnitude: -0.155
+      unit: change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor
+      segment: 50 California PM calibration sites, p 0.143 (not significant)
+      claim_tag: verified
+      source: caltrans-2013-california-smart-growth-trip-generation-rates
+    - sign: negative
+      magnitude: -0.24
+      unit: change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor
+      segment: 114 sites (64 Portland, 50 California), p 0.001
+      claim_tag: verified
+      source: caltrans-2013-california-smart-growth-trip-generation-rates
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml

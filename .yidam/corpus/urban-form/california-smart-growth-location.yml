@@ -1,18 +1,40 @@
 class: urban-form
 label: California smart-growth location (Handy et al. 2013 study sites)
 description: |
-  The urban form of the 30 California sites where vehicle trips were about half of ITE
-  predictions: places with residents and jobs within half a mile, near the CBD, with bus and
-  train stops, metered on-street parking, shallow setbacks and little surface parking.
-  [verified] Source: [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), the eight variables of its smart-growth
+  The urban form of the California smart-growth sites in Handy et al. 2013. It covers the 50
+  PM-peak calibration sites, drawn from six data sources, and includes the 30 survey sites
+  where vehicle trips were about half of ITE predictions. These are places with residents and
+  jobs within half a mile, near the CBD, with bus and train stops, metered on-street parking,
+  shallow setbacks and little surface parking. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), the eight variables of its smart-growth
   factor.
+  The study's criteria for applying its model state the class as thresholds. [verified]
+  - Within half a mile, the area is mostly developed, jobs J exceed 4,000, and residents R
+    exceed 6,900 − 0.1·J.
+  - Within a quarter mile, there is a mix of uses and no special attractor.
+  - In the weekday PM peak, at least 10 bus stops are served within a quarter mile, or 5
+    train stops within half a mile.
+  - A bicycle facility lies within two blocks, or sidewalks cover more than half the
+    streets within a quarter mile.
+  [verified] Source: follow-up report Table 3, which quotes Schneider et al. 2013.
+  The dimension values are the calibration-sample means from Appendix F Table 6. They place
+  the sample as a whole, not any one site. [verified] The design entries are read as design
+  because setbacks, metered parking and surface parking describe the street edge. [inference]
   This is the only urban form seeded. It is a class of district defined by a study, not one
-  district, and its values on the dimensions were not read, so dimension_values is left
-  unset. [open] Which land uses make it up is also [open]: the study sampled sites, not
-  district compositions, so no composed-of edge is drawn. Without one, the mix-entropy
-  calculator has nothing to read here. [inference]
+  district. Which land uses make it up is [open]. The study reports the land use of each
+  sampled site, not the composition of the districts around them, so no composed-of edge is
+  drawn. Without one, the mix-entropy calculator has nothing to read here. [inference]
 properties:
   scale: neighborhood
+  dimension_values:
+    - {dimension: density, value: 9.718, unit: "thousand residents within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {dimension: density, value: 24.351, unit: "thousand jobs within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {dimension: destination-accessibility, value: 7.746, unit: "mi straight-line to CBD (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {dimension: distance-to-transit, value: 43.42, unit: "PM-peak bus line-stops within 0.25 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {dimension: distance-to-transit, value: 6.82, unit: "PM-peak train line-stops within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {dimension: design, value: 76.02, unit: "ft average building setback (50-site mean)", claim_tag: inference}
+    - {dimension: design, value: 0.62, unit: "share of sites with metered on-street parking within 0.1 mi (50-site mean)", claim_tag: inference}
+    - {dimension: design, value: 0.063, unit: "share of site area in surface parking (50-site mean)", claim_tag: inference}
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml
