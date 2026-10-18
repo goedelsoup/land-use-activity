@@ -44,6 +44,17 @@ need care.
   16:00 and 203 at 17:00.
 - Saturday peaks at 248 at 11:00; Sunday at 214 at 11:00.
 
+**Full tables, re-read 2026-10-18.** Both ODS files were fetched again and every 2025 row
+was parsed, so the [start-time model](../corpus/model/nts-2025-weekday-start-time-distribution.yml)
+holds complete 24-hour distributions and not only the peaks above. The two sheet labels
+are easy to confuse, so they are identified here by what their rows sum to. Sheet `NTS0502b_purpose_by_start_time`
+holds each purpose's spread over the day: each row sums to 100 across hours. Sheet
+`NTS0502a_start_time_by_purpose` holds the purpose mix within each hour: each row sums to 100
+across purposes. NTS0501's all-day index, with the average day = 100, is 105.1 for Monday to
+Friday, 95.8 for Saturday and 78.8 for Sunday. Its car-driver rows index 161 at 07:00 and 275
+at 08:00 on weekdays. Note 1: trips with no reported start time are excluded. Note 2: years
+to 2019 are five-year pools; 2020 onward are single years.
+
 The sibling corpus traffic-design catalogs NTS0502b and NTS0613 for its school-run demand
 profile. This entry is the activity-side read of the same survey and does not repeat the
 mode-share tables.

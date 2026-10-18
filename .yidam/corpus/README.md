@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 3 | 0v / 4i / 1o | 0v / 0i / 2o | 29 |
 | [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 6 | 3v / 2i / 1o | 1v / 1i / 0o | 38 |
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 10 | 5v / 2i / 2o | 3v / 1i / 0o | 61 |
-| [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 6 | 3v / 2i / 2o | 2v / 1i / 0o | 45 |
+| [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 6 | 4v / 1i / 2o | 2v / 1i / 0o | 45 |
 | [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 8 | 4v / 2i / 1o | 0v / 3i / 0o | 48 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
@@ -66,6 +66,7 @@ Sorted by: kind, then alphabetically.
 | [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 5 | 2v / 2i / 0o | — | 53 |
 | [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 8 | 12v / 0i / 1o | 4v / 0i / 0o | 183 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 6 | 7v / 1i / 1o | 3v / 0i / 0o | 208 |
+| [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 4 | 8v / 6i / 4o | — | 824 |
 | [density-reduces-vmt.yml](pathway/density-reduces-vmt.yml) | pathway | Higher residential density reduces vehicle miles traveled | 5 | 3v / 3i / 1o | — | 45 |
 | [destination-accessibility-reduces-vmt.yml](pathway/destination-accessibility-reduces-vmt.yml) | pathway | Better destination accessibility reduces vehicle miles traveled | 5 | 3v / 4i / 0o | — | 56 |
 | [land-use-mix-reduces-vmt.yml](pathway/land-use-mix-reduces-vmt.yml) | pathway | A finer land-use mix reduces vehicle miles traveled | 5 | 2v / 4i / 1o | — | 44 |
