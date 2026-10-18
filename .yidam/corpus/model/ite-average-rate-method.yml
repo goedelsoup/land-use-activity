@@ -15,31 +15,6 @@ properties:
     T = r × X, where r is the average rate for the land use, period and setting, and X the
     site's intensity in that land use's unit. Alternatively Ln(T) = a·Ln(X) + b, the fitted
     curve where the page gives one.
-  parameters:
-    - name: r_210_weekday_daily
-      value: 9.43
-      unit: vehicle trip ends per dwelling unit
-      segment: LU 210, General Urban/Suburban
-      claim_tag: verified
-      source: ceqa-2024-ite-11-lu210-page-reproduction
-    - name: r_710_weekday_pm_peak
-      value: 1.44
-      unit: vehicle trip ends per 1,000 sq ft GFA
-      segment: LU 710, setting not stated
-      claim_tag: verified
-      source: san-mateo-2025-trip-generation-memo
-    - name: r_820_weekday_pm_peak
-      value: 3.40
-      unit: vehicle trip ends per 1,000 sq ft GLA
-      segment: LU 820 (>150k sq ft), Palm Beach County adaptation
-      claim_tag: verified
-      source: palm-beach-county-2022-trip-generation-rates
-    - name: lu210_curve_slope
-      value: 0.92
-      unit: elasticity of trips with respect to dwelling units (fitted curve)
-      segment: LU 210, General Urban/Suburban, weekday
-      claim_tag: verified
-      source: ceqa-2024-ite-11-lu210-page-reproduction
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts
