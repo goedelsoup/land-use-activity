@@ -37,5 +37,9 @@ links:
     relationship: quantified-by
   - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
     relationship: cites
+  - target: ../jurisdiction/england.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-day-and-month
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

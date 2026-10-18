@@ -24,5 +24,11 @@ links:
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
+  - target: ../trip-generation-rate/ite-210-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+    relationship: applies
   - target: ../model.ont.yml
     relationship: instance-of

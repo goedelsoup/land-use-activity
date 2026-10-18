@@ -47,5 +47,9 @@ links:
   source: nchrp-758-2013-infill-trip-generation
 - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
   relationship: cites
+- target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+  relationship: validated-by
+  claim_tag: verified
+  source: nchrp-758-2013-infill-trip-generation
 - target: ../model.ont.yml
   relationship: instance-of

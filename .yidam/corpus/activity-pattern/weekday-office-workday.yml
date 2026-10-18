@@ -37,5 +37,9 @@ links:
     relationship: cites
   - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
     relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
   - target: ../activity-pattern.ont.yml
     relationship: instance-of
