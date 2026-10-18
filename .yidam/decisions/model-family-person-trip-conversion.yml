@@ -1,0 +1,20 @@
+id: model-family-person-trip-conversion
+summary: model_family gains person-trip-conversion, for procedures that adjust a vehicle rate through person trips
+context: |
+  NCHRP Report 758 (Daisa et al. 2013) adjusts ITE vehicle trips by converting them to person
+  trips with baseline mode share and occupancy, then back to vehicle trips with infill ones.
+  It fits none of the five families. It is not fitted: no parameter is estimated against
+  counts. It is not an elasticity adjustment: no factor scales with a change in a dimension.
+  Filing it under either would repeat the mislabel the smart-growth-coefficients phase
+  corrected for Handy 2013.
+decision: |
+  model.ont.yml's model_family adds person-trip-conversion: a procedure that holds person
+  trips constant across contexts and changes only the share of them made by car and the
+  persons per car. The other values are unchanged.
+rationale: |
+  The value names the procedure's invariant, person trips, and not the mode-share inputs.
+  Mode and mode choice belong to a sibling corpus under the samudaya constraints. A model
+  here may read mode shares as parameters of a trip-generation procedure, but no node models
+  mode.
+  Proposed by the agent in phase nchrp-758-infill-method. goedelsoup, the single elector,
+  ratifies it by merging the phase, or declines it by not merging.

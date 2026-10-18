@@ -1,28 +1,61 @@
 ---
 name: "NCHRP Report 758 (2013) — Trip Generation Rates for Transportation Impact Analyses of Infill Developments"
-description: "TRB report by Daisa, Schmitt, Reinhofer, Hooper, Bochner and Schwartz proposing an adjustment of ITE vehicle-trip estimates for infill sites through mode-share and occupancy factors. Metadata confirmed; report body not read."
+description: "TRB report by Daisa, Schmitt, Reinhofer, Hooper, Bochner and Schwartz. It adjusts ITE vehicle trips for infill sites by converting them to person trips and back with mode-share and occupancy factors, and tests the method at 16 sites in Washington, D.C. and the Bay Area. Read from NAP's page images, tables checked by eye."
 type: report
-obtained: false
+obtained: true
 retrieved: 2026-10-18
 location:
   - kind: url
     value: https://doi.org/10.17226/22458
     description: DOI (metadata confirmed via Crossref)
   - kind: url
-    value: https://nap.nationalacademies.org/catalog/22458
-    description: National Academies Press catalogue page
+    value: https://nap.nationalacademies.org/read/22458/chapter/1
+    description: NAP OpenBook reader. No PDF is offered (pdf_avail false); pages are served as images at /books/22458/gif/<page>.gif
 ---
 
 James M. Daisa, Michael Schmitt, Peter Reinhofer, Kevin Hooper, Brian Bochner and Luke Schwartz,
 *Trip Generation Rates for Transportation Impact Analyses of Infill Developments*,
 Transportation Research Board, 2013. ISBN 9780309283700.
 
-**Series number.** Neither Crossref nor NAP shows the number 758. It is attested by a
-Portland State/TREC poster that labels it "NCHRP 758 (Daisa)".
+**Series number.** NAP's own record for the book carries `alt_title: "NCHRP Report 758"`.
+That settles what was earlier attested only by a Portland State/TREC poster.
 
-**Method.** Search abstracts describe adjusting ITE vehicle-trip estimates by mode-share and
-vehicle-occupancy factors, taken from proxy-site surveys or household travel surveys. That
-was not checked in the report. Its body could not be opened, so no figure from it is used in
-this corpus.
+**How it was read.** Report pages 1–46 were fetched as page images and OCR'd. Every table
+used below was then read from the image, not the OCR. The Supplemental Technical Report
+(pp. 47–91) was not read.
 
-Registered so the gap is visible.
+**What it holds.** Page numbers are the report's own.
+
+- **The method, pp. 17–22.** It rests on one assumption: a land use generates about the same
+  person trips per unit in a suburban and an urban context. Only the share made by car, and
+  the persons per car, change. The adjustment takes four steps:
+  1. Take ITE vehicle trips.
+  2. Convert to person trips with baseline occupancy and non-auto share (Eq. 1).
+  3. Apply the infill auto share (Eq. 2).
+  4. Divide by infill occupancy (Eq. 3).
+
+  The assumption's stated support is the planners' convention of a fixed floor area per
+  employee, plus one test: 2000 Bay Area person trips per household across five density
+  categories, found not significant (note 10). With no baseline data it recommends assuming
+  zero non-auto trips and an occupancy of 1.02–1.05 (p. 23).
+- **Context, pp. 19–21.** Infill qualifies by ITE/DWUT context zone, from suburban center
+  (CZ-3) to urban core (CZ-6), and by transit. The site must be within ½ mile of rail, or
+  ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours a day
+  (note 12).
+- **Table 4.3, p. 29.** Factors from the 2000 Bay Area Travel Survey, for general-urban and
+  urban-center (GU/UC) zones. They cover ITE codes 223, 710, 820 and 932, AM and PM, near
+  high-frequency bus or near rail. Table 5.6 (p. 35) repeats them and adds coffee and bagel
+  shops, which use the office factors.
+- **Table 5.1, p. 32.** The same factors from the MWCOG survey, for Washington, D.C. The
+  text calls that survey 2008 and the table footnote 2004.
+- **Tables 5.2–5.5, pp. 33–34.** Nine D.C. sites, counted in 2011: three residential, three
+  office, two retail and one restaurant. Each table compares the method's prediction, the
+  count, and ITE.
+- **Table 5.7, p. 36.** Seven Bay Area sites from the Kimley-Horn Caltrans infill study.
+- **Conclusion, pp. 37–38.** The sample is too small to validate the method. The chapter
+  speaks of 14 sites across four codes, against the 9 + 7 in the tables.
+
+**A misstatement in the report.** The summary (p. 2) and §5.4.3 (p. 34) say that for retail
+the method's estimates are "two-thirds to three-quarters of the ITE estimates". Table 5.4
+shows them 62–76% *below* ITE, which is one-quarter to one-third of it. The tables are
+cited here, not that sentence.

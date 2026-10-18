@@ -16,6 +16,11 @@ description: |
   The study's smart-growth factor is significant only on the pooled 114-site sample, not on the
   50 California sites alone. See
   [the significance finding](../finding/handy-2013-smart-growth-factor-significance-depends-on-sample.yml). [verified]
+  NCHRP 758 counted three D.C. offices near rail at about 0.30 of ITE's PM estimate. Its
+  person-trip adjustment still over-predicted them by 64%. See
+  [the NCHRP 758 finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
+  [verified] That method assumes the visitor count does not change and only mode and
+  occupancy do. Whether infill sites also generate fewer person trips is [open].
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
@@ -52,6 +57,12 @@ properties:
       segment: 114 sites (64 Portland, 50 California), p 0.001
       claim_tag: verified
       source: caltrans-2013-california-smart-growth-trip-generation-rates
+    - sign: negative
+      magnitude: -0.70
+      unit: proportional change in PM peak-hour vehicle trips against ITE average-rate estimate (counted ≈ 0.30)
+      segment: 3 Washington D.C. office sites near rail, 2011 driveway counts
+      claim_tag: verified
+      source: nchrp-758-2013-infill-trip-generation
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml
@@ -63,6 +74,8 @@ links:
   - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
     relationship: cites
   - target: ../context/dense-multi-use-urban.yml
     relationship: moderated-by
