@@ -1,0 +1,27 @@
+class: effect-estimate
+label: "Mixing complementary uses on one site internalizes trips and reduces external vehicle trip ends: -0.42, Atlantic Station, Atlanta, PM peak exiting trips, 2006"
+description: |
+  An estimate of the [mixing complementary uses on one site internalizes trips and reduces
+  external vehicle trip ends pathway](../pathway/mixed-uses-internalize-trips.yml): -0.42,
+  proportional change in external trips against single-use trip generation (share of trips
+  internal, from survey), for Atlantic Station, Atlanta, PM peak exiting trips, 2006. [verified]
+  Source: [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table F-2, "from
+  survey" rows. The survey measured the share of trips that were internal. Reading that share as
+  the drop in external trips against single-use estimates is the pathway's reading. [inference]
+  It is reported in [the
+  finding](../finding/nchrp-684-pm-internal-capture-at-surveyed-developments.yml).
+properties:
+  sign: negative
+  magnitude: -0.42
+  unit: "proportional change in external trips against single-use trip generation (share of trips internal, from survey)"
+  segment: "Atlantic Station, Atlanta, PM peak exiting trips, 2006"
+  standing: verified
+links:
+  - target: ../pathway/mixed-uses-internalize-trips.yml
+    relationship: estimate-of
+  - target: ../finding/nchrp-684-pm-internal-capture-at-surveyed-developments.yml
+    relationship: reported-in
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

@@ -17,19 +17,6 @@ properties:
     Mixing puts non-work destinations within short trips of home, so fewer and shorter car
     trips are needed. It may also attract visitors who drive in, which could offset the saving.
     [inference]
-  effect:
-    - sign: negative
-      magnitude: -0.09
-      unit: elasticity of VMT with respect to land-use mix entropy
-      segment: weighted average, 10 studies (none controlling for self-selection)
-      claim_tag: verified
-      source: ewing-cervero-2010-travel-built-environment-meta-analysis
-    - sign: positive
-      magnitude: 0.11
-      unit: elasticity of VMT with respect to land-use mix entropy
-      segment: meta-regression controlling for self-selection and publication bias
-      claim_tag: verified
-      source: ewing-cervero-2017-answer-is-yes
   standing: open
 links:
   - target: ../built-environment-dimension/diversity.yml

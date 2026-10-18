@@ -26,43 +26,6 @@ properties:
     Nearby residents and workers, and good transit, replace car arrivals with walking and
     transit arrivals, so the driveway count falls even when the number of visitors does not.
     [inference]
-  effect:
-    - sign: negative
-      magnitude: -0.5
-      unit: proportional change in vehicle trips against ITE prediction (observed ≈ half)
-      segment: 30 California smart-growth sites, mixed uses
-      claim_tag: verified
-      source: caltrans-2013-california-smart-growth-trip-generation-rates
-    - sign: negative
-      magnitude: -0.153
-      unit: standardized coefficient on number of transit corridors, vehicle trip rate model
-      segment: Portland convenience markets, restaurants and drinking places
-      claim_tag: verified
-      source: clifton-2015-adjusting-ite-for-urban-context
-    - sign: negative
-      magnitude: -0.149
-      unit: standardized coefficient on activity density, vehicle trip rate model
-      segment: Portland convenience markets, restaurants and drinking places
-      claim_tag: verified
-      source: clifton-2015-adjusting-ite-for-urban-context
-    - sign: negative
-      magnitude: -0.155
-      unit: change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor
-      segment: 50 California PM calibration sites, p 0.143 (not significant)
-      claim_tag: verified
-      source: caltrans-2013-california-smart-growth-trip-generation-rates
-    - sign: negative
-      magnitude: -0.24
-      unit: change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor
-      segment: 114 sites (64 Portland, 50 California), p 0.001
-      claim_tag: verified
-      source: caltrans-2013-california-smart-growth-trip-generation-rates
-    - sign: negative
-      magnitude: -0.70
-      unit: proportional change in PM peak-hour vehicle trips against ITE average-rate estimate (counted ≈ 0.30)
-      segment: 3 Washington D.C. office sites near rail, 2011 driveway counts
-      claim_tag: verified
-      source: nchrp-758-2013-infill-trip-generation
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml

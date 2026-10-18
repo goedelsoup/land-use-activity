@@ -1,0 +1,24 @@
+class: dimension-value
+label: "California smart-growth location: share of site area in surface parking"
+description: |
+  The position of the California smart-growth location on the design dimension: 0.063 share of
+  site area in surface parking, the 50-site mean. [verified] Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 313, Table 6. The same mean standardizes the variable in the [Handy
+  model](../parameter/handy-2013-smart-growth-adjustment-mean-surface-parking-share.yml). Filing
+  the variable under the design dimension is this corpus's reading. [inference]
+properties:
+  value: 0.063
+  unit: "share of site area in surface parking"
+  segment: "50-site mean"
+  standing: verified
+links:
+  - target: ../urban-form/california-smart-growth-location.yml
+    relationship: value-of
+  - target: ../built-environment-dimension/design.yml
+    relationship: along
+    claim_tag: inference
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../dimension-value.ont.yml
+    relationship: instance-of

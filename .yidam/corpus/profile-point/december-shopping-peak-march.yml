@@ -1,0 +1,20 @@
+class: profile-point
+label: "December shopping peak: March"
+description: |
+  One point of the [december shopping peak
+  pattern](../activity-pattern/december-shopping-peak.yml): 12.36 shopping trips per person per
+  month at March, England 2025. [verified] Source: [NTS 2025
+  NTS0504](../../catalog/dft-nts-2025-trips-by-day-and-month.md), NTS0504, 2025 rows, by month.
+properties:
+  period: "March"
+  value: 12.36
+  unit: "shopping trips per person per month"
+  segment: "England 2025"
+  standing: verified
+links:
+  - target: ../activity-pattern/december-shopping-peak.yml
+    relationship: point-of
+  - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

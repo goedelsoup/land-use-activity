@@ -1,0 +1,37 @@
+class: dimension-value
+label: Dimension Value
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One measured position of an urban form on a built-environment dimension, such as jobs
+  within half a mile or distance to the CBD, in the unit the source gives.
+properties:
+  - name: value
+    type: number
+    required: true
+    description: The measured value.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: What the value is expressed in, as the source states it.
+  - name: segment
+    type: string
+    required: false
+    retrievable: true
+    description: The sites, sample or statistic the value describes, such as a 50-site mean.
+  - name: standing
+    type: claim
+    description: The evidence standing of the value.
+edge_policy: characteristic
+edges:
+  - relationship: value-of
+    target: urban-form
+    direction: out
+    description: The urban form the value describes. Every value has one.
+  - relationship: along
+    target: built-environment-dimension
+    direction: out
+    description: The dimension the value is a position on.

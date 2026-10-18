@@ -1,0 +1,22 @@
+class: profile-point
+label: "Retail activity: 12 PM"
+description: |
+  One point of the [retail activity
+  pattern](../activity-pattern/retail-midday-and-weekend-peak.yml): 7.8 percent of persons 15+
+  purchasing goods and services at 12 PM, United States, 2007–2011 pooled. [verified] Source:
+  [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md), the 12 PM
+  row. The value is a snapshot at the time indicated. Whether weekdays and weekends are pooled
+  is not stated, and is [open].
+properties:
+  period: "12 PM"
+  value: 7.8
+  unit: "percent of persons 15+ purchasing goods and services"
+  segment: "United States, 2007–2011 pooled"
+  standing: verified
+links:
+  - target: ../activity-pattern/retail-midday-and-weekend-peak.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

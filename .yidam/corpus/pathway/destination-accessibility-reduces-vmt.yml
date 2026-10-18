@@ -17,31 +17,6 @@ properties:
   mechanism: |
     Nearer destinations make trips shorter. Where they are near enough, trips also shift
     from cars to walking or transit. [inference]
-  effect:
-    - sign: negative
-      magnitude: -0.20
-      unit: elasticity of VMT with respect to job accessibility by auto
-      segment: weighted average, 5 studies
-      claim_tag: verified
-      source: ewing-cervero-2010-travel-built-environment-meta-analysis
-    - sign: negative
-      magnitude: -0.22
-      unit: elasticity of VMT with respect to distance to downtown (sign reversed)
-      segment: weighted average, 3 studies
-      claim_tag: verified
-      source: ewing-cervero-2010-travel-built-environment-meta-analysis
-    - sign: negative
-      magnitude: -0.20
-      unit: elasticity of VMT with respect to job accessibility by auto
-      segment: meta-regression controlling for self-selection and publication bias
-      claim_tag: verified
-      source: ewing-cervero-2017-answer-is-yes
-    - sign: negative
-      magnitude: -0.63
-      unit: elasticity of VMT with respect to distance to downtown (sign reversed)
-      segment: meta-regression controlling for self-selection and publication bias
-      claim_tag: verified
-      source: ewing-cervero-2017-answer-is-yes
   standing: verified
 links:
   - target: ../built-environment-dimension/destination-accessibility.yml

@@ -20,10 +20,6 @@ properties:
   temporal_resolution: hour-of-day
   peak: |
     08:00–08:59, with a second pulse 15:00–15:59; weekdays, England 2025. [verified]
-  profile:
-    - {hour: 7, value: 10, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
-    - {hour: 8, value: 37, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
-    - {hour: 15, value: 35, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
   standing: verified
 links:
   - target: ../land-use/school.yml

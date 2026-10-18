@@ -1,0 +1,21 @@
+class: profile-point
+label: "School-day education pulse: 15:00–15:59"
+description: |
+  One point of the [school-day education pulse
+  pattern](../activity-pattern/school-day-education-pulse.yml): 34.9 percent of weekday
+  education trips starting at 15:00–15:59, England 2025, Monday to Friday. [verified] Source:
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md), NTS0502b, 2025 rows,
+  education.
+properties:
+  period: "15:00–15:59"
+  value: 34.9
+  unit: "percent of weekday education trips starting"
+  segment: "England 2025, Monday to Friday"
+  standing: verified
+links:
+  - target: ../activity-pattern/school-day-education-pulse.yml
+    relationship: point-of
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

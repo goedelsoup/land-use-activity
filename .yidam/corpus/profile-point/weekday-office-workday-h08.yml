@@ -1,0 +1,22 @@
+class: profile-point
+label: "Weekday workday at an office: 8 AM"
+description: |
+  One point of the [weekday workday at an office
+  pattern](../activity-pattern/weekday-office-workday.yml): 25.6 percent of persons 15+ working
+  at 8 AM, United States, 2007–2011 pooled. [verified] Source: [ATUS Table
+  A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md), the 8 AM row. The
+  value is a snapshot at the time indicated. Whether weekdays and weekends are pooled is not
+  stated, and is [open].
+properties:
+  period: "8 AM"
+  value: 25.6
+  unit: "percent of persons 15+ working"
+  segment: "United States, 2007–2011 pooled"
+  standing: verified
+links:
+  - target: ../activity-pattern/weekday-office-workday.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

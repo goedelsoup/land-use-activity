@@ -25,55 +25,6 @@ properties:
     Complementary uses within a short walk let a trip that would otherwise be driven from one
     site to another be made on foot within the development. It is deducted from the
     external trips once, at whichever end is scarcer. [verified]
-  effect:
-    - sign: negative
-      magnitude: -0.36
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Mockingbird Station, Dallas, PM peak entering trips, 2006
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.42
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Mockingbird Station, Dallas, PM peak exiting trips, 2006
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.41
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Atlantic Station, Atlanta, PM peak entering trips, 2006
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.42
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Atlantic Station, Atlanta, PM peak exiting trips, 2006
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.48
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Legacy Town Center, Plano, PM peak entering trips, 2007
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.44
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Legacy Town Center, Plano, PM peak exiting trips, 2007
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.07
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Boca del Mar, Florida, PM peak entering trips, mid-1990s survey
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
-    - sign: negative
-      magnitude: -0.08
-      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
-      segment: Boca del Mar, Florida, PM peak exiting trips, mid-1990s survey
-      claim_tag: verified
-      source: nchrp-684-2011-internal-trip-capture
   standing: verified
 links:
   - target: ../built-environment-dimension/diversity.yml

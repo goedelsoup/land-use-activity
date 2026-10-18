@@ -13,12 +13,6 @@ properties:
   temporal_resolution: hour-of-day
   peak: |
     8 PM, 51.8% of persons 15+ in leisure and sports (US, 2007–11). [verified]
-  profile:
-    - {hour: 8, value: 10.7, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 12, value: 19.3, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 15, value: 27.8, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 17, value: 32.2, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 20, value: 51.8, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
   standing: verified
 links:
   - target: ../land-use/single-family-detached-housing.yml

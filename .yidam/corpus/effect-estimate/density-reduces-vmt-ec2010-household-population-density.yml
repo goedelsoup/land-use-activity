@@ -1,0 +1,24 @@
+class: effect-estimate
+label: "Higher residential density reduces vehicle miles traveled: -0.04, weighted average, 9 studies (1 controlling for self-selection)"
+description: |
+  An estimate of the [higher residential density reduces vehicle miles traveled
+  pathway](../pathway/density-reduces-vmt.yml): -0.04, elasticity of VMT with respect to
+  household/population density, for weighted average, 9 studies (1 controlling for
+  self-selection). [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 3. It
+  is reported in [the finding](../finding/ewing-cervero-2010-vmt-elasticities.yml).
+properties:
+  sign: negative
+  magnitude: -0.04
+  unit: "elasticity of VMT with respect to household/population density"
+  segment: "weighted average, 9 studies (1 controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/density-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

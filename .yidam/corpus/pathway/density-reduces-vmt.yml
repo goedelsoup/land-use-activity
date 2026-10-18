@@ -18,19 +18,6 @@ properties:
   mechanism: |
     Density shortens distances to destinations and raises the cost of parking. Both shift
     trips to shorter car trips or to other modes. [inference]
-  effect:
-    - sign: negative
-      magnitude: -0.04
-      unit: elasticity of VMT with respect to household/population density
-      segment: weighted average, 9 studies (1 controlling for self-selection)
-      claim_tag: verified
-      source: ewing-cervero-2010-travel-built-environment-meta-analysis
-    - sign: negative
-      magnitude: -0.22
-      unit: elasticity of VMT with respect to household/population density
-      segment: meta-regression controlling for self-selection and publication bias
-      claim_tag: verified
-      source: ewing-cervero-2017-answer-is-yes
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml

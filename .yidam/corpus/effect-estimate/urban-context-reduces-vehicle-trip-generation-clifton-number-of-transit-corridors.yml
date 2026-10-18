@@ -1,0 +1,25 @@
+class: effect-estimate
+label: "Dense, transit-rich surroundings reduce the vehicle trips a land use generates: -0.153, Portland convenience markets, restaurants and drinking places"
+description: |
+  An estimate of the [dense, transit-rich surroundings reduce the vehicle trips a land use
+  generates pathway](../pathway/urban-context-reduces-vehicle-trip-generation.yml): -0.153,
+  standardized coefficient on number of transit corridors, vehicle trip rate model, for Portland
+  convenience markets, restaurants and drinking places. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), standardized
+  coefficients. It is reported in [the
+  finding](../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml).
+properties:
+  sign: negative
+  magnitude: -0.153
+  unit: "standardized coefficient on number of transit corridors, vehicle trip rate model"
+  segment: "Portland convenience markets, restaurants and drinking places"
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: estimate-of
+  - target: ../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml
+    relationship: reported-in
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

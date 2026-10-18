@@ -22,19 +22,6 @@ properties:
   peak: |
     Highest in November, at 7.26 education trips per person; near zero in August
     (England 2025). [verified]
-  profile:
-    - {period: January, value: 5.91, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: February, value: 5.54, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: March, value: 6.63, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: April, value: 3.89, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: May, value: 6.72, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: June, value: 5.20, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: July, value: 4.19, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: August, value: 0.14, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: September, value: 6.68, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: October, value: 6.10, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: November, value: 7.26, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: December, value: 5.35, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
   standing: verified
 links:
   - target: ../land-use/school.yml

@@ -1,0 +1,49 @@
+id: list-entry-nodes
+summary: pathway effects, pattern profiles and urban-form dimension values move from list properties into three node classes
+context: |
+  After the parameter-class phase, three list properties still held claims the gate cannot
+  check: pathway `effect` (22 entries across 5 pathways), activity-pattern `profile` (44
+  entries across 6 patterns) and urban-form `dimension_values` (8 entries on 1 node). The
+  lint reported their 54 claim_tags as standings in undeclared properties. The 20 entries
+  in the four hourly profiles had no tag at all.
+  A probe on a throwaway worktree declared `claim_tag` as `type: claim` on the pathway class.
+  The 22 tags were then counted as claims. But a bogus tag was dropped silently, and a source
+  naming no catalog entry passed. Declaring the tags therefore counts them without checking
+  them, and leaves every nested source unresolved.
+  The lists also disagreed with their declarations. The profile property declared `share`,
+  but every entry used `value`, and the hourly entries used `hour` where the class said
+  `period`. Each pathway effect restated a result already held by a finding that supports
+  or contests the pathway. The same result was in two places, and only one was linked.
+decision: |
+  Three classes are added, each a generically dependent continuant with characteristic edges:
+  - **effect-estimate:** sign (the closed set the effect list already used: positive,
+    negative, null), magnitude, lower, upper, unit, segment and standing. Its edges are
+    `estimate-of` to pathway and `reported-in` to finding.
+  - **profile-point:** period, value, unit, segment and standing. Its edge is `point-of` to
+    activity-pattern.
+  - **dimension-value:** value, unit, segment and standing. Its edges are `value-of` to
+    urban-form and `along` to built-environment-dimension.
+  Every list entry becomes one node, 74 in all. The list properties are removed from the
+  three classes and from the 12 nodes that carry them, in the same phase.
+
+  Where a list entry's tag and the finding it restates disagreed, the node takes the
+  finding's tag. The one case is NCHRP 758's offices near rail: counts at 0.30 of ITE are
+  arithmetic on the table, held as [inference] by the finding, and so the node is
+  [inference] too.
+  For the three design values on the urban form, the value is read from the source and
+  [verified]. Filing it under the design dimension is the corpus's own reading, so the
+  `along` edge carries [inference].
+  The school-day pulse's profile had rounded the NTS0502b shares (10, 37, 35). Its nodes take
+  the values the start-time model already holds from the same table (10.1, 37.3, 34.9).
+rationale: |
+  The parameter class settled the shape: a value an engine reads is a node, with its own
+  standing, a cites link the gate resolves, and an edge to what it belongs to. Doing the same
+  for the remaining lists leaves no claim in this corpus where the gate cannot read it.
+  `magnitude` keeps the effect list's name, which travel-demand's pathway effect lists also
+  use. `value`, `lower`, `upper`, `unit` and `segment` keep parameter's names.
+  No sibling has a node class for these. travel-demand's `valuation` holds elasticities as
+  nodes, with an `estimated-in` edge to finding. Whether an effect estimate here and a
+  valuation there are one kind of thing, to be corresponded by gather, is [open]. This phase
+  edits no sibling.
+  Proposed by the agent in phase list-entry-nodes. goedelsoup, the single elector, ratifies
+  it by merging the phase, or declines it by not merging.

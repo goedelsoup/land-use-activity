@@ -18,13 +18,6 @@ properties:
   temporal_resolution: hour-of-day
   peak: |
     10 AM, with a shoulder at 3 PM; percent of persons 15+ working, 2007–11. [verified]
-  profile:
-    - {hour: 8, value: 25.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 10, value: 30.9, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 12, value: 24.3, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 15, value: 29.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 17, value: 19.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 20, value: 7.0, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
   standing: inference
 links:
   - target: ../land-use/general-office-building.yml

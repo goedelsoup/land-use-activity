@@ -1,0 +1,25 @@
+class: effect-estimate
+label: "Dense, transit-rich surroundings reduce the vehicle trips a land use generates: -0.7, 3 Washington D.C. office sites near rail, 2011 driveway counts"
+description: |
+  An estimate of the [dense, transit-rich surroundings reduce the vehicle trips a land use
+  generates pathway](../pathway/urban-context-reduces-vehicle-trip-generation.yml): -0.7,
+  proportional change in PM peak-hour vehicle trips against ITE average-rate estimate (counted ≈
+  0.30), for 3 Washington D.C. office sites near rail, 2011 driveway counts. [inference] Source:
+  [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), Tables 5.2–5.7. The ratio
+  is arithmetic on the counted and ITE trips in the table, as the finding holds it. It is
+  reported in [the finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
+properties:
+  sign: negative
+  magnitude: -0.7
+  unit: "proportional change in PM peak-hour vehicle trips against ITE average-rate estimate (counted ≈ 0.30)"
+  segment: "3 Washington D.C. office sites near rail, 2011 driveway counts"
+  standing: inference
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: estimate-of
+  - target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+    relationship: reported-in
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of
