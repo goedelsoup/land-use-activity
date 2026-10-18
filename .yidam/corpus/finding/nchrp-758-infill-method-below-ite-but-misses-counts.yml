@@ -1,0 +1,65 @@
+class: finding
+label: NCHRP 758 (2013) — counted infill vehicle trips fell well below ITE, and the person-trip method missed them both ways
+description: |
+  In 2011, NCHRP 758 counted driveway vehicle trips at nine Washington, D.C. infill sites. It
+  compared each count with ITE and with its own person-trip adjustment, and added seven Bay
+  Area sites from an earlier Caltrans study. [verified] Source:
+  [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), Tables 5.2–5.7.
+  At three D.C. offices near rail (average 188,000 sq ft), counts averaged 81 AM and 84 PM
+  peak-hour vehicle trips. ITE's average rate gave 291 and 280, and the method 138 and 138.
+  [verified] So counts were about 0.28 AM and 0.30 PM of ITE. [inference] This is arithmetic
+  on the table. The method over-predicted the counts by 71% AM and 64% PM. [verified]
+  At two D.C. retail sites the method went the other way. It predicted 21 AM and 83 PM
+  against counts of 104 and 136, 80% and 39% low. [verified] One site's tenants included fast
+  food, a pharmacy and a convenience store, and its AM count exceeded ITE. [verified]
+  At three D.C. residential sites the method over-predicted (25 and 30 against 13 and 11).
+  At a San Francisco office, 388 Sutter St, it under-predicted AM (106 against 145) and
+  matched PM (110 against 110). [verified]
+  The report calls the results inconclusive and the method not validated. [verified]
+  The office over-prediction is consistent with the method's assumption that person trips do
+  not change with context. If these offices made fewer person trips than ITE's sites, or the
+  surveys understated non-auto travel, the method would over-predict. [inference] Which
+  explanation holds is [open].
+  The D.C. office ratio of about 0.30 is close to the 0.32 Handy et al. observed at one Los
+  Angeles office site. [inference] See
+  [the Handy finding](handy-2013-smart-growth-vehicle-trips-half-of-ite.yml).
+  The adjustment tested is [the NCHRP 758 model](../model/nchrp-758-person-trip-conversion-adjustment.yml). [verified]
+properties:
+  measurement_method: driveway-count
+  effect_value: 0.30
+  effect_unit: ratio of counted PM peak-hour vehicle trips to the ITE average-rate estimate (mean of 3 D.C. office sites near rail)
+  conditions: |
+    Nine D.C. sites counted in 2011 (3 residential, 3 office, 2 retail, 1 restaurant), plus 7
+    Bay Area sites from Kimley-Horn's 2009 Caltrans infill study. All in CZ-4 to CZ-6 context
+    zones with rail or high-frequency bus. Two or three sites per use; the report calls this
+    too few to validate. [verified] The report's text says 14 sites against the 16 in its
+    tables. [verified] Which count is right is [open].
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

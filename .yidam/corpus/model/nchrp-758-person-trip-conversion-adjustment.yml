@@ -1,0 +1,208 @@
+class: model
+label: NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips
+description: |
+  NCHRP Report 758 adjusts an ITE vehicle-trip estimate for an infill site in three steps.
+  It converts vehicle trips to person trips with baseline occupancy and non-auto share. It
+  applies the infill site's auto share. It then divides by infill occupancy. [verified]
+  Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), Ch. 4, Eq. 1–3.
+  The method holds person trips per unit constant between ITE's suburban sites and the
+  infill site. The report supports this mainly by assertion; its one test is 2000 Bay Area
+  household trip rates across density categories, found not significant. [verified]
+  Whether a given infill site makes as many person trips as ITE's suburban sites is [open].
+  It applies to sites in ITE/DWUT context zones CZ-3 to CZ-6. The site must be within ½ mile
+  of rail, or ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours
+  a day. [verified]
+  The factors below are the report's PM-peak values for office (710) and retail (820), from
+  two surveys. Its residential factors are for codes 220 and 223, not 210, so the
+  single-family rate is not adjusted here. [verified]
+  With no baseline data, the report would have the analyst assume zero non-auto trips and an
+  occupancy of 1.02–1.05. [verified] For office near rail in D.C., at occupancy 1.03, that
+  gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference] This is
+  arithmetic on the verified factors.
+  The report's own tests found the method inconclusive; see
+  [the validation finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
+  [verified]
+properties:
+  model_family: person-trip-conversion
+  formulation: |
+    PersonTrips_base = VehTrips_ITE × Occ_base / (1 − Transit_base − WalkBike_base)   (Eq. 1)
+    PersonVehicleTrips_infill = PersonTrips_base × (1 − Transit_infill − WalkBike_infill)   (Eq. 2)
+    VehTrips_infill = PersonVehicleTrips_infill / Occ_infill   (Eq. 3)
+    Shares are of person trips at the site, by ITE code, peak hour and transit service.
+    [verified]
+  parameters:
+  - name: default_baseline_vehicle_occupancy_low
+    value: 1.02
+    unit: persons per vehicle (low end of the recommended range)
+    segment: "baseline (ITE) sites when no local data, with baseline non-auto share taken as zero"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: default_baseline_vehicle_occupancy_high
+    value: 1.05
+    unit: persons per vehicle (high end of the recommended range)
+    segment: "baseline (ITE) sites when no local data, with baseline non-auto share taken as zero"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_bus_transit_share
+    value: 0.224
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_bus_walk_bike_share
+    value: 0.087
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_bus_vehicle_occupancy
+    value: 1.27
+    unit: persons per vehicle
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_rail_transit_share
+    value: 0.206
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_rail_walk_bike_share
+    value: 0.094
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_office_710_rail_vehicle_occupancy
+    value: 1.27
+    unit: persons per vehicle
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_bus_transit_share
+    value: 0.107
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_bus_walk_bike_share
+    value: 0.153
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_bus_vehicle_occupancy
+    value: 1.49
+    unit: persons per vehicle
+    segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_rail_transit_share
+    value: 0.117
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_rail_walk_bike_share
+    value: 0.163
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: bats2000_retail_820_rail_vehicle_occupancy
+    value: 1.53
+    unit: persons per vehicle
+    segment: "PM peak hour, near rail, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_bus_transit_share
+    value: 0.31
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_bus_walk_bike_share
+    value: 0.104
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_bus_vehicle_occupancy
+    value: 1.16
+    unit: persons per vehicle
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_rail_transit_share
+    value: 0.356
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_rail_walk_bike_share
+    value: 0.125
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_office_710_rail_vehicle_occupancy
+    value: 1.17
+    unit: persons per vehicle
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_bus_transit_share
+    value: 0.135
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_bus_walk_bike_share
+    value: 0.19
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_bus_vehicle_occupancy
+    value: 1.36
+    unit: persons per vehicle
+    segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_rail_transit_share
+    value: 0.165
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_rail_walk_bike_share
+    value: 0.228
+    unit: share of person trips 0–1
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+  - name: mwcog_retail_820_rail_vehicle_occupancy
+    value: 1.36
+    unit: persons per vehicle
+    segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+    claim_tag: verified
+    source: nchrp-758-2013-infill-trip-generation
+links:
+- target: ../activity-measure/vehicle-trip-ends.yml
+  relationship: predicts
+- target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+  relationship: implements
+  claim_tag: verified
+  source: nchrp-758-2013-infill-trip-generation
+- target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+  relationship: adjusts
+  claim_tag: verified
+  source: nchrp-758-2013-infill-trip-generation
+- target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+  relationship: adjusts
+  claim_tag: verified
+  source: nchrp-758-2013-infill-trip-generation
+- target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+  relationship: cites
+- target: ../model.ont.yml
+  relationship: instance-of
