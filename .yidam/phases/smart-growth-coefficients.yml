@@ -1,0 +1,9 @@
+format_version: 1
+phase: smart-growth-coefficients
+type: Investigation
+input:
+  commit: b958986cc2f62c16df6d20ea99ed649bf3364889
+  manifest_sha256: a21e542de2fe09c6c6e0ddcd55b983d1bea74ec4d955fb9bf0598da6e6828d6d
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
