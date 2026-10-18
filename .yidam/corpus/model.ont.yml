@@ -12,7 +12,7 @@ properties:
   - name: model_family
     type: string
     required: true
-    values: [rate-table, fitted-equation, elasticity-adjustment, time-of-day-distribution, internal-capture]
+    values: [rate-table, fitted-equation, elasticity-adjustment, person-trip-conversion, time-of-day-distribution, internal-capture]
     description: The modelling tradition the procedure belongs to.
   - name: formulation
     type: text
