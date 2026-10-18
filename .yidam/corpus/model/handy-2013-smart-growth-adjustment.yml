@@ -1,34 +1,62 @@
 class: model
 label: Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates
 description: |
-  A two-stage model calibrated on 50 California sites. [verified] Source:
-  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md). The first stage combines eight site measures into a
-  smart-growth factor. The second regresses an adjustment to the ITE rate on that factor,
-  on office and coffee-shop dummies, and on a within-1-mile-of-a-university dummy.
-  [verified] A follow-up phase re-estimated the PM model with Clifton's 78 Portland sites
-  added. [verified]
-  The variables were read but the coefficients were not, so every parameter value below is
-  [open]. The structure is recorded so the values can be filled from the report's tables.
-  The model scales ITE vehicle-trip estimates down by smart-growth factors and carries an office land-use term, so the office PM-peak rate is among those it adjusts; whether it was fitted on 710 sites specifically was not read. [inference]
+  A two-stage model calibrated on 50 California sites for the PM peak hour and on 46 for the
+  AM. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix F, Tables 4, 6 and 7.
+  Stage 1 combines eight site measures into a smart-growth factor (SGF). Stage 2 regresses
+  ln(actual / ITE-estimated vehicle trips) on the SGF and on four dummies: office, coffee
+  shop, multi-use development, and a site within 1 mile of a university. [verified] The
+  multi-use dummy is estimated but set to zero in application, because the model applies to
+  single uses only. [verified]
+  The adjustment rests more on land use than on smart-growth character. The SGF coefficient is
+  not significant in either model (PM p 0.143, AM p 0.397), while the constant (PM −0.491) and
+  the office dummy (PM −0.529, p 0.014) are. [verified] At a site of average smart-growth
+  character the SGF is zero. The model then predicts PM vehicle trips at exp(−0.491) ≈ 0.61 of
+  ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference] This is arithmetic on
+  the verified coefficients. It assumes the SGF averages zero over the calibration sites, as a
+  weighted sum of standardized values must.
+  The applicability criteria list ITE office code 710 by number, so the model adjusts the 710
+  PM-peak rate. [verified] Single-family detached (210) and shopping centers (820) are not on
+  the list, so it adjusts neither of the other two rates this corpus holds. [verified]
+  Check: the LA office site has an SGF of 1.723, giving exp(−0.491 − 0.155 × 1.723 − 0.529)
+  ≈ 0.28. That matches the report's PM output for the site, 0.28 against an observed 0.32.
+  [verified]
+  The model family is fitted-equation, not elasticity-adjustment. The genesis seed recorded
+  the latter, but the tables show an OLS fit on a log ratio, not elasticities. [verified]
+  The 2013 Portland follow-up re-estimated the PM model with different land-use terms. It is
+  held as its own node,
+  [the re-estimated PM adjustment](handy-2013-re-estimated-pm-adjustment.yml).
 properties:
-  model_family: elasticity-adjustment
+  model_family: fitted-equation
   formulation: |
-    Stage 1: smart-growth factor = f(residential population within 0.5 mi, jobs within 0.5 mi,
-    distance to CBD, average building setback, metered on-street parking within 0.1 mi, PM
-    bus stops within 0.25 mi, PM train stops within 0.5 mi, share of site in surface
-    parking). Stage 2: adjustment factor on ITE vehicle trips = g(smart-growth factor, office
-    dummy, coffee-shop dummy, university-proximity dummy). [verified]
+    SGF = Σ wᵢ · (xᵢ − meanᵢ) / sdᵢ over the eight site measures, standardized by the 50 PM
+    calibration sites. ln(actual / ITE vehicle trips) = b₀ + b₁·SGF + b₂·office + b₃·coffee +
+    b₄·multi-use + b₅·university. Adjusted trips = ITE estimate × exp(prediction), with
+    multi-use set to 0 in application. [verified]
   parameters:
-    - name: smart_growth_factor_inputs
-      value: 8 site measures (listed in formulation)
-      unit: varies
-      segment: 50 California calibration sites
-      claim_tag: verified
-      source: caltrans-2013-california-smart-growth-trip-generation-rates
-    - name: stage_2_coefficients
-      unit: adjustment to ITE vehicle trips
-      segment: 50 California calibration sites
-      claim_tag: open
+    - {name: sgf_weight_residential_population_0_5mi, value: 0.099, unit: "per SD (SD 6.811 thousand residents, mean 9.718)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_jobs_0_5mi, value: 0.324, unit: "per SD (SD 29.899 thousand jobs, mean 24.351)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_distance_to_cbd, value: -0.138, unit: "per SD (SD 9.489 mi, mean 7.746)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_building_setback, value: -0.167, unit: "per SD (SD 115.644 ft, mean 76.020)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_metered_parking_0_1mi, value: 0.184, unit: "per SD (SD 0.490, mean 0.620; 0/1 indicator)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_pm_bus_stops_0_25mi, value: 0.227, unit: "per SD (SD 50.836 line-stops, mean 43.420)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_pm_train_stops_0_5mi, value: 0.053, unit: "per SD (SD 12.141 line-stops, mean 6.820)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: sgf_weight_surface_parking_share, value: -0.080, unit: "per SD (SD 0.124, mean 0.063; share 0–1)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_constant, value: -0.491, unit: "ln ratio", segment: "PM peak hour, 50 sites, residential base, p < 0.001", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_sgf, value: -0.155, unit: "ln ratio per unit SGF", segment: "PM peak hour, 50 sites, p 0.143", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_office, value: -0.529, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.014", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_coffee_shop, value: -0.744, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.024", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_multi_use, value: -0.079, unit: "ln ratio (0 in application)", segment: "PM peak hour, 50 sites, p 0.705", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_university_1mi, value: -0.311, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.278", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: pm_adjusted_r2, value: 0.290, unit: "adjusted R²", segment: "PM peak hour, 50 sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_constant, value: -0.304, unit: "ln ratio", segment: "AM peak hour, 46 sites, residential base, p 0.018", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_sgf, value: -0.096, unit: "ln ratio per unit SGF", segment: "AM peak hour, 46 sites, p 0.397", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_office, value: -0.728, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.003", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_coffee_shop, value: -0.617, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.101", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_multi_use, value: -0.364, unit: "ln ratio (0 in application)", segment: "AM peak hour, 46 sites, p 0.127", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_university_1mi, value: -1.002, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.028", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
+    - {name: am_adjusted_r2, value: 0.294, unit: "adjusted R²", segment: "AM peak hour, 46 sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts
@@ -44,6 +72,7 @@ links:
     relationship: cites
   - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
     relationship: adjusts
-    claim_tag: inference
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../model.ont.yml
     relationship: instance-of

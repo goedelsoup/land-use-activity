@@ -1,0 +1,53 @@
+class: finding
+label: Handy et al. 2013 — the smart-growth factor is significant on 114 pooled sites, not on the 50 California sites alone
+description: |
+  On the 50 California PM-peak calibration sites, the smart-growth factor (SGF) coefficient
+  is −0.155 with p 0.143. On 114 sites, adding 64 in Portland, it is −0.24 with p 0.001.
+  [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
+  Appendix F Table 7 and follow-up Tables 7 and 10.
+  Two changes come between those numbers: the larger sample, and three added land-use dummies
+  (residential, convenience store, drinking place). Refitting the original specification on
+  the 114 sites alone gives −0.174 (p 0.056). So the sample is not the only cause. [verified]
+  The pooled sample makes the urban-context effect estimable, but in both fits the land-use
+  dummies are larger than the SGF term at one SD. Office is −0.529 and −0.85, coffee shop
+  −0.744 and −1.20. [verified] At a site of average smart-growth character, the ratio to ITE
+  depends more on what the use is than on where it sits. [inference]
+  For office, the models put PM vehicle trips at about 0.36 (50 sites) and 0.44 (114 sites)
+  of the ITE 710 estimate at a site of average smart-growth character. [inference] This is
+  arithmetic on verified coefficients, with the SGF at zero.
+  Whether a third sample would keep the SGF significant is [open].
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: -0.24
+  effect_unit: change in ln(actual / ITE PM-peak vehicle trips) per unit smart-growth factor, 114 sites
+  conditions: |
+    PM peak hour. 50 California sites drawn from six data sources, plus 64 Portland
+    establishments (restaurants, convenience markets, drinking places). The sources mix
+    intercept surveys with driveway counts, so person-intercept-survey names the dominant
+    method, not the only one. [inference] Applies to single-use sites that meet the study's
+    density, transit and pedestrian thresholds. [verified]
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../urban-form/california-smart-growth-location.yml
+    relationship: observed-at
+    claim_tag: inference
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
