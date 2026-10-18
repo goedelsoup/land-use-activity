@@ -1,0 +1,67 @@
+class: finding
+label: NCHRP 684 — against cordon counts, the internal-capture estimator's error was about a third of raw ITE's
+description: |
+  The estimator started from ITE single-use rates and was compared with peak-hour cordon
+  counts of vehicles entering and leaving. Five developments had directional counts in both
+  peaks: Mockingbird Station, Legacy Town Center, Atlantic Station, and Boca and Mizner
+  Centers in Boca Raton. Two had PM counts in both directions combined: Boca del Mar, and
+  Southern Village in Chapel Hill. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Appendix F, Tables F-2
+  and F-3.
+  Average absolute errors in Table F-3:
+  - raw ITE trip generation: 55%;
+  - ITE's existing internal-capture method: 28%;
+  - the new method: 17%, with or without the proximity adjustment.
+
+  The standard deviations are 68, 34 and 20. [verified] Raw ITE over-estimated at every
+  directional count except Mizner Center's AM exits, by up to 2.36 times (Mockingbird
+  Station, PM exits). [verified]
+  The proximity adjustment gave no measurable gain. Where it changed an estimate, it raised
+  it. [verified]
+  The report's summary gives smaller errors than F-3: about +1% average, 13% absolute and 15%
+  SD. [verified] Which figures are right is [open]. Four of the seven developments also
+  supplied the survey data behind the capture rates. Only Boca Center, Mizner Center and
+  Southern Village are independent of it. [verified]
+  Raw ITE rates over-predicted these developments' street traffic, much as they do at the
+  urban sites of [the urban-context pathway](../pathway/urban-context-reduces-vehicle-trip-generation.yml).
+  [verified] The two corrections remove overlapping trips: a walk-in visitor is non-auto
+  in one and may be internal in the other. An engine applying both risks counting the same
+  trip twice. [inference]
+properties:
+  measurement_method: driveway-count
+  effect_value: 17
+  effect_unit: absolute average percent error in external vehicle trips against cordon counts, NCHRP 684 method (raw ITE 55, existing ITE method 28)
+  conditions: |
+    Seven US mixed-use developments, weekday AM and PM peak hours. Mode split and occupancy
+    were approximated from the surveys where available. [verified] Boca Center, Mizner Center
+    and Southern Village contributed no capture data. [verified]
+  standing: verified
+links:
+  - target: ../pathway/mixed-uses-internalize-trips.yml
+    relationship: supports
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../urban-form/integrated-mixed-use-development.yml
+    relationship: observed-at
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
