@@ -1,0 +1,26 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion WalkBike_infill_710_bus (Table 5.1)"
+description: |
+  PM-peak walk and bike share of person trips at office (710) infill sites near high-frequency
+  bus, from the MWCOG household travel survey, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml), in the Table 5.1 set:
+  0.104. [verified] Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md),
+  Table 5.1, p. 32.
+properties:
+  symbol: "WalkBike_infill_710_bus"
+  parameter_set: "Table 5.1"
+  value: 0.104
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+    relationship: estimated-by
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

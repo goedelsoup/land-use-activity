@@ -1,0 +1,26 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion WalkBike_infill_820_bus (Table 4.3)"
+description: |
+  PM-peak walk and bike share of person trips at retail (820) infill sites near high-frequency
+  bus, from the 2000 Bay Area Travel Survey, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml), in the Table 4.3 set:
+  0.153. [verified] Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md),
+  Table 4.3, p. 29.
+properties:
+  symbol: "WalkBike_infill_820_bus"
+  parameter_set: "Table 4.3"
+  value: 0.153
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "PM peak hour, near high-frequency bus, Table 4.3, 2000 Bay Area Travel Survey, GU/UC context"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+    relationship: estimated-by
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

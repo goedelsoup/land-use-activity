@@ -1,0 +1,22 @@
+class: parameter
+label: "NTS 2025 start-time distribution s_commuting_h04"
+description: |
+  Share of weekday commuting trips starting 04:00–04:59, a parameter of the [NTS 2025 start-time
+  distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.0 percent. [verified]
+  Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md), NTS0502b, 2025
+  rows.
+properties:
+  symbol: "s_commuting_h04"
+  value: 1.0
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "England 2025, Monday to Friday, 04:00–04:59, NTS0502b, commuting"
+  standing: verified
+links:
+  - target: ../model/nts-2025-weekday-start-time-distribution.yml
+    relationship: parameter-of
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

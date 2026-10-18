@@ -1,0 +1,24 @@
+class: parameter
+label: "Handy 2013 re-estimated PM adjustment mean_pm_bus_stops_0_25mi"
+description: |
+  Mean of PM bus line stops within 0.25 mi over the 114 estimation sites, used to standardize
+  it, a parameter of the [Handy 2013 re-estimated PM
+  adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 27.39 line-stops. [verified]
+  Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), follow-up
+  report, Tables 5–6.
+properties:
+  symbol: "mean_pm_bus_stops_0_25mi"
+  value: 27.39
+  unit: "line-stops"
+  distribution: point
+  basis: derived
+  segment: "114 PM estimation sites (64 Portland, 50 California)"
+  standing: verified
+links:
+  - target: ../model/handy-2013-re-estimated-pm-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

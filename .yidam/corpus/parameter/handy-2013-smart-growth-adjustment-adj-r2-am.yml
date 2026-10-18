@@ -1,0 +1,22 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment adj_r2_am"
+description: |
+  Adjusted R², AM peak model, a parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.294. [verified] Source: [Handy
+  et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
+  Appendix F, p. 314, Table 7.
+properties:
+  symbol: "adj_r2_am"
+  value: 0.294
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "AM peak hour, 46 sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

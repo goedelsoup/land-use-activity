@@ -1,0 +1,23 @@
+class: parameter
+label: "ITE average-rate method r_210_weekday_daily"
+description: |
+  Average weekday daily rate for LU 210 single-family detached housing, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 9.43 vehicle trip ends per
+  dwelling unit. [verified] Source: [the ITE LU 210
+  page](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md), ITE 11th ed., Vol. 3, p.
+  218.
+properties:
+  symbol: "r_210_weekday_daily"
+  value: 9.43
+  unit: "vehicle trip ends per dwelling unit"
+  distribution: point
+  basis: derived
+  segment: "LU 210, General Urban/Suburban"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

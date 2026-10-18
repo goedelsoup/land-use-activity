@@ -1,0 +1,25 @@
+class: parameter
+label: "Handy 2013 re-estimated PM adjustment b_multi_use_pm"
+description: |
+  Coefficient on the multi-use dummy, PM peak model, a parameter of the [Handy 2013 re-estimated
+  PM adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): -0.62 ln ratio. [verified]
+  Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), follow-up
+  report, p. 357, Table 10. Its p-value is 0.001. [verified]
+properties:
+  symbol: "b_multi_use_pm"
+  value: -0.62
+  unit: "ln ratio"
+  distribution: point
+  basis: fitted
+  segment: "PM peak hour, 114 sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-re-estimated-pm-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: estimated-by
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

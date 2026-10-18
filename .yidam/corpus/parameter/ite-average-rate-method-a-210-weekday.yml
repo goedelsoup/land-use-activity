@@ -1,0 +1,23 @@
+class: parameter
+label: "ITE average-rate method a_210_weekday"
+description: |
+  Slope a of the fitted curve Ln(T) = a·Ln(X) + b for LU 210 on a weekday, a parameter of the
+  [ITE average-rate method](../model/ite-average-rate-method.yml): 0.92. [verified] Source: [the
+  ITE LU 210 page](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md), ITE 11th ed.,
+  Vol. 3, p. 218. It is the elasticity of trips with respect to dwelling units on the curve.
+  [inference]
+properties:
+  symbol: "a_210_weekday"
+  value: 0.92
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "LU 210, General Urban/Suburban, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

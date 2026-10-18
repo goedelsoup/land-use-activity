@@ -1,0 +1,26 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment w_building_setback"
+description: |
+  Smart-growth factor weight on average building setback, a parameter of the [Handy 2013
+  smart-growth adjustment](../model/handy-2013-smart-growth-adjustment.yml): -0.167. [verified]
+  Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 311, Table 4. It multiplies average building setback standardized by the mean and SD of
+  the 50 PM calibration sites. [verified]
+properties:
+  symbol: "w_building_setback"
+  value: -0.167
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "50 PM calibration sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: estimated-by
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

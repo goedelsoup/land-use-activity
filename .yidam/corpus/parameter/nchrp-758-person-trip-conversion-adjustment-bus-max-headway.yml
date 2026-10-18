@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion bus_max_headway"
+description: |
+  Longest headway of a qualifying bus route, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 15 minutes. [verified]
+  Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), note 12, pp.
+  19–21.
+properties:
+  symbol: "bus_max_headway"
+  value: 15
+  unit: "minutes"
+  distribution: point
+  basis: chosen
+  segment: "infill eligibility by transit"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

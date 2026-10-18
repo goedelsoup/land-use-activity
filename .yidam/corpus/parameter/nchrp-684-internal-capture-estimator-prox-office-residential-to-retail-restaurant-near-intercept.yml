@@ -1,0 +1,23 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_office_residential_to_retail_restaurant_near_intercept"
+description: |
+  Intercept of the near line of the PM proximity factor from office or residential to retail or
+  restaurant, 190–1,524 ft, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 1.06. [verified] Source: [NCHRP
+  684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99. It is the near
+  line of Adjustment #2 in Figure 22, a best fit with R² 0.50 (p. 89). [verified]
+properties:
+  symbol: "prox_office_residential_to_retail_restaurant_near_intercept"
+  value: 1.06
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "Table 107, PM, both trip ends, office or residential to retail or restaurant, 190–1,524 ft"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

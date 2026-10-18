@@ -1,0 +1,24 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_office_residential_to_retail_restaurant_far_intercept"
+description: |
+  Intercept of the far line of the PM proximity factor from office or residential to retail or
+  restaurant, 1,525–2,360 ft, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 1.52. [verified] Source: [NCHRP
+  684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99. The far line
+  was not fitted. It joins the end of the near line to the midpoint of the two longest-distance
+  points (p. 89). [verified]
+properties:
+  symbol: "prox_office_residential_to_retail_restaurant_far_intercept"
+  value: 1.52
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "Table 107, PM, both trip ends, office or residential to retail or restaurant, 1,525–2,360 ft"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

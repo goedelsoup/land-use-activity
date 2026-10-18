@@ -1,0 +1,22 @@
+class: parameter
+label: "NTS 2025 start-time distribution s_education_h15"
+description: |
+  Share of weekday education trips starting 15:00–15:59, a parameter of the [NTS 2025 start-time
+  distribution](../model/nts-2025-weekday-start-time-distribution.yml): 34.9 percent. [verified]
+  Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md), NTS0502b, 2025
+  rows.
+properties:
+  symbol: "s_education_h15"
+  value: 34.9
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "England 2025, Monday to Friday, 15:00–15:59, NTS0502b, education"
+  standing: verified
+links:
+  - target: ../model/nts-2025-weekday-start-time-distribution.yml
+    relationship: parameter-of
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

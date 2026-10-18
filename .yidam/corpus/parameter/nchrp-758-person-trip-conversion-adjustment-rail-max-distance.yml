@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion rail_max_distance"
+description: |
+  Farthest an infill site may be from rail, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0.5 mile. [verified]
+  Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), note 12, pp.
+  19–21.
+properties:
+  symbol: "rail_max_distance"
+  value: 0.5
+  unit: "mile"
+  distribution: point
+  basis: chosen
+  segment: "infill eligibility by transit"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
