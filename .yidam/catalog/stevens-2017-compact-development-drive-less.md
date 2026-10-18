@@ -16,7 +16,7 @@ location:
 Mark R. Stevens, "Does Compact Development Make People Drive Less?", *Journal of the American
 Planning Association* 83(1), 7–18, 2017. Published online 10 November 2016.
 
-**What was read:** the abstract only. The method is a meta-regression. The abstract says
+**What was read:** the abstract only, held as its own entry, [the RePEc record](repec-2017-stevens-compact-development-abstract.md), which nodes cite. The method is a meta-regression. The abstract says
 compact development does reduce driving, but "The impact, however, is fairly small", and
 "Planners should not rely on compact development as their only strategy for reducing
 driving." It notes that the findings are limited by small sample sizes.
