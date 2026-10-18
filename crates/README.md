@@ -7,20 +7,24 @@ wholesale into context.
 See [crates conventions](../.yidam/.vendor/prelude/guidelines/directories.md#crates) for the three
 capability types (connectors, calculators, feature engineering) and the index layer.
 
-<!-- TEMPLATE
-Describe the initial shape of the domain computer for this domain:
-- Which connectors are needed? (External APIs, databases, or data sources to adapt)
-- What calculations are central to inquiry? (Domain-specific transforms or solvers)
-- Is a semantic index planned from genesis or added as the corpus grows?
+The domain computer starts with no crate built. Evidence enters through two vendored source
+packs: `scholarly` for the journal literature (the 5D meta-analyses, Clifton, Handy) and
+`archive` for pinned copies of agency pages and rate reproductions, which change between
+editions. Neither needs a crate. Three connectors are stubbed, one per national survey whose
+tables seeded the activity profiles: `atus` (BLS time use), `nhts` (FHWA household travel)
+and `nts-england` (DfT travel survey). They feed `activity-pattern` with hourly profiles, and
+`activity-type` or `trip-generation-rate` with totals. The ITE Trip Generation Manual has no
+connector, because it is sold rather than published.
 
-Example: "Primary connectors target USGS streamflow (NWIS) and EPA permit inventory
-(ECHO). Core calculators implement low-flow frequency analysis and water-balance. An
-embedding index over corpus/ will be maintained from genesis to keep retrieval
-costs low as the corpus grows."
+Three calculators are declared in `.yidam/capabilities.toml` and not built:
+- `mix-entropy` computes the 0–1 land-use mix index for an urban form, using the `information-theory` domain.
+- `rate-adjustment` scales a baseline trip rate by elasticities over a change in the dimensions.
+- `effect-spread` takes the mean and variance of a pathway's effect estimates, using the `statistics` domain.
 
-If the domain computer will be built incrementally, name the first crate needed and
-what it unblocks.
--->
+The first worth building is `rate-adjustment`. It is the quantity this corpus hands to
+travel-demand, and it already has a rate, models and pathways to read. `mix-entropy` has
+nothing to read until an urban form is composed of land uses. No semantic index is planned at
+genesis.
 
 ## Crates
 

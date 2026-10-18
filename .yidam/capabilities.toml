@@ -1,0 +1,53 @@
+# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
+
+# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+
+# ATUS time-of-day and hours-per-day tables → hourly activity profiles and per-activity totals.
+[capability.atus]
+kind   = "connector"
+reads  = ["crates/atus/**"]
+writes = [".yidam/corpus/activity-pattern/**", ".yidam/corpus/activity-type/**"]
+verb   = "extract"
+
+# NHTS trips by purpose and start hour → time-of-day profiles and per-person trip rates.
+[capability.nhts]
+kind   = "connector"
+reads  = ["crates/nhts/**"]
+writes = [".yidam/corpus/activity-pattern/**", ".yidam/corpus/trip-generation-rate/**"]
+verb   = "extract"
+
+# NTS England trips by purpose and start time → time-of-day profiles and England's purpose classes.
+[capability.nts-england]
+kind   = "connector"
+reads  = ["crates/nts-england/**"]
+writes = [".yidam/corpus/activity-pattern/**", ".yidam/corpus/activity-type/**"]
+verb   = "extract"
+
+# ── calculators ───────────────────────────────────────────────────────────────
+
+# An urban form's land-use shares → Shannon entropy over log2(k), the 0–1 mix index the 5D
+# literature uses (information-theory domain). Starved at genesis: no urban-form is
+# composed-of any land use yet (decisions/seed-scope.yml).
+[capability.mix-entropy]
+kind   = "calculator"
+reads  = [".yidam/corpus/urban-form/**", ".yidam/corpus/land-use/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# A baseline rate × (X_new / X_base)^elasticity for each dimension a model or pathway names
+# → an adjusted rate for a changed form, tagged [inference].
+[capability.rate-adjustment]
+kind   = "calculator"
+reads  = [".yidam/corpus/trip-generation-rate/**", ".yidam/corpus/model/**", ".yidam/corpus/pathway/**", ".yidam/corpus/urban-form/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# A pathway's effect estimates across the findings that support or contest it → their mean
+# and variance (statistics domain).
+[capability.effect-spread]
+kind   = "calculator"
+reads  = [".yidam/corpus/pathway/**", ".yidam/corpus/finding/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"

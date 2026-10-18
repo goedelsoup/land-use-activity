@@ -1,0 +1,8 @@
+[package]
+name = "atus"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: BLS American Time Use Survey tables (US)"
+
+[dependencies]

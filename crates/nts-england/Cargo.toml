@@ -1,0 +1,8 @@
+[package]
+name = "nts-england"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: DfT National Travel Survey tables (England)"
+
+[dependencies]

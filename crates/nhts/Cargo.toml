@@ -1,0 +1,8 @@
+[package]
+name = "nhts"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: FHWA National Household Travel Survey (US)"
+
+[dependencies]
