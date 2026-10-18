@@ -19,7 +19,55 @@ Fields per node: filename, title, kind (concept/relation/artifact/question/hypot
                  outgoing link count, incoming link count, line count, last commit date.
 Sorted by: kind, then alphabetically.
 -->
-_Run `yidam corpus-index` to populate._
+| Instance | Class | Label | Links out | Claims | Edges | Lines |
+|---|---|---|---|---|---|---|
+| [person-trips.yml](activity-measure/person-trips.yml) | activity-measure | Person trips | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 23 |
+| [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 3 | 1v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [vehicle-miles-traveled.yml](activity-measure/vehicle-miles-traveled.yml) | activity-measure | Vehicle miles traveled | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 21 |
+| [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
+| [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 3 | 0v / 4i / 1o | 0v / 0i / 2o | 29 |
+| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 6 | 3v / 2i / 1o | 1v / 1i / 0o | 38 |
+| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 10 | 5v / 2i / 2o | 3v / 1i / 0o | 61 |
+| [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 6 | 3v / 2i / 2o | 2v / 1i / 0o | 45 |
+| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 8 | 4v / 2i / 1o | 0v / 3i / 0o | 48 |
+| [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
+| [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
+| [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 4 | 2v / 2i / 1o | 1v / 0i / 0o | 27 |
+| [shopping.yml](activity-type/shopping.yml) | activity-type | Shopping and errands | 6 | 3v / 2i / 0o | 2v / 0i / 0o | 36 |
+| [who-owns-activity-scheduling.yml](activity-type/who-owns-activity-scheduling.yml) | activity-type | ? Who owns activity scheduling — when a person does an activity, as against when a place hosts it | 5 | 1v / 3i / 2o | 0v / 0i / 2o | 34 |
+| [work.yml](activity-type/work.yml) | activity-type | Work | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 29 |
+| [density.yml](built-environment-dimension/density.yml) | built-environment-dimension | Density | 3 | 1v / 2i / 1o | 1v / 0i / 0o | 25 |
+| [design.yml](built-environment-dimension/design.yml) | built-environment-dimension | Design (street-network connectivity) | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 24 |
+| [destination-accessibility.yml](built-environment-dimension/destination-accessibility.yml) | built-environment-dimension | Destination accessibility | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 25 |
+| [distance-to-transit.yml](built-environment-dimension/distance-to-transit.yml) | built-environment-dimension | Distance to transit | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 24 |
+| [diversity.yml](built-environment-dimension/diversity.yml) | built-environment-dimension | Diversity (land-use mix) | 3 | 2v / 3i / 0o | 1v / 0i / 0o | 26 |
+| [dense-multi-use-urban.yml](context/dense-multi-use-urban.yml) | context | Dense Multi-Use Urban setting | 5 | 3v / 0i / 1o | 1v / 0i / 0o | 27 |
+| [general-urban-suburban.yml](context/general-urban-suburban.yml) | context | General Urban/Suburban setting (ITE) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 19 |
+| [weekday.yml](context/weekday.yml) | context | Weekday (Monday to Friday) | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
+| [weekend-and-holiday.yml](context/weekend-and-holiday.yml) | context | Weekend day or holiday | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
+| [clifton-2015-ite-overpredicts-urban-pm-peak.yml](finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml) | finding | Clifton et al. 2015 — ITE over-predicted PM-peak vehicle trips at urban convenience markets by 195% and at drinking places by 129% | 6 | 4v / 2i / 0o | 3v / 1i / 0o | 44 |
+| [ewing-cervero-2010-vmt-elasticities.yml](finding/ewing-cervero-2010-vmt-elasticities.yml) | finding | Ewing and Cervero 2010 — built-environment elasticities of VMT are individually small, with destination accessibility the largest | 6 | 6v / 1i / 1o | 3v / 0i / 1o | 46 |
+| [handy-2013-smart-growth-vehicle-trips-half-of-ite.yml](finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml) | finding | Handy et al. 2013 — vehicle trips at 30 California smart-growth sites were about half of ITE predictions | 8 | 5v / 3i / 0o | 4v / 2i / 0o | 50 |
+| [nhts-2022-person-trip-rate-decline.yml](finding/nhts-2022-person-trip-rate-decline.yml) | finding | NHTS 2022 — US daily person trips fell from 3.37 to 2.28 per person between 2017 and 2022 | 5 | 4v / 1i / 2o | 2v / 0i / 1o | 38 |
+| [stevens-2017-meta-regression.yml](finding/stevens-2017-meta-regression.yml) | finding | Stevens 2017 — compact development reduces driving, but the effect is fairly small; land-use mix turns positive once bias is controlled | 8 | 5v / 2i / 1o | 4v / 0i / 1o | 51 |
+| [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 1i / 0o | 2v / 0i / 0o | 23 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
+| [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 3 | 1v / 1i / 1o | 1v / 0i / 0o | 21 |
+| [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
+| [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
+| [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 3v / 0i / 1o | 2v / 0i / 0o | 50 |
+| [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 4v / 1i / 1o | 2v / 1i / 0o | 49 |
+| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 5 | 2v / 2i / 0o | — | 53 |
+| [density-reduces-vmt.yml](pathway/density-reduces-vmt.yml) | pathway | Higher residential density reduces vehicle miles traveled | 5 | 3v / 3i / 1o | — | 45 |
+| [destination-accessibility-reduces-vmt.yml](pathway/destination-accessibility-reduces-vmt.yml) | pathway | Better destination accessibility reduces vehicle miles traveled | 5 | 3v / 4i / 0o | — | 56 |
+| [land-use-mix-reduces-vmt.yml](pathway/land-use-mix-reduces-vmt.yml) | pathway | A finer land-use mix reduces vehicle miles traveled | 5 | 2v / 4i / 1o | — | 44 |
+| [urban-context-reduces-vehicle-trip-generation.yml](pathway/urban-context-reduces-vehicle-trip-generation.yml) | pathway | Dense, transit-rich surroundings reduce the vehicle trips a land use generates | 7 | 3v / 3i / 0o | 1v / 0i / 0o | 57 |
+| [ite-210-weekday-daily.yml](trip-generation-rate/ite-210-weekday-daily.yml) | trip-generation-rate | ITE 210 single-family detached — 9.43 weekday daily vehicle trip ends per dwelling unit | 6 | 2v / 1i / 0o | 1v / 1i / 0o | 33 |
+| [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 7 | 1v / 2i / 1o | 0v / 2i / 0o | 35 |
+| [ite-820-weekday-pm-peak.yml](trip-generation-rate/ite-820-weekday-pm-peak.yml) | trip-generation-rate | ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA | 5 | 1v / 1i / 1o | 0v / 1i / 0o | 30 |
+| [california-smart-growth-location.yml](urban-form/california-smart-growth-location.yml) | urban-form | California smart-growth location (Handy et al. 2013 study sites) | 6 | 1v / 1i / 2o | 3v / 1i / 0o | 36 |
+| [density-bonus-and-inclusionary-boundary.yml](zoning-designation/density-bonus-and-inclusionary-boundary.yml) | zoning-designation | ? Whether density bonuses and inclusionary requirements belong to what a zone permits or to the market's response | 3 | 0v / 4i / 1o | 0v / 0i / 2o | 26 |
 <!-- /REGEN -->
 
 ## Semantic index status
@@ -31,5 +79,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->
