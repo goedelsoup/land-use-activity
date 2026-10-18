@@ -32,3 +32,7 @@ edges:
     target: built-environment-dimension
     direction: out
     description: A dimension the configuration is described along.
+  - relationship: governed-by
+    target: zoning-designation
+    direction: out
+    description: A designation that governs what the district may be built as.

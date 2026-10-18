@@ -14,6 +14,7 @@ description: |
   not less. [inference] On land-use mix it finds the opposite sign, which is the one
   place where it contests the pathway itself. [inference] Whether column D matches the
   article's own tables is [open] until the article is read.
+  The meta-regression's dependent effect is the elasticity of VMT, so it quantifies vehicle miles traveled. [verified]
 properties:
   measurement_method: meta-analysis
   effect_value: -0.22
@@ -42,5 +43,9 @@ links:
     relationship: cites
   - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
     relationship: cites
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: ewing-cervero-2017-answer-is-yes
   - target: ../finding.ont.yml
     relationship: instance-of

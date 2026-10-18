@@ -48,3 +48,11 @@ edges:
     target: context
     direction: out
     description: A condition under which the result was obtained.
+  - relationship: quantifies
+    target: activity-measure
+    direction: out
+    description: A measure the result is stated in.
+  - relationship: observed-at
+    target: urban-form
+    direction: out
+    description: A district configuration at which the result was measured.

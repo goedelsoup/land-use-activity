@@ -11,6 +11,7 @@ description: |
   For this corpus the point is that rates collected before 2020 may over-predict trips now,
   most of all at retail land uses. [inference] No source here tests that against site
   counts. [open]
+  The decline is stated in person trips per person per day, so the finding quantifies person trips. [verified]
 properties:
   measurement_method: household-travel-survey
   effect_value: 2.28
@@ -29,5 +30,9 @@ links:
     claim_tag: open
   - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
     relationship: cites
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: fhwa-nhts-2022-summary-of-travel-trends
   - target: ../finding.ont.yml
     relationship: instance-of

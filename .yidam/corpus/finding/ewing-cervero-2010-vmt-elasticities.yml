@@ -13,6 +13,7 @@ description: |
   studies does, and none of the ten land-use-mix studies. [verified] Source: Table 3. That is
   the opening Stevens's meta-regression uses. See
   [Stevens 2017](stevens-2017-meta-regression.yml). [inference]
+  Every elasticity in Table 3 is stated as a change in household or individual VMT, so the finding quantifies vehicle miles traveled. [verified]
 properties:
   measurement_method: meta-analysis
   effect_value: -0.20
@@ -37,5 +38,9 @@ links:
     claim_tag: open
   - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
     relationship: cites
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
   - target: ../finding.ont.yml
     relationship: instance-of

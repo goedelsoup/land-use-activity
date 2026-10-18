@@ -13,6 +13,7 @@ description: |
   urban customer can make on foot, and smallest for sit-down meals. [inference] The rates
   for those uses are not in this corpus yet, which is why this finding qualifies no rate
   here. [inference]
+  The over-prediction is measured against ITE's PM-peak vehicle trip ends, so the finding quantifies vehicle trip ends. [verified]
 properties:
   measurement_method: person-intercept-survey
   effect_value: 195
@@ -35,5 +36,9 @@ links:
     claim_tag: inference
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
     relationship: cites
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
   - target: ../finding.ont.yml
     relationship: instance-of

@@ -32,3 +32,7 @@ edges:
     target: activity-measure
     direction: out
     description: The measure the pathway acts on.
+  - relationship: moderated-by
+    target: context
+    direction: out
+    description: A condition under which the effect's size differs.

@@ -9,6 +9,7 @@ description: |
   added. [verified]
   The variables were read but the coefficients were not, so every parameter value below is
   [open]. The structure is recorded so the values can be filled from the report's tables.
+  The model scales ITE vehicle-trip estimates down by smart-growth factors and carries an office land-use term, so the office PM-peak rate is among those it adjusts; whether it was fitted on 710 sites specifically was not read. [inference]
 properties:
   model_family: elasticity-adjustment
   formulation: |
@@ -41,5 +42,8 @@ links:
     source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
     relationship: cites
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: adjusts
+    claim_tag: inference
   - target: ../model.ont.yml
     relationship: instance-of

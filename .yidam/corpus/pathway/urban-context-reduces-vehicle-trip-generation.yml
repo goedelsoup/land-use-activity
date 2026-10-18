@@ -12,6 +12,7 @@ description: |
   This pathway shifts trip ends at the site. The 5D pathways shift miles driven by
   residents. The two are not the same measure, and an effect on one is not an effect on
   the other. [inference]
+  Clifton et al. found ITE's suburban-dominated rates over-predict at Portland's urban sites, so how far trips fall depends on the setting, which moderates the effect. [verified]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
@@ -48,5 +49,9 @@ links:
     relationship: cites
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
     relationship: cites
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: moderated-by
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
   - target: ../pathway.ont.yml
     relationship: instance-of

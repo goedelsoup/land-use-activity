@@ -11,6 +11,8 @@ description: |
   car. [inference] Which ITE codes the 30 sites fell under was not read. The study's own
   model, however, carries an office land-use term, so office rates are among those it
   corrects. [verified] [inference]
+  The half-of-ITE ratio compares counted vehicle trips with ITE's vehicle-trip-end predictions, so it quantifies vehicle trip ends. [verified]
+  The 30 survey sites are the California smart-growth locations this corpus models as one urban form, so the result was observed at it. [verified]
 properties:
   measurement_method: person-intercept-survey
   effect_value: 0.5
@@ -36,5 +38,13 @@ links:
     claim_tag: inference
   - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
     relationship: cites
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../urban-form/california-smart-growth-location.yml
+    relationship: observed-at
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../finding.ont.yml
     relationship: instance-of

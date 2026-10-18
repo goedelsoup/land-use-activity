@@ -37,3 +37,7 @@ edges:
     target: finding
     direction: out
     description: A result the model's parameters were fitted to.
+  - relationship: adjusts
+    target: trip-generation-rate
+    direction: out
+    description: A baseline rate the procedure corrects for its setting.
