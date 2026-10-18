@@ -1,0 +1,49 @@
+id: parameter-class
+summary: model parameters move from the model's parameters list into a parameter class, one node per value
+context: |
+  Each model node held its parameters as a `parameters` list of {name, value, unit, segment,
+  claim_tag, source} entries, 313 in all across the 7 models. The gate reads nothing inside
+  the list. A deliberately wrong value, an unknown claim tag or a missing source produced no
+  new finding. The only thing reported was each claim_tag as an undeclared claim property,
+  and that is baselined. So 313 claims stood outside the graph: none could be queried, none
+  was linked to its catalog entry, and none to the finding that fitted it. The list's `unit`
+  also mixed units with qualifiers, such as p-values, "0 in application", and the SD and
+  mean used to standardize a variable.
+decision: |
+  A `parameter` class is added (parameter.ont.yml), a generically dependent continuant with
+  characteristic edges. It has the shared core properties: symbol, parameter_set, value,
+  lower, upper, spread, unit, distribution, basis and standing. It adds one property,
+  `segment`, a string that keeps each entry's population, period or setting. Its edges are
+  `parameter-of` to model and `estimated-by` to finding. `expresses` is left out because
+  this corpus has no population-side class for it to point to. The closed sets for
+  distribution and basis are not widened.
+
+  Every list entry becomes one node, except the two 758 default-occupancy entries. Those were
+  the low and high ends of one recommended range, so they become one node with lower 1.02,
+  upper 1.05 and a uniform distribution. Values the lists missed are also extracted from the
+  formulations and calibration prose:
+  - Handy 2013: the means and SDs used to standardize the eight smart-growth variables, for
+    both models (32 values).
+  - ITE: the LU 210 curve's intercept, 2.68.
+  - NCHRP 684: the three Step 1 screening thresholds.
+  - NCHRP 758: the zero baseline transit and walk-bike shares, and the four transit
+    thresholds for infill eligibility.
+  That is 354 nodes in all. Qualifiers move from `unit` into the description.
+
+  Not extracted, because they are not parameter values the sources state for these models:
+  - R² values of the fitted lines, which are kept as notes;
+  - the 684 validation error statistics and the 758 validation results, which are computed
+    results and stay with the findings;
+  - context-zone labels (CZ-3 to CZ-6), which are not numeric;
+  - Clifton's raw coefficients and intercepts, which were not read.
+  The adjusted R² of the Handy models was a list entry, so it is kept, with basis derived.
+
+  `parameters` is removed from model.ont.yml and from every model node in the same phase.
+rationale: |
+  A value an engine reads should be checkable by the same gate as every other claim. As a
+  node it carries its own standing, a cites link the gate resolves, and a link to the model
+  and to any finding that fitted it, so `yidam query` can reach it. A list property can hold
+  none of these. `segment` is kept because the populations the values describe have no class
+  here, and dropping the segment would lose which population each value is for.
+  Proposed by the agent in phase parameter-class. goedelsoup, the single elector, ratifies it
+  by merging the phase, or declines it by not merging.
