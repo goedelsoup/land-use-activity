@@ -43,7 +43,7 @@ Sorted by: kind, then alphabetically.
 | [destination-accessibility.yml](built-environment-dimension/destination-accessibility.yml) | built-environment-dimension | Destination accessibility | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 25 |
 | [distance-to-transit.yml](built-environment-dimension/distance-to-transit.yml) | built-environment-dimension | Distance to transit | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 24 |
 | [diversity.yml](built-environment-dimension/diversity.yml) | built-environment-dimension | Diversity (land-use mix) | 3 | 2v / 3i / 0o | 1v / 0i / 0o | 26 |
-| [dense-multi-use-urban.yml](context/dense-multi-use-urban.yml) | context | Dense Multi-Use Urban setting | 5 | 3v / 0i / 1o | 1v / 0i / 0o | 27 |
+| [dense-multi-use-urban.yml](context/dense-multi-use-urban.yml) | context | Dense Multi-Use Urban setting | 5 | 3v / 0i / 1o | 1v / 0i / 0o | 28 |
 | [general-urban-suburban.yml](context/general-urban-suburban.yml) | context | General Urban/Suburban setting (ITE) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 19 |
 | [weekday.yml](context/weekday.yml) | context | Weekday (Monday to Friday) | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [weekend-and-holiday.yml](context/weekend-and-holiday.yml) | context | Weekend day or holiday | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 22 |
@@ -90,7 +90,7 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 3 | 1v / 1i / 1o | 1v / 0i / 0o | 21 |
-| [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 25 |
+| [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 3v / 0i / 1o | 2v / 0i / 0o | 31 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
