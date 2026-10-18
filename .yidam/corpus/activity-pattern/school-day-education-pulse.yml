@@ -8,7 +8,7 @@ description: |
   progress on weekdays index 306 at 08:00 and 273 at 15:00, against an average hour of 100.
   [verified] Source: NTS0501. So the morning peak of all travel in England is a school peak
   at least as much as a commuting one. [inference] Education and escort education together
-  are 56% of trips starting at 08:00. [inference]
+  are 55.7% of trips starting at 08:00, 28.6% and 27.1%. [verified] Source: NTS0502a.
   traffic-design holds the same pulse as a demand profile, its weekday school run. That
   profile adds mode shares and crash timing at school gates, which are loads on the street.
   This node holds the activity at the school that produces it. The two should correspond
