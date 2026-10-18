@@ -3,8 +3,8 @@ label: General Urban/Suburban setting (ITE)
 description: |
   The ITE setting for sites in ordinary urban and suburban areas, where most trips to a site
   are made by car. It is one of four settings in the 11th edition, alongside Rural, Dense
-  Multi-Use Urban and Center City Core. [verified] Source: [ITE 11th ed., as
-  registered](../../catalog/ite-trip-generation-manual-11th-2021.md) (volume list). Most of the manual's sites are in it, and it is the
+  Multi-Use Urban and Center City Core. [verified] Source: [the MTAS record of the
+  ITE 11th edition's volumes](../../catalog/mtas-2021-ite-trip-generation-manual-catalogue-record.md), Volumes 2–5. Most of the manual's sites are in it, and it is the
   baseline that infill and urban adjustments correct from. [inference]
 properties:
   context_kind: area-type
@@ -12,8 +12,8 @@ links:
   - target: dense-multi-use-urban.yml
     relationship: contrasts-with
     claim_tag: verified
-    source: ite-trip-generation-manual-11th-2021
-  - target: ../../catalog/ite-trip-generation-manual-11th-2021.md
+    source: mtas-2021-ite-trip-generation-manual-catalogue-record
+  - target: ../../catalog/mtas-2021-ite-trip-generation-manual-catalogue-record.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

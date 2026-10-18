@@ -7,7 +7,7 @@ description: |
   average −0.09 for land-use mix (entropy) across 10 studies, none controlling for
   self-selection. [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3. Stevens's
   meta-regression gives +0.03 controlling for self-selection, and +0.11 controlling also for
-  publication bias. [verified] Source: [Stevens 2017](../../catalog/stevens-2017-compact-development-drive-less.md) as reprinted in
+  publication bias. [verified] Source: [Stevens 2017](../finding/stevens-2017-meta-regression.yml) as reprinted in
   [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, columns C–D. So once self-selection is controlled
   for, the evidence that mixing land uses reduces driving disappears. [inference] Whether a positive sign is real, or an artifact
   of a small sample, is [open]. For the city-engine zoning tool, this is the pathway whose
