@@ -36,3 +36,11 @@ edges:
     target: trip-generation-rate
     direction: out
     description: A baseline rate the procedure corrects for its setting.
+  - relationship: applies
+    target: trip-generation-rate
+    direction: out
+    description: A tabulated rate the procedure multiplies as it stands, without correcting it.
+  - relationship: validated-by
+    target: finding
+    direction: out
+    description: A result the model's predictions were tested against, as distinct from one its parameters were fitted to.
