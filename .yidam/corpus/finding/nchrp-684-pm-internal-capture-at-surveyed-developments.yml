@@ -1,0 +1,57 @@
+class: finding
+label: NCHRP 684 — 36–48% of PM peak trips stayed on site at three integrated mixed-use developments, 7–8% at a pod-style one
+description: |
+  Doorway intercept surveys asked people entering and leaving each use where they had come
+  from or were going. At Mockingbird Station (May 2006), Atlantic Station (July 2006) and
+  Legacy Town Center (May 2007), 36–48% of PM peak trips were internal. AM shares ran 25–46%.
+  [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table F-2 "from survey"
+  rows. At Boca del Mar, surveyed in the mid-1990s, the PM share was 7–8%. [verified]
+  The survey rates for each pair of uses are in Tables 94–97. The method's rates are the
+  highest of them (Tables 99–102). [verified]
+  The gap between Boca del Mar and the three newer sites matches the report's description:
+  pods separated by parking, less compact and less connected. [verified] That compactness
+  and connection cause the gap is [inference]. Six sites cannot separate it from site size,
+  use mix or survey era.
+  The rates for each pair spread widely between sites. AM office-to-restaurant was 5%, 8% and
+  63% at the three newer sites. [verified]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 0.42
+  effect_unit: share of PM peak trips internal to the development (median of the six entering and exiting values at the three 2006–2007 sites)
+  conditions: |
+    Three integrated MXDs in Dallas, Atlanta and Plano surveyed by the project, AM and PM.
+    Three Florida MXDs surveyed in the mid-1990s, PM only. Weekday peak periods only.
+    [verified] The median is arithmetic on Table F-2. [inference]
+  standing: verified
+links:
+  - target: ../pathway/mixed-uses-internalize-trips.yml
+    relationship: supports
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../urban-form/integrated-mixed-use-development.yml
+    relationship: observed-at
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../context/general-urban-suburban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
