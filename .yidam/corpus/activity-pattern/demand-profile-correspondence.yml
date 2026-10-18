@@ -7,9 +7,12 @@ description: |
   pulse becomes the school run on the streets outside, and a shopping street's retail
   activity becomes its footfall. [inference]
   Three of traffic-design's demand profiles meet nodes here: its weekday school run meets the
-  [school-day education pulse](school-day-education-pulse.yml), and its high-street retail
-  footfall and pre-Christmas footfall meet the
-  [retail pattern](retail-midday-and-weekend-peak.yml). [inference]
+  [school-day education pulse](school-day-education-pulse.yml). Its high-street retail
+  footfall meets the [retail pattern](retail-midday-and-weekend-peak.yml), and its
+  pre-Christmas footfall meets the [December shopping peak](december-shopping-peak.yml).
+  [inference] The school run also has a season, in the
+  [school-year calendar](school-year-calendar.yml). Whether traffic-design holds a
+  term-time profile for it to meet is [open].
   The correspondence should be a gather once traffic-design is pinned as a tonpa peer: a
   query in these classes, translated to theirs, with each answer cited at its commit.
   Whether the two corpora's hours agree, and which of the remaining demand profiles have an
@@ -23,6 +26,12 @@ links:
     relationship: concerns
     claim_tag: open
   - target: retail-midday-and-weekend-peak.yml
+    relationship: concerns
+    claim_tag: open
+  - target: december-shopping-peak.yml
+    relationship: concerns
+    claim_tag: open
+  - target: school-year-calendar.yml
     relationship: concerns
     claim_tag: open
   - target: ../activity-pattern.ont.yml

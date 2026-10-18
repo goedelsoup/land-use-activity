@@ -25,10 +25,12 @@ Sorted by: kind, then alphabetically.
 | [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 3 | 1v / 1i / 1o | 0v / 1i / 0o | 21 |
 | [vehicle-miles-traveled.yml](activity-measure/vehicle-miles-traveled.yml) | activity-measure | Vehicle miles traveled | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 21 |
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 3 | 0v / 4i / 1o | 0v / 0i / 2o | 29 |
+| [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips highest in December, lowest in summer and February | 5 | 3v / 3i / 3o | 1v / 1i / 0o | 54 |
+| [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
 | [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 6 | 3v / 2i / 1o | 1v / 1i / 0o | 38 |
-| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 10 | 5v / 2i / 2o | 3v / 1i / 0o | 61 |
+| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 11 | 6v / 3i / 2o | 3v / 1i / 0o | 68 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 6 | 4v / 1i / 2o | 2v / 1i / 0o | 45 |
+| [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 5 | 3v / 2i / 1o | 1v / 1i / 0o | 52 |
 | [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 8 | 4v / 2i / 1o | 0v / 3i / 0o | 48 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |

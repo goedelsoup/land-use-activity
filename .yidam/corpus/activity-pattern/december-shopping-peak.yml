@@ -1,0 +1,54 @@
+class: activity-pattern
+label: December shopping peak — shopping trips highest in December, lowest in summer and February
+description: |
+  Shopping trips in England rise towards December. In 2025 people made 14.40 shopping trips
+  per person in December, against 10.58 in July, 10.99 in February and 145.6 over the year.
+  [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-day-and-month.md)
+  NTS0504d. December is about 19% above an average month. [inference] In the pooled 2015–19
+  figures December is also the highest month, at 16.35 against 13.91 in February. [verified]
+  That is about 6% above that pool's average month. [inference]
+  So the size of the December rise is unsettled. The 2025 single year has about 24,000
+  trips in its December sample, and no confidence interval was read. Whether the 2025 rise is
+  sharper than 2015–19's, or is sampling noise, is [open].
+  Note 8 says the monthly figure "takes account of the number of days in each month", but not
+  how. So whether February's low reflects its 28 days is [open].
+  traffic-design holds a pre-Christmas footfall profile with a rise of about 40% on the
+  street. This node holds shopping trips by residents, which rise by 6–19%. Footfall counts
+  passes, including browsing and leisure, at a few high streets, so the two need not agree.
+  [inference] Whether they describe the same season from two sides is [open] until the two
+  corpora are gathered.
+  The [retail pattern](retail-midday-and-weekend-peak.yml) holds the same activity by hour
+  and day of week.
+properties:
+  temporal_resolution: season
+  peak: |
+    December, at 14.40 shopping trips per person (England 2025) and 16.35 (2015–19).
+    [verified]
+  profile:
+    - {period: January, value: 12.43, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: February, value: 10.99, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: March, value: 12.36, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: April, value: 11.58, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: May, value: 11.02, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: June, value: 11.82, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: July, value: 10.58, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: August, value: 13.73, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: September, value: 11.51, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: October, value: 13.59, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: November, value: 11.56, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: December, value: 14.40, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/shopping.yml
+    relationship: involves
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-day-and-month
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantified-by
+  - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

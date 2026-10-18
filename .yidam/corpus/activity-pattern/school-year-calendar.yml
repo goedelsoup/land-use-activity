@@ -1,0 +1,52 @@
+class: activity-pattern
+label: School-year calendar — education trips stop in August and dip at Easter and in July
+description: |
+  The activity a school produces over the year follows the school calendar. In England in
+  2025 people made 0.14 education trips per person in August, against 3.89 in April, 4.19 in
+  July and 5.2–7.3 in every other month. Escort-education trips were 0.13 in August.
+  [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-day-and-month.md)
+  NTS0504d. The pooled 2015–19 figures show the same shape, with 0.26 in August. [verified]
+  So August education activity is about 3% of an average month's 5.3, which matches England's
+  summer holiday. The April and July dips match the Easter holiday and the end of the summer
+  term. [inference]
+  A month here is the month in which the respondent's travel week ended. So a holiday that
+  starts or ends inside a week is spread across two months, and the dips at holiday edges
+  are blunter than the calendar. [inference]
+  This pattern is the season behind the
+  [school-day education pulse](school-day-education-pulse.yml). That pulse reads whole years,
+  so it is diluted by holiday weekdays. This calendar shows that the dilution is real, but
+  not its size, since these tables do not separate term-time days. How sharp the pulse is on a
+  term-time day is still [open].
+properties:
+  temporal_resolution: season
+  peak: |
+    Highest in November, at 7.26 education trips per person; near zero in August
+    (England 2025). [verified]
+  profile:
+    - {period: January, value: 5.91, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: February, value: 5.54, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: March, value: 6.63, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: April, value: 3.89, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: May, value: 6.72, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: June, value: 5.20, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: July, value: 4.19, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: August, value: 0.14, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: September, value: 6.68, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: October, value: 6.10, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: November, value: 7.26, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+    - {period: December, value: 5.35, unit: "education trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
+  standing: verified
+links:
+  - target: ../land-use/school.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/education.yml
+    relationship: involves
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-day-and-month
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantified-by
+  - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of
