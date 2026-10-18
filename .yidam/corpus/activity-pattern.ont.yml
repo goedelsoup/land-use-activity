@@ -17,11 +17,6 @@ properties:
   - name: peak
     type: text
     description: When the pattern peaks, stated as the source states it.
-  - name: profile
-    type: profile
-    description: |
-      The pattern as structured shares — a list of {period, share, unit, claim_tag, source}
-      entries an engine can read without parsing prose.
   - name: standing
     type: claim
     description: The evidence standing of the pattern as a whole.

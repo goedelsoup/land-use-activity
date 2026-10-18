@@ -24,19 +24,6 @@ properties:
   peak: |
     December, at 14.40 shopping trips per person (England 2025) and 16.35 (2015–19).
     [verified]
-  profile:
-    - {period: January, value: 12.43, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: February, value: 10.99, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: March, value: 12.36, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: April, value: 11.58, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: May, value: 11.02, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: June, value: 11.82, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: July, value: 10.58, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: August, value: 13.73, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: September, value: 11.51, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: October, value: 13.59, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: November, value: 11.56, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
-    - {period: December, value: 14.40, unit: "shopping trips per person per month, England 2025", claim_tag: verified, source: dft-nts-2025-trips-by-day-and-month}
   standing: verified
 links:
   - target: ../land-use/shopping-center.yml

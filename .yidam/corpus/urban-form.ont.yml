@@ -14,11 +14,6 @@ properties:
     required: true
     values: [block, neighborhood, district, corridor, region]
     description: The spatial scale the configuration is defined at.
-  - name: dimension_values
-    type: dimension-values
-    description: |
-      The form's position on each dimension, as a list of {dimension, value, unit,
-      claim_tag, source} entries.
   - name: standing
     type: claim
     description: The evidence standing of the configuration as described.

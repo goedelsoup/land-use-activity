@@ -28,13 +28,6 @@ properties:
   peak: |
     Noon on weekdays by share purchasing (US, 2007–11); 11:00 for shopping trip starts and for
     weekend trips in progress (England, 2025). [verified]
-  profile:
-    - {hour: 8, value: 2.0, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 10, value: 5.8, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 12, value: 7.8, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 15, value: 7.2, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 17, value: 6.6, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
-    - {hour: 20, value: 3.0, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
   standing: verified
 links:
   - target: ../land-use/shopping-center.yml

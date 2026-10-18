@@ -13,12 +13,6 @@ properties:
     type: text
     prose: true
     description: How the dimension is held to act on the measure.
-  - name: effect
-    type: effect
-    description: |
-      The effect as a list of {sign, magnitude, unit, segment, claim_tag, source} entries —
-      sign one of positive, negative, null; magnitude a number or range; one entry per
-      estimate the corpus holds.
   - name: standing
     type: claim
     description: The evidence standing of the pathway.

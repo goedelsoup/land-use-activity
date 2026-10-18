@@ -26,15 +26,6 @@ description: |
   drawn. Without one, the mix-entropy calculator has nothing to read here. [inference]
 properties:
   scale: neighborhood
-  dimension_values:
-    - {dimension: density, value: 9.718, unit: "thousand residents within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {dimension: density, value: 24.351, unit: "thousand jobs within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {dimension: destination-accessibility, value: 7.746, unit: "mi straight-line to CBD (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {dimension: distance-to-transit, value: 43.42, unit: "PM-peak bus line-stops within 0.25 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {dimension: distance-to-transit, value: 6.82, unit: "PM-peak train line-stops within 0.5 mi (50-site mean)", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {dimension: design, value: 76.02, unit: "ft average building setback (50-site mean)", claim_tag: inference}
-    - {dimension: design, value: 0.62, unit: "share of sites with metered on-street parking within 0.1 mi (50-site mean)", claim_tag: inference}
-    - {dimension: design, value: 0.063, unit: "share of site area in surface parking (50-site mean)", claim_tag: inference}
   standing: verified
 links:
   - target: ../built-environment-dimension/density.yml
