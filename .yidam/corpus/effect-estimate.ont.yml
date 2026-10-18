@@ -1,0 +1,51 @@
+class: effect-estimate
+label: Effect Estimate
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One estimate of the size of a pathway's effect: its sign, its magnitude in the unit the
+  source states, and the population or method it was estimated for. A pathway holds as many
+  as the corpus has read. The finding it is reported in carries the method and conditions.
+properties:
+  - name: sign
+    type: string
+    required: true
+    values: [positive, negative, "null"]
+    description: The direction of the effect on the measure the pathway shifts.
+  - name: magnitude
+    type: number
+    required: false
+    description: The point estimate.
+  - name: lower
+    type: number
+    required: false
+    description: The low end of a stated range.
+  - name: upper
+    type: number
+    required: false
+    description: The high end of a stated range.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: What the magnitude is expressed in, as the source states it.
+  - name: segment
+    type: string
+    required: false
+    retrievable: true
+    description: The studies, sites, population or period the estimate holds for.
+  - name: standing
+    type: claim
+    description: The evidence standing of the estimate.
+edge_policy: characteristic
+edges:
+  - relationship: estimate-of
+    target: pathway
+    direction: out
+    description: The pathway whose effect this sizes. Every estimate has one.
+  - relationship: reported-in
+    target: finding
+    direction: out
+    description: The empirical result the estimate is taken from.

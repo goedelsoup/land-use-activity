@@ -1,0 +1,39 @@
+class: profile-point
+label: Profile Point
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One value of an activity pattern at one period: an hour, a day or a month. Its value is
+  stated in the unit the source gives. Together, a pattern's points are the shape an engine
+  reads in place of the pattern's prose.
+properties:
+  - name: period
+    type: string
+    required: true
+    retrievable: true
+    description: The hour, day or month, as the source states it.
+  - name: value
+    type: number
+    required: true
+    description: The value at that period.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: What the value is expressed in, as the source states it.
+  - name: segment
+    type: string
+    required: false
+    retrievable: true
+    description: The population, place and year the value holds for.
+  - name: standing
+    type: claim
+    description: The evidence standing of the value.
+edge_policy: characteristic
+edges:
+  - relationship: point-of
+    target: activity-pattern
+    direction: out
+    description: The pattern this is one point of. Every point has one.
