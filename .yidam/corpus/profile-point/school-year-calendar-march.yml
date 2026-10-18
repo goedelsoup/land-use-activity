@@ -1,0 +1,19 @@
+class: profile-point
+label: "School-year calendar: March"
+description: |
+  One point of the [school-year calendar pattern](../activity-pattern/school-year-calendar.yml):
+  6.63 education trips per person per month at March, England 2025. [verified] Source: [NTS 2025
+  NTS0504](../../catalog/dft-nts-2025-trips-by-day-and-month.md), NTS0504, 2025 rows, by month.
+properties:
+  period: "March"
+  value: 6.63
+  unit: "education trips per person per month"
+  segment: "England 2025"
+  standing: verified
+links:
+  - target: ../activity-pattern/school-year-calendar.yml
+    relationship: point-of
+  - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

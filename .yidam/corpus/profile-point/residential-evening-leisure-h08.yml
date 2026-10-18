@@ -1,0 +1,22 @@
+class: profile-point
+label: "Evening leisure: 8 AM"
+description: |
+  One point of the [evening leisure
+  pattern](../activity-pattern/residential-evening-leisure.yml): 10.7 percent of persons 15+ in
+  leisure and sports at 8 AM, United States, 2007–2011 pooled. [verified] Source: [ATUS Table
+  A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md), the 8 AM row. The
+  value is a snapshot at the time indicated. Whether weekdays and weekends are pooled is not
+  stated, and is [open].
+properties:
+  period: "8 AM"
+  value: 10.7
+  unit: "percent of persons 15+ in leisure and sports"
+  segment: "United States, 2007–2011 pooled"
+  standing: verified
+links:
+  - target: ../activity-pattern/residential-evening-leisure.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

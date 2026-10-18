@@ -1,0 +1,24 @@
+class: effect-estimate
+label: "A finer land-use mix reduces vehicle miles traveled: -0.09, weighted average, 10 studies (none controlling for self-selection)"
+description: |
+  An estimate of the [a finer land-use mix reduces vehicle miles traveled
+  pathway](../pathway/land-use-mix-reduces-vmt.yml): -0.09, elasticity of VMT with respect to
+  land-use mix entropy, for weighted average, 10 studies (none controlling for self-selection).
+  [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 3. It
+  is reported in [the finding](../finding/ewing-cervero-2010-vmt-elasticities.yml).
+properties:
+  sign: negative
+  magnitude: -0.09
+  unit: "elasticity of VMT with respect to land-use mix entropy"
+  segment: "weighted average, 10 studies (none controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/land-use-mix-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

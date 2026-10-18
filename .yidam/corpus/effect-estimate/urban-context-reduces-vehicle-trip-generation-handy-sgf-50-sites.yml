@@ -1,0 +1,25 @@
+class: effect-estimate
+label: "Dense, transit-rich surroundings reduce the vehicle trips a land use generates: -0.155, 50 California PM calibration sites, p 0.143 (not significant)"
+description: |
+  An estimate of the [dense, transit-rich surroundings reduce the vehicle trips a land use
+  generates pathway](../pathway/urban-context-reduces-vehicle-trip-generation.yml): -0.155,
+  change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor, for 50 California PM
+  calibration sites, p 0.143 (not significant). [verified] Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, Table 7, p. 314. It is reported in [the
+  finding](../finding/handy-2013-smart-growth-factor-significance-depends-on-sample.yml).
+properties:
+  sign: negative
+  magnitude: -0.155
+  unit: "change in ln(actual / ITE PM vehicle trips) per unit smart-growth factor"
+  segment: "50 California PM calibration sites, p 0.143 (not significant)"
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: estimate-of
+  - target: ../finding/handy-2013-smart-growth-factor-significance-depends-on-sample.yml
+    relationship: reported-in
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

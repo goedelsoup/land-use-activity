@@ -1,0 +1,24 @@
+class: effect-estimate
+label: "A finer land-use mix reduces vehicle miles traveled: 0.11, meta-regression controlling for self-selection and publication bias"
+description: |
+  An estimate of the [a finer land-use mix reduces vehicle miles traveled
+  pathway](../pathway/land-use-mix-reduces-vmt.yml): 0.11, elasticity of VMT with respect to
+  land-use mix entropy, for meta-regression controlling for self-selection and publication bias.
+  [verified] Source: [Ewing and Cervero
+  2017](../../catalog/ewing-cervero-2017-answer-is-yes.md), Table 1, column D. It is reported in
+  [the finding](../finding/stevens-2017-meta-regression.yml).
+properties:
+  sign: positive
+  magnitude: 0.11
+  unit: "elasticity of VMT with respect to land-use mix entropy"
+  segment: "meta-regression controlling for self-selection and publication bias"
+  standing: verified
+links:
+  - target: ../pathway/land-use-mix-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/stevens-2017-meta-regression.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of
