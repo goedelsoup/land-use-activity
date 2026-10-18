@@ -1,0 +1,43 @@
+id: test-rate-and-place-edges
+summary: model gains `applies` to trip-generation-rate and `validated-by` to finding; activity-pattern gains `observed-in` to jurisdiction
+context: |
+  Lint reported eight nodes that nothing links to. Four are the cross-corpus questions, and
+  an inbound edge is not expected for those. Of the other four, three were unreached because
+  the schema had no edge for a relation the prose already stated:
+  - The ITE average-rate method multiplies the 210, 710 and 820 rates, and holds them as
+    parameters. But a model could only `adjusts` a rate, which means correcting it for its
+    setting, and the method corrects nothing. So the LU 210 rate had no inbound edge.
+  - NCHRP 684 and NCHRP 758 each tested their method against counts, and both models link
+    the result in prose. A model could only be `calibrated-on` a finding, and a test is not
+    a fit. So the 684 validation finding had no inbound edge, and the 758 test was reachable
+    only through findings that cite the same report.
+  - Four activity patterns are read from England's National Travel Survey, but an activity
+    pattern could name no jurisdiction. So England had no inbound edge.
+  The fourth, NHTS 2022's person-trip decline, has no relation here that would point at it,
+  and is left unlinked. An edge made to fill the gap would be a claim nobody has read.
+decision: |
+  Three edges are added:
+  - `applies` on model, to trip-generation-rate: a rate the procedure uses as it stands.
+  - `validated-by` on model, to finding: a result the predictions were tested against.
+  - `observed-in` on activity-pattern, to jurisdiction: where the source survey was taken.
+  The names follow siblings, which is alignment by reading, not a shared schema.
+  `validated-by` is traffic-design's model edge, with the same meaning. `applies` is
+  urban-environment-health's model edge, there to a dose-response. `observed-in` is this
+  corpus's own finding edge, and the one finding classes in travel-demand, traffic-design
+  and urban-land-markets use.
+  Instances:
+  - The average-rate method `applies` the 210, 710 and 820 rates.
+  - The 684 estimator is `validated-by` its cordon-count finding, and the 758 adjustment by
+    its infill-count finding.
+  - Each activity pattern is `observed-in` the jurisdictions its sources surveyed: England
+    for NTS, the United States for ATUS and NHTS.
+  The Handy follow-up stays `calibrated-on` the Clifton finding. It was re-estimated on those
+  sites, so the edge is a fit, not a test.
+rationale: |
+  An edge the schema lacks becomes a sentence the gate cannot reach. Each of these relations
+  was already stated in prose and tagged. The edges make them queryable, and make the
+  difference between a fit and a test visible in the graph instead of only in a description.
+  Whether `applies` and urban-environment-health's edge of the same name mean one thing is
+  [open], since theirs targets a dose-response and this one a rate.
+  Proposed by the agent in phase test-rate-and-place-edges. goedelsoup, the single elector,
+  ratifies it by merging the phase, or declines it by not merging.

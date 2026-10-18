@@ -42,3 +42,7 @@ edges:
     target: activity-measure
     direction: out
     description: The measure the pattern is stated in.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the survey or count the pattern is read from was taken.

@@ -66,5 +66,9 @@ links:
     source: nchrp-684-2011-internal-trip-capture
   - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
     relationship: cites
+  - target: ../finding/nchrp-684-estimator-validation-against-cordon-counts.yml
+    relationship: validated-by
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
   - target: ../model.ont.yml
     relationship: instance-of
