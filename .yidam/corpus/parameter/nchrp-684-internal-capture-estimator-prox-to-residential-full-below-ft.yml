@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_to_residential_full_below_ft"
+description: |
+  Walking distance below which the PM proximity factor for trips to residential is 1.00, a
+  parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 770 ft. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99.
+properties:
+  symbol: "prox_to_residential_full_below_ft"
+  value: 770
+  unit: "ft"
+  distribution: point
+  basis: derived
+  segment: "Table 107 note 1"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

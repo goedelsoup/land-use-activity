@@ -1,0 +1,24 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment sd_pm_train_stops_0_5mi"
+description: |
+  Standard deviation of PM train line stops within 0.5 mi over the 50 PM calibration sites, used
+  to standardize it, a parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): 12.141 line-stops. [verified]
+  Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 313, Table 6.
+properties:
+  symbol: "sd_pm_train_stops_0_5mi"
+  value: 12.141
+  unit: "line-stops"
+  distribution: point
+  basis: derived
+  segment: "50 PM calibration sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

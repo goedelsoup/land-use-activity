@@ -1,0 +1,22 @@
+class: parameter
+label: "NTS 2025 start-time distribution I_monday_to_friday"
+description: |
+  All-day index of trips in progress on a weekday, a parameter of the [NTS 2025 start-time
+  distribution](../model/nts-2025-weekday-start-time-distribution.yml): 105.1 index. [verified]
+  Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md), NTS0501, 2025
+  rows. The average day of the week is 100. [verified]
+properties:
+  symbol: "I_monday_to_friday"
+  value: 105.1
+  unit: "index"
+  distribution: point
+  basis: derived
+  segment: "England 2025, all trips, NTS0501"
+  standing: verified
+links:
+  - target: ../model/nts-2025-weekday-start-time-distribution.yml
+    relationship: parameter-of
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

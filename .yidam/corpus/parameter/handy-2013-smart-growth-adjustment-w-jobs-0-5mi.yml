@@ -1,0 +1,25 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment w_jobs_0_5mi"
+description: |
+  Smart-growth factor weight on jobs within 0.5 mi, a parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.324. [verified] Source: [Handy
+  et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
+  Appendix F, p. 311, Table 4. It multiplies jobs within 0.5 mi standardized by the mean and SD
+  of the 50 PM calibration sites. [verified]
+properties:
+  symbol: "w_jobs_0_5mi"
+  value: 0.324
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "50 PM calibration sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: estimated-by
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

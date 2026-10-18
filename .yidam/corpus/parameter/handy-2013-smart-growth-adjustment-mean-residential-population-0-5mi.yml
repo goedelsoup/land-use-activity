@@ -1,0 +1,24 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment mean_residential_population_0_5mi"
+description: |
+  Mean of residential population within 0.5 mi over the 50 PM calibration sites, used to
+  standardize it, a parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): 9.718 thousand residents.
+  [verified] Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 313, Table 6.
+properties:
+  symbol: "mean_residential_population_0_5mi"
+  value: 9.718
+  unit: "thousand residents"
+  distribution: point
+  basis: derived
+  segment: "50 PM calibration sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

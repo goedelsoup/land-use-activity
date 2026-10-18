@@ -1,0 +1,22 @@
+class: parameter
+label: "NTS 2025 start-time distribution s_all_purposes_h18"
+description: |
+  Share of weekday all-purpose trips starting 18:00–18:59, a parameter of the [NTS 2025
+  start-time distribution](../model/nts-2025-weekday-start-time-distribution.yml): 5.5 percent.
+  [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md),
+  NTS0502b, 2025 rows.
+properties:
+  symbol: "s_all_purposes_h18"
+  value: 5.5
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "England 2025, Monday to Friday, 18:00–18:59, NTS0502b, all purpose"
+  standing: verified
+links:
+  - target: ../model/nts-2025-weekday-start-time-distribution.yml
+    relationship: parameter-of
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

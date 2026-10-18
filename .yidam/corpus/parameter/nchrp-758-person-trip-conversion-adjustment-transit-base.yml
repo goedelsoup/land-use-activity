@@ -1,0 +1,23 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion Transit_base"
+description: |
+  Default baseline transit share of person trips when no local data are available, a parameter
+  of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified] Source:
+  [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md), p. 23. The report
+  recommends assuming zero non-auto trips at the baseline. [verified]
+properties:
+  symbol: "Transit_base"
+  value: 0
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  segment: "baseline (ITE) sites when no local data"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_factor_floor"
+description: |
+  Minimum PM proximity factor, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.1. [verified] Source: [NCHRP
+  684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99. The report
+  calls it "an arbitrary minimum", kept so that uses anywhere in a development still exchange
+  some trips (p. 89). [verified]
+properties:
+  symbol: "prox_factor_floor"
+  value: 0.1
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  segment: "Table 107 and p. 99, all adjusted pairs"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

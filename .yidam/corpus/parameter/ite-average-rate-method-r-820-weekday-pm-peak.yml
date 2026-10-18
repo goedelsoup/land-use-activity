@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method r_820_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 820 shopping center, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 3.4 vehicle trip ends per 1,000 sq
+  ft GLA. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md), LU 820 row.
+properties:
+  symbol: "r_820_weekday_pm_peak"
+  value: 3.4
+  unit: "vehicle trip ends per 1,000 sq ft GLA"
+  distribution: point
+  basis: derived
+  segment: "LU 820 (>150k sq ft), Palm Beach County adaptation"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

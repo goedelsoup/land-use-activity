@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method r_710_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 710 general office, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 1.44 vehicle trip ends per 1,000
+  sq ft GFA. [verified] Source: [the San Mateo
+  memo](../../catalog/san-mateo-2025-trip-generation-memo.md), PM peak-hour rate.
+properties:
+  symbol: "r_710_weekday_pm_peak"
+  value: 1.44
+  unit: "vehicle trip ends per 1,000 sq ft GFA"
+  distribution: point
+  basis: derived
+  segment: "LU 710, setting not stated"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

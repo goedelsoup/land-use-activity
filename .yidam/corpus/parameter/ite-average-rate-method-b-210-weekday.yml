@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method b_210_weekday"
+description: |
+  Intercept b of the fitted curve Ln(T) = a·Ln(X) + b for LU 210 on a weekday, a parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): 2.68. [verified] Source:
+  [the ITE LU 210 page](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md), ITE 11th
+  ed., Vol. 3, p. 218. The curve has R² 0.95. [verified]
+properties:
+  symbol: "b_210_weekday"
+  value: 2.68
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "LU 210, General Urban/Suburban, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

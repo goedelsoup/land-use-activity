@@ -14,25 +14,6 @@ properties:
     activity density, transit corridors, high-frequency bus lines, employment density, lot
     coverage, bicycle facility length, rail within 0.5 mile, retail and service employment
     index, or intersection density. [verified]
-  parameters:
-    - name: beta_std_transit_corridors
-      value: -0.153
-      unit: standardized coefficient
-      segment: Portland establishments, weekday PM peak
-      claim_tag: verified
-      source: clifton-2015-adjusting-ite-for-urban-context
-    - name: beta_std_high_frequency_bus
-      value: -0.150
-      unit: standardized coefficient
-      segment: Portland establishments, weekday PM peak
-      claim_tag: verified
-      source: clifton-2015-adjusting-ite-for-urban-context
-    - name: beta_std_activity_density
-      value: -0.149
-      unit: standardized coefficient
-      segment: Portland establishments, weekday PM peak
-      claim_tag: verified
-      source: clifton-2015-adjusting-ite-for-urban-context
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts

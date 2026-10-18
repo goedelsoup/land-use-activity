@@ -1,0 +1,79 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One quantity a model needs to run: a coefficient, a weight, a share, a rate, a threshold,
+  with its value or range, its unit as the source states it, and how the value was arrived
+  at. The model's formulation is the prose of record. A parameter that disagrees with it is a
+  defect in the parameter.
+properties:
+  - name: symbol
+    type: string
+    required: true
+    retrievable: true
+    description: The parameter's name in the model's formulation, indexed where the formulation indexes it.
+  - name: parameter_set
+    type: string
+    required: false
+    retrievable: true
+    description: |
+      The named set the value belongs to, when the source gives a model more than one set
+      (one survey's table against another's). Left empty when the source names none.
+  - name: value
+    type: number
+    required: false
+    description: The point value, for a point distribution.
+  - name: lower
+    type: number
+    required: false
+    description: The low end of a stated range.
+  - name: upper
+    type: number
+    required: false
+    description: The high end of a stated range.
+  - name: spread
+    type: number
+    required: false
+    description: A stated standard deviation or standard error, for a normal distribution.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: |
+      The unit as the source states it, unconverted: `dimensionless` for a pure number or
+      share, `unstated` when the source gives none.
+  - name: distribution
+    type: string
+    required: true
+    values: [point, normal, uniform, swept, observed-range]
+    description: |
+      How the value is held: one point; normal with `spread`; uniform between `lower` and
+      `upper`; swept across a range the source tests; or the range observed in the data.
+  - name: basis
+    type: string
+    required: true
+    values: [fitted, chosen, standard, derived]
+    description: |
+      How the source arrived at it: fitted to data; chosen by the authors; a standard or
+      default taken from practice; or derived by tabulating or computing from data.
+  - name: segment
+    type: string
+    required: false
+    retrievable: true
+    description: The population, period or setting the value applies to.
+  - name: standing
+    type: claim
+    description: The evidence standing of the value as the source gives it.
+edge_policy: characteristic
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model the parameter belongs to. Every parameter has one.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: A result here that fitted or tested the value.

@@ -1,0 +1,25 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion Occ_base"
+description: |
+  Default baseline vehicle occupancy when no local data are available, a parameter of the [NCHRP
+  758 person-trip conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml):
+  1.02–1.05 persons per vehicle. [verified] Source: [NCHRP
+  758](../../catalog/nchrp-758-2013-infill-trip-generation.md), p. 23. The report recommends the
+  range, not a draw from it. It is held as uniform because no point within it is preferred.
+  [inference]
+properties:
+  symbol: "Occ_base"
+  lower: 1.02
+  upper: 1.05
+  unit: "persons per vehicle"
+  distribution: uniform
+  basis: standard
+  segment: "baseline (ITE) sites when no local data, with baseline non-auto share taken as zero"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

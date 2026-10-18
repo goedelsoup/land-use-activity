@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion bus_min_service_hours"
+description: |
+  Fewest hours a day a qualifying bus route keeps that headway, a parameter of the [NCHRP 758
+  person-trip conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 6 hours a
+  day. [verified] Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md),
+  note 12, pp. 19–21.
+properties:
+  symbol: "bus_min_service_hours"
+  value: 6
+  unit: "hours a day"
+  distribution: point
+  basis: chosen
+  segment: "infill eligibility by transit"
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

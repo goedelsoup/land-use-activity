@@ -18,11 +18,6 @@ properties:
     type: text
     prose: true
     description: The model's equations or rules, in words or notation.
-  - name: parameters
-    type: parameter-list
-    description: |
-      Structured parameters, as a list of {name, value | distribution, unit, segment,
-      claim_tag, source} entries an engine can read without parsing the formulation.
 edge_policy: characteristic
 edges:
   - relationship: predicts

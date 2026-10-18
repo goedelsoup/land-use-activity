@@ -1,0 +1,23 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_to_residential_slope"
+description: |
+  Slope of the PM proximity factor for trips to residential, per foot of walking distance, a
+  parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): -0.0003 per ft. [verified]
+  Source: [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99.
+  It is Adjustment #1 in Figure 22, a best-fit line with R² 0.58 (p. 89). [verified]
+properties:
+  symbol: "prox_to_residential_slope"
+  value: -0.0003
+  unit: "per ft"
+  distribution: point
+  basis: fitted
+  segment: "Table 107, PM, origin end of trips from any use to residential, 770–3,760 ft"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

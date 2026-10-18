@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator ite_suburban_non_auto_share"
+description: |
+  Assumed share of trips at ITE single-use sites made by walk, bike or transit, a parameter of
+  the [NCHRP 684 internal-capture estimator](../model/nchrp-684-internal-capture-estimator.yml):
+  0.02. [verified] Source: [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md),
+  p. 102. The report suggests it as the assumption for ITE's suburban data. [verified]
+properties:
+  symbol: "ite_suburban_non_auto_share"
+  value: 0.02
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  segment: "ITE single-use data, the report's suggested assumption, p. 102"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -34,29 +34,6 @@ properties:
     calibration sites. ln(actual / ITE vehicle trips) = b₀ + b₁·SGF + b₂·office + b₃·coffee +
     b₄·multi-use + b₅·university. Adjusted trips = ITE estimate × exp(prediction), with
     multi-use set to 0 in application. [verified]
-  parameters:
-    - {name: sgf_weight_residential_population_0_5mi, value: 0.099, unit: "per SD (SD 6.811 thousand residents, mean 9.718)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_jobs_0_5mi, value: 0.324, unit: "per SD (SD 29.899 thousand jobs, mean 24.351)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_distance_to_cbd, value: -0.138, unit: "per SD (SD 9.489 mi, mean 7.746)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_building_setback, value: -0.167, unit: "per SD (SD 115.644 ft, mean 76.020)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_metered_parking_0_1mi, value: 0.184, unit: "per SD (SD 0.490, mean 0.620; 0/1 indicator)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_pm_bus_stops_0_25mi, value: 0.227, unit: "per SD (SD 50.836 line-stops, mean 43.420)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_pm_train_stops_0_5mi, value: 0.053, unit: "per SD (SD 12.141 line-stops, mean 6.820)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: sgf_weight_surface_parking_share, value: -0.080, unit: "per SD (SD 0.124, mean 0.063; share 0–1)", segment: "50 PM calibration sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_constant, value: -0.491, unit: "ln ratio", segment: "PM peak hour, 50 sites, residential base, p < 0.001", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_sgf, value: -0.155, unit: "ln ratio per unit SGF", segment: "PM peak hour, 50 sites, p 0.143", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_office, value: -0.529, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.014", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_coffee_shop, value: -0.744, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.024", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_multi_use, value: -0.079, unit: "ln ratio (0 in application)", segment: "PM peak hour, 50 sites, p 0.705", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_university_1mi, value: -0.311, unit: "ln ratio", segment: "PM peak hour, 50 sites, p 0.278", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: pm_adjusted_r2, value: 0.290, unit: "adjusted R²", segment: "PM peak hour, 50 sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_constant, value: -0.304, unit: "ln ratio", segment: "AM peak hour, 46 sites, residential base, p 0.018", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_sgf, value: -0.096, unit: "ln ratio per unit SGF", segment: "AM peak hour, 46 sites, p 0.397", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_office, value: -0.728, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.003", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_coffee_shop, value: -0.617, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.101", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_multi_use, value: -0.364, unit: "ln ratio (0 in application)", segment: "AM peak hour, 46 sites, p 0.127", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_university_1mi, value: -1.002, unit: "ln ratio", segment: "AM peak hour, 46 sites, p 0.028", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
-    - {name: am_adjusted_r2, value: 0.294, unit: "adjusted R²", segment: "AM peak hour, 46 sites", claim_tag: verified, source: caltrans-2013-california-smart-growth-trip-generation-rates}
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts

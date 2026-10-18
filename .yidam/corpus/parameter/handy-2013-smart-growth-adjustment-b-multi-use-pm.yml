@@ -1,0 +1,26 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment b_multi_use_pm"
+description: |
+  Coefficient on the multi-use dummy, PM peak model, a parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): -0.079 ln ratio. [verified]
+  Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 314, Table 7. Its p-value is 0.705. [verified] It is estimated but set to 0 when the
+  model is applied. [verified]
+properties:
+  symbol: "b_multi_use_pm"
+  value: -0.079
+  unit: "ln ratio"
+  distribution: point
+  basis: fitted
+  segment: "PM peak hour, 50 sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: estimated-by
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

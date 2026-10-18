@@ -1,0 +1,23 @@
+class: parameter
+label: "Handy 2013 re-estimated PM adjustment adj_r2_pm"
+description: |
+  Adjusted R², PM peak model, a parameter of the [Handy 2013 re-estimated PM
+  adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.486. [verified] Source:
+  [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), follow-up
+  report, p. 357, Table 10.
+properties:
+  symbol: "adj_r2_pm"
+  value: 0.486
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "PM peak hour, 114 sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-re-estimated-pm-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

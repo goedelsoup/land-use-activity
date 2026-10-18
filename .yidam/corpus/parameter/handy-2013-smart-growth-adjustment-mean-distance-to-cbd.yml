@@ -1,0 +1,24 @@
+class: parameter
+label: "Handy 2013 smart-growth adjustment mean_distance_to_cbd"
+description: |
+  Mean of distance to the CBD over the 50 PM calibration sites, used to standardize it, a
+  parameter of the [Handy 2013 smart-growth
+  adjustment](../model/handy-2013-smart-growth-adjustment.yml): 7.746 mi. [verified] Source:
+  [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), Appendix
+  F, p. 313, Table 6.
+properties:
+  symbol: "mean_distance_to_cbd"
+  value: 7.746
+  unit: "mi"
+  distribution: point
+  basis: derived
+  segment: "50 PM calibration sites"
+  standing: verified
+links:
+  - target: ../model/handy-2013-smart-growth-adjustment.yml
+    relationship: parameter-of
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

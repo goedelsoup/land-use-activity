@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator prox_office_residential_to_retail_restaurant_full_below_ft"
+description: |
+  Walking distance below which the PM proximity factor from office or residential to retail or
+  restaurant is 1.00, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 190 ft. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 107, p. 99.
+properties:
+  symbol: "prox_office_residential_to_retail_restaurant_full_below_ft"
+  value: 190
+  unit: "ft"
+  distribution: point
+  basis: derived
+  segment: "Table 107 note 2"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

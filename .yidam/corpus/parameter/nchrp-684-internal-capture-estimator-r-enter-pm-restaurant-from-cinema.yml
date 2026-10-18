@@ -1,0 +1,25 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator r_enter_pm_restaurant_from_cinema"
+description: |
+  PM-peak unconstrained capture rate, the share of restaurant entering trips coming from on-site
+  cinema, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified] Source: [NCHRP
+  684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Table 102, p. 86. Each rate is
+  the highest seen for the pair at any surveyed site (p. 80). [verified]
+properties:
+  symbol: "r_enter_pm_restaurant_from_cinema"
+  value: 0.03
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "Table 102, PM peak, unconstrained, highest across surveyed sites"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../finding/nchrp-684-pm-internal-capture-at-surveyed-developments.yml
+    relationship: estimated-by
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

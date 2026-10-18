@@ -1,0 +1,26 @@
+class: parameter
+label: "Handy 2013 re-estimated PM adjustment w_metered_parking_0_1mi"
+description: |
+  Smart-growth factor weight on metered on-street parking within 0.1 mi, a parameter of the
+  [Handy 2013 re-estimated PM adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml):
+  0.282. [verified] Source: [Handy et al.
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), follow-up
+  report, p. 354, Table 5. It multiplies metered on-street parking within 0.1 mi standardized by
+  the mean and SD of the 114 estimation sites. [verified]
+properties:
+  symbol: "w_metered_parking_0_1mi"
+  value: 0.282
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "114 PM estimation sites (64 Portland, 50 California)"
+  standing: verified
+links:
+  - target: ../model/handy-2013-re-estimated-pm-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: estimated-by
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

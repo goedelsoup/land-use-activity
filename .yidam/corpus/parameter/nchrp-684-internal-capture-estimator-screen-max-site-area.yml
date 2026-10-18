@@ -1,0 +1,22 @@
+class: parameter
+label: "NCHRP 684 internal-capture estimator screen_max_site_area"
+description: |
+  Largest site the method is stated for, a parameter of the [NCHRP 684 internal-capture
+  estimator](../model/nchrp-684-internal-capture-estimator.yml): 300 acres. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Step 1, p. 96. The report
+  says "about" 300 acres, the size of its largest surveyed site. [verified]
+properties:
+  symbol: "screen_max_site_area"
+  value: 300
+  unit: "acres"
+  distribution: point
+  basis: chosen
+  segment: "Step 1 screen, one integrated mixed-use development"
+  standing: verified
+links:
+  - target: ../model/nchrp-684-internal-capture-estimator.yml
+    relationship: parameter-of
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
