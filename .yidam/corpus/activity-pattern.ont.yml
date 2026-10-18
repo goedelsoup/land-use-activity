@@ -1,0 +1,49 @@
+class: activity-pattern
+label: Activity Pattern
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  The activity a land use or urban form gives rise to over time — the people present and the
+  trips produced and attracted, by hour, day of week and season — the link from form to
+  activity that a zoning change acts on.
+properties:
+  - name: temporal_resolution
+    type: string
+    required: true
+    values: [hour-of-day, day-of-week, season, annual]
+    description: The finest time axis the pattern is stated along.
+  - name: peak
+    type: text
+    description: When the pattern peaks, stated as the source states it.
+  - name: profile
+    type: profile
+    description: |
+      The pattern as structured shares — a list of {period, share, unit, claim_tag, source}
+      entries an engine can read without parsing prose.
+  - name: standing
+    type: claim
+    description: The evidence standing of the pattern as a whole.
+edge_policy: characteristic
+edges:
+  - relationship: arises-at
+    target: land-use
+    direction: out
+    description: A parcel land use whose activity this pattern describes.
+  - relationship: arises-in
+    target: urban-form
+    direction: out
+    description: A district configuration whose activity this pattern describes.
+  - relationship: involves
+    target: activity-type
+    direction: out
+    description: An activity the pattern is made of.
+  - relationship: holds-under
+    target: context
+    direction: out
+    description: A condition under which the pattern was observed or holds.
+  - relationship: quantified-by
+    target: activity-measure
+    direction: out
+    description: The measure the pattern is stated in.

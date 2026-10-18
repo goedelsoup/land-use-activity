@@ -1,0 +1,45 @@
+class: model
+label: Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates
+description: |
+  A two-stage model calibrated on 50 California sites. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md). The first stage combines eight site measures into a
+  smart-growth factor. The second regresses an adjustment to the ITE rate on that factor,
+  on office and coffee-shop dummies, and on a within-1-mile-of-a-university dummy.
+  [verified] A follow-up phase re-estimated the PM model with Clifton's 78 Portland sites
+  added. [verified]
+  The variables were read but the coefficients were not, so every parameter value below is
+  [open]. The structure is recorded so the values can be filled from the report's tables.
+properties:
+  model_family: elasticity-adjustment
+  formulation: |
+    Stage 1: smart-growth factor = f(residential population within 0.5 mi, jobs within 0.5 mi,
+    distance to CBD, average building setback, metered on-street parking within 0.1 mi, PM
+    bus stops within 0.25 mi, PM train stops within 0.5 mi, share of site in surface
+    parking). Stage 2: adjustment factor on ITE vehicle trips = g(smart-growth factor, office
+    dummy, coffee-shop dummy, university-proximity dummy). [verified]
+  parameters:
+    - name: smart_growth_factor_inputs
+      value: 8 site measures (listed in formulation)
+      unit: varies
+      segment: 50 California calibration sites
+      claim_tag: verified
+      source: caltrans-2013-california-smart-growth-trip-generation-rates
+    - name: stage_2_coefficients
+      unit: adjustment to ITE vehicle trips
+      segment: 50 California calibration sites
+      claim_tag: open
+links:
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: predicts
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: implements
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml
+    relationship: calibrated-on
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

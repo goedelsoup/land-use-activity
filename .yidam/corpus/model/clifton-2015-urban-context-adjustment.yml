@@ -1,0 +1,50 @@
+class: model
+label: Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates
+description: |
+  Nine regression models, each adjusting ITE vehicle trip rates by one built-environment
+  measure, with adjusted R² of 0.76–0.77. [verified] Source: [Clifton et al. 2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md).
+  In validation the models cut ITE's error at convenience markets from an MSE of 1121 to
+  36–45, and at drinking places from 30 to 8–24. [verified]
+  Only the standardized coefficients were read, so the model cannot yet be applied: the raw
+  coefficients and intercepts are [open].
+properties:
+  model_family: fitted-equation
+  formulation: |
+    Vehicle trip rate regressed on land-use type and a single built-environment measure:
+    activity density, transit corridors, high-frequency bus lines, employment density, lot
+    coverage, bicycle facility length, rail within 0.5 mile, retail and service employment
+    index, or intersection density. [verified]
+  parameters:
+    - name: beta_std_transit_corridors
+      value: -0.153
+      unit: standardized coefficient
+      segment: Portland establishments, weekday PM peak
+      claim_tag: verified
+      source: clifton-2015-adjusting-ite-for-urban-context
+    - name: beta_std_high_frequency_bus
+      value: -0.150
+      unit: standardized coefficient
+      segment: Portland establishments, weekday PM peak
+      claim_tag: verified
+      source: clifton-2015-adjusting-ite-for-urban-context
+    - name: beta_std_activity_density
+      value: -0.149
+      unit: standardized coefficient
+      segment: Portland establishments, weekday PM peak
+      claim_tag: verified
+      source: clifton-2015-adjusting-ite-for-urban-context
+links:
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: predicts
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: implements
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
+  - target: ../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml
+    relationship: calibrated-on
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

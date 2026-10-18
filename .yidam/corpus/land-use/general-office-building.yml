@@ -1,0 +1,24 @@
+class: land-use
+label: General office building (ITE 710)
+description: |
+  A building of offices for one or more tenants, counted in 1,000 sq ft of gross floor area.
+  [verified] Source: [San Mateo memo](../../catalog/san-mateo-2025-trip-generation-memo.md).
+  It hosts work, and its weekday shape is the work shape: arrivals before 09:00, a lunch dip,
+  departures after 16:00. [inference] It is the one land use in this corpus whose rate
+  appears as its own term in a smart-growth adjustment model: the Caltrans study's
+  second-stage regression carries an office dummy. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md).
+properties:
+  use_category: office
+  intensity_unit: 1,000 sq ft gross floor area
+  ite_code: "710"
+links:
+  - target: ../activity-type/work.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
+    relationship: cites
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

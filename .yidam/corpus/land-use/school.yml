@@ -1,0 +1,21 @@
+class: land-use
+label: School (primary and secondary)
+description: |
+  A place of compulsory schooling. It is counted here in students enrolled, which is the
+  natural unit for its bell-timed pulses. [inference] No ITE code is given, because none was
+  read: the ITE school codes were not in the reproductions held. [open]
+  It hosts education. Its activity is the sharpest in this corpus: on English weekdays 37% of
+  education trips start in the 08:00 hour and 35% in the 15:00 hour. [verified] Source:
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502.
+properties:
+  use_category: institutional
+  intensity_unit: students enrolled
+links:
+  - target: ../activity-type/education.yml
+    relationship: hosts
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

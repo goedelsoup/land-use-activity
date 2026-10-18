@@ -1,0 +1,26 @@
+class: zoning-designation
+label: "? Whether density bonuses and inclusionary requirements belong to what a zone permits or to the market's response"
+description: |
+  This corpus owns what a zone permits and the activity that follows. urban-land-markets owns
+  how prices, locations and supply respond to the rule, as a policy instrument. [inference]
+  A density bonus or an inclusionary requirement does both: it changes what may be built on a
+  parcel and it is designed to change a developer's response. [inference]
+  urban-land-markets holds the same line from its side, on its restrictive land-use
+  regulation node, and names exactly these two instruments as where it is [open]. This node
+  is worded to be that question seen from here, so a gather can find the two.
+  No zoning source has been read, so no ordinary zoning designation is seeded. The class
+  holds only this question. [inference] The regime is given as overlay because bonuses and
+  inclusionary rules usually sit on top of a base zone. That is an inference, not a reading.
+  [inference]
+properties:
+  regime: overlay
+  standing: open
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: concerns
+    claim_tag: open
+  - target: ../jurisdiction/united-states.yml
+    relationship: defined-in
+    claim_tag: open
+  - target: ../zoning-designation.ont.yml
+    relationship: instance-of

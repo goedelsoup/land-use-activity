@@ -1,0 +1,33 @@
+class: finding
+label: NHTS 2022 — US daily person trips fell from 3.37 to 2.28 per person between 2017 and 2022
+description: |
+  The 2022 NHTS records 2.28 daily person trips per person (MOE 0.06), against 3.37 in 2017,
+  3.79 in 2009 and 4.30 in 1995. [verified] Source: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 2-9. The steepest
+  fall is in shopping and errands, from 1.30 to 0.80 trips per person per day. Work trips fell
+  from 0.59 to 0.42. [verified] Source: Table 4-5.
+  Part of this is a change in behaviour after 2020, and part may be the change of survey
+  method. How the two divide is [open], since the method chapter was not read and the
+  reported switch to a web survey is unconfirmed.
+  For this corpus the point is that rates collected before 2020 may over-predict trips now,
+  most of all at retail land uses. [inference] No source here tests that against site
+  counts. [open]
+properties:
+  measurement_method: household-travel-survey
+  effect_value: 2.28
+  effect_unit: daily person trips per person, 2022
+  conditions: |
+    National US household travel survey, 2022 (NextGen NHTS), compared with the 2017
+    NHTS. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: fhwa-nhts-2022-summary-of-travel-trends
+  - target: ../context/weekday.yml
+    relationship: related-to
+    claim_tag: open
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

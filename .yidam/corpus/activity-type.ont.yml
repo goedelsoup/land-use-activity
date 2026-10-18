@@ -1,0 +1,23 @@
+class: activity-type
+label: Activity Type
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A kind of activity people carry out at a place — working, schooling, shopping, eating out,
+  recreation, staying home — with when in the day, week and year it tends to happen.
+properties:
+  - name: activity_family
+    type: string
+    required: true
+    values: [home, work, education, shopping, eating, personal-business, social-recreation, care]
+    description: The broad family, as time-use classifications group it.
+  - name: temporal_signature
+    type: text
+    prose: true
+    description: When the activity tends to occur, as the source states it.
+  - name: standing
+    type: claim
+    description: The evidence standing of the description.
+edge_policy: characteristic

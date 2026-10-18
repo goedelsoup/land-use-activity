@@ -1,0 +1,25 @@
+class: built-environment-dimension
+label: Destination accessibility
+description: |
+  How easily the destinations people travel to can be reached from a place, regionally (jobs
+  reachable within a travel time, distance to downtown) and locally (distance to a store).
+  [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Tables 3–4.
+  It is the D most strongly related to VMT: "VMT is most strongly related to measures of
+  accessibility to destinations". [verified] Source: abstract. Unlike density or mix, it is
+  a property of a place's position in the region, not of the district itself, so a zoning
+  change within a district does not move it. [inference]
+properties:
+  d_family: destination-accessibility
+  operationalization: |
+    Jobs reachable by auto (or transit) within a travel-time threshold, or distance to the
+    regional centre. Signs are reported so that a higher value means better accessibility.
+  unit: jobs reachable; miles to downtown
+links:
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../built-environment-dimension.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: activity-measure
+label: Person trips
+description: |
+  The number of trips people make, whatever the mode, counted per person per day or per year
+  in a household travel survey. [verified] Sources: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 2-9;
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md). A trip has a purpose, which is the activity at its destination, and
+  that is where travel surveys and the activity taxonomy here meet. [inference]
+  It differs from [vehicle trip ends](vehicle-trip-ends.yml) in counting walkers and transit
+  riders. That is why an urban site can generate many person trips and few vehicle trips.
+  [inference]
+properties:
+  measure_family: trip-generation
+  unit: person trips per person per day (NHTS) or per year (NTS)
+links:
+  - target: vehicle-trip-ends.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

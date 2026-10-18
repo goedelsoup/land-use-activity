@@ -1,0 +1,18 @@
+class: activity-measure
+label: Vehicle trip ends
+description: |
+  The number of vehicle trips that begin or end at a site in a period, counted at its
+  driveways. A trip from home to an office makes one trip end at each. It is the unit that
+  conventional trip-generation rates are given in. [inference]
+  It counts vehicles, not people, so a site whose visitors walk or take transit shows few trip
+  ends however much activity it holds. That is why a person-trip measure is needed wherever
+  driving is not the norm. [inference]
+properties:
+  measure_family: trip-generation
+  unit: vehicle trip ends per unit of land-use intensity per period
+links:
+  - target: vehicle-miles-traveled.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

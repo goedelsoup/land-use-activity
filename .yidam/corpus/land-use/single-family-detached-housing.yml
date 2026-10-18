@@ -1,0 +1,22 @@
+class: land-use
+label: Single-family detached housing (ITE 210)
+description: |
+  A detached house for one household on its own lot, counted in dwelling units. It is the
+  most heavily sampled land use in the ITE manual: 174 studies in the General Urban/Suburban
+  setting of the 11th edition. [verified] Source: [ITE 11th ed. LU 210 page, as
+  reproduced](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md).
+  It is where the home activities of a day happen, and where the evening leisure peak
+  lands to the extent that it is spent at home. [inference] See
+  [evening leisure at home](../activity-pattern/residential-evening-leisure.yml).
+properties:
+  use_category: residential
+  intensity_unit: dwelling units
+  ite_code: "210"
+links:
+  - target: ../activity-type/leisure.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

@@ -1,0 +1,30 @@
+class: activity-type
+label: Education
+description: |
+  Attending school, college or a class. [inference]
+  It is the most tightly timed activity in this corpus, because a bell sets it. On English
+  weekdays in 2025, 37% of education trips started in the 08:00 hour and 35% in the 15:00
+  hour, so about seven in ten fell in two clock hours. [verified] [inference] Source:
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502. In the US time-use data, 3.3% of persons 15+ were in
+  educational activities at 8 AM and 4.5% at 10 AM. That share is small because the survey
+  excludes those under 15. [verified] [inference] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md).
+  Trips to it by adults escorting children are a separate purpose in England
+  and are folded into "school/church" in the US. See [England](../jurisdiction/england.yml).
+  [verified]
+properties:
+  activity_family: education
+  temporal_signature: |
+    School-day pulses: arrival concentrated in the hour before about 09:00 and departure in
+    the 15:00 hour. Absent at weekends and outside term.
+  standing: verified
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantified-by
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

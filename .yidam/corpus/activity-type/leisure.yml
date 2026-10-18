@@ -1,0 +1,27 @@
+class: activity-type
+label: Leisure and recreation
+description: |
+  Socializing, entertainment, sport and relaxing, at home or elsewhere. [inference]
+  Of all the activities it has the latest peak. 51.8% of US persons 15+ were in leisure and
+  sports at 8 PM in 2007–11, against 10.7% at 8 AM. [verified] Source:
+  [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md). On an average day in 2025 it took 5.16 hours, and 95.1% of people did
+  some. [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 1. ATUS does not record location, so how much of the 8 PM peak is at
+  home and how much at venues is [open]. That split is what decides whether leisure loads a
+  residential land use or a recreational one. [inference]
+properties:
+  activity_family: social-recreation
+  temporal_signature: |
+    Low in the morning, rising through the afternoon to an evening peak near 20:00 (about half
+    of persons 15+), then giving way to sleep.
+  standing: verified
+links:
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

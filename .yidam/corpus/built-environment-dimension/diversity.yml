@@ -1,0 +1,26 @@
+class: built-environment-dimension
+label: Diversity (land-use mix)
+description: |
+  How many different land uses share an area, and how evenly. The usual measure is an entropy
+  index over land-use shares, scaled to run from 0 (a single use) to 1 (all uses in equal
+  shares). [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Tables 3–5, "land use mix (entropy)".
+  Jobs–housing balance is a second, narrower diversity measure. [verified]
+  This is the dimension the mix-entropy calculator computes from an
+  urban form's land-use shares. [inference] The sign of its effect on driving is disputed:
+  see [land-use mix reduces VMT](../pathway/land-use-mix-reduces-vmt.yml). [inference]
+properties:
+  d_family: diversity
+  operationalization: |
+    Normalized Shannon entropy over the floor-area or land-area shares of k land-use
+    categories: −Σ pᵢ ln pᵢ / ln k. Which categories are counted, and k, differ between studies.
+    [inference]
+  unit: dimensionless index, 0–1
+links:
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../built-environment-dimension.ont.yml
+    relationship: instance-of

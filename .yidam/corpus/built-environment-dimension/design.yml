@@ -1,0 +1,24 @@
+class: built-environment-dimension
+label: Design (street-network connectivity)
+description: |
+  The street network's fineness and connectivity, usually measured as intersection or street
+  density, or as the share of intersections that are four-way. [verified] Source:
+  [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Tables 3–4.
+  Of all the Ds, design has the strongest association with walking: an elasticity of 0.39 for
+  intersection density, across 7 studies. [verified] It is second only to destination
+  accessibility for VMT, at −0.12. [verified] Source: Tables 3–4.
+properties:
+  d_family: design
+  operationalization: |
+    Intersections per unit area (intersection density), or the percentage of intersections
+    that are four-way.
+  unit: intersections per square mile; percent
+links:
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../built-environment-dimension.ont.yml
+    relationship: instance-of

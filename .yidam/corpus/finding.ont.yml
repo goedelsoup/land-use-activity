@@ -1,0 +1,50 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One empirical result, with its value, uncertainty, conditions and the method that produced
+  it — the unit of evidence that supports or contests a pathway or qualifies a rate.
+properties:
+  - name: measurement_method
+    type: string
+    required: true
+    values: [driveway-count, person-intercept-survey, household-travel-survey, time-use-diary, pedestrian-counter, location-data, meta-analysis]
+    description: How the result was obtained; each method carries its own systematic bias.
+  - name: effect_value
+    type: number
+    description: The headline estimate — an elasticity, a ratio, a rate.
+  - name: effect_unit
+    type: string
+    description: What `effect_value` is expressed in.
+  - name: conditions
+    type: text
+    prose: true
+    description: The setting, sample and limits under which the result holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the finding.
+edge_policy: characteristic
+edges:
+  - relationship: supports
+    target: pathway
+    direction: out
+    description: A pathway the result is evidence for.
+  - relationship: contests
+    target: pathway
+    direction: out
+    description: A pathway whose existence or size the result is evidence against.
+  - relationship: qualifies
+    target: trip-generation-rate
+    direction: out
+    description: A rate whose applicability the result limits.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the result was obtained.
+  - relationship: observed-under
+    target: context
+    direction: out
+    description: A condition under which the result was obtained.

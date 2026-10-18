@@ -1,0 +1,25 @@
+class: built-environment-dimension
+label: Built-Environment Dimension
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A measurable axis of urban form — density, diversity of uses, street design, destination
+  accessibility, distance to transit — along which the evidence on how form changes activity
+  and travel is organized.
+properties:
+  - name: d_family
+    type: string
+    required: true
+    values: [density, diversity, design, destination-accessibility, distance-to-transit, demand-management, demographics]
+    description: Which of the D-variables the axis belongs to.
+  - name: operationalization
+    type: text
+    prose: true
+    description: How the axis is measured in the literature — the variable, its denominator and its scale.
+  - name: unit
+    type: string
+    retrievable: true
+    description: The unit values on this axis are stated in.
+edge_policy: characteristic

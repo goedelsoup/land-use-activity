@@ -1,0 +1,41 @@
+class: finding
+label: Ewing and Cervero 2010 — built-environment elasticities of VMT are individually small, with destination accessibility the largest
+description: |
+  A meta-analysis that computed effect sizes for "more than 50 studies". It averages each D's
+  elasticity wherever at least three studies were available. [verified] Source:
+  [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md).
+  For VMT the largest weighted averages are distance to downtown (−0.22) and job access by
+  auto (−0.20). Intersection density is −0.12, land-use mix −0.09, density −0.04 and job
+  density 0.00. [verified] Source: Table 3. No elasticity of any travel outcome exceeds 0.39
+  in absolute value, "Still, the combined effect of several such variables on travel could be
+  quite large." [verified] Source: abstract.
+  Few of the underlying studies control for self-selection: only one of the nine density
+  studies does, and none of the ten land-use-mix studies. [verified] Source: Table 3. That is
+  the opening Stevens's meta-regression uses. See
+  [Stevens 2017](stevens-2017-meta-regression.yml). [inference]
+properties:
+  measurement_method: meta-analysis
+  effect_value: -0.20
+  effect_unit: weighted average elasticity of VMT with respect to job accessibility by auto (5 studies)
+  conditions: |
+    Weighted averages of published elasticities. Most source studies are from the US and use
+    household travel surveys. Signs on accessibility and distance variables are reversed so
+    that a higher value means better access. [verified] The share of studies from outside the
+    US was not counted. [open]
+  standing: verified
+links:
+  - target: ../pathway/destination-accessibility-reduces-vmt.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../pathway/density-reduces-vmt.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../pathway/land-use-mix-reduces-vmt.yml
+    relationship: supports
+    claim_tag: open
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

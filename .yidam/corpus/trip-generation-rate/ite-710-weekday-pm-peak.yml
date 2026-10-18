@@ -1,0 +1,35 @@
+class: trip-generation-rate
+label: ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average rate for a general office building in the weekday PM peak hour
+  of adjacent street traffic is 1.44 vehicle trip ends per 1,000 sq ft gross floor area. The
+  AM peak rate is 1.52 and the weekday daily rate 10.84. [verified] Sources:
+  [San Mateo memo](../../catalog/san-mateo-2025-trip-generation-memo.md); [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  Neither source states the setting. General Urban/Suburban is assumed, as the default
+  setting most agencies quote. [inference] The study count was not read. [open]
+  The AM peak rate is higher than the PM, which fits arrivals at an office being more
+  concentrated than departures. [inference]
+properties:
+  rate_value: 1.44
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  standing: verified
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

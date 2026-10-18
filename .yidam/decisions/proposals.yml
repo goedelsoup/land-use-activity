@@ -1,0 +1,48 @@
+id: proposals
+summary: 5 implied edges, 5 connectors (2 by source pack, 3 as crate stubs) and 3 calculators approved; information-theory and statistics vendored
+context: |
+  Presented after the 13 class definitions were written.
+
+  Implied edges:
+    finding →[quantifies]→ activity-measure — a result is stated in a measure
+    model →[adjusts]→ trip-generation-rate — urban-infill and mixed-use procedures correct a baseline rate
+    urban-form →[governed-by]→ zoning-designation — how the zoning tool reaches district outcomes
+    finding →[observed-at]→ urban-form — the 5D evidence is measured at districts
+    pathway →[moderated-by]→ context — effect sizes differ by area type and period
+
+  Connectors:
+    scholarly — Crossref / Europe PMC by DOI; feeds finding, pathway, model; pack scholarly
+    archive — Wayback / Internet Archive snapshots; feeds trip-generation-rate, model, zoning-designation; pack archive
+    atus — BLS American Time Use Survey tables; feeds activity-type, activity-pattern; crate
+    nhts — FHWA National Household Travel Survey; feeds activity-pattern, trip-generation-rate; crate
+    nts-england — DfT National Travel Survey tables; feeds activity-pattern, activity-type; crate
+
+  Not proposed: a connector to the ITE Trip Generation Manual, which is proprietary and paid
+  (catalogued by hand; its figures stay [inference] unless a held copy is cited); and a
+  connector for traffic-design's Melbourne pedestrian counts and demand profiles, which are
+  reached by gather correspondence rather than re-catalogued.
+
+  Calculators:
+    mix-entropy — land-use mix entropy index per urban-form; information-theory
+    rate-adjustment — baseline rate × elasticities over the change in each dimension; none
+    effect-spread — mean and variance of a pathway's effect estimates across findings; statistics
+decision: |
+  All five implied edges approved as presented.
+  All five connectors approved as presented. scholarly and archive are covered by source
+  packs and need no crate; atus, nhts and nts-england are stubbed in crates/ unless invoked
+  during seeding.
+  All three calculators approved as presented.
+prelude_domains: [information-theory, statistics]
+prelude_sources: ["scholarly@^0.1", "archive@^0.2"]
+rationale: |
+  goedelsoup confirmed the report without modification.
+
+  information-theory: mix-entropy calls its `entropy` (Shannon entropy in bits) over an
+  urban form's land-use shares and divides by log2(k) to get the 0–1 normalized index the
+  5D literature uses. statistics: effect-spread calls `mean` and `variance` over a pathway's
+  effect magnitudes. rate-adjustment is a product of a rate and elasticity-scaled ratios
+  that no vendored domain computes; it lives in crates/ when built.
+
+  scholarly replaces a crate for the journal literature (Ewing & Cervero 2010, Stevens 2017,
+  Clifton et al.); archive replaces one for agency and report landing pages, which change
+  and need pinning to a version.

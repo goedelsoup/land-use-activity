@@ -1,0 +1,34 @@
+class: urban-form
+label: Urban Form
+foundational_type:
+  ontology: bfo
+  type: object aggregate
+  iri: http://purl.obolibrary.org/obo/BFO_0000027
+description: |
+  A district-scale configuration of parcels and streets, described by its values on the
+  built-environment dimensions and by the land uses it is made of — the level at which the
+  5D evidence is measured.
+properties:
+  - name: scale
+    type: string
+    required: true
+    values: [block, neighborhood, district, corridor, region]
+    description: The spatial scale the configuration is defined at.
+  - name: dimension_values
+    type: dimension-values
+    description: |
+      The form's position on each dimension, as a list of {dimension, value, unit,
+      claim_tag, source} entries.
+  - name: standing
+    type: claim
+    description: The evidence standing of the configuration as described.
+edge_policy: characteristic
+edges:
+  - relationship: composed-of
+    target: land-use
+    direction: out
+    description: A land use present in the configuration.
+  - relationship: characterized-by
+    target: built-environment-dimension
+    direction: out
+    description: A dimension the configuration is described along.

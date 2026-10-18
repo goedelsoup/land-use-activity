@@ -1,0 +1,48 @@
+class: activity-pattern
+label: Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence
+description: |
+  The presence of workers at an office through a weekday. [inference]
+  The population-level shape is read from time-use diaries. The share of US persons 15+
+  working was 25.6% at 8 AM, 30.9% at 10 AM, 24.3% at noon, 29.6% at 3 PM, 19.6% at 5 PM and
+  7.0% at 8 PM. [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md). On weekdays 80.5% of employed
+  people worked, for 8.02 hours; on weekends and holidays 30.3%, for 5.41 hours. [verified]
+  Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 4.
+  These are all workers, wherever they work, so attributing the shape to offices is an
+  inference. Office presence should be more concentrated in weekday daytime than this,
+  since shift work is elsewhere. [inference] The office rate itself shows the same
+  asymmetry at the driveway: 1.52 trip ends per 1,000 sq ft in the AM peak and 1.44 in
+  the PM. [verified] Source: [San Mateo memo](../../catalog/san-mateo-2025-trip-generation-memo.md).
+  Remote work since 2020 changes how much of the ATUS 2007–11 work share is at the office.
+  By how much, at what hours, is [open].
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    10 AM, with a shoulder at 3 PM; percent of persons 15+ working, 2007–11. [verified]
+  profile:
+    - {hour: 8, value: 25.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 10, value: 30.9, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 12, value: 24.3, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 15, value: 29.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 17, value: 19.6, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 20, value: 7.0, unit: percent of persons 15+ working, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+  standing: inference
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/work.yml
+    relationship: involves
+    claim_tag: inference
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: inference
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

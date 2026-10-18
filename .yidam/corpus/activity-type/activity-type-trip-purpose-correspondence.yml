@@ -1,0 +1,36 @@
+class: activity-type
+label: "? How this corpus's activity types correspond to travel-demand's trip purposes"
+description: |
+  A trip purpose is named for the activity at the trip's destination, so most trip purposes
+  should map onto an activity type held here: to or from work onto work, school onto
+  education, shopping and errands onto shopping. [inference]
+  The national surveys do not cut purposes the same way. England separates escort education
+  from education; the US groups school with church and shopping with errands. [verified]
+  Sources: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502; [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 4-4.
+  Some purposes have no activity at the destination at all, such as England's "just walk"
+  and escort trips. Those are travel, not activity at a place. [inference]
+  The correspondence should be a gather between this class and travel-demand's purpose
+  class once both are pinned, not a shared schema. Which purposes map one to one, which
+  split, and which have no counterpart here is [open].
+properties:
+  activity_family: shopping
+  temporal_signature: |
+    Not a signature. This node is a correspondence question, and activity_family is set only
+    because the class requires it.
+  standing: open
+links:
+  - target: shopping.yml
+    relationship: concerns
+    claim_tag: open
+  - target: education.yml
+    relationship: concerns
+    claim_tag: open
+  - target: work.yml
+    relationship: concerns
+    claim_tag: open
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

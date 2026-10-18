@@ -1,0 +1,30 @@
+class: trip-generation-rate
+label: ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA
+description: |
+  Palm Beach County's adaptation of the ITE 11th edition gives 3.40 vehicle trip ends per
+  1,000 sq ft gross leasable area in the weekday PM peak hour for shopping centres over
+  150,000 sq ft. The daily rate is 37.01, the AM peak rate 0.84, and 24% of trips are
+  pass-by. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  This is one local table, and it does not state the setting. Whether 3.40 is ITE's own
+  average or the county's reading of the plots is [open].
+  The PM peak is four times the AM peak, which fits retail activity building through the day
+  instead of starting with the working day. [inference] See the
+  [retail pattern](../activity-pattern/retail-midday-and-weekend-peak.yml).
+properties:
+  rate_value: 3.40
+  rate_unit: vehicle trip ends per 1,000 sq ft gross leasable area
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

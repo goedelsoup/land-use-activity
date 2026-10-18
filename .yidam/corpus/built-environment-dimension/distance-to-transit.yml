@@ -1,0 +1,24 @@
+class: built-environment-dimension
+label: Distance to transit
+description: |
+  How far a home or workplace is from the nearest transit stop. [verified] Source:
+  [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Tables 3–5.
+  Its weighted average elasticity is −0.05 for VMT but 0.29 for transit use. [verified]
+  Source: Tables 3 and 5. So it shifts which mode is used more than how much driving is done
+  in total. [inference] Mode choice belongs to travel-demand; this corpus keeps only the
+  dimension and its effect on activity measures. [inference]
+properties:
+  d_family: distance-to-transit
+  operationalization: |
+    Network or straight-line distance from residence or workplace to the nearest transit stop.
+    Signs are reported so that a higher value means nearer.
+  unit: miles or metres
+links:
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../built-environment-dimension.ont.yml
+    relationship: instance-of

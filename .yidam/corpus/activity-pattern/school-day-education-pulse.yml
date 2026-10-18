@@ -1,0 +1,45 @@
+class: activity-pattern
+label: School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour
+description: |
+  The arrival and departure of pupils at a school on a school day. In England in 2025, 37%
+  of weekday education trips started in the 08:00 hour, 35% in the 15:00 hour and 10% in
+  the 07:00 hour. Escort-education trips were 40% at 08:00 and 31% at 15:00. [verified]
+  Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502. The school pulse also sets the national peak: trips in
+  progress on weekdays index 306 at 08:00 and 273 at 15:00, against an average hour of 100.
+  [verified] Source: NTS0501. So the morning peak of all travel in England is a school peak
+  at least as much as a commuting one. [inference] Education and escort education together
+  are 56% of trips starting at 08:00. [inference]
+  traffic-design holds the same pulse as a demand profile, its weekday school run. That
+  profile adds mode shares and crash timing at school gates, which are loads on the street.
+  This node holds the activity at the school that produces it. The two should correspond
+  by gather and not be merged. Whether the start-time shares read here and there are one
+  claim seen from two sides is [open] until the gather runs.
+  NTS reports whole years, so the share is diluted by holiday weekdays. The pulse on a
+  term-time day is sharper than these figures, and by how much is [open].
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    08:00–08:59, with a second pulse 15:00–15:59; weekdays, England 2025. [verified]
+  profile:
+    - {hour: 7, value: 10, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
+    - {hour: 8, value: 37, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
+    - {hour: 15, value: 35, unit: percent of weekday education trips starting, source: dft-nts-2025-trips-by-time-and-purpose}
+  standing: verified
+links:
+  - target: ../land-use/school.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/education.yml
+    relationship: involves
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantified-by
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

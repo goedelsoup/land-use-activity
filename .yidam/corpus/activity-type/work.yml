@@ -1,0 +1,29 @@
+class: activity-type
+label: Work
+description: |
+  Paid work and work-related activity, done at a workplace or elsewhere. [inference]
+  At the population level its daily shape has two humps, not a plateau. In 2007–11, 25.6% of
+  Americans aged 15+ were working at 8 AM, 30.9% at 10 AM, 24.3% at noon, 29.6% at 3 PM, 19.6%
+  at 5 PM and 7.0% at 8 PM. [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md). The midday dip is
+  lunch: eating and drinking rose to 17.1% at noon. [verified] [inference]
+  Work is weekly as well as daily. 80.5% of employed people worked on a weekday in 2025,
+  and 30.3% on a weekend day or holiday. [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 4.
+  The NHTS "to/from work" purpose and the NTS "commuting" purpose are the trip-side names for
+  travelling to this activity. They belong to travel-demand. [inference]
+properties:
+  activity_family: work
+  temporal_signature: |
+    Weekday-dominant. Rises from 07:00, peaks mid-morning (about 31% of persons 15+ at 10 AM),
+    dips at lunch and holds a second shoulder to about 15:00, then falls through the evening.
+  standing: verified
+links:
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

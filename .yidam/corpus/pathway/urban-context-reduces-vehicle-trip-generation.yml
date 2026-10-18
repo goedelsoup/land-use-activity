@@ -1,0 +1,52 @@
+class: pathway
+label: Dense, transit-rich surroundings reduce the vehicle trips a land use generates
+description: |
+  The same use generates fewer vehicle trip ends where activity is dense and transit is near.
+  This happens because more visitors arrive on foot or by transit, and because some arrive from
+  inside the district. [inference]
+  Two independent studies support it. At 30 California smart-growth sites, vehicle trips
+  were about half of ITE predictions. [verified] Source: [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md). In
+  Portland, transit corridors, high-frequency bus routes and activity density all lowered
+  vehicle trip rates, and ITE over-predicted at convenience markets by 195%. [verified]
+  Source: [Clifton et al. 2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md).
+  This pathway shifts trip ends at the site. The 5D pathways shift miles driven by
+  residents. The two are not the same measure, and an effect on one is not an effect on
+  the other. [inference]
+properties:
+  mechanism: |
+    Nearby residents and workers, and good transit, replace car arrivals with walking and
+    transit arrivals, so the driveway count falls even when the number of visitors does not.
+    [inference]
+  effect:
+    - sign: negative
+      magnitude: -0.5
+      unit: proportional change in vehicle trips against ITE prediction (observed ≈ half)
+      segment: 30 California smart-growth sites, mixed uses
+      claim_tag: verified
+      source: caltrans-2013-california-smart-growth-trip-generation-rates
+    - sign: negative
+      magnitude: -0.153
+      unit: standardized coefficient on number of transit corridors, vehicle trip rate model
+      segment: Portland convenience markets, restaurants and drinking places
+      claim_tag: verified
+      source: clifton-2015-adjusting-ite-for-urban-context
+    - sign: negative
+      magnitude: -0.149
+      unit: standardized coefficient on activity density, vehicle trip rate model
+      segment: Portland convenience markets, restaurants and drinking places
+      claim_tag: verified
+      source: clifton-2015-adjusting-ite-for-urban-context
+  standing: verified
+links:
+  - target: ../built-environment-dimension/density.yml
+    relationship: originates-in
+  - target: ../built-environment-dimension/distance-to-transit.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: shifts
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

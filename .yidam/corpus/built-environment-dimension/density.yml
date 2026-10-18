@@ -1,0 +1,25 @@
+class: built-environment-dimension
+label: Density
+description: |
+  Activity per unit of land: residents or households, and separately jobs, per unit area.
+  It is the most often measured D and the one compact-development policy names first.
+  [inference] Ewing and Cervero averaged it as household/population density and as job density,
+  separately. [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3.
+  How large its effect on driving is, once the other Ds are controlled, is the corpus's main
+  open dispute. See [density reduces VMT](../pathway/density-reduces-vmt.yml). [inference]
+properties:
+  d_family: density
+  operationalization: |
+    Households or residents per unit of land area; jobs per unit of land area as a separate
+    variable. Whether the denominator is gross or net land area varies between studies, which
+    the meta-analysis does not standardize. [open]
+  unit: households or persons per acre; jobs per acre
+links:
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../built-environment-dimension.ont.yml
+    relationship: instance-of

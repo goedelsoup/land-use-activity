@@ -1,0 +1,36 @@
+class: activity-type
+label: Shopping and errands
+description: |
+  Buying goods and services, and personal errands. [inference]
+  It is the most frequent reason to travel in both national surveys. In England in 2025
+  shopping was 17% of trips, the most of any purpose. [verified] Source:
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md). In the US, shopping and personal errands were 35.2% of person trips in
+  2022. [verified] Source: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 4-4. The gap is partly definitional,
+  since the US purpose includes errands that the NTS counts under personal business.
+  [inference]
+  It peaks late morning to midday. English shopping trips peak in the 11:00 hour, at 13% of
+  shopping trips, and in the US the share of people purchasing goods and services peaks at
+  noon, at 7.8%. [verified] Sources: NTS0502; [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md).
+properties:
+  activity_family: shopping
+  temporal_signature: |
+    Midday on weekdays, peaking 11:00–13:00; heavier at weekends, when trips in progress peak at
+    11:00.
+  standing: verified
+links:
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantified-by
+    claim_tag: verified
+    source: fhwa-nhts-2022-summary-of-travel-trends
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

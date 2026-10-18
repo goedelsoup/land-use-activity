@@ -1,0 +1,39 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A computational or analytical procedure that predicts activity from form — a fitted trip
+  rate equation, an elasticity-based adjustment, a time-of-day distribution — a pathway or
+  rate made executable.
+properties:
+  - name: model_family
+    type: string
+    required: true
+    values: [rate-table, fitted-equation, elasticity-adjustment, time-of-day-distribution, internal-capture]
+    description: The modelling tradition the procedure belongs to.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's equations or rules, in words or notation.
+  - name: parameters
+    type: parameter-list
+    description: |
+      Structured parameters, as a list of {name, value | distribution, unit, segment,
+      claim_tag, source} entries an engine can read without parsing the formulation.
+edge_policy: characteristic
+edges:
+  - relationship: predicts
+    target: activity-measure
+    direction: out
+    description: A measure the model outputs.
+  - relationship: implements
+    target: pathway
+    direction: out
+    description: A pathway the model encodes.
+  - relationship: calibrated-on
+    target: finding
+    direction: out
+    description: A result the model's parameters were fitted to.

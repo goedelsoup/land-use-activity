@@ -1,0 +1,36 @@
+class: urban-form
+label: California smart-growth location (Handy et al. 2013 study sites)
+description: |
+  The urban form of the 30 California sites where vehicle trips were about half of ITE
+  predictions: places with residents and jobs within half a mile, near the CBD, with bus and
+  train stops, metered on-street parking, shallow setbacks and little surface parking.
+  [verified] Source: [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md), the eight variables of its smart-growth
+  factor.
+  This is the only urban form seeded. It is a class of district defined by a study, not one
+  district, and its values on the dimensions were not read, so dimension_values is left
+  unset. [open] Which land uses make it up is also [open]: the study sampled sites, not
+  district compositions, so no composed-of edge is drawn. Without one, the mix-entropy
+  calculator has nothing to read here. [inference]
+properties:
+  scale: neighborhood
+  standing: verified
+links:
+  - target: ../built-environment-dimension/density.yml
+    relationship: characterized-by
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../built-environment-dimension/destination-accessibility.yml
+    relationship: characterized-by
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../built-environment-dimension/distance-to-transit.yml
+    relationship: characterized-by
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../built-environment-dimension/design.yml
+    relationship: characterized-by
+    claim_tag: inference
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../urban-form.ont.yml
+    relationship: instance-of

@@ -1,0 +1,86 @@
+id: ontology
+summary: land-use-activity — what activity a given urban form produces, where and when; 13 classes, hub activity-pattern, BFO alignment
+corpus_depth: 26              # target instance count; default is 2 per class, min 13; user-configurable
+governance: single-elector    # single-elector | collective
+electors: [goedelsoup]        # the electors named when the governance question was asked
+context: |
+  This repository is one of six sibling corpora under goedelsoup/ that together drive the
+  city-engine game engine. It owns one question: what activity a given urban form produces,
+  where and when. Samudaya pre-committed three classes as axioms (activity-pattern,
+  built-environment-dimension, trip-generation-rate) and three constraints: no concept a
+  sibling owns is modelled here; no prices, location choice, mode, destination or route
+  choice; and engine output is never evidence about cities. Hints asked for alignment with
+  siblings by gather rather than a shared schema, structured model parameters and effects at
+  genesis, and a correspondence with traffic-design's demand-profile nodes.
+
+  The dialogue added: activity-type, held lightly with ownership open against travel-demand
+  (this corpus owns the taxonomy of activities and when they happen at places; travel-demand
+  owns trip purpose, tours and schedules); a split between land-use (what a parcel is) and
+  urban-form (a district configuration described by its values on the dimensions);
+  jurisdiction, as in all four bootstrapped siblings; a measure class (activity-measure) so
+  the hub has outputs to point at; zoning-designation, with the overlap against
+  urban-land-markets' policy-instrument held open.
+
+  Alignment options were explained with land-use, urban-form and zoning-designation as
+  continuants, built-environment-dimension and trip-generation-rate as qualities, and
+  activity-pattern as the occurrent whose time-of-day and seasonal structure is its temporal
+  part; under UFO, land-use as a role a parcel plays and zoning-designation as a relator
+  between a jurisdiction and its parcels.
+decision: |
+  Classes (13): activity-pattern (hub), land-use, urban-form, built-environment-dimension,
+  zoning-designation, activity-type, trip-generation-rate, activity-measure, pathway,
+  finding, model, context, jurisdiction.
+
+  Edges:
+    activity-pattern →[arises-at]→ land-use
+    activity-pattern →[arises-in]→ urban-form
+    activity-pattern →[involves]→ activity-type
+    activity-pattern →[holds-under]→ context
+    activity-pattern →[quantified-by]→ activity-measure
+    land-use →[hosts]→ activity-type
+    urban-form →[composed-of]→ land-use
+    urban-form →[characterized-by]→ built-environment-dimension
+    zoning-designation →[permits]→ land-use
+    zoning-designation →[constrains]→ built-environment-dimension
+    zoning-designation →[defined-in]→ jurisdiction
+    trip-generation-rate →[rate-of]→ land-use
+    trip-generation-rate →[expressed-as]→ activity-measure
+    trip-generation-rate →[measured-under]→ context
+    trip-generation-rate →[measured-in]→ jurisdiction
+    pathway →[originates-in]→ built-environment-dimension
+    pathway →[shifts]→ activity-measure
+    finding →[supports]→ pathway
+    finding →[contests]→ pathway
+    finding →[qualifies]→ trip-generation-rate
+    finding →[observed-in]→ jurisdiction
+    finding →[observed-under]→ context
+    model →[predicts]→ activity-measure
+    model →[implements]→ pathway
+    model →[calibrated-on]→ finding
+
+  Foundational ontology: bfo.
+
+  Governance: single-elector. goedelsoup named themselves as the only elector; inquiry runs
+  on phase/<name> branches off main.
+
+  corpus_depth: 26, the computed default.
+rationale: |
+  The three axioms are irreducible by construction: activity-pattern is what the zoning tool
+  changes, built-environment-dimension is how the evidence is organized, trip-generation-rate
+  is the quantity handed to travel-demand. land-use and urban-form are split because the
+  ITE-style rate evidence is indexed by parcel use while the 5D evidence and the game's
+  outcomes are district-level; urban-form is kept from overlapping built-environment-dimension
+  by holding the axis on the dimension and the values on the form. pathway carries a
+  structured effect and model structured parameters so city-engine can read them without a
+  migration, as traffic-design's prose-only formulation could not be.
+
+  Considered and discarded: measurement-method as a class — held instead as an enumerated
+  property on finding, to be promoted only when the corpus first states a claim about a method
+  itself. A schools-of-thought structure for the 5D effect-size debate (Ewing & Cervero 2010
+  vs Stevens 2017) — held as findings that support or contest a pathway, as traffic-design
+  does, with no school built into the schema.
+
+  BFO was chosen because the corpus's question is literally what unfolds in time at a form
+  that persists: the continuant/occurrent split carries the analytical weight, and it matches
+  traffic-design's object/process framing. finding, model and pathway fit as information
+  artifacts and dispositions — an accepted awkwardness.

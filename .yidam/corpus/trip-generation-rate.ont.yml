@@ -1,0 +1,57 @@
+class: trip-generation-rate
+label: Trip Generation Rate
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  Trips produced or attracted per unit of a land use, with the period, area type, trip
+  definition and sample under which it was measured — the quantity this corpus hands to
+  travel-demand.
+properties:
+  - name: rate_value
+    type: number
+    description: The average rate.
+  - name: rate_unit
+    type: string
+    required: true
+    retrievable: true
+    description: What the rate is stated per (trips per dwelling unit, per 1,000 sq ft GFA, per employee).
+  - name: period
+    type: string
+    required: true
+    values: [weekday-daily, weekday-am-peak-hour, weekday-pm-peak-hour, saturday-daily, saturday-peak-hour, generator-peak-hour]
+    description: The time period the rate covers.
+  - name: trip_definition
+    type: string
+    required: true
+    values: [vehicle-trip-end, person-trip-end]
+    description: What is counted as a trip.
+  - name: area_type
+    type: string
+    values: [rural, general-urban-suburban, dense-multi-use-urban, center-city-core]
+    description: The setting the counts were taken in.
+  - name: sample_size
+    type: number
+    description: Number of sites behind the rate.
+  - name: standing
+    type: claim
+    description: The evidence standing of the rate.
+edge_policy: characteristic
+edges:
+  - relationship: rate-of
+    target: land-use
+    direction: out
+    description: The land use the rate is tabulated for.
+  - relationship: expressed-as
+    target: activity-measure
+    direction: out
+    description: The measure the rate is a value of.
+  - relationship: measured-under
+    target: context
+    direction: out
+    description: A condition under which the counts were taken.
+  - relationship: measured-in
+    target: jurisdiction
+    direction: out
+    description: Where the counts were taken.

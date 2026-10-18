@@ -1,0 +1,46 @@
+class: finding
+label: Stevens 2017 — compact development reduces driving, but the effect is fairly small; land-use mix turns positive once bias is controlled
+description: |
+  A meta-regression of VMT elasticities that controls for self-selection and publication bias.
+  It concludes that compact development does reduce driving but "The impact, however, is
+  fairly small", and that planners "should not rely on compact development as their only
+  strategy". [verified] Source: [Stevens 2017](../../catalog/stevens-2017-compact-development-drive-less.md) abstract.
+  The figures come from Table 1 of Ewing and Cervero's reply, not from Stevens's own text.
+  Controlling for both biases, the elasticity is −0.22 for density, −0.20 for job access by
+  auto, −0.63 for distance to downtown and +0.11 for land-use mix. [verified] Source:
+  [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, column D. The sample is 37 studies, 10 of which
+  control for self-selection. [verified] Source: the same reply.
+  It contests a large effect, not a sign. On density it finds more than the 2010 average,
+  not less. [inference] On land-use mix it finds the opposite sign, which is the one
+  place where it contests the pathway itself. [inference] Whether column D matches the
+  article's own tables is [open] until the article is read.
+properties:
+  measurement_method: meta-analysis
+  effect_value: -0.22
+  effect_unit: meta-regression elasticity of VMT with respect to household/population density, controlling for self-selection and publication bias
+  conditions: |
+    37 studies, 10 controlling for self-selection; samples per D variable as small as 18
+    studies. [verified] Source: Ewing and Cervero 2017.
+  standing: verified
+links:
+  - target: ../pathway/land-use-mix-reduces-vmt.yml
+    relationship: contests
+    claim_tag: open
+  - target: ../pathway/density-reduces-vmt.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2017-answer-is-yes
+  - target: ../pathway/destination-accessibility-reduces-vmt.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2017-answer-is-yes
+  - target: ewing-cervero-2010-vmt-elasticities.yml
+    relationship: disputes-magnitude-of
+    claim_tag: verified
+    source: ewing-cervero-2017-answer-is-yes
+  - target: ../../catalog/stevens-2017-compact-development-drive-less.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,61 @@
+class: activity-pattern
+label: Retail activity — a late-morning-to-midday weekday peak and a heavier weekend
+description: |
+  The presence of shoppers at a retail land use through the day and the week. [inference]
+  The share of US persons 15+ purchasing goods and services was 2.0% at 8 AM, 5.8% at 10 AM,
+  7.8% at noon, 7.2% at 3 PM and 6.6% at 5 PM. [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md).
+  English shopping trips peak in the 11:00 hour on weekdays, and all trips in progress peak at
+  11:00 on Saturday and Sunday. [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0501–0502.
+  At the driveway the shopping-centre PM peak rate is four times the AM rate, 3.40 against
+  0.84. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). That fits a day that builds from
+  mid-morning, with the PM count catching shoppers and commuters together. [inference]
+  traffic-design holds two demand profiles at this seam. Its high-street retail footfall
+  profile has Melbourne and British sensor counts with a midday weekday peak and a Saturday
+  maximum. Its pre-Christmas profile has a seasonal rise of about 40%. Those are counts on
+  the street; this node is the activity at the land use that sends people there. They
+  should correspond by gather. Whether the hour of the retail peak read here, from diaries
+  and trip starts, agrees with the sensor peak there is [open].
+  The NHTS shows the fastest decline of any purpose in shopping trips, from 1.30 to 0.80 per
+  person per day between 2017 and 2022. [verified] Source: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 4-5. So
+  how large this pattern is now, against when the rates were measured, is [open].
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    Noon on weekdays by share purchasing (US, 2007–11); 11:00 for shopping trip starts and for
+    weekend trips in progress (England, 2025). [verified]
+  profile:
+    - {hour: 8, value: 2.0, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 10, value: 5.8, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 12, value: 7.8, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 15, value: 7.2, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 17, value: 6.6, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 20, value: 3.0, unit: percent of persons 15+ purchasing goods and services, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/shopping.yml
+    relationship: involves
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../context/weekend-and-holiday.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

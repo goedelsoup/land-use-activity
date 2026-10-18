@@ -1,0 +1,25 @@
+class: land-use
+label: Shopping center over 150,000 sq ft (ITE 820)
+description: |
+  An integrated group of shops managed as one property, counted in 1,000 sq ft of gross
+  leasable area. Since the 11th edition the code covers only centres over 150,000 sq ft;
+  smaller plazas are 821 and 822. [verified] Source: [ITE 11th ed., as registered](../../catalog/ite-trip-generation-manual-11th-2021.md).
+  So an 820 rate from the 10th edition describes a different, mixed-size set of sites, and
+  the two cannot be compared directly. [inference]
+  A share of its trips are pass-by trips, drivers already on the road who stop in: 24%
+  in Palm Beach County's adaptation. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). Those
+  trips are counted at the driveway but add no new travel to the network. [inference]
+properties:
+  use_category: retail
+  intensity_unit: 1,000 sq ft gross leasable area
+  ite_code: "820"
+links:
+  - target: ../activity-type/shopping.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ite-trip-generation-manual-11th-2021.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

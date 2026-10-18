@@ -1,0 +1,33 @@
+class: trip-generation-rate
+label: ITE 210 single-family detached — 9.43 weekday daily vehicle trip ends per dwelling unit
+description: |
+  The ITE 11th-edition average rate for single-family detached housing on a weekday is 9.43
+  vehicle trip ends per dwelling unit, in the General Urban/Suburban setting. It is drawn from
+  174 studies, with a range of 4.45–22.61 and a standard deviation of 2.13. [verified] Source:
+  [LU 210 page, as reproduced](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md).
+  The fitted curve Ln(T) = 0.92 Ln(X) + 2.68 has a slope below one, so larger subdivisions
+  generate slightly fewer trips per house than the average rate implies. [verified] [inference]
+properties:
+  rate_value: 9.43
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 174
+  standing: verified
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ceqa-2024-ite-11-lu210-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

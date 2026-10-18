@@ -1,0 +1,21 @@
+id: seed-scope
+summary: 47 instances seeded against a target of 26; no class empty, but urban-form and zoning-designation are thin
+context: |
+  The seed candidates goedelsoup supplied were fetched and verified one by one; NCHRP 684 was
+  dropped because it could not be confirmed, and NCHRP 758 is registered without its body read
+  or cited. The 5D meta-analyses (Ewing & Cervero 2010 and 2017, Stevens 2017 by reprint), the
+  ATUS, NHTS 2022 and NTS 2025 releases, and public reproductions of ITE 11th-edition rates were
+  enough to seed every class except urban-form and zoning-designation beyond a single node each.
+decision: |
+  47 instances across 13 classes. urban-form holds one district (the Caltrans/Handy 2013
+  smart-growth location), described by four dimensions and composed of no land uses.
+  zoning-designation holds one open question, the density-bonus and inclusionary boundary
+  against urban-land-markets' policy-instrument. Neither a district's land-use mix nor any
+  zoning designation's permitted uses or intensity limits were invented to fill them.
+rationale: |
+  An empty or thin class is a visible gap; a plausible district or ordinance would be a claim
+  nothing supports, and city-engine reads these nodes as evidence. The cost: mix-entropy,
+  approved in step 5, has nothing to read — no urban-form carries composed-of edges or
+  land-use shares — and the urban-form →[governed-by]→ zoning-designation implied edge has no
+  defensible target. rate-adjustment can read one rate and the Clifton and Handy models but no
+  district change to apply them to; effect-spread has two findings per pathway at most.

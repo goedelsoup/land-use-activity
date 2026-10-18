@@ -1,0 +1,21 @@
+class: activity-measure
+label: Vehicle miles traveled
+description: |
+  The distance driven in private vehicles by the people of a household or place, per day or
+  per year. It is the outcome against which the built-environment literature reports most of
+  its elasticities. [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3.
+  It joins the two halves of this corpus: VMT is the number of vehicle trips multiplied by
+  their mean length, so a place can change it either by generating fewer
+  [vehicle trip ends](vehicle-trip-ends.yml) or by sending the same trips shorter distances.
+  [inference] The rate tables count the first and not the second. [inference]
+properties:
+  measure_family: travel-distance
+  unit: vehicle miles per household (or per capita) per day
+links:
+  - target: vehicle-trip-ends.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

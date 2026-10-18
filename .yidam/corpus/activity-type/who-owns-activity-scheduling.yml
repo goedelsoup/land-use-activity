@@ -1,0 +1,34 @@
+class: activity-type
+label: "? Who owns activity scheduling — when a person does an activity, as against when a place hosts it"
+description: |
+  This corpus holds when activities happen at places: the share of people working at 10 AM, the
+  education pulse at 08:00 and 15:00. [verified] Sources: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md);
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md). travel-demand holds trip purpose, tours and schedules, which is the order
+  and timing in which one person strings activities together across a day. [inference]
+  Both corpora describe the same diaries from two sides. A place's hourly profile is the sum
+  of many people's schedules that pass through it. [inference] So whether the timing of an
+  activity is a property of the activity type held here, of the person's schedule held there,
+  or of both with a correspondence between them, is [open].
+  It is worded to match the question travel-demand is opening from its side, so that a
+  gather can find the two as one question. The proposed line is this. A temporal signature
+  aggregated over people at a place belongs here, and the sequence within one person's day
+  belongs there. [inference] Neither side has settled it. [open]
+properties:
+  activity_family: work
+  temporal_signature: |
+    Not a signature. This node is the question of who holds signatures, and activity_family
+    is set only because the class requires it.
+  standing: open
+links:
+  - target: work.yml
+    relationship: concerns
+    claim_tag: open
+  - target: education.yml
+    relationship: concerns
+    claim_tag: open
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../activity-type.ont.yml
+    relationship: instance-of

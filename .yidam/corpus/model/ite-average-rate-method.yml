@@ -1,0 +1,53 @@
+class: model
+label: ITE average-rate method — trip ends = average rate × units of intensity
+description: |
+  The baseline procedure: multiply a land use's average rate for a period by the size of the
+  site in that use's unit. A 100-unit subdivision on the LU 210 weekday rate yields
+  9.43 × 100 = 943 vehicle trip ends. [verified] [inference] Source:
+  [LU 210 page](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md). The page also gives a fitted curve for when the rate is not
+  proportional to size. [verified]
+  It predicts vehicle trip ends for a typical site in the setting where the data were
+  gathered. It contains no term for the built environment around the site, which is why the
+  adjustment models exist. [inference]
+properties:
+  model_family: rate-table
+  formulation: |
+    T = r × X, where r is the average rate for the land use, period and setting, and X the
+    site's intensity in that land use's unit. Alternatively Ln(T) = a·Ln(X) + b, the fitted
+    curve where the page gives one.
+  parameters:
+    - name: r_210_weekday_daily
+      value: 9.43
+      unit: vehicle trip ends per dwelling unit
+      segment: LU 210, General Urban/Suburban
+      claim_tag: verified
+      source: ceqa-2024-ite-11-lu210-page-reproduction
+    - name: r_710_weekday_pm_peak
+      value: 1.44
+      unit: vehicle trip ends per 1,000 sq ft GFA
+      segment: LU 710, setting not stated
+      claim_tag: verified
+      source: san-mateo-2025-trip-generation-memo
+    - name: r_820_weekday_pm_peak
+      value: 3.40
+      unit: vehicle trip ends per 1,000 sq ft GLA
+      segment: LU 820 (>150k sq ft), Palm Beach County adaptation
+      claim_tag: verified
+      source: palm-beach-county-2022-trip-generation-rates
+    - name: lu210_curve_slope
+      value: 0.92
+      unit: elasticity of trips with respect to dwelling units (fitted curve)
+      segment: LU 210, General Urban/Suburban, weekday
+      claim_tag: verified
+      source: ceqa-2024-ite-11-lu210-page-reproduction
+links:
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: predicts
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

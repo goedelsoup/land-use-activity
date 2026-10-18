@@ -1,0 +1,56 @@
+class: pathway
+label: Better destination accessibility reduces vehicle miles traveled
+description: |
+  A place from which many jobs and services are within easy reach generates shorter trips, so
+  its residents drive fewer miles. [inference]
+  This is the strongest and least disputed of the D effects. Ewing and Cervero give −0.20 for job
+  access by auto across 5 studies, and −0.22 for distance to downtown across 3. [verified] Source:
+  [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3. Stevens's corrected meta-regression gives −0.20
+  for job access by auto, the same figure. [verified] For distance to downtown it gives −0.63.
+  [verified] Source: [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, column D. Distance to
+  downtown rests on 3 studies in the 2010 average, so −0.63 is the least well supported of the
+  large figures. [inference]
+  A district's accessibility is set by where it is in the region, not by what is zoned inside
+  it. So in a game this pathway rewards building where access already exists, not building
+  in a particular way. [inference]
+properties:
+  mechanism: |
+    Nearer destinations make trips shorter. Where they are near enough, trips also shift
+    from cars to walking or transit. [inference]
+  effect:
+    - sign: negative
+      magnitude: -0.20
+      unit: elasticity of VMT with respect to job accessibility by auto
+      segment: weighted average, 5 studies
+      claim_tag: verified
+      source: ewing-cervero-2010-travel-built-environment-meta-analysis
+    - sign: negative
+      magnitude: -0.22
+      unit: elasticity of VMT with respect to distance to downtown (sign reversed)
+      segment: weighted average, 3 studies
+      claim_tag: verified
+      source: ewing-cervero-2010-travel-built-environment-meta-analysis
+    - sign: negative
+      magnitude: -0.20
+      unit: elasticity of VMT with respect to job accessibility by auto
+      segment: meta-regression controlling for self-selection and publication bias
+      claim_tag: verified
+      source: ewing-cervero-2017-answer-is-yes
+    - sign: negative
+      magnitude: -0.63
+      unit: elasticity of VMT with respect to distance to downtown (sign reversed)
+      segment: meta-regression controlling for self-selection and publication bias
+      claim_tag: verified
+      source: ewing-cervero-2017-answer-is-yes
+  standing: verified
+links:
+  - target: ../built-environment-dimension/destination-accessibility.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: shifts
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

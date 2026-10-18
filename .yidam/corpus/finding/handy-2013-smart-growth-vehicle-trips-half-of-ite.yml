@@ -1,0 +1,40 @@
+class: finding
+label: Handy et al. 2013 — vehicle trips at 30 California smart-growth sites were about half of ITE predictions
+description: |
+  Surveys in spring 2012 at 30 California smart-growth locations found vehicle trips
+  "approximately half as high as predicted by standard ITE trip generation rates". Of person
+  trips there, 27% were walking, 21% transit and 3% bicycle. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md).
+  At 22 further sites (10 multi-use, 12 infill), every existing adjustment method tested beat
+  unadjusted ITE rates. [verified]
+  The person-trip mix explains the gap: about half of trips at these sites were not made by
+  car. [inference] Which ITE codes the 30 sites fell under was not read. The study's own
+  model, however, carries an office land-use term, so office rates are among those it
+  corrects. [verified] [inference]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 0.5
+  effect_unit: ratio of observed vehicle trips to ITE-predicted vehicle trips (approximate average, 30 sites)
+  conditions: |
+    30 smart-growth locations in California, spring 2012; model calibrated on 50 sites.
+    Survey method described as site-level counts with intercept surveys. [inference]
+  standing: verified
+links:
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

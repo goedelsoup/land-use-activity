@@ -1,0 +1,22 @@
+class: context
+label: Weekday (Monday to Friday)
+description: |
+  An ordinary working day. Most rate tables and design peaks are stated for it, and both
+  time-use and travel surveys report weekday figures apart. [inference]
+  The weekday's defining feature is that work happens on it: 80.5% of employed Americans worked on
+  an average weekday in 2025, against 30.3% on weekend days and holidays. [verified] Source:
+  [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 4. In England 13% of weekday trips start in the 08:00 hour, which
+  is the weekday peak. [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502.
+properties:
+  context_kind: temporal
+links:
+  - target: weekend-and-holiday.yml
+    relationship: contrasts-with
+    claim_tag: verified
+    source: bls-atus-2025-results
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of

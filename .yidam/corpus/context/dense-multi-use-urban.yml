@@ -1,0 +1,27 @@
+class: context
+label: Dense Multi-Use Urban setting
+description: |
+  An area of dense, mixed land uses served by transit, where a substantial share of trips to
+  a site are made on foot, by bicycle or by transit. ITE gives it its own setting and volume,
+  together with Center City Core. [verified] Source: [ITE 11th ed., as registered](../../catalog/ite-trip-generation-manual-11th-2021.md).
+  The evidence that suburban rates over-predict here is direct. At 30 California smart-growth
+  sites, vehicle trips were about half of ITE predictions. [verified] Source:
+  [Handy et al. 2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md). At Portland convenience markets, ITE over-predicted PM-peak
+  vehicle trips by 195% on average. [verified] Source: [Clifton et al. 2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md).
+  Whether the Caltrans and Portland sites would all fall in ITE's setting by its own
+  definition is [open], since the definition was not read.
+properties:
+  context_kind: area-type
+links:
+  - target: general-urban-suburban.yml
+    relationship: contrasts-with
+    claim_tag: verified
+    source: ite-trip-generation-manual-11th-2021
+  - target: ../../catalog/ite-trip-generation-manual-11th-2021.md
+    relationship: cites
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: context
+label: Context
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A condition under which activity was measured or holds — an area type, a time of day, a
+  season, an event — that changes what the same land use or form produces.
+properties:
+  - name: context_kind
+    type: string
+    required: true
+    values: [area-type, temporal, seasonal, event, weather]
+    description: The family of condition.
+edge_policy: characteristic

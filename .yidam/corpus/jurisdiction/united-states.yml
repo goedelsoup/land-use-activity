@@ -1,0 +1,28 @@
+class: jurisdiction
+label: United States
+description: |
+  The United States, where most of the trip-generation and built-environment evidence in this
+  corpus was gathered. [inference] Its national surveys of activity and travel are the BLS
+  American Time Use Survey and the FHWA National Household Travel Survey. [verified] Sources:
+  [ATUS 2025](../../catalog/bls-atus-2025-results.md); [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md).
+  The NHTS groups trip purposes as to or from work, shopping and errands, school or church,
+  and social and recreational. [verified] Source: NHTS 2022 Table 4-4. School and church
+  share a code, so the education purpose cannot be separated from worship in its summary
+  tables. [inference]
+properties:
+  level: national
+links:
+  - target: ../activity-type/education.yml
+    relationship: classifies
+    claim_tag: verified
+    source: fhwa-nhts-2022-summary-of-travel-trends
+  - target: ../activity-type/shopping.yml
+    relationship: classifies
+    claim_tag: verified
+    source: fhwa-nhts-2022-summary-of-travel-trends
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

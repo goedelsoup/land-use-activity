@@ -1,0 +1,38 @@
+class: activity-pattern
+label: Evening leisure — half the population in leisure at 8 PM
+description: |
+  The evening, when leisure overtakes work. The share of US persons 15+ in leisure and
+  sports was 10.7% at 8 AM, 19.3% at noon, 27.8% at 3 PM, 32.2% at 5 PM and 51.8% at 8 PM.
+  [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md). Leisure takes 5.16 hours on an average day.
+  [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 1.
+  Time-use diaries record what people do and not where, so this pattern is placed at
+  housing by inference. [inference] The share of the 8 PM peak
+  that is out of the home, at restaurants, venues and parks, is [open]. That share decides
+  how much evening activity a district's non-residential uses carry. [inference]
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    8 PM, 51.8% of persons 15+ in leisure and sports (US, 2007–11). [verified]
+  profile:
+    - {hour: 8, value: 10.7, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 12, value: 19.3, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 15, value: 27.8, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 17, value: 32.2, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+    - {hour: 20, value: 51.8, unit: percent of persons 15+ in leisure and sports, source: bls-atus-a3-2007-2011-activities-by-time-of-day}
+  standing: verified
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/leisure.yml
+    relationship: involves
+    claim_tag: verified
+    source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

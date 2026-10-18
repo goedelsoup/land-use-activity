@@ -1,0 +1,45 @@
+class: pathway
+label: Higher residential density reduces vehicle miles traveled
+description: |
+  Households in denser places drive fewer miles. This is because destinations are nearer, parking is
+  scarcer and other modes are viable. [inference]
+  The sign is agreed. How big the effect is depends on the method. Ewing and Cervero's
+  weighted average across 9 studies is −0.04. [verified] Source:
+  [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3. Stevens's meta-regression, controlling for
+  self-selection and publication bias, gives −0.22. [verified] Source:
+  [Stevens 2017](../../catalog/stevens-2017-compact-development-drive-less.md) as reprinted in [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, column D.
+  So the corrected estimate is about five times the simple average, not smaller. [inference]
+  The two sides disagree less about the number than about what it means. Stevens calls −0.22
+  "arguably small from a policy standpoint". Ewing and Cervero reply that a doubling of density
+  would then cut VMT by about a fifth, more than the long-run response to fuel price, −0.29
+  being the closest comparison. [verified] Source: [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) p. 21.
+  Whether −0.22 transfers outside the mostly US samples is [open].
+properties:
+  mechanism: |
+    Density shortens distances to destinations and raises the cost of parking. Both shift
+    trips to shorter car trips or to other modes. [inference]
+  effect:
+    - sign: negative
+      magnitude: -0.04
+      unit: elasticity of VMT with respect to household/population density
+      segment: weighted average, 9 studies (1 controlling for self-selection)
+      claim_tag: verified
+      source: ewing-cervero-2010-travel-built-environment-meta-analysis
+    - sign: negative
+      magnitude: -0.22
+      unit: elasticity of VMT with respect to household/population density
+      segment: meta-regression controlling for self-selection and publication bias
+      claim_tag: verified
+      source: ewing-cervero-2017-answer-is-yes
+  standing: verified
+links:
+  - target: ../built-environment-dimension/density.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: shifts
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

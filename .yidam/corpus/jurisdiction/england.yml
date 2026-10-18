@@ -1,0 +1,23 @@
+class: jurisdiction
+label: England
+description: |
+  England, whose National Travel Survey reports trip start times by purpose and the hourly
+  pattern of trips in progress. [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md).
+  The NTS separates education from escort education, which is an adult taking a child to
+  school, and counts the two as different purposes. [verified] Source: NTS0502. So the school
+  pulse shows up in two purposes here and in one shared code in the US survey. [inference]
+properties:
+  level: subnational
+links:
+  - target: ../activity-type/education.yml
+    relationship: classifies
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../activity-type/shopping.yml
+    relationship: classifies
+    claim_tag: verified
+    source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

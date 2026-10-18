@@ -1,0 +1,34 @@
+class: pathway
+label: Pathway
+foundational_type:
+  ontology: bfo
+  type: disposition
+  iri: http://purl.obolibrary.org/obo/BFO_0000016
+description: |
+  A causal route by which a value on a built-environment dimension shifts an activity
+  measure — mixing uses internalizes trips; density shortens them — with the direction and
+  size of the effect as structure.
+properties:
+  - name: mechanism
+    type: text
+    prose: true
+    description: How the dimension is held to act on the measure.
+  - name: effect
+    type: effect
+    description: |
+      The effect as a list of {sign, magnitude, unit, segment, claim_tag, source} entries —
+      sign one of positive, negative, null; magnitude a number or range; one entry per
+      estimate the corpus holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the pathway.
+edge_policy: characteristic
+edges:
+  - relationship: originates-in
+    target: built-environment-dimension
+    direction: out
+    description: The dimension whose value the pathway starts from.
+  - relationship: shifts
+    target: activity-measure
+    direction: out
+    description: The measure the pathway acts on.

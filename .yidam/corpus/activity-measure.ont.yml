@@ -1,0 +1,22 @@
+class: activity-measure
+label: Activity Measure
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A quantity activity is stated in — people present, trip ends generated, vehicle miles
+  traveled, activity density — the terms an activity pattern, a rate or a pathway's effect is
+  expressed in.
+properties:
+  - name: measure_family
+    type: string
+    required: true
+    values: [presence, trip-generation, travel-distance, activity-density, time-allocation]
+    description: What aspect of activity the measure speaks to.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The unit the measure is reported in.
+edge_policy: characteristic

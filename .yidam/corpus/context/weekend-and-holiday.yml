@@ -1,0 +1,22 @@
+class: context
+label: Weekend day or holiday
+description: |
+  Saturday, Sunday or a public holiday. Work recedes on these days: 30.3% of employed
+  Americans worked, for 5.41 hours on days worked, against 8.02 hours on weekdays.
+  [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 4. Trips in progress in England peak at
+  11:00 on both Saturday and Sunday, instead of in the weekday commute. [verified] Source:
+  [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0501. So the weekend peak at a place is set by shopping and leisure,
+  not by commuting. [inference]
+properties:
+  context_kind: temporal
+links:
+  - target: weekday.yml
+    relationship: contrasts-with
+    claim_tag: verified
+    source: bls-atus-2025-results
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../context.ont.yml
+    relationship: instance-of

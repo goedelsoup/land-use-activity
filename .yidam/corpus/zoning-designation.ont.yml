@@ -1,0 +1,40 @@
+class: zoning-designation
+label: Zoning Designation
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A zone category in a land-use regulation — what uses it permits and what intensity, height
+  or coverage it allows — and so the envelope of activity a parcel under it can produce.
+properties:
+  - name: regime
+    type: string
+    required: true
+    values: [euclidean, form-based, performance, overlay]
+    description: The kind of zoning code the designation belongs to.
+  - name: permitted_uses
+    type: text
+    prose: true
+    description: The uses allowed by right, as the code states them.
+  - name: intensity_limits
+    type: text
+    prose: true
+    description: Floor-area ratio, density, height or coverage limits.
+  - name: standing
+    type: claim
+    description: The evidence standing of the designation's description.
+edge_policy: characteristic
+edges:
+  - relationship: permits
+    target: land-use
+    direction: out
+    description: A land use allowed under the designation.
+  - relationship: constrains
+    target: built-environment-dimension
+    direction: out
+    description: A dimension the designation caps or sets.
+  - relationship: defined-in
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction whose code holds the designation.

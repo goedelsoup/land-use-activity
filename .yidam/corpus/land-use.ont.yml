@@ -1,0 +1,31 @@
+class: land-use
+label: Land Use
+foundational_type:
+  ontology: bfo
+  type: role
+  iri: http://purl.obolibrary.org/obo/BFO_0000023
+description: |
+  What a parcel is used for, with the unit its intensity is counted in — single-family
+  detached housing per dwelling, general office per 1,000 sq ft — the index that trip rates
+  are tabulated by and the thing a zoning tool paints.
+properties:
+  - name: use_category
+    type: string
+    required: true
+    values: [residential, lodging, office, retail, industrial, institutional, recreational, services, mixed]
+    description: The broad family of use.
+  - name: intensity_unit
+    type: string
+    required: true
+    retrievable: true
+    description: The independent variable intensity is counted in (dwelling unit, 1,000 sq ft GFA, employee, student).
+  - name: ite_code
+    type: string
+    retrievable: true
+    description: The ITE Trip Generation Manual land use code, where one exists.
+edge_policy: characteristic
+edges:
+  - relationship: hosts
+    target: activity-type
+    direction: out
+    description: An activity that takes place at parcels in this use.

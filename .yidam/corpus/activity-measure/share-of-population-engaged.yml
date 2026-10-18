@@ -1,0 +1,21 @@
+class: activity-measure
+label: Share of the population engaged in an activity at a time of day
+description: |
+  The percentage of people doing a given activity at a given moment, from a time-use diary.
+  ATUS Table A-3 reports it for each hour as a "snapshot of the activities persons were doing
+  at the time indicated". [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md).
+  It is the closest published measure to who is present at a kind of place at an hour.
+  However, it records what people are doing, not where, so working at 10:00 includes people
+  working from home. [inference] Turning it into the number of people at a land use needs a
+  location split the table does not give. [open]
+properties:
+  measure_family: presence
+  unit: percent of persons 15+ engaged, by hour
+links:
+  - target: person-trips.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

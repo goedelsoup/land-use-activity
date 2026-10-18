@@ -1,0 +1,44 @@
+class: pathway
+label: A finer land-use mix reduces vehicle miles traveled
+description: |
+  Where homes, shops and workplaces are mixed, more errands can be done nearby, so fewer
+  miles are driven. [inference]
+  This is the one D for which the two meta-analyses disagree on the sign. Ewing and Cervero
+  average −0.09 for land-use mix (entropy) across 10 studies, none controlling for
+  self-selection. [verified] Source: [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 3. Stevens's
+  meta-regression gives +0.03 controlling for self-selection, and +0.11 controlling also for
+  publication bias. [verified] Source: [Stevens 2017](../../catalog/stevens-2017-compact-development-drive-less.md) as reprinted in
+  [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, columns C–D. So once self-selection is controlled
+  for, the evidence that mixing land uses reduces driving disappears. [inference] Whether a positive sign is real, or an artifact
+  of a small sample, is [open]. For the city-engine zoning tool, this is the pathway whose
+  direction is least settled. [inference]
+properties:
+  mechanism: |
+    Mixing puts non-work destinations within short trips of home, so fewer and shorter car
+    trips are needed. It may also attract visitors who drive in, which could offset the saving.
+    [inference]
+  effect:
+    - sign: negative
+      magnitude: -0.09
+      unit: elasticity of VMT with respect to land-use mix entropy
+      segment: weighted average, 10 studies (none controlling for self-selection)
+      claim_tag: verified
+      source: ewing-cervero-2010-travel-built-environment-meta-analysis
+    - sign: positive
+      magnitude: 0.11
+      unit: elasticity of VMT with respect to land-use mix entropy
+      segment: meta-regression controlling for self-selection and publication bias
+      claim_tag: verified
+      source: ewing-cervero-2017-answer-is-yes
+  standing: open
+links:
+  - target: ../built-environment-dimension/diversity.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: shifts
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

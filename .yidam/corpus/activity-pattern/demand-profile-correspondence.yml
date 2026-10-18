@@ -1,0 +1,29 @@
+class: activity-pattern
+label: "? How activity patterns here correspond to traffic-design's demand profiles"
+description: |
+  An activity pattern is what a place produces: who is at it, doing what, when. A demand
+  profile in traffic-design is the loading a facility is subjected to, users arriving in a
+  pattern over a period. [inference] One is upstream of the other. A school's education
+  pulse becomes the school run on the streets outside, and a shopping street's retail
+  activity becomes its footfall. [inference]
+  Three of traffic-design's demand profiles meet nodes here: its weekday school run meets the
+  [school-day education pulse](school-day-education-pulse.yml), and its high-street retail
+  footfall and pre-Christmas footfall meet the
+  [retail pattern](retail-midday-and-weekend-peak.yml). [inference]
+  The correspondence should be a gather once traffic-design is pinned as a tonpa peer: a
+  query in these classes, translated to theirs, with each answer cited at its commit.
+  Whether the two corpora's hours agree, and which of the remaining demand profiles have an
+  activity pattern behind them, is [open]. Some have none: an evacuation surge or a signal
+  outage is a loading with no ordinary activity behind it. [inference]
+properties:
+  temporal_resolution: hour-of-day
+  standing: open
+links:
+  - target: school-day-education-pulse.yml
+    relationship: concerns
+    claim_tag: open
+  - target: retail-midday-and-weekend-peak.yml
+    relationship: concerns
+    claim_tag: open
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of
