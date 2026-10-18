@@ -24,15 +24,17 @@ Registered so the gap is visible. The manual is sold, not published. Each rate i
 cites the public document it was read from: [the CEQA reproduction of the LU 210
 page](ceqa-2024-ite-11-lu210-page-reproduction.md),
 [San Mateo's 2025 memo](san-mateo-2025-trip-generation-memo.md) and
-[Palm Beach County's table](palm-beach-county-2022-trip-generation-rates.md).
+[Palm Beach County's table](palm-beach-county-2022-trip-generation-rates.md). The same holds for what
+is said about the manual's structure: nodes cite the catalogue record and the presentation it
+was read in, not this entry.
 
-**Settings.** The volume list gives the four settings: Vol. 2, Dense Multi-Use Urban and
+**Settings.** The volume list, read in [the MTAS catalogue record](mtas-2021-ite-trip-generation-manual-catalogue-record.md), gives the four settings: Vol. 2, Dense Multi-Use Urban and
 Center City Core; Vols. 3–5, General Urban/Suburban and Rural, split by land-use code range
 (000–399, 400–799, 800–999).
 
 **820 split.** The 11th edition split land use 820 into 820 Shopping Center (>150k sq ft), 821
 Shopping Plaza (40–150k) and 822 Strip Retail Plaza (<40k). An 820 rate from the 10th edition
-therefore describes a different set of sites. (DelDOT presentation, 2022.)
+therefore describes a different set of sites. Read in [DelDOT's 2022 presentation](deldot-2022-trip-generation-11th-edition-presentation.md).
 
 **Superseded.** The 12th edition was released in August 2025. It adds more than 550 sites,
 removes all pre-1990 data and adds 9 land uses. WisDOT requires it for traffic impact analyses
