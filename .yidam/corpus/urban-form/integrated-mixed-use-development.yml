@@ -1,0 +1,43 @@
+class: urban-form
+label: Integrated mixed-use development (NCHRP 684 definition)
+description: |
+  A single development, planned as a whole, on one block or a group of contiguous blocks. It
+  has three or more revenue-producing uses, internal walking and driving connections, and
+  parking shared among some or all uses. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Step 1, p. 96.
+  The six developments behind the report run from about 7 to 300 acres, and from about ½ to
+  3 million gross sq ft. [verified] They are:
+  - Mockingbird Station: a compact rail-served redevelopment in Dallas, with a longest walk of
+    about 700 ft;
+  - Atlantic Station: a redevelopment in Atlanta, whose residential area extends up to
+    3,400 ft from the commercial area;
+  - Legacy Town Center: an outer-suburban town center in Plano;
+  - three Florida developments built as pods separated by parking lots or streets.
+  [verified]
+  The report excludes several things from the class: downtowns, suburban activity centers
+  made of adjacent but unconnected uses, and single buildings with support retail. ITE's
+  single-use rates already cover the last. [verified]
+  This is a class defined by a method, not one district. Its six uses are office, retail,
+  restaurant, residential, cinema and hotel. Only office and retail have land-use nodes
+  here, so only those two get composed-of edges. [inference] No dimension values are given:
+  the report states size and walking distances but no density or mix index. [verified]
+properties:
+  scale: district
+  standing: verified
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../land-use/shopping-center.yml
+    relationship: composed-of
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../built-environment-dimension/diversity.yml
+    relationship: characterized-by
+    claim_tag: verified
+    source: nchrp-684-2011-internal-trip-capture
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../urban-form.ont.yml
+    relationship: instance-of

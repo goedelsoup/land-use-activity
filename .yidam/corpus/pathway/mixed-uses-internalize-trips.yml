@@ -1,0 +1,86 @@
+class: pathway
+label: Mixing complementary uses on one site internalizes trips and reduces external vehicle trip ends
+description: |
+  In a mixed-use development some trips start and end on the site, such as office workers
+  walking to lunch or residents walking to the shops. Those trips never reach the street, so
+  the site produces fewer external vehicle trip ends than the sum of its uses' single-use
+  rates. [verified] Source:
+  [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md), Ch. 3 and Table F-2.
+  At three developments surveyed in 2006–2007, 36–48% of PM peak trips were internal.
+  [verified] At Boca del Mar, a Florida development of pods separated by parking, it was 7–8%.
+  [verified]
+  NCHRP 684's method subtracts internal trips from the sum of single-use estimates (Step 6).
+  [verified] It therefore treats each internal trip as one the uses would have put on the
+  street if built apart. [inference] Whether some
+  internal trips are extra trips the mix induces, rather than replaced external ones, is
+  [open].
+  The capture rate for a pair of uses falls as the walk between them lengthens. In the PM
+  peak this is measured for 13 of the 60 directional pairs. [verified] The report's
+  validation could not show that adjusting for it improves accuracy. [verified]
+  This pathway acts on trip ends at the site. The
+  [land-use mix VMT pathway](land-use-mix-reduces-vmt.yml) acts on miles driven by residents.
+  A site can internalize trips without its residents driving fewer miles. [inference]
+properties:
+  mechanism: |
+    Complementary uses within a short walk let a trip that would otherwise be driven from one
+    site to another be made on foot within the development. It is deducted from the
+    external trips once, at whichever end is scarcer. [verified]
+  effect:
+    - sign: negative
+      magnitude: -0.36
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Mockingbird Station, Dallas, PM peak entering trips, 2006
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.42
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Mockingbird Station, Dallas, PM peak exiting trips, 2006
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.41
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Atlantic Station, Atlanta, PM peak entering trips, 2006
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.42
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Atlantic Station, Atlanta, PM peak exiting trips, 2006
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.48
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Legacy Town Center, Plano, PM peak entering trips, 2007
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.44
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Legacy Town Center, Plano, PM peak exiting trips, 2007
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.07
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Boca del Mar, Florida, PM peak entering trips, mid-1990s survey
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+    - sign: negative
+      magnitude: -0.08
+      unit: proportional change in external trips against single-use trip generation (share of trips internal, from survey)
+      segment: Boca del Mar, Florida, PM peak exiting trips, mid-1990s survey
+      claim_tag: verified
+      source: nchrp-684-2011-internal-trip-capture
+  standing: verified
+links:
+  - target: ../built-environment-dimension/diversity.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: shifts
+  - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of
