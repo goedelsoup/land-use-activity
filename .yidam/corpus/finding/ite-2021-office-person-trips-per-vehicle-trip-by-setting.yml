@@ -1,0 +1,75 @@
+class: finding
+label: ITE 11th edition — at general office sites with person-trip data, a vehicle trip came with 1.3 to 1.4 person trips in general urban/suburban settings, 1.5 in dense multi-use urban and 2.8 to 3.0 in center city cores
+description: |
+  ITE's 11th-edition page for Land Use 710, general office building, gives "the average numbers
+  of person trips per vehicle trip" at the sites "at which both person trip and vehicle trip
+  data were collected". At 23 general urban/suburban sites they are 1.3 in both weekday a.m.
+  peak hours and in the 4–6 p.m. peak hour of adjacent street traffic, and 1.4 in the p.m.
+  peak hour of the generator. At 18 dense multi-use urban sites they are 1.5 in all four, and
+  at eight center city core sites 2.8 to 3.0. [verified] Source: [ITE 710
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 4, pp.
+  707–708.
+  General urban/suburban is the setting of ITE's office vehicle-trip rates, 232 studies for
+  the p.m. peak, so at the sites that stand for ITE's own baseline a vehicle trip came with
+  about 1.3 person trips, not one. [inference] A conversion that takes ITE's vehicle trips as
+  car trips at 1.02 to 1.05 persons per vehicle, with no non-auto trips, gives 1.02 to 1.05
+  person trips per vehicle trip. ITE's own 1.3 to 1.4 at these sites is a quarter to a third
+  higher. [inference] NCHRP 758 recommends that conversion when no baseline data are
+  available; see [the NCHRP 758
+  model](../model/nchrp-758-person-trip-conversion-adjustment.yml).
+  The Caltrans office comparison multiplied ITE's vehicle trips by each site's surveyed car
+  occupancy. Summed over its nine offices that comes to 3,905 person trips on 2,969 vehicle
+  trips in the p.m. peak, about 1.32 per vehicle trip, within ITE's own 1.3 to 1.4; see [the
+  Caltrans office
+  finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
+  [inference] So that comparison's factor was not low against ITE's own sites, and its gap
+  is not owed to it. [inference]
+  The limits are the page's. The 23 sites are a tenth of the 232 behind the p.m. rate, and
+  the page says neither which they are, when they were counted, nor how. [verified] A ratio
+  of person trips to vehicle trips mixes car occupancy with the non-auto share and cannot
+  separate them. It is not a person-trip rate per 1,000 sq ft, so it does not test whether an
+  urban office makes as many person trips per unit of floor area as a suburban one.
+  [inference] The ratio rises with the setting's urbanity, as fewer of the person trips come
+  by car. [inference] The vehicle-trip rates for the denser settings were not read. [open]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 1.3
+  effect_unit: ratio of person trips to vehicle trips, weekday PM peak hour of adjacent street traffic, average over the 23 ITE 710 general urban/suburban sites with both counts, as the ITE page states it
+  conditions: |
+    ITE Trip Generation Manual, 11th edition, Vol. 4, Land Use 710 general office building;
+    sites with both person-trip and vehicle-trip data, 23 general urban/suburban, 18 dense
+    multi-use urban and eight center city core; weekday, four peak-hour periods. The land
+    use's sites were surveyed from the 1980s to the 2020s in 22 U.S. states and two Canadian
+    provinces, occupied floor area 88% at the general urban/suburban sites and 96% at the
+    others. [verified] The page does not say how person trips were counted; the method is
+    recorded as person-intercept-survey as the nearest the class offers. [inference]
+  standing: verified
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../context/general-urban-suburban.yml
+    relationship: observed-under
+    claim_tag: verified
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: verified
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: inference
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
