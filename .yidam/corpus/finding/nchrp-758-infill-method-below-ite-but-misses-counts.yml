@@ -32,8 +32,12 @@ properties:
     Nine D.C. sites counted in 2011 (3 residential, 3 office, 2 retail, 1 restaurant), plus 7
     Bay Area sites from Kimley-Horn's 2009 Caltrans infill study. All in CZ-4 to CZ-6 context
     zones with rail or high-frequency bus. Two or three sites per use; the report calls this
-    too few to validate. [verified] The report's text says 14 sites against the 16 in its
-    tables. [verified] Which count is right is [open].
+    too few to validate. [verified] The report's "14 sites" are its own 2011
+    counts: ten urban infill sites (four residential, three office, two retail, one
+    restaurant) and four suburban control sites. [verified] Source: Supplemental Technical
+    Report §7.1.2. So both counts are right: they count different sets. The tables omit the
+    controls and one residential infill site, and add the 7 Bay Area sites. [inference] Why
+    the fourth residential site is missing from Table 5.2 is [open].
   standing: verified
 links:
   - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
