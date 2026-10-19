@@ -16,6 +16,10 @@ context: |
   g/(veh*km) and min/week, the loader treating % as ×0.01, and added an optional
   source_terms section for emission and forcing terms. Of this corpus's 396 parameter nodes,
   161 write "dimensionless", 125 "percent", 8 "ft", 4 "mi" and 2 "mile".
+  city-engine 1dcd837 added 1/in, 1/ft, 1/yr, K, persons/veh, ln, index, count and thousands,
+  what a count counts belonging in the parameter's name, and an observed-range distribution
+  for a range the source reports as observed with no distribution stated. Compound units on
+  these, such as ln ratio per unit SGF, are not covered.
   The engine has no site, zone or trip table. This corpus's models act on a site of a given
   land use and intensity, or on a mixed-use development's pairs of uses, or on a site's
   built-environment measures. So the scenarios the fixtures need use concepts the engine
@@ -39,8 +43,13 @@ decision: |
   - A parameter is exported when its standing is verified or inference, its unit maps
     exactly, its distribution is one the schema carries (point, normal, uniform, or swept
     with a value), and its value's span passes the span rule. The maps are by spelling:
-    "dimensionless" → "1", "percent" → "%", "ft" → "ft", and "mi" and "mile" → "mi". No unit
-    is converted and none is added; the span is the node's own text.
+    "dimensionless" → "1", "percent" → "%", "ft" → "ft", "mi" and "mile" → "mi", "per ft" →
+    "1/ft", "persons per vehicle" → "persons/veh", "ln ratio" → "ln", "index" → "index",
+    "line-stops" → "count", and "thousand residents" and "thousand jobs" → "thousands". No
+    unit is converted and none is added; the span is the node's own text, and the name keeps
+    what is counted.
+  - A node's observed-range goes out as observed-range. No node holds one. A uniform stays
+    uniform, and a swept range stays a valid_range.
   - source_terms is left out. The corpus has no emission or forcing term; its models give
     the activity, the trips and people-presence, that such terms are per.
   - Sets are the parameter_set the node names. Failing that, they are the cited catalog
@@ -100,8 +109,25 @@ decision: |
   - per ft: 3; index: 3;
   - one each for acres, hours a day, land uses, minutes, sq ft, and vehicle trip ends per
     dwelling unit, per 1,000 sq ft GFA and per 1,000 sq ft GLA: 8.
-  Every parameter node is a point value but that occupancy, which the source gives as a
-  range for sites with no baseline data. None is an observed range, so none is relabelled.
+  At input commit ed09f98, against city-engine 1dcd837, the pack exports 7 models, 17
+  parameter sets and 349 parameter nodes. That is 354 entries, since five NCHRP 758
+  parameters with no set join both of its tables:
+  - clifton-2015-urban-context-adjustment: model-a to model-i (1 each);
+  - handy-2013-smart-growth-adjustment: caltrans-2013 (36);
+  - handy-2013-re-estimated-pm-adjustment: caltrans-2013 (33);
+  - ite-average-rate-method: ceqa-2024 (2);
+  - nchrp-684-internal-capture-estimator: nchrp-684-2011 (112);
+  - nchrp-758-person-trip-conversion-adjustment: table-4-3 (17) and table-5-1 (17);
+  - nts-2025-weekday-start-time-distribution: dft-nts-2025 (123) and fhwa-nhts-2022 (5).
+  It omits no model, and 47 parameter nodes, each on a unit the schema lacks:
+  - vehicles per 1000 sq. ft. area: 27, and its nine per-measure variants, 1 each;
+  - ln ratio per unit SGF: 3;
+  - one each for acres, hours a day, land uses, minutes, sq ft, and vehicle trip ends per
+    dwelling unit, per 1,000 sq ft GFA and per 1,000 sq ft GLA: 8.
+  Every parameter node is a point value but the NCHRP 758 baseline occupancy, 1.02–1.05,
+  which the source recommends for sites with no baseline data. The node holds it as uniform
+  [inference], since no point within it is preferred; it is a recommended range, not one
+  observed, so it goes out as uniform and is not relabelled observed-range.
   Curated part, written in the script, each entry quoting the node it rests on:
   - Five fixtures, all of kind derivation, each a figure the model node derives from its own
     coefficients. The measure is ratio_to_ite_vehicle_trips, PM peak. None states a
@@ -147,7 +173,8 @@ rationale: |
   The 943 trip ends of the ITE example is in vehicle trip ends, which the schema does not
   carry.
   Omit rather than convert. More than half the parameters fell out on unit, the NTS profile
-  entirely, until the schema carried percent, feet and miles; they came in by spelling, and
+  entirely, until the schema carried percent, feet and miles, and then the rest of the single units at
+  1dcd837; they came in by spelling, and
   no value was rescaled to fit. Percent to "1", ln ratio to "1", or feet to metres are each one line of
   arithmetic, but each is a step the source did not take. The omissions file says what
   would come in if the schema or the corpus changed.
@@ -156,6 +183,7 @@ rationale: |
   - the ITE average-rate model's formulation property carries no claim tag, so the model
     and its two fitted-curve coefficients are left out;
   - the Handy SGF and land-use dummies have no stated unit, so no scenario can carry them;
-  - whether city-engine should take log ratios, persons per vehicle and vehicles per 1000
-    sq. ft. area, or the corpus should state equivalents, is for city-engine's schema and is
-    not decided here. It took percent, feet and miles at 097b804.
+  - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
+    slopes, or ln ratio per unit SGF, or the corpus should state equivalents, is for
+    city-engine's schema and is not decided here. It took percent, feet and miles at 097b804,
+    and log ratios, persons per vehicle, counts, thousands, indices and per foot at 1dcd837.

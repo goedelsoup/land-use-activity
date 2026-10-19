@@ -1,7 +1,7 @@
 """engine-pack: the corpus's models, parameters and conformance fixtures, as city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
-schema/engine-pack.schema.json (pack_format 1, as of city-engine 097b804), and
+schema/engine-pack.schema.json (pack_format 1, as of city-engine 1dcd837), and
 $YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
 out, with the reason. Standard library only; deterministic for a given input tree.
 
@@ -32,14 +32,22 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # Corpus unit → schema unit, by spelling. A unit not here has no SI conversion in the engine,
 # and its parameter is omitted rather than passed through. The map renames; it converts
 # nothing, and the span stays the node's own text. Of the schema's units (city-engine
-# 097b804), these are the ones this corpus writes: ln ratio, persons per vehicle, vehicles per
-# 1000 sq. ft. area, line-stops, minutes and the rest have none, and are left out.
+# 1dcd837), these are the ones this corpus writes. What a count counts (line-stops, residents,
+# jobs) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft. area, ln ratio
+# per unit SGF, minutes and the rest have none, and are left out.
 UNITS = {
     "dimensionless": "1",
     "percent": "%",
     "ft": "ft",
     "mi": "mi",
     "mile": "mi",
+    "per ft": "1/ft",
+    "persons per vehicle": "persons/veh",
+    "ln ratio": "ln",
+    "index": "index",
+    "line-stops": "count",
+    "thousand residents": "thousands",
+    "thousand jobs": "thousands",
 }
 
 # model_family → the levels the model serves. Every family here is a site- or zone-level
@@ -357,6 +365,10 @@ def parameter(path, node):
         span = value_span(text, ["value", "spread"])
     elif dist == "uniform" and "lower" in props and "upper" in props:
         entry["distribution"] = {"kind": "uniform", "min": props["lower"], "max": props["upper"]}
+        span = value_span(text, ["lower", "upper"])
+    elif dist == "observed-range" and "lower" in props and "upper" in props:
+        # Only where the node says the range was observed; a uniform or a valid range is not one.
+        entry["distribution"] = {"kind": "observed-range", "min": props["lower"], "max": props["upper"]}
         span = value_span(text, ["lower", "upper"])
     elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
         entry["value"] = props["value"]
