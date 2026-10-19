@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "8fd82758d84af9ca81bf76f0b03a0d853156ab46",
+  "corpus_commit": "54799133e91b75d11a122fb580dac5c32be45574",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",

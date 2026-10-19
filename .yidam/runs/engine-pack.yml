@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 2374d5ec0ca83e3752bcedd7f17141215af68e954129a420fdf7d933eda02f53
+input_state: 1da8e9c22c3853787242608f9630908ac5623a4676cf174ffd2079567209e232
 input:
-  commit: 8fd82758d84af9ca81bf76f0b03a0d853156ab46
+  commit: 54799133e91b75d11a122fb580dac5c32be45574
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -55,7 +55,7 @@ input:
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
     sha256: 29d56e99be2afc09f887fb3c241ee236bf540ef71c727d54444cfece888b4795
   - path: .yidam/corpus/model/nchrp-758-person-trip-conversion-adjustment.yml
-    sha256: 0263ea4a0069ffd7f64e6fe35f7aa1458a82bd21bae476b49a287480ee5078fc
+    sha256: 6c402733af3c34145c6c51be1d281cf5d2afedad3cd10aa5fb681722a90e7fc8
   - path: .yidam/corpus/model/nts-2025-weekday-start-time-distribution.yml
     sha256: 551e05e964e9e6082dcfaf0f97874d0e27045a507f7570508a99b740e9ea2f89
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -870,6 +870,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 243fd72bb76a2f476680eaad5c3f0cfcbac0fd4cdab4ceab925daa5c33f1ab3a
+  sha256: 781256f2655ebfedf38ef52431072c62338678d02d59938b7ade0bc39dc00d21
 - path: .yidam/computed/engine-pack.json
-  sha256: 109c49322045b537a09de1bfe03bc8a2d7da055dac217c9df30350e3e5d64cbe
+  sha256: abf1dac00d99fbd59a15786cb545a6a2f6b315eb2d7d61972d824608aeee171b
