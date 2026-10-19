@@ -22,7 +22,10 @@ description: |
   and trip starts, agrees with the sensor peak there is [open].
   The NHTS shows the fastest decline of any purpose in shopping trips, from 1.30 to 0.80 per
   person per day between 2017 and 2022. [verified] Source: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 4-5. The time-use share barely moved. ATUS put 7.2% of persons purchasing at noon in 2025,
-  against 7.8% in 2007–11, and 6.2% at 10 AM against 5.8%. [verified] Source: [ATUS Table A-3, 2025](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md). The two
+  against 7.8% in 2007–11, and 6.2% at 10 AM against 5.8%. [verified] Source: [ATUS Table A-3,
+  2025](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md). Its profile points hold
+  both years as separate sets at the same hours, told apart by segment. [verified] The share
+  purchasing peaks at noon in both. [inference] This is read off the two tables. The two
   surveys measure different things, trips against time spent, so they do not settle the
   question between them. [inference] How large this pattern is now, against when the rates
   were measured, is [open].

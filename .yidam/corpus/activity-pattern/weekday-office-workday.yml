@@ -16,7 +16,9 @@ description: |
   included. If so, a weekday's daytime work share is higher than these figures. [inference]
   The same table for 2025 gives 22.7% at 8 AM, 29.6% at 10 AM, 23.5% at noon, 27.4% at 3 PM,
   16.1% at 5 PM and 5.9% at 8 PM. [verified] Source: [ATUS Table A-3, 2025](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md). That is 0.8 to 3.5 points below
-  2007–11 at each hour. [inference] This is arithmetic on the two tables.
+  2007–11 at each hour. [inference] This is arithmetic on the two tables. Its profile points
+  hold both years as separate sets at the same hours, told apart by segment. [verified] The
+  peak is at 10 AM with a 3 PM shoulder in both. [inference] This is read off the two tables.
   ATUS counts work wherever it is done, so neither table shows how much of it moved from the
   office to home after 2020. How much of the work share is at the office, and at what hours,
   is [open].

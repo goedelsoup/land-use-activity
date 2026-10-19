@@ -27,11 +27,11 @@ Sorted by: kind, then alphabetically.
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips highest in December, lowest in summer and February | 6 | 3v / 3i / 3o | 2v / 1i / 0o | 45 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
-| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 8 | 4v / 2i / 1o | 2v / 1i / 0o | 38 |
-| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 14 | 7v / 4i / 2o | 5v / 1i / 0o | 74 |
+| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 8 | 5v / 3i / 1o | 2v / 1i / 0o | 42 |
+| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 14 | 8v / 5i / 2o | 5v / 1i / 0o | 77 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 7 | 4v / 1i / 2o | 3v / 1i / 0o | 45 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
-| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 10 | 5v / 4i / 1o | 0v / 4i / 0o | 53 |
+| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 10 | 6v / 5i / 1o | 0v / 4i / 0o | 55 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
 | [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 4 | 2v / 2i / 1o | 1v / 0i / 0o | 27 |
@@ -470,11 +470,22 @@ Sorted by: kind, then alphabetically.
 | [december-shopping-peak-november.yml](profile-point/december-shopping-peak-november.yml) | profile-point | December shopping peak: November | 3 | 1v / 0i / 0o | — | 20 |
 | [december-shopping-peak-october.yml](profile-point/december-shopping-peak-october.yml) | profile-point | December shopping peak: October | 3 | 1v / 0i / 0o | — | 20 |
 | [december-shopping-peak-september.yml](profile-point/december-shopping-peak-september.yml) | profile-point | December shopping peak: September | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-2025-h08.yml](profile-point/residential-evening-leisure-2025-h08.yml) | profile-point | Evening leisure: 8 AM, 2025 | 3 | 3v / 1i / 0o | — | 26 |
+| [residential-evening-leisure-2025-h12.yml](profile-point/residential-evening-leisure-2025-h12.yml) | profile-point | Evening leisure: 12 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [residential-evening-leisure-2025-h15.yml](profile-point/residential-evening-leisure-2025-h15.yml) | profile-point | Evening leisure: 3 PM, 2025 | 3 | 3v / 1i / 0o | — | 26 |
+| [residential-evening-leisure-2025-h17.yml](profile-point/residential-evening-leisure-2025-h17.yml) | profile-point | Evening leisure: 5 PM, 2025 | 3 | 3v / 1i / 0o | — | 26 |
+| [residential-evening-leisure-2025-h20.yml](profile-point/residential-evening-leisure-2025-h20.yml) | profile-point | Evening leisure: 8 PM, 2025 | 3 | 3v / 1i / 0o | — | 26 |
 | [residential-evening-leisure-h08.yml](profile-point/residential-evening-leisure-h08.yml) | profile-point | Evening leisure: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
 | [residential-evening-leisure-h12.yml](profile-point/residential-evening-leisure-h12.yml) | profile-point | Evening leisure: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [residential-evening-leisure-h15.yml](profile-point/residential-evening-leisure-h15.yml) | profile-point | Evening leisure: 3 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [residential-evening-leisure-h17.yml](profile-point/residential-evening-leisure-h17.yml) | profile-point | Evening leisure: 5 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [residential-evening-leisure-h20.yml](profile-point/residential-evening-leisure-h20.yml) | profile-point | Evening leisure: 8 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-2025-h08.yml](profile-point/retail-midday-and-weekend-peak-2025-h08.yml) | profile-point | Retail activity: 8 AM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [retail-midday-and-weekend-peak-2025-h10.yml](profile-point/retail-midday-and-weekend-peak-2025-h10.yml) | profile-point | Retail activity: 10 AM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [retail-midday-and-weekend-peak-2025-h12.yml](profile-point/retail-midday-and-weekend-peak-2025-h12.yml) | profile-point | Retail activity: 12 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [retail-midday-and-weekend-peak-2025-h15.yml](profile-point/retail-midday-and-weekend-peak-2025-h15.yml) | profile-point | Retail activity: 3 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [retail-midday-and-weekend-peak-2025-h17.yml](profile-point/retail-midday-and-weekend-peak-2025-h17.yml) | profile-point | Retail activity: 5 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
+| [retail-midday-and-weekend-peak-2025-h20.yml](profile-point/retail-midday-and-weekend-peak-2025-h20.yml) | profile-point | Retail activity: 8 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
 | [retail-midday-and-weekend-peak-h08.yml](profile-point/retail-midday-and-weekend-peak-h08.yml) | profile-point | Retail activity: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
 | [retail-midday-and-weekend-peak-h10.yml](profile-point/retail-midday-and-weekend-peak-h10.yml) | profile-point | Retail activity: 10 AM | 3 | 2v / 1i / 0o | — | 23 |
 | [retail-midday-and-weekend-peak-h12.yml](profile-point/retail-midday-and-weekend-peak-h12.yml) | profile-point | Retail activity: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
@@ -496,6 +507,12 @@ Sorted by: kind, then alphabetically.
 | [school-year-calendar-november.yml](profile-point/school-year-calendar-november.yml) | profile-point | School-year calendar: November | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-october.yml](profile-point/school-year-calendar-october.yml) | profile-point | School-year calendar: October | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-september.yml](profile-point/school-year-calendar-september.yml) | profile-point | School-year calendar: September | 3 | 1v / 0i / 0o | — | 20 |
+| [weekday-office-workday-2025-h08.yml](profile-point/weekday-office-workday-2025-h08.yml) | profile-point | Weekday workday at an office: 8 AM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
+| [weekday-office-workday-2025-h10.yml](profile-point/weekday-office-workday-2025-h10.yml) | profile-point | Weekday workday at an office: 10 AM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
+| [weekday-office-workday-2025-h12.yml](profile-point/weekday-office-workday-2025-h12.yml) | profile-point | Weekday workday at an office: 12 PM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
+| [weekday-office-workday-2025-h15.yml](profile-point/weekday-office-workday-2025-h15.yml) | profile-point | Weekday workday at an office: 3 PM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
+| [weekday-office-workday-2025-h17.yml](profile-point/weekday-office-workday-2025-h17.yml) | profile-point | Weekday workday at an office: 5 PM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
+| [weekday-office-workday-2025-h20.yml](profile-point/weekday-office-workday-2025-h20.yml) | profile-point | Weekday workday at an office: 8 PM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
 | [weekday-office-workday-h08.yml](profile-point/weekday-office-workday-h08.yml) | profile-point | Weekday workday at an office: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
 | [weekday-office-workday-h10.yml](profile-point/weekday-office-workday-h10.yml) | profile-point | Weekday workday at an office: 10 AM | 3 | 2v / 1i / 0o | — | 23 |
 | [weekday-office-workday-h12.yml](profile-point/weekday-office-workday-h12.yml) | profile-point | Weekday workday at an office: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
