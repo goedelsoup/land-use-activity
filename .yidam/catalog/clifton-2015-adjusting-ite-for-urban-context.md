@@ -51,6 +51,15 @@ Generation Handbook for urban context", *Journal of Transport and Land Use* 8(1)
   - Drinking places: ITE over-estimated in 11 of 12 cases, with a mean error of 129%. MSE was
     30 against 8–24.
   - Restaurants: ITE was about as accurate as the adjusted models, MSE 40 against 33–45.
+- **Person trip rates across area types (§4.1, pp. 16–17, footnote 4).** The sample frame
+  was segmented by k-means into five area types (Table 3: central business district 19,
+  urban core neighborhoods 21, neighborhood and regional centers 16, suburban town centers 12,
+  suburban areas 10). One-way ANOVA of the p.m. peak hour (5 to 6 p.m.) person trip rate
+  "(trips per square foot of gross floor area)" across contexts failed to reject equal means
+  in every case at 95 percent confidence: pooled F(4,73) = 0.62, p = 0.652; convenience stores
+  F(4,21) = 1.86, p = 0.155; restaurants F(4,34) = 1.97, p = 0.121; drinking establishments
+  F(2,10) = 1.98, p = 0.189; restaurants and drinking establishments F(4,47) = 1.07,
+  p = 0.382. The authors read this as automobile and non-automobile trips being substitutes.
 - **Equation 2 and Table 9 (pp. 21–23), read from the PDF.** The dependent variable is the
   adjustment, "Vehicle Trip Rate study – Vehicle Trip Rate ITE", not the rate itself. Rates are
   "vehicles per 1000 sq. ft. area" (Table 7). Each model is Adjustment = β0 +
