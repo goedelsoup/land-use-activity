@@ -29,6 +29,23 @@ description: |
   surveys measure different things, trips against time spent, so they do not settle the
   question between them. [inference] How large this pattern is now, against when the rates
   were measured, is [open].
+  The corpus's own tabulation of the [2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md) splits purchasing
+  by place and by the day types of [Table 4](../../catalog/bls-atus-2025-results.md). At an
+  other store or mall, TEWHERE 7, it found 0.2, 0.6, 1.2, 0.6, 0.9 and 0.4 percent of persons
+  15+ at 8 AM, 10 AM, noon, 3 PM, 5 PM and 8 PM on weekdays excluding holidays, and 0.1, 1.2,
+  2.6, 2.6, 1.1 and 0.4 on Saturdays, Sundays and holidays. At a grocery store, TEWHERE 6, it
+  found 0.2, 0.8, 1.0, 0.7, 0.9 and 0.3 on weekdays, and 0.3, 1.3, 1.6, 1.0, 1.4 and 0.2 on
+  weekends and holidays. [inference] The figures are in [the calculator's
+  report](../../computed/atus-2025-place-by-hour.yml), and the store-or-mall figures form two
+  sets of profile points, one per day type. [inference] At a store or mall the weekend share
+  is about twice the weekday share at noon and more than four times it at 3 PM, and it holds
+  from noon to 3 PM rather than peaking at noon. That bears out the heavier weekend in this
+  node's label for the United States. [inference] The tabulation joins Sunday to Saturday and
+  holidays, so it does not test the English finding that Sunday is no heavier than a weekday.
+  [inference] The midday cells rest on 24 to 74 respondents, unweighted, and the 8 AM and 8 PM
+  cells on 5 to 12, so the edges of the shape are thin. [inference] Whether a store or mall in
+  the diary is the shopping centre this pattern arises at is [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -64,6 +81,10 @@ links:
   - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
     relationship: cites
   - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
     relationship: cites
   - target: ../jurisdiction/england.yml
     relationship: observed-in

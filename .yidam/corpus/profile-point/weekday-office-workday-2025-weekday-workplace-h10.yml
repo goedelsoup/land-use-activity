@@ -1,0 +1,34 @@
+class: profile-point
+label: "Weekday workday at an office: 10 AM, 2025, weekdays excluding holidays, at the workplace"
+description: |
+  One point of the [weekday workday at an office
+  pattern](../activity-pattern/weekday-office-workday.yml): 26.1 percent of persons 15+
+  working and work-related at the respondent's workplace at 10 AM, United States, 2025, on
+  weekdays excluding holidays. [inference] It is the corpus's own tabulation of the [ATUS 2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md), TEWHERE code 2,
+  made by the atus-place-by-hour calculator; the figure is in [its
+  report](../../computed/atus-2025-place-by-hour.yml). That calculator reproduces all 30
+  catalogued cells of 2025 [Table
+  A-3](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md), so the weights and
+  categories are read as BLS reads them. [inference] A weekday is a diary day of Monday to
+  Friday that is not a holiday, and the rest are Saturdays, Sundays and holidays, as Table 4
+  of the [2025 results](../../catalog/bls-atus-2025-results.md) divides them; the calculator
+  reproduces all six 2025 Table 4 cells with this division. [inference] Of the 39.0 percent
+  working and work-related at this hour on weekdays excluding holidays, also tabulated, 26.1
+  points were at the respondent's workplace, and the rest were working at home, travelling for
+  work, or elsewhere. [inference] A workplace is any workplace, not an office. [verified]
+  Source: [ATUS data dictionary](../../catalog/bls-atus-data-dictionary-2003-2025.md),
+  TEWHERE. The cell rests on 742 respondents, unweighted. [inference]
+properties:
+  period: "10 AM"
+  value: 26.1
+  unit: "percent of persons 15+ working and work-related at the respondent's workplace"
+  segment: "United States, 2025, weekdays excluding holidays; own tabulation of the ATUS microdata"
+  standing: inference
+links:
+  - target: ../activity-pattern/weekday-office-workday.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of
