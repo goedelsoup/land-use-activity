@@ -30,6 +30,21 @@ description: |
   urban/suburban office sites with person-trip counts; see [the ITE person-trip
   finding](../finding/ite-2021-office-person-trips-per-vehicle-trip-by-setting.yml). So the
   comparison did not inflate ITE's person trips against ITE's own sites. [inference]
+  Per unit of floor area the gap is smaller. ITE's vehicle trips here are the 8th edition's
+  1.49 p.m. and 1.55 a.m. rates on occupied floor area, so the summed rows imply about 1,990
+  (1,000 sq ft) occupied at the nine offices in the p.m. and 1,930 at the eight in the a.m.
+  The actual person trips are then about 1.29 per 1,000 sq ft in the p.m. peak and 1.45 in the
+  a.m. [inference] ITE's own person-trip rates at General Urban/Suburban offices are 1.50 and
+  1.45 per 1,000 sq ft GFA; see [the ITE person-trip
+  rate](../trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml). Against them the
+  urban offices made about a seventh fewer person trips per floor area in the p.m. and the same
+  in the a.m., not a third fewer. [inference] ITE's 15 and 18 sites' occupancy is not given.
+  If they were 88% occupied, the land use's suburban average, their rates per occupied floor
+  area would be about 1.70 and 1.65, and the urban offices a quarter and an eighth below.
+  [inference] So the urban offices' person trips per floor area were at or somewhat below the
+  suburban figure, and most of the 1.41 to 1.52 gap is in the vehicle-trip side the
+  comparison started from. [inference] The test is loose: two samples of a few sites each,
+  the ITE ones counted at dates and by methods its pages do not give. [inference]
   For vehicle trips the result is the pathway's: ITE's estimates were 3.2 times the actual
   p.m.-peak vehicle trips at the offices, by the report's weighted average. [verified]
   The comparison is stated in person trips, so the finding quantifies person trips. [verified]
@@ -49,6 +64,9 @@ links:
     claim_tag: inference
     source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml
     relationship: qualifies
     claim_tag: inference
   - target: ../activity-measure/person-trips.yml
