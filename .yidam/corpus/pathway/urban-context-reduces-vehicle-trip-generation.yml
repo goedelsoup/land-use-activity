@@ -27,7 +27,12 @@ description: |
   [verified] That is consistent with the mechanism below for small restaurants, bars and
   convenience markets, but a test that fails to reject does not show the rates equal.
   [inference] Whether person trips stay constant at offices and other uses, as NCHRP 758
-  applies the assumption, is [open].
+  applies the assumption, is [open]. NCHRP 758 counted persons at its D.C. sites but reports
+  only vehicle trips. [verified] Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md).
+  The office evidence here is indirect: an adjustment that makes the same assumption cut ITE's
+  error at 8 offices from 109% to 56–68%. See
+  [the office finding](../finding/currans-clifton-2015-constant-person-trip-adjustment-at-offices.yml).
+  [verified] A method can beat ITE that way whether or not the assumption holds. [inference]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
@@ -46,6 +51,8 @@ links:
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
     relationship: cites
   - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../../catalog/currans-clifton-2015-household-travel-surveys-adjust-ite.md
     relationship: cites
   - target: ../context/dense-multi-use-urban.yml
     relationship: moderated-by
