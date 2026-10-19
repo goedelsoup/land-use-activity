@@ -1,0 +1,27 @@
+id: point-sets
+summary: a pattern's point set is the points sharing a segment, unit and cited source; segment becomes required, and no set name is minted
+context: |
+  Phase atus-2025-points gave the office, retail and evening-leisure patterns a second set
+  of profile points, from ATUS Table A-3 for 2025, beside the 2007–11 set. Each of those
+  patterns now holds two points at every hour it covers. An engine that read every point of
+  a pattern as one shape would mix two survey years.
+  The class had no rule for this. `segment`, which states the population, place and year,
+  was optional, though all 61 points carry one.
+  Today every pattern's sets can be told apart two ways: by the catalog entry each point
+  cites, which is a typed edge, and by segment. A source that splits one table into weekday
+  and weekend would give two sets that cite the same entry, so the source alone is not
+  enough.
+decision: |
+  A set of profile points is the points of one pattern that share one segment, one unit and
+  one cited source. Points from different sets are not read as one shape. The class
+  description says so.
+  `segment` on profile-point is declared `required: true`.
+  No property names a set. No `vintage`, `year` or set identifier is added.
+rationale: |
+  The rule uses only what the source states: its population, place and year, its unit, and
+  which table it is. A set name or a year property would be something the corpus mints, not
+  something a source gives, and that is the same move the constraint against inventing a
+  parameter set forbids. Making the segment required means a point without one fails
+  the gate instead of falling silently into another set.
+  Proposed by the agent in phase point-sets. goedelsoup, the single elector, ratifies it by
+  merging the phase, or declines it by not merging.

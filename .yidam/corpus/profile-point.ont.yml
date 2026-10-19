@@ -8,6 +8,9 @@ description: |
   One value of an activity pattern at one period: an hour, a day or a month. Its value is
   stated in the unit the source gives. Together, a pattern's points are the shape an engine
   reads in place of the pattern's prose.
+  A pattern may hold more than one set of points. A set is the points that share one
+  segment, one unit and one cited source. Points from different sets are not read as one
+  shape. A set has no name of its own; the segment and the source are what tell it apart.
 properties:
   - name: period
     type: string
@@ -25,7 +28,7 @@ properties:
     description: What the value is expressed in, as the source states it.
   - name: segment
     type: string
-    required: false
+    required: true
     retrievable: true
     description: The population, place and year the value holds for.
   - name: standing
