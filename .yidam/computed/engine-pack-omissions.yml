@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ec461e9147a9e2e1ae38456824fda480eb5cf3c0
+input_commit: 864f496cfcaed6f4f4cffc9d5432f02102f2b209
 exported:
   models: 5
   parameter_sets: 6
@@ -8,6 +8,9 @@ exported:
   scenarios: 4
   fixtures: 5
   effects: 6
+omitted:
+  models: 2
+  parameters: 201
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [clifton-2015]
@@ -20,10 +23,10 @@ models:
   - model: model/nchrp-758-person-trip-conversion-adjustment.yml
     sets: [table-4-3, table-5-1]
 omitted_models:
-  - node: model/nts-2025-weekday-start-time-distribution.yml
-    reason: "no exported parameter"
   - node: model/ite-average-rate-method.yml
     reason: "no formulation line carries [verified] or [inference]"
+  - node: model/nts-2025-weekday-start-time-distribution.yml
+    reason: "no exported parameter"
 omitted_parameters:
   - node: parameter/handy-2013-re-estimated-pm-adjustment-b-coffee-shop-pm.yml
     reason: "unit 'ln ratio' has no engine unit"
@@ -115,6 +118,10 @@ omitted_parameters:
     reason: "unit 'line-stops' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-sd-residential-population-0-5mi.yml
     reason: "unit 'thousand residents' has no engine unit"
+  - node: parameter/ite-average-rate-method-a-210-weekday.yml
+    reason: "its model is omitted: no formulation line carries [verified] or [inference]"
+  - node: parameter/ite-average-rate-method-b-210-weekday.yml
+    reason: "its model is omitted: no formulation line carries [verified] or [inference]"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml

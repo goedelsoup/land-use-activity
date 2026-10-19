@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c2935ea31b5c18fd7eec0489059d24beb73184dc9d82c589be254c5e1c8249c5
+input_state: 7b38533528414867ae589d25adc79fac69a5e7ac74e93d11a8c653b47bfde7ff
 input:
-  commit: ec461e9147a9e2e1ae38456824fda480eb5cf3c0
+  commit: 864f496cfcaed6f4f4cffc9d5432f02102f2b209
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 138628258ccc555eaa463e4a8b95b5d6acc1089b885f91f10504948fcbebca77
+    sha256: 5e8f0d2d075c1d9f63b09e138e7fe4b5b0cf6ff27d9d6112526241f416c0802e
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -786,6 +786,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 054a66c53baddce702b32406bedd9382f8d5eb44d259e8659b1fdcc41c6c8ce9
+  sha256: e55a71a7461dc57fb7a5f32767c37e4c07a7e89e4dd4b26aeb31a16235ed3cf1
 - path: .yidam/computed/engine-pack.json
-  sha256: 036b008c7e2cc0ea8d5a03f135ffb995a91da3a6243842171eb9a8ba68870569
+  sha256: 3f77d785f0fc4e009ca15f9067cd2422e88700b6e016b9c4cf1e7ae6813dd2b8
