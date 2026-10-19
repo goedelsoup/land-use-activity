@@ -25,6 +25,21 @@ description: |
   [inference] So the evening peak is mostly residential, and about a sixth of it is out of the
   home. [inference] That share decides how much evening activity a district's
   non-residential uses carry. [inference]
+  Split by the day types of [Table 4](../../catalog/bls-atus-2025-results.md), leisure at home
+  was 7.7, 11.6, 17.4, 23.0 and 43.2 percent of persons 15+ at 8 AM, noon, 3 PM, 5 PM and 8 PM
+  on weekdays excluding holidays, and 11.6, 20.3, 33.0, 29.5 and 45.2 on Saturdays, Sundays
+  and holidays. [inference] The calculator reproduces the six 2025 Table 4 cells with this
+  division before it splits anything, and the two day types form two more sets of profile
+  points. [inference] The evening peak holds on both: leisure at all places reached 51.3% at 8
+  PM on weekdays and 54.9% on weekends. The afternoon differs. At 3 PM leisure was 23.7% on
+  weekdays, under half its 8 PM level, and 45.4% on weekends, more than four-fifths of it.
+  [inference] The share of leisure at home moved little with the day type: about 84% at 8 PM
+  on weekdays and 82% on weekends, and about 73% at 3 PM on both. Leisure at someone else's
+  home was 4.9 points at 3 PM on weekends against 1.2 on weekdays. [inference] This is
+  arithmetic on the report. So weekday residential leisure is an evening peak, and weekend
+  residential leisure is a plateau from mid-afternoon. [inference] The tabulation joins
+  Saturday, Sunday and holidays, so whether the plateau differs between Saturday and Sunday is
+  [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -38,6 +53,12 @@ links:
     relationship: involves
     claim_tag: verified
     source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: inference
+  - target: ../context/weekend-and-holiday.yml
+    relationship: holds-under
+    claim_tag: inference
   - target: ../activity-measure/share-of-population-engaged.yml
     relationship: quantified-by
   - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
