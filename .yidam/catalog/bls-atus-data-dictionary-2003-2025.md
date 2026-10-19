@@ -1,6 +1,6 @@
 ---
 name: "BLS/Census — ATUS Data Dictionary, 2003–2025 Interview Data (June 2026)"
-description: "The data dictionary for the public ATUS microdata files. Read for TEWHERE, the variable on the Activity file that records where each diary activity took place. PDF parsed directly."
+description: "The data dictionary for the public ATUS microdata files. Read for TEWHERE, the variable on the Activity file that records where each diary activity took place, and for the Respondent-file variables TELFS, TUDIARYDAY and TRHOLIDAY. PDF parsed directly."
 type: document
 obtained: true
 retrieved: 2026-10-19
@@ -29,3 +29,14 @@ universe: "All activities (except those noted below)". The valid entries are:
 So the ATUS microdata state where each activity happened. The published tables catalogued
 here, A-3 among them, do not break activity down by location; Table 6 of the annual release
 does so for work alone.
+
+**Respondent file, day and labor force.**
+- **TELFS**, "Edited: labor force status", universe all respondents. 1 "Employed - at work",
+  2 "Employed - absent", 3 "Unemployed - on layoff", 4 "Unemployed - looking", 5 "Not in
+  labor force".
+- **TUDIARYDAY**, "Day of the week of diary day (day of the week about which the respondent
+  was interviewed)". 1 Sunday through 7 Saturday.
+- **TRHOLIDAY**, "Flag to indicate if diary day was a holiday". 0 not a holiday, 1 a holiday.
+  Note: "New Year's Day, Easter, Memorial Day, the Fourth of July, Labor Day, Thanksgiving
+  Day, and Christmas Day are identified as holidays. If the interviewers did not work on the
+  day following the holiday, data about that holiday were not collected."

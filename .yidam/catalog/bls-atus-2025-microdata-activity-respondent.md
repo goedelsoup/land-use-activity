@@ -49,7 +49,8 @@ dictionary for definitions.
 - Activity file: TUCASEID, TUSTARTTIM (HH:MM:SS), TUACTDUR24 (minutes, truncated to the
   24-hour diary day), TRCODE (six-digit lexicon code) and TEWHERE (place or mode code). Its
   values are those in the [data dictionary](bls-atus-data-dictionary-2003-2025.md).
-- Respondent file: TUCASEID and TUFINLWGT.
+- Respondent file: TUCASEID, TUFINLWGT, TELFS (labor force status), TUDIARYDAY (diary
+  day of the week) and TRHOLIDAY (holiday flag).
 
 **Estimator.** The [ATUS User's Guide](bls-atus-users-guide-2026.md) gives the rules used
 here:
