@@ -33,6 +33,12 @@ description: |
   error at 8 offices from 109% to 56–68%. See
   [the office finding](../finding/currans-clifton-2015-constant-person-trip-adjustment-at-offices.yml).
   [verified] A method can beat ITE that way whether or not the assumption holds. [inference]
+  The one direct test found is Caltrans 2013's. At nine San Francisco and Oakland offices,
+  ITE's vehicle trips times each site's car occupancy exceeded the actual p.m.-peak person
+  trips at eight, by about 1.5 times summed. See
+  [the Caltrans office finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
+  [verified] So at those offices person trips fell with context as well as car trips, and the
+  assumption overstates them. [inference]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
