@@ -1,7 +1,7 @@
 """engine-pack: the corpus's models, parameters and conformance fixtures, as city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
-schema/engine-pack.schema.json (pack_format 1), and
+schema/engine-pack.schema.json (pack_format 1, as of city-engine 097b804), and
 $YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
 out, with the reason. Standard library only; deterministic for a given input tree.
 
@@ -10,6 +10,8 @@ Two parts, held to one rule:
   `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
   model it is a parameter-of and by its `parameter_set`. The generated half is traffic-design's,
   ported with its corpus-specific names and sets taken out.
+- The schema's optional `source_terms` section is left out: the corpus has no emission or
+  forcing term, only the activity such terms are per.
 - Scenarios, fixtures and effects are curated below. The corpus holds them as prose, not as
   typed properties, so each entry quotes the text it rests on.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
@@ -27,11 +29,17 @@ import re
 CORPUS = ".yidam/corpus/"
 REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 
-# Corpus unit → schema unit. A unit not here has no SI conversion in the engine, and its
-# parameter is omitted rather than passed through. This corpus writes no other unit that maps
-# exactly: percent, ln ratio, persons per vehicle, ft, mi, minutes and the rest are left out.
+# Corpus unit → schema unit, by spelling. A unit not here has no SI conversion in the engine,
+# and its parameter is omitted rather than passed through. The map renames; it converts
+# nothing, and the span stays the node's own text. Of the schema's units (city-engine
+# 097b804), these are the ones this corpus writes: ln ratio, persons per vehicle, vehicles per
+# 1000 sq. ft. area, line-stops, minutes and the rest have none, and are left out.
 UNITS = {
     "dimensionless": "1",
+    "percent": "%",
+    "ft": "ft",
+    "mi": "mi",
+    "mile": "mi",
 }
 
 # model_family → the levels the model serves. Every family here is a site- or zone-level
