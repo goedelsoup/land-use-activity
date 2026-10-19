@@ -9,7 +9,7 @@ description: |
   infill site. The report supports this mainly by assertion; its one test is 2000 Bay Area
   household trip rates across density categories, found not significant. [verified]
   Whether a given infill site makes as many person trips as ITE's suburban sites is [open]
-  in general. Two tests elsewhere in the corpus bear on it. At 78 small Portland restaurants,
+  in general. Three tests elsewhere in the corpus bear on it. At 78 small Portland restaurants,
   bars and convenience markets, person trip rates did not differ significantly across area
   types; see [the Portland finding](../finding/clifton-2015-person-trip-rates-constant-across-area-types.yml).
   [verified] At nine San Francisco and Oakland offices, ITE vehicle trips times each site's
@@ -23,7 +23,11 @@ description: |
   the actual person trips, about 0.8 of them summed; see
   [the Caltrans apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
   [inference] The report's residential factors are for 220 and 223, so for 223 the method
-  would understate person trips at such sites before any mode shift. [inference]
+  would understate person trips at such sites before any mode shift. [inference] At sixteen
+  Washington, D.C. residential buildings, counted person trips averaged about 1.5 times ITE's
+  vehicle trips, more than the national 1.13 persons per vehicle implies; see
+  [the DDOT finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [verified]
   It applies to sites in ITE/DWUT context zones CZ-3 to CZ-6. The site must be within ½ mile
   of rail, or ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours
   a day. [verified]
