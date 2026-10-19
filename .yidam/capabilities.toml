@@ -55,11 +55,13 @@ verb   = "compute"
 
 # ATUS 2025 Activity and Respondent microdata → TUFINLWGT-weighted snapshot shares by clock
 # hour, A-3 major category and TEWHERE place code, after reproducing the published 2025
-# Table A-3 cells (decisions/own-tabulations.yml). Built. It reads all of crates/ because
-# the workspace manifest and lock name every member.
+# Table A-3 cells (decisions/own-tabulations.yml). Built. It reads every member's manifest
+# and sources, because the workspace manifest and lock name them all, and no README, because
+# `regen` rewrites crates/README.md and would make the step stale on every refresh.
 [capability.atus-place-by-hour]
 kind   = "calculator"
 run    = ["sh", "crates/atus-place-by-hour/run.sh"]
-reads  = ["crates/**"]
+reads  = ["crates/Cargo.toml", "crates/Cargo.lock", "crates/*/Cargo.toml", "crates/*/src/**",
+          "crates/atus-place-by-hour/fixtures/**", "crates/atus-place-by-hour/run.sh"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
