@@ -1,0 +1,58 @@
+class: finding
+label: Caltrans 2013 — at 9 San Francisco and Oakland offices, actual PM-peak person trips were about two-thirds of ITE's vehicle trips times car occupancy
+description: |
+  At nine ITE 710 office buildings in downtown San Francisco and Oakland, counted in spring
+  2012, the study set each site's actual peak-hour person trips, from door counts and intercept
+  surveys, against ITE's 2008 vehicle-trip estimate multiplied by the site's own car
+  occupancy, which assumes ITE's sites were all reached by car. In the p.m. peak the ITE-based
+  figure was the higher at eight of the nine; at 181 Second Avenue it was lower, 81 against
+  114. In the a.m. peak it was the higher at seven of eight. [verified] Source: [Caltrans
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
+  Appendix E, Table 8.
+  Summed over the offices, the ITE-based person trips are 3,905 against 2,573 actual in the
+  p.m. peak, 1.52 times, and 3,935 against 2,788 in the a.m. peak, 1.41 times. Site ratios run
+  from 0.71 to 2.28 in the p.m. peak. These sums are taken here from the table's rows; the
+  report states only all-site averages of 1.3 and 1.1, residential, retail and coffee shops
+  included. [inference]
+  The comparison rests on the same assumption as NCHRP 758 and Currans and Clifton, and here
+  it is tested rather than applied: these urban offices generated fewer person trips than ITE
+  implies, not the same number. [inference] The gap does not hang on the occupancy figure.
+  ITE's vehicle trips alone, with no occupancy applied, sum to 2,969 in the p.m. peak against
+  2,573 actual person trips, and 2,989 against 2,788 in the a.m. peak. [inference]
+  What the gap is owed to is [open]. The report names economic activity as a source of
+  difference between sites and ITE's sample, and says percent occupancy of office space was
+  accounted for; ITE's suburban sites' own car occupancy is not known; and the ratios use the
+  8th edition's rates, not the 11th edition's. [verified]
+  For vehicle trips the result is the pathway's: ITE's estimates were 3.2 times the actual
+  p.m.-peak vehicle trips at the offices, by the report's weighted average. [verified]
+  The comparison is stated in person trips, so the finding quantifies person trips. [verified]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 1.52
+  effect_unit: ratio of ITE-estimated to actual total person trips in the weekday PM peak hour, summed over 9 ITE 710 offices, ITE-estimated meaning ITE 2008 vehicle trips times each site's surveyed car occupancy
+  conditions: |
+    Downtown San Francisco and Oakland, California, spring 2012; nine office buildings, ITE
+    land use 710, eight with a.m. data; door counts at every entrance with non-visitors removed,
+    and intercept surveys of at least 30 trips per period for mode and car occupancy; ITE Trip
+    Generation, 8th edition (2008), on occupied floor area. [verified]
+  standing: inference
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
