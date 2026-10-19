@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 13 | 6v / 3i / 2o | 5v / 1i / 0o | 69 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 7 | 4v / 1i / 2o | 3v / 1i / 0o | 45 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
-| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 9 | 4v / 2i / 1o | 1v / 3i / 0o | 45 |
+| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 9 | 4v / 2i / 1o | 0v / 4i / 0o | 45 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
 | [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 4 | 2v / 2i / 1o | 1v / 0i / 0o | 27 |
