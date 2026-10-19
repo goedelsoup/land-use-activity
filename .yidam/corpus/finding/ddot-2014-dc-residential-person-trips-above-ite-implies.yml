@@ -23,8 +23,24 @@ description: |
   the California apartments, per dwelling unit, the person trips were about ITE's own
   suburban mid-rise person-trip rate, and the excess lay in the conversion; see [the ITE 221
   person-trip rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml).
-  [inference] Whether the same holds in D.C. is [open]: the report plots its site values and
-  does not tabulate them, so its person trips per unit were not read.
+  [inference] In D.C. it does not. The report's Figure 7 gives each building's peak-hour
+  person counts as vector bars, read to about two persons, and Appendix C its units.
+  [verified] The seven buildings the figure groups as Residential Only, 1,398 units, come to
+  about 1,235 person trips in the a.m. peak hour and 1,105 in the p.m. That is 0.88 and 0.79
+  per dwelling unit, with sites from 0.60 to 1.04 in the a.m. and 0.42 to 0.90 in the p.m.
+  The five with no retail in Appendix C give 0.87 and 0.79. [inference] ITE's own General
+  Urban/Suburban person-trip rates are 0.34 a.m. and 0.46 p.m. for high-rise not close to rail
+  and 0.58 and 0.70 for mid-rise close to rail. [verified] So these buildings made about one
+  and a half to two and a half times ITE's suburban person trips per unit in the a.m. peak and
+  somewhat more to about one and three-quarter times in the p.m. [inference] Unlike the
+  California apartments, here the excess is not only in the conversion. [inference]
+  The two counts differ in ways that would raise D.C.'s. DDOT counted everyone through the
+  doors and took the highest hour of a three-hour window; Caltrans removed people who did not
+  use the building, and ITE's peak hours are within two-hour windows. [verified] How ITE's
+  sites counted person trips is not given. [verified] Whether the gap between D.C. and
+  California is in the places or in the counting is [open]. The report's grouping is also
+  inconsistent: it gives six or seven wholly residential sites, and files one with 28,000 sq
+  ft of retail as Residential Only. [verified]
   The test is looser than Caltrans's. The occupancy is a national figure, not one surveyed at
   the sites, and the site values are plotted, not tabulated. Nine of the buildings mix
   retail, which ITE was applied to by assumed shares of floor area. [verified] The report
@@ -56,6 +72,10 @@ links:
   - target: ../context/dense-multi-use-urban.yml
     relationship: observed-under
     claim_tag: inference
+  - target: ../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: ddot-2014-trip-generation-data-collection-urban-areas
   - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
     relationship: supports
     claim_tag: inference
