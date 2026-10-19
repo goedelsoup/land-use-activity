@@ -28,7 +28,18 @@ description: |
   [the validation finding](../finding/nchrp-684-estimator-validation-against-cordon-counts.yml).
   [verified]
   The report recommended the method to ITE but notes it was not yet an ITE-approved
-  procedure (p. 4). [verified] Whether, or in what form, ITE adopted it is [open].
+  procedure (p. 4). [verified]
+  A Virginia research report states that the recommended method of ITE's *Trip Generation
+  Handbook*, 3rd edition, published with the 10th edition of the rates, "was based on the
+  procedure presented in NCHRP Report 684". It adds that the Handbook's approach is the one
+  state agencies most widely adopt. [verified] Source:
+  [VTRC 22-R6](../../catalog/vtrc-2021-incorporating-ite-10th-edition-into-vdot-guidelines.md),
+  pp. 8 and 10. An ITE-hosted page reproduces the Handbook's nine-step procedure, with its
+  proximity step and a figure credited to NCHRP 684. The page says its resources are not
+  reviewed by ITE. [verified] Source:
+  [ITE's resources page](../../catalog/ite-trip-generation-internal-capture-resources.md).
+  So the Handbook carries the method. [inference] Whether it changed any rate or step from
+  the report's is [open], since the Handbook itself was not read.
 properties:
   model_family: internal-capture
   formulation: |
@@ -65,6 +76,10 @@ links:
     claim_tag: verified
     source: nchrp-684-2011-internal-trip-capture
   - target: ../../catalog/nchrp-684-2011-internal-trip-capture.md
+    relationship: cites
+  - target: ../../catalog/vtrc-2021-incorporating-ite-10th-edition-into-vdot-guidelines.md
+    relationship: cites
+  - target: ../../catalog/ite-trip-generation-internal-capture-resources.md
     relationship: cites
   - target: ../finding/nchrp-684-estimator-validation-against-cordon-counts.yml
     relationship: validated-by
