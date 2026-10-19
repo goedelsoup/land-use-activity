@@ -20,6 +20,9 @@ context: |
   what a count counts belonging in the parameter's name, and an observed-range distribution
   for a range the source reports as observed with no distribution stated. Compound units on
   these, such as ln ratio per unit SGF, are not covered.
+  city-engine 17a0e4d added ln/index, a log ratio per unit of an index, and runs the
+  smart-growth-site and infill-site scenario kinds. Each scenario parameter carries a value, a
+  unit, a tier and a verbatim span, as a model parameter does.
   The engine has no site, zone or trip table. This corpus's models act on a site of a given
   land use and intensity, or on a mixed-use development's pairs of uses, or on a site's
   built-environment measures. So the scenarios the fixtures need use concepts the engine
@@ -45,7 +48,8 @@ decision: |
     with a value), and its value's span passes the span rule. The maps are by spelling:
     "dimensionless" → "1", "percent" → "%", "ft" → "ft", "mi" and "mile" → "mi", "per ft" →
     "1/ft", "persons per vehicle" → "persons/veh", "ln ratio" → "ln", "index" → "index",
-    "line-stops" → "count", and "thousand residents" and "thousand jobs" → "thousands". No
+    "line-stops" → "count", "thousand residents" and "thousand jobs" → "thousands", and "ln
+    ratio per unit SGF" → "ln/index", the SGF being the source's index. No
     unit is converted and none is added; the span is the node's own text, and the name keeps
     what is counted.
   - A node's observed-range goes out as observed-range. No node holds one. A uniform stays
@@ -128,6 +132,22 @@ decision: |
   which the source recommends for sites with no baseline data. The node holds it as uniform
   [inference], since no point within it is preferred; it is a recommended range, not one
   observed, so it goes out as uniform and is not relabelled observed-range.
+  At input commit e6846aa, against city-engine 17a0e4d, the pack exports 7 models, 17
+  parameter sets and 352 parameter nodes. That is 357 entries, since five NCHRP 758
+  parameters with no set join both of its tables. The three new are the SGF coefficients,
+  in ln/index: Handy PM −0.155 and AM −0.096, and the re-estimated PM −0.24, all at
+  standing verified:
+  - clifton-2015-urban-context-adjustment: model-a to model-i (1 each);
+  - handy-2013-smart-growth-adjustment: caltrans-2013 (38);
+  - handy-2013-re-estimated-pm-adjustment: caltrans-2013 (34);
+  - ite-average-rate-method: ceqa-2024 (2);
+  - nchrp-684-internal-capture-estimator: nchrp-684-2011 (112);
+  - nchrp-758-person-trip-conversion-adjustment: table-4-3 (17) and table-5-1 (17);
+  - nts-2025-weekday-start-time-distribution: dft-nts-2025 (123) and fhwa-nhts-2022 (5).
+  It omits no model, and 44 parameter nodes, each on a unit the schema lacks:
+  - vehicles per 1000 sq. ft. area: 27, and its nine per-measure variants, 1 each;
+  - one each for acres, hours a day, land uses, minutes, sq ft, and vehicle trip ends per
+    dwelling unit, per 1,000 sq ft GFA and per 1,000 sq ft GLA: 8.
   Curated part, written in the script, each entry quoting the node it rests on:
   - Five fixtures, all of kind derivation, each a figure the model node derives from its own
     coefficients. The measure is ratio_to_ite_vehicle_trips, PM peak. None states a
@@ -142,9 +162,23 @@ decision: |
       baseline occupancy 1.03 and no baseline non-auto trips).
   - Four scenarios carry those fixtures: smart-growth-residential-site-at-mean-sgf,
     smart-growth-office-site-at-mean-sgf and los-angeles-office-site, all of kind
-    smart-growth-site; and dc-office-near-rail-no-baseline-data, of kind infill-site. They
-    have no parameters, because the SGF, the land-use dummies and the occupancies have no
-    unit the schema carries, or no unit the corpus states.
+    smart-growth-site; and dc-office-near-rail-no-baseline-data, of kind infill-site. Their
+    parameters, each quoting the model node:
+    - residential at the mean: sgf 0 index [inference], from "At a site of average
+      smart-growth character the SGF is zero." Residential is the base category of the
+      50-site model, which has no residential coefficient, so no residential dummy is set;
+    - office at the mean: sgf 0 index [inference], as above, and office 1 [verified], from
+      the model's dummies on "office, coffee";
+    - the LA office site: sgf 1.723 index [verified], from "the LA office site has an SGF of
+      1.723", and office 1;
+    - D.C. office near rail: ite_land_use 710 [verified] and near_rail 1 [inference], from
+      the model's "office (710)" and "office near rail in D.C.".
+    The D.C. scenario has no occ_base. NCHRP 758, p. 23, recommends "a low vehicle occupancy
+    (a range of 1.02 to 1.05 persons/vehicle)" for sites with no baseline data and gives no
+    single value. The range is a recommendation, not an observation, so it is neither a
+    stated value nor an observed-range; the node holds it uniform, and no midpoint is made.
+    So that fixture cannot run. Its target, 0.46, rests on the corpus's own pick of 1.03,
+    which the model node tags [inference].
   - Six effects, each cause a built-environment dimension, each mechanism the pathway node
     that states it, and each without a magnitude:
     - density-decreases-vmt: decrease;
@@ -154,8 +188,11 @@ decision: |
     - activity-density-decreases-site-trip-ends: decrease;
     - transit-service-decreases-site-trip-ends: decrease.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
-    vehicle trips, a count over a like count, and the node says so. This is the one place
-    the pack reads a unit the node does not write, and it is recorded here for that reason.
+    vehicle trips, a count over a like count, and the node says so. The scenarios read
+    units the nodes do not write in the same way: the SGF as "index", since the source
+    builds it as a standardized factor score, and each dummy, ITE code and near-rail flag
+    as "1". These are the places the pack reads a unit the node does not write, and they
+    are recorded here for that reason.
 rationale: |
   The corpus publishes its own pack. As in traffic-design, the pack is a computed view of
   the corpus at one commit, held to the corpus by its spans. It is not a second record of
@@ -182,8 +219,9 @@ rationale: |
   [open] questions for later phases:
   - the ITE average-rate model's formulation property carries no claim tag, so the model
     and its two fitted-curve coefficients are left out;
-  - the Handy SGF and land-use dummies have no stated unit, so no scenario can carry them;
   - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
-    slopes, or ln ratio per unit SGF, or the corpus should state equivalents, is for
-    city-engine's schema and is not decided here. It took percent, feet and miles at 097b804,
-    and log ratios, persons per vehicle, counts, thousands, indices and per foot at 1dcd837.
+    slopes, or the corpus should state equivalents, is for city-engine's schema and is not
+    decided here. It took percent, feet and miles at 097b804, log ratios, persons per
+    vehicle, counts, thousands, indices and per foot at 1dcd837, and ln/index at 17a0e4d;
+  - whether the NCHRP 758 fixture should stand on a baseline occupancy the source does not
+    give as a single value, or be withdrawn, is [open].

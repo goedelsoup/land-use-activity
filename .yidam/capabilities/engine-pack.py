@@ -1,7 +1,7 @@
 """engine-pack: the corpus's models, parameters and conformance fixtures, as city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
-schema/engine-pack.schema.json (pack_format 1, as of city-engine 1dcd837), and
+schema/engine-pack.schema.json (pack_format 1, as of city-engine 17a0e4d), and
 $YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
 out, with the reason. Standard library only; deterministic for a given input tree.
 
@@ -32,9 +32,9 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # Corpus unit → schema unit, by spelling. A unit not here has no SI conversion in the engine,
 # and its parameter is omitted rather than passed through. The map renames; it converts
 # nothing, and the span stays the node's own text. Of the schema's units (city-engine
-# 1dcd837), these are the ones this corpus writes. What a count counts (line-stops, residents,
-# jobs) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft. area, ln ratio
-# per unit SGF, minutes and the rest have none, and are left out.
+# 17a0e4d), these are the ones this corpus writes. What a count counts (line-stops, residents,
+# jobs) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft. area and its
+# per-measure slopes, minutes and the rest have none, and are left out.
 UNITS = {
     "dimensionless": "1",
     "percent": "%",
@@ -48,6 +48,7 @@ UNITS = {
     "line-stops": "count",
     "thousand residents": "thousands",
     "thousand jobs": "thousands",
+    "ln ratio per unit SGF": "ln/index",  # SGF is the source's index; see `sgf` below
 }
 
 # model_family → the levels the model serves. Every family here is a site- or zone-level
@@ -91,14 +92,47 @@ def src(node, span, tier_span=None, note=None):
     return s
 
 
-# The engine has no site, land-use code or smart-growth factor, and the corpus states no unit
-# for the factor or the land-use dummies, so these scenarios name the site and carry no
-# parameters. The decision lists the concepts.
+# Scenario parameters, named as city-engine's docs/scenario-kinds.md has them. The SGF is the
+# index Handy's formulation defines, a weighted sum of standardized site measures, so `index`;
+# a land-use dummy is 0 or 1, so `1`. Neither is a unit the nodes write, and the decision says
+# so. A use the model has no coefficient for is its reference category and is left out:
+# residential, in the 50-site PM model. The infill site's baseline occupancy is left out: the
+# report recommends a range, 1.02–1.05, and states no value within it.
+HANDY_DUMMIES = "on the SGF and on four dummies: office, coffee"
+HANDY_DUMMIES_TAG = "single uses only. [verified]"
+SGF_AT_MEAN = "At a site of average smart-growth\n  character the SGF is zero."
+SGF_AT_MEAN_TAG = "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]"
+
+
+def scenario_param(name, value, unit, tier, source):
+    return {"name": name, "value": value, "unit": unit, "tier": tier, "source": source}
+
+
+OFFICE = scenario_param("office", 1, "1", "verified",
+                        src(HANDY, HANDY_DUMMIES, HANDY_DUMMIES_TAG, "An office site takes the office dummy as 1."))
+SGF_ZERO = scenario_param("sgf", 0, "index", "inference",
+                          src(HANDY, SGF_AT_MEAN, SGF_AT_MEAN_TAG,
+                              "The SGF is a weighted sum of measures standardized on the calibration sites, so 0 at "
+                              "their mean. The re-estimated model standardizes on its own 114 sites, so 0 is its mean "
+                              "too."))
+
 SCENARIOS = [
-    {"id": "smart-growth-residential-site-at-mean-sgf", "kind": "smart-growth-site", "parameters": []},
-    {"id": "smart-growth-office-site-at-mean-sgf", "kind": "smart-growth-site", "parameters": []},
-    {"id": "los-angeles-office-site", "kind": "smart-growth-site", "parameters": []},
-    {"id": "dc-office-near-rail-no-baseline-data", "kind": "infill-site", "parameters": []},
+    {"id": "smart-growth-residential-site-at-mean-sgf", "kind": "smart-growth-site", "parameters": [SGF_ZERO]},
+    {"id": "smart-growth-office-site-at-mean-sgf", "kind": "smart-growth-site", "parameters": [SGF_ZERO, OFFICE]},
+    {"id": "los-angeles-office-site", "kind": "smart-growth-site", "parameters": [
+        scenario_param("sgf", 1.723, "index", "verified",
+                       src(HANDY, "Check: the LA office site has an SGF of 1.723,",
+                           "0.28 against an observed 0.32.\n  [verified]",
+                           "The report's Table 8, p. 318, the worked example.")),
+        OFFICE]},
+    {"id": "dc-office-near-rail-no-baseline-data", "kind": "infill-site", "parameters": [
+        scenario_param("ite_land_use", 710, "1", "verified",
+                       src(NCHRP_758, "The factors below are the report's PM-peak values for office (710) and retail (820), from",
+                           "single-family rate is not adjusted here. [verified]", "ITE general office.")),
+        scenario_param("near_rail", 1, "1", "inference",
+                       src(NCHRP_758, "For office near rail in D.C., at occupancy 1.03, that",
+                           "of the ITE estimate. [inference]", "The rail context, so the _rail factors.")),
+    ]},
 ]
 
 AT_MEAN_SGF = "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]"
@@ -134,8 +168,8 @@ FIXTURES = [
                   "dc-office-near-rail-no-baseline-data", 0.46, "0.46", "inference",
                   src(NCHRP_758, "gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference]",
                       note="Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero "
-                           "baseline non-auto trips. Both occupancies are persons per vehicle, which the pack "
-                           "does not carry. " + RATIO_NOTE)),
+                           "baseline non-auto trips. The report gives no value within 1.02–1.05, so the scenario "
+                           "leaves occ_base out and the fixture cannot run. " + RATIO_NOTE)),
 ]
 
 PORTLAND = "Portland, transit corridors, high-frequency bus routes and activity density all lowered"
