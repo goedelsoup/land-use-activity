@@ -21,6 +21,7 @@ properties:
     description: The independent variable intensity is counted in (dwelling unit, 1,000 sq ft GFA, employee, student).
   - name: ite_code
     type: string
+    required: false
     retrievable: true
     description: The ITE Trip Generation Manual land use code, where one exists.
 edge_policy: characteristic

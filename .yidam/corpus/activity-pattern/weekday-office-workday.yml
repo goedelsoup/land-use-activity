@@ -39,7 +39,7 @@ links:
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
-    claim_tag: verified
+    claim_tag: inference
     source: bls-atus-a3-2007-2011-activities-by-time-of-day
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

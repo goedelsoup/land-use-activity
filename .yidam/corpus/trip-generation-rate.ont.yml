@@ -29,10 +29,12 @@ properties:
     description: What is counted as a trip.
   - name: area_type
     type: string
+    required: false
     values: [rural, general-urban-suburban, dense-multi-use-urban, center-city-core]
     description: The setting the counts were taken in.
   - name: sample_size
     type: number
+    required: false
     description: Number of sites behind the rate.
   - name: standing
     type: claim
