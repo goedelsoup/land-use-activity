@@ -35,9 +35,11 @@ description: |
   two surveys. Its residential factors are for codes 220 and 223, not 210, so the
   single-family rate is not adjusted here. [verified]
   With no baseline data, the report would have the analyst assume zero non-auto trips and an
-  occupancy of 1.02–1.05. [verified] For office near rail in D.C., at occupancy 1.03, that
-  gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference] This is
-  arithmetic on the verified factors.
+  occupancy of 1.02–1.05. [verified] It names no value within the range. [verified]
+  For office near rail in D.C., the low end gives 1.02 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.45
+  of the ITE estimate, and the high end gives 1.05 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.47.
+  [inference] This is arithmetic on the verified factors. A single figure between them,
+  such as 0.46 at 1.03, rests on an occupancy the report does not choose. [inference]
   The report's own tests found the method inconclusive; see
   [the validation finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
   [verified]

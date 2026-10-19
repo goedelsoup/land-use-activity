@@ -149,7 +149,7 @@ decision: |
   - one each for acres, hours a day, land uses, minutes, sq ft, and vehicle trip ends per
     dwelling unit, per 1,000 sq ft GFA and per 1,000 sq ft GLA: 8.
   Curated part, written in the script, each entry quoting the node it rests on:
-  - Five fixtures, all of kind derivation, each a figure the model node derives from its own
+  - Six fixtures, all of kind derivation, each a figure the model node derives from its own
     coefficients. The measure is ratio_to_ite_vehicle_trips, PM peak. None states a
     tolerance, so none is given.
     - handy-residential-at-mean-sgf: 0.61 [inference] (Handy 2013, SGF 0, residential);
@@ -158,12 +158,13 @@ decision: |
       report's own output for the site);
     - handy-re-estimated-office-at-mean-sgf: 0.44 [inference] (the 114-site re-estimate,
       SGF 0, office);
-    - nchrp-758-dc-office-near-rail: 0.46 [inference] (Table 5.1, D.C. office near rail,
-      baseline occupancy 1.03 and no baseline non-auto trips).
-  - Four scenarios carry those fixtures: smart-growth-residential-site-at-mean-sgf,
+    - nchrp-758-dc-office-near-rail-occ-base-low: 0.45 [inference] and
+      nchrp-758-dc-office-near-rail-occ-base-high: 0.47 [inference] (Table 5.1, D.C. office
+      near rail, baseline occupancy 1.02 and 1.05, no baseline non-auto trips).
+  - Five scenarios carry those fixtures: smart-growth-residential-site-at-mean-sgf,
     smart-growth-office-site-at-mean-sgf and los-angeles-office-site, all of kind
-    smart-growth-site; and dc-office-near-rail-no-baseline-data, of kind infill-site. Their
-    parameters, each quoting the model node:
+    smart-growth-site; and dc-office-near-rail-occ-base-low and -high, of kind infill-site.
+    Their parameters, each quoting the model node:
     - residential at the mean: sgf 0 index [inference], from "At a site of average
       smart-growth character the SGF is zero." Residential is the base category of the
       50-site model, which has no residential coefficient, so no residential dummy is set;
@@ -172,13 +173,18 @@ decision: |
     - the LA office site: sgf 1.723 index [verified], from "the LA office site has an SGF of
       1.723", and office 1;
     - D.C. office near rail: ite_land_use 710 [verified] and near_rail 1 [inference], from
-      the model's "office (710)" and "office near rail in D.C.".
-    The D.C. scenario has no occ_base. NCHRP 758, p. 23, recommends "a low vehicle occupancy
-    (a range of 1.02 to 1.05 persons/vehicle)" for sites with no baseline data and gives no
-    single value. The range is a recommendation, not an observation, so it is neither a
-    stated value nor an observed-range; the node holds it uniform, and no midpoint is made.
-    So that fixture cannot run. Its target, 0.46, rests on the corpus's own pick of 1.03,
-    which the model node tags [inference].
+      the model's "office (710)" and "office near rail in D.C."; and occ_base 1.02 in the
+      low scenario and 1.05 in the high, persons/veh [verified], from "the low end gives
+      1.02" and "the high end gives 1.05".
+    NCHRP 758, p. 23, recommends "a low vehicle occupancy (a range of 1.02 to 1.05
+    persons/vehicle)" for sites with no baseline data and gives no single value. The range
+    is a recommendation, not an observation, so it is neither a stated value nor an
+    observed-range; the parameter node holds it uniform. The engine does not draw from a
+    distribution in a set, so a scenario must give occ_base as a value. The two ends are the
+    values the report states, so the site runs at each and no midpoint is made. The earlier
+    single fixture, 0.46 at 1.03, rested on an occupancy the report does not choose; the
+    model node was revised to state the two ends instead, as a correction of the node, and
+    that fixture is withdrawn.
   - Six effects, each cause a built-environment dimension, each mechanism the pathway node
     that states it, and each without a magnitude:
     - density-decreases-vmt: decrease;
@@ -215,7 +221,9 @@ rationale: |
   no value was rescaled to fit. Percent to "1", ln ratio to "1", or feet to metres are each one line of
   arithmetic, but each is a step the source did not take. The omissions file says what
   would come in if the schema or the corpus changed.
-  Gaps noted, not patched. The nodes were not edited to make spans fit. These are candidate
+  Gaps noted, not patched. No node was edited to make a span fit; the one node revised for
+  the pack, the NCHRP 758 model, was revised because its 0.46 rested on a pick the source
+  does not make. These are candidate
   [open] questions for later phases:
   - the ITE average-rate model was left out at 864f496 for an untagged formulation. Its
     formulation is now tagged, and the model and its two fitted-curve coefficients come in;
@@ -224,6 +232,4 @@ rationale: |
   - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
     slopes, or the corpus should state equivalents, is for city-engine's schema and is not
     decided here. It took percent, feet and miles at 097b804, log ratios, persons per
-    vehicle, counts, thousands, indices and per foot at 1dcd837, and ln/index at 17a0e4d;
-  - whether the NCHRP 758 fixture should stand on a baseline occupancy the source does not
-    give as a single value, or be withdrawn, is [open].
+    vehicle, counts, thousands, indices and per foot at 1dcd837, and ln/index at 17a0e4d.
