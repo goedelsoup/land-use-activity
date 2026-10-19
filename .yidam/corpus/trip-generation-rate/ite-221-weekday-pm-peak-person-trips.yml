@@ -1,0 +1,44 @@
+class: trip-generation-rate
+label: ITE 221 mid-rise multifamily — 0.53 weekday PM peak-hour person trip ends per dwelling unit, not close to rail, General Urban/Suburban, 8 studies
+description: |
+  ITE's 11th-edition modal data plot for mid-rise multifamily housing not close to rail
+  transit gives 0.53 person trip ends per dwelling unit in the weekday p.m. peak hour of
+  adjacent street traffic, one hour between 4 and 6 p.m., from 8 General Urban/Suburban studies
+  averaging 148 dwelling units. The range is 0.38 to 1.00, the standard deviation 0.10, and 59%
+  of the trips enter. The a.m. peak hour page gives 0.48 from 7 studies. [verified] Source:
+  [ITE residential modal data
+  plots](../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md), pp. 15–16.
+  The same code close to rail transit gives 0.70 in the p.m. from 5 studies, range 0.39 to
+  3.27 and standard deviation 0.83, and 0.58 in the a.m. from 5. [verified] With a standard
+  deviation that wide on five sites, one site may carry much of the p.m. difference; the
+  pages do not show which. [inference] High-rise, ITE 222, not close to rail gives 0.46 in the
+  p.m. and 0.34 in the a.m. from 15 studies. [verified]
+  ITE's own appendix has no dense multi-use urban or center city core pages for these codes,
+  and does not define close to rail. [verified]
+  The appendix's p.m. walk, transit and bicycle rates for the not-close-to-rail sites are 0.06,
+  0.02 and 0.00 per dwelling unit, from 8, 4 and 7 studies, so about 0.08 of the 0.53 were not
+  by car, if the site sets are alike. [inference]
+properties:
+  rate_value: 0.53
+  rate_unit: person trip ends per dwelling unit
+  period: weekday-pm-peak-hour
+  trip_definition: person-trip-end
+  area_type: general-urban-suburban
+  sample_size: 8
+  standing: verified
+links:
+  - target: ../land-use/multifamily-housing-mid-rise.yml
+    relationship: rate-of
+  - target: ../activity-measure/person-trips.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-residential-modal-data-plots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

@@ -19,7 +19,12 @@ description: |
   finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
   [inference] So at a second set of urban residential sites, in another city and counted by
   other surveyors, people came and went more often than ITE's vehicle trips times a car
-  occupancy imply. [inference]
+  occupancy imply. [inference] That is not the same as more often than at ITE's own sites. At
+  the California apartments, per dwelling unit, the person trips were about ITE's own
+  suburban mid-rise person-trip rate, and the excess lay in the conversion; see [the ITE 221
+  person-trip rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml).
+  [inference] Whether the same holds in D.C. is [open]: the report plots its site values and
+  does not tabulate them, so its person trips per unit were not read.
   The test is looser than Caltrans's. The occupancy is a national figure, not one surveyed at
   the sites, and the site values are plotted, not tabulated. Nine of the buildings mix
   retail, which ITE was applied to by assumed shares of floor area. [verified] The report

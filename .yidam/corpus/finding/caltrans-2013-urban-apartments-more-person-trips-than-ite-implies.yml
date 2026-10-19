@@ -8,7 +8,7 @@ description: |
   reached by car. In the a.m. peak the ITE-based figure was the lower at eleven of twelve; in
   the p.m. peak at eight of eleven, equal at one. [verified] Source: [Caltrans
   2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
-  Appendix E, Table 8, and Table 1 for the sites' cities.
+  Appendix E, Table 8, and Table 2 for the sites' cities.
   Summed over the sites, the ITE-based person trips are 871 against 1,217 actual in the a.m.
   peak, 0.72 times, and 980 against 1,189 in the p.m. peak, 0.82 times. Site ratios run from
   0.21 to 1.15 in the a.m. peak and 0.32 to 1.53 in the p.m. peak. Without Terraces at Emery
@@ -18,12 +18,32 @@ description: |
   This runs the other way from the offices of the same study, where the ITE-based figure was
   about 1.5 times actual; see [the office
   finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
-  [inference] So the assumption that person trips stay at ITE's undercounts them at these
-  apartments and overcounts them at those offices. Neither use kept the person trips constant.
-  [inference] Why the apartments generated more is [open]. The report names economic
+  [inference] So ITE's vehicle trips times car occupancy undercount person trips at these
+  apartments and overcount them at those offices. [inference] The report names economic
   activity as a source of difference from ITE's sample, and says the percent occupancy of
-  residential sites was accounted for; ITE's own sites' car occupancy and non-auto share are
-  not known. [verified]
+  residential sites was accounted for. [verified]
+  Per dwelling unit the apartments made about as many person trips as ITE's own suburban
+  mid-rise sites. Table 2 gives each site's units: 2,382 at the twelve sites with a.m. rows
+  and 2,060 at the eleven with p.m. rows. [verified] The actual person trips are then 0.51
+  per dwelling unit in the a.m. peak and 0.58 in the p.m., or 0.46 and 0.54 without Terraces at
+  Emery Station. [inference] ITE's 11th-edition person-trip rates for mid-rise multifamily
+  housing in General Urban/Suburban settings are 0.48 a.m. and 0.53 p.m. not close to rail,
+  and 0.58 and 0.70 close to rail; see [the ITE 221 person-trip
+  rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml). [verified] Eleven of
+  the twelve sites are within half a mile of rail by Table 2. [verified] The apartments' rates
+  fall between ITE's two figures, below the close-to-rail one. [inference] Two of the sites,
+  Pegasus and Argenta, are high-rise, whose ITE rates are lower, 0.34 a.m. and 0.46 p.m. not
+  close to rail. [verified] So the
+  apartments did not make more person trips per unit than ITE's own sites. The ITE-based
+  figure, 0.37 a.m. and 0.48 p.m. per unit, was low because the 8th edition's vehicle trips
+  times each site's car occupancy fall short of ITE's own person-trip rates. [inference] The
+  study's offices come out the same way per unit of floor area, near ITE's own person-trip
+  rate; see [the office
+  finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
+  [inference]
+  The test is loose. ITE's 8th-edition 223, mid-rise apartment, is set against the 11th
+  edition's 221 by name. ITE's pages do not define close to rail, nor give their sites'
+  occupancy, dates or counting method. A few sites stand on each side. [inference]
   For vehicle trips the result is the pathway's: ITE's estimates were 1.4 times the actual
   p.m.-peak vehicle trips at the residential sites, by the report's weighted average.
   [verified]
@@ -40,6 +60,9 @@ properties:
     mode and car occupancy; ITE Trip Generation, 8th edition (2008). [verified]
   standing: inference
 links:
+  - target: ../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml
+    relationship: qualifies
+    claim_tag: inference
   - target: ../activity-measure/person-trips.yml
     relationship: quantifies
     claim_tag: inference

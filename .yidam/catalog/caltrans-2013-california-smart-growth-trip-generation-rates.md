@@ -127,13 +127,20 @@ the a11y file in brackets, hashed above).
   East 251 / 400, 181 Second Avenue 114 / 81. Checked against the page image.
 - **Twelve residential sites**, ITE 222 (Pegasus, Argenta) and 223 (the rest): four in Los
   Angeles, three in Pasadena, two in Oakland, and one each in Emeryville, San Francisco and
-  Sacramento [p. 201, Table 1]. All twelve have AM rows; Pegasus has no PM row. Actual and
+  Sacramento [p. 201, report p. 17, Table 2 of Appendix E, "General Characteristics of Study Locations"; the page image was checked]. All twelve have AM rows; Pegasus has no PM row. Actual and
   ITE-estimated total person trips, AM then PM: Pegasus 136 / 109; Sakura Crossing 106 / 73,
   152 / 95; Argenta 89 / 71, 107 / 83; Fremont Building 50 / 25, 42 / 32; Artisan on 2nd
   62 / 44, 51 / 56; Terraces Apartment Homes 88 / 101, 85 / 130; Holly Street Village
   175 / 142, 185 / 185; Broadway Grand 72 / 50, 85 / 66; Archstone at Del Mar Station 98 / 86,
   102 / 113; The Sierra 121 / 97, 166 / 126; Terraces at Emery Station 159 / 34, 138 / 44;
   Victor on Venice 61 / 39, 76 / 50. Checked against the page image.
+- **Table 2** [p. 201] also gives each site's residential units and occupancy, from property
+  managers: Sakura Crossing 230 (96%), Artisan on 2nd 118 (96%), Victor on Venice 116 (95%),
+  Pegasus 322 (96%), The Sierra 224 (98%), Archstone at Del Mar Station 235 (94%), Terraces at
+  Emery Station 101 (100%), Holly Street Village 374 (95%), Broadway Grand 130 (82%), Terraces
+  Apartment Homes 276 (94%), Argenta 187 (95%), Fremont Building 69 (96%). Its "Rail transit
+  within 0.5 mi. (804 m)" column, rail meaning heavy, metro and light rail, is Yes at every
+  apartment site but Victor on Venice. ITE use codes are the 8th edition's.
 - **The text** [p. 223, report p. 39] reports only all-site weighted averages: ITE estimates of
   total person trips "were only 1.1 times higher than actual person-trips in the morning and
   1.3 times higher in the afternoon", and person-trip generation was "similar" to ITE's with
