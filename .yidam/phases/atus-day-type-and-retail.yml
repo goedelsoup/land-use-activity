@@ -1,0 +1,9 @@
+format_version: 1
+phase: atus-day-type-and-retail
+type: Investigation
+input:
+  commit: 16c8f0c5478ed1c7ff730d402ca0936b17f9f01c
+  manifest_sha256: 630ed58c17e454014288c108d63e5e3abb13b885118ee226b72e5558eb5c87b4
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
