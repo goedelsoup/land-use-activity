@@ -441,19 +441,25 @@ def models(graph, omitted):
         if model not in sets and model not in CURATED_SETS:
             omitted["models"].append({"node": model, "reason": "no exported parameter"})
 
+    def omit(model, reason):
+        # A model left out takes its exportable parameters with it; they are listed too.
+        omitted["models"].append({"node": model, "reason": reason})
+        paths = sorted({path for s in sets.get(model, {}).values() for path, _ in s["params"].values()})
+        omitted["parameters"] += [{"node": path, "reason": f"its model is omitted: {reason}"} for path in paths]
+
     out = []
     for model in sorted(set(sets) | set(CURATED_SETS)):
         node = graph.get(model)
         if node is None:
-            omitted["models"].append({"node": model, "reason": "not in the input tree"})
+            omit(model, "not in the input tree")
             continue
         fidelity = FIDELITY.get(node["props"].get("model_family"))
         if fidelity is None:
-            omitted["models"].append({"node": model, "reason": f"model_family {node['props'].get('model_family')!r} has no fidelity"})
+            omit(model, f"model_family {node['props'].get('model_family')!r} has no fidelity")
             continue
         form, reason = formulation(model, node)
         if form is None:
-            omitted["models"].append({"node": model, "reason": reason})
+            omit(model, reason)
             continue
         parameter_sets = [
             {"id": key, "label": s["label"], "parameters": [e for _, e in s["params"].values()]}
@@ -557,11 +563,15 @@ def main():
         f"  scenarios: {len(pack['scenarios'])}",
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
+        "omitted:",
+        f"  models: {len(omitted['models'])}",
+        f"  parameters: {len(omitted['parameters'])}",
         "models:",
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
               for m in pack["models"]]
     for kind in ("models", "parameters"):
+        omitted[kind].sort(key=lambda o: o["node"])
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
