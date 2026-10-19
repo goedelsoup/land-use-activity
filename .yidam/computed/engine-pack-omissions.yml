@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 65a9d070d1c465eaf1b5df998038186390910575
+input_commit: ef75e8dccfa6f068dc02a0560d76ee13d9ed21ee
 exported:
   models: 7
   parameter_sets: 17
-  parameters: 304
+  parameters: 354
   scenarios: 4
   fixtures: 5
   effects: 6
 omitted:
   models: 0
-  parameters: 96
+  parameters: 47
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -100,92 +100,18 @@ omitted_parameters:
     reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
   - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-3-intersection-density.yml
     reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-coffee-shop-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-convenience-store-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-drinking-place-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-multi-use-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-office-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-residential-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b-university-1mi-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b0-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-b1-pm.yml
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-jobs-0-5mi.yml
-    reason: "unit 'thousand jobs' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-pm-bus-stops-0-25mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-pm-train-stops-0-5mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-residential-population-0-5mi.yml
-    reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-jobs-0-5mi.yml
-    reason: "unit 'thousand jobs' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-pm-bus-stops-0-25mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-pm-train-stops-0-5mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-residential-population-0-5mi.yml
-    reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-coffee-shop-am.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-coffee-shop-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-multi-use-am.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-multi-use-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-office-am.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-office-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-university-1mi-am.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b-university-1mi-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b0-am.yml
-    reason: "unit 'ln ratio' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b0-pm.yml
-    reason: "unit 'ln ratio' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-b1-am.yml
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-b1-pm.yml
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-jobs-0-5mi.yml
-    reason: "unit 'thousand jobs' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-pm-bus-stops-0-25mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-pm-train-stops-0-5mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-residential-population-0-5mi.yml
-    reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-jobs-0-5mi.yml
-    reason: "unit 'thousand jobs' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-pm-bus-stops-0-25mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-pm-train-stops-0-5mi.yml
-    reason: "unit 'line-stops' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-residential-population-0-5mi.yml
-    reason: "unit 'thousand residents' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft GFA' has no engine unit"
   - node: parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft GLA' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-far-slope.yml
-    reason: "unit 'per ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-near-slope.yml
-    reason: "unit 'per ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-to-residential-slope.yml
-    reason: "unit 'per ft' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-screen-max-site-area.yml
     reason: "unit 'acres' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-screen-min-floor-area.yml
@@ -196,27 +122,3 @@ omitted_parameters:
     reason: "unit 'minutes' has no engine unit"
   - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml
     reason: "unit 'hours a day' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-base.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-4-3.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-5-1.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-rail-table-4-3.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-rail-table-5-1.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-bus-table-4-3.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-bus-table-5-1.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-rail-table-4-3.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-rail-table-5-1.yml
-    reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-i-monday-to-friday.yml
-    reason: "unit 'index' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-i-saturday.yml
-    reason: "unit 'index' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-i-sunday.yml
-    reason: "unit 'index' has no engine unit"
