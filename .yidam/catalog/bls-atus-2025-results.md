@@ -36,6 +36,11 @@ page-to-text fetch.
 
 There are 167,443 thousand employed persons.
 
+The table's day columns are "Employed people who worked on an average weekday" and
+"Employed people who worked on an average Saturday, Sunday, and holiday". Its general note,
+read 2026-10-19: "Includes work at main and other job(s), and excludes travel related to
+work." The table does not define a holiday.
+
 **Table 1, total population 15+.** Read once.
 - Purchasing goods and services: 0.69 hours per day; 39.7% engaged on an average day.
 - Leisure and sports: 5.16 hours; 95.1% engaged.

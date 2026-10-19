@@ -38,6 +38,15 @@ description: |
   reproduces 2025 Table A-3, and these figures form a third set of profile points, apart from
   the two published ones. [inference] A workplace is still any workplace, so how much of this
   is at an office is [open].
+  Split by Table 4's day types, the workplace held 20.0 points at 8 AM, 26.1 at 10 AM, 20.1 at
+  noon, 23.6 at 3 PM, 10.8 at 5 PM and 3.4 at 8 PM on weekdays excluding holidays, out of
+  30.0, 39.0, 30.4, 35.5, 20.1 and 6.7 percent working. On Saturdays, Sundays and holidays it
+  held 3.2, 4.9, 4.9, 5.3, 3.7 and 2.0. [inference] The calculator reproduces the six 2025
+  Table 4 cells with this division before it splits anything, and the weekday figures form a
+  fourth set of profile points. [inference] The weekday daytime work share is higher than the
+  all-days one, as read above: 39.0% at 10 AM against 29.6%. At 10 AM the workplace held about
+  five times as large a share on a weekday as on a weekend day, which bears out the weekend
+  near-absence in this node's label. [inference] This is arithmetic on the report.
 properties:
   temporal_resolution: hour-of-day
   peak: |

@@ -5,9 +5,9 @@ verb: compute
 run:
 - sh
 - crates/atus-place-by-hour/run.sh
-input_state: e686585ca4a1cbb41855ffd972c669a6b94ea7d9e4283e7118daeb251026bab1
+input_state: 80fdef53c865692d5c2048f54791754c87dc55e59898cf8322a5a5420341d53b
 input:
-  commit: 210470d29dd10ad9da54710f39c67a1ad12255fa
+  commit: d94a086c30df918ece2796f15712f2bc1e86e239
   manifest_sha256: 630ed58c17e454014288c108d63e5e3abb13b885118ee226b72e5558eb5c87b4
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -31,9 +31,9 @@ input:
   - path: crates/atus-place-by-hour/run.sh
     sha256: 21ab4fa69a9496ca5b276bc3b2ffd314c5fcd7a2dd26d65d4a73dec1b9033a97
   - path: crates/atus-place-by-hour/src/lib.rs
-    sha256: 9e616a7093845098cb97a4edf90aaefd45ba4e303d592ed0a6cdc539fb91a597
+    sha256: 07d4637ec9d63ad846b85b99549355c20d490e07ae3085b890882cff5377d911
   - path: crates/atus-place-by-hour/src/main.rs
-    sha256: ae3dbca64aa297d423975c5c43cc507387e16bc74ae1ece4f63d97e21853ab34
+    sha256: 11d6ff59a24426ff369eb68034e4da9bf3baa3897f9e0409e4ec0184cd572408
   - path: crates/atus/Cargo.toml
     sha256: fdf7bf1ed9bffa371b66dd57651d516d62052b6e807ddc3fa3544c7772d28478
   - path: crates/atus/src/lib.rs
@@ -50,4 +50,4 @@ writes:
 - .yidam/computed/**
 outputs:
 - path: .yidam/computed/atus-2025-place-by-hour.yml
-  sha256: bef5c0fd1d94d4bcb7d2fd06ec66c90f9a0652fb12be0c5e3e0dd6762ba6ca69
+  sha256: 6364820802f373b0621f8fc074aae0b4b7d5d04ddbb6ef49ae0e028a40472cbc

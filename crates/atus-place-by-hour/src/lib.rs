@@ -5,7 +5,8 @@
 //! The estimator is the User's Guide's participation rate, Σ fwgtᵢ Iᵢⱼ / Σ fwgtᵢ, with
 //! Iᵢⱼ the indicator that respondent i's diary spell covering the instant is in category j
 //! (start ≤ t < stop). Categories follow the guide's Appendix H bridge, related travel
-//! included. Nothing is used until [`check_a3_2025`] reproduces the published cells.
+//! included. Nothing is used until [`check_a3_2025`] reproduces the published cells, and
+//! the day-type splits not until [`check_table4_2025`] reproduces Table 4.
 
 use std::collections::{BTreeMap, HashMap};
 use std::fmt::Write as _;
@@ -76,6 +77,41 @@ pub fn category(code: &str) -> Option<Category> {
     }
 }
 
+/// Table 4's day columns: weekdays exclude holidays, and holidays join Saturday and Sunday.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
+pub enum DayType {
+    Weekday,
+    WeekendOrHoliday,
+}
+
+impl DayType {
+    pub const ALL: [DayType; 2] = [DayType::Weekday, DayType::WeekendOrHoliday];
+
+    /// From TUDIARYDAY (1 Sunday … 7 Saturday) and TRHOLIDAY (1 holiday).
+    pub fn of(diary_day: u8, holiday: bool) -> DayType {
+        if holiday || matches!(diary_day, 1 | 7) {
+            DayType::WeekendOrHoliday
+        } else {
+            DayType::Weekday
+        }
+    }
+
+    /// The column Table 4 prints.
+    pub fn label(self) -> &'static str {
+        match self {
+            DayType::Weekday => "Weekdays",
+            DayType::WeekendOrHoliday => "Saturday, Sunday and holidays",
+        }
+    }
+
+    fn key(self) -> &'static str {
+        match self {
+            DayType::Weekday => "weekday_hours",
+            DayType::WeekendOrHoliday => "weekend_and_holiday_hours",
+        }
+    }
+}
+
 /// One diary activity.
 #[derive(Debug, Clone)]
 pub struct Spell {
@@ -92,6 +128,11 @@ pub struct Spell {
 pub struct Respondent {
     pub case_id: String,
     pub weight: f64,
+    /// TELFS 1 or 2: employed, at work or absent.
+    pub employed: bool,
+    pub day: DayType,
+    /// Minutes coded 0501, work at main and other jobs, the scope of Table 4's note.
+    pub job_minutes: u32,
     pub spells: Vec<Spell>,
 }
 
@@ -140,7 +181,7 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
     let mut lines = respondent_csv.lines();
     let c = columns(
         lines.next().ok_or("empty respondent file")?,
-        &["TUCASEID", "TUFINLWGT"],
+        &["TUCASEID", "TUFINLWGT", "TELFS", "TUDIARYDAY", "TRHOLIDAY"],
     )?;
     let mut respondents = Vec::new();
     let mut index = HashMap::new();
@@ -149,10 +190,21 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
         let weight: f64 = f[c[1]]
             .parse()
             .map_err(|_| format!("bad weight in {line}"))?;
+        let int = |k: usize, name: &str| -> Result<u8, String> {
+            f[c[k]].parse().map_err(|_| format!("bad {name} in {line}"))
+        };
+        let (telfs, diary_day, holiday) = (
+            int(2, "TELFS")?,
+            int(3, "TUDIARYDAY")?,
+            int(4, "TRHOLIDAY")?,
+        );
         index.insert(f[c[0]].to_string(), respondents.len());
         respondents.push(Respondent {
             case_id: f[c[0]].to_string(),
             weight,
+            employed: matches!(telfs, 1 | 2),
+            day: DayType::of(diary_day, holiday == 1),
+            job_minutes: 0,
             spells: Vec::new(),
         });
     }
@@ -174,6 +226,9 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
         let place: i32 = f[c[4]]
             .parse()
             .map_err(|_| format!("bad TEWHERE in {line}"))?;
+        if f[c[3]].starts_with("0501") {
+            respondents[i].job_minutes += duration;
+        }
         respondents[i].spells.push(Spell {
             start,
             stop: start + duration,
@@ -206,9 +261,17 @@ impl Snapshot {
 
 /// The snapshot at a clock hour (0–23), as A-3 takes it: the spell covering hh:00.
 pub fn snapshot(respondents: &[Respondent], hour: u32) -> Snapshot {
+    snapshot_on(respondents, hour, None)
+}
+
+/// The same snapshot over the respondents whose diary day is of `day`; `None` is all days.
+pub fn snapshot_on(respondents: &[Respondent], hour: u32, day: Option<DayType>) -> Snapshot {
     let t = (hour * 60 + DAY - DIARY_START) % DAY;
     let mut s = Snapshot::default();
-    for r in respondents {
+    for r in respondents
+        .iter()
+        .filter(|r| day.is_none_or(|d| r.day == d))
+    {
         s.total_weight += r.weight;
         if let Some(sp) = r.spells.iter().find(|sp| sp.start <= t && t < sp.stop) {
             let cell = s.cells.entry((sp.category, sp.place)).or_default();
@@ -264,6 +327,62 @@ pub fn check_a3_2025(respondents: &[Respondent]) -> Vec<Mismatch> {
     out
 }
 
+/// The 2025 Table 4 cells catalogued in bls-atus-2025-results: day type (`None` is all
+/// days), percent of employed persons who worked, and hours worked on days worked.
+pub const TABLE4_2025: [(Option<DayType>, f64, f64); 3] = [
+    (Some(DayType::Weekday), 80.5, 8.02),
+    (Some(DayType::WeekendOrHoliday), 30.3, 5.41),
+    (None, 65.5, 7.66),
+];
+
+/// A Table 4 cell the tabulation does not reproduce.
+#[derive(Debug, Clone, PartialEq)]
+pub struct Table4Mismatch {
+    pub day: Option<DayType>,
+    pub measure: &'static str,
+    pub published: f64,
+    pub tabulated: f64,
+}
+
+/// Percent of employed persons who worked, and their mean hours worked, on `day`.
+pub fn worked(respondents: &[Respondent], day: Option<DayType>) -> (f64, f64) {
+    let (mut employed, mut workers, mut minutes) = (0.0, 0.0, 0.0);
+    for r in respondents
+        .iter()
+        .filter(|r| r.employed && day.is_none_or(|d| r.day == d))
+    {
+        employed += r.weight;
+        if r.job_minutes > 0 {
+            workers += r.weight;
+            minutes += r.weight * f64::from(r.job_minutes);
+        }
+    }
+    (100.0 * workers / employed, minutes / workers / 60.0)
+}
+
+/// Compares the tabulation with every catalogued 2025 Table 4 cell, percent at one decimal
+/// and hours at two, as Table 4 publishes them. This tests the day-type definition.
+pub fn check_table4_2025(respondents: &[Respondent]) -> Vec<Table4Mismatch> {
+    let mut out = Vec::new();
+    for (day, percent, hours) in TABLE4_2025 {
+        let (p, h) = worked(respondents, day);
+        for (measure, published, tabulated, scale) in [
+            ("percent who worked", percent, p, 10.0),
+            ("hours worked on days worked", hours, h, 100.0),
+        ] {
+            if (tabulated * scale).round() != (published * scale).round() {
+                out.push(Table4Mismatch {
+                    day,
+                    measure,
+                    published,
+                    tabulated: (tabulated * scale).round() / scale,
+                });
+            }
+        }
+    }
+    out
+}
+
 /// A clock hour as A-3 labels it.
 pub fn hour_label(hour: u32) -> String {
     match hour {
@@ -298,10 +417,37 @@ pub fn place_label(code: i32) -> &'static str {
     }
 }
 
-/// The report written to `.yidam/computed/`: the check, then every hour's splits. If the
-/// check fails, the splits are withheld and the mismatches are the report.
+/// Writes one `hours:` section: every clock hour's categories, each split by place.
+fn write_hours(y: &mut String, key: &str, respondents: &[Respondent], day: Option<DayType>) {
+    let _ = writeln!(y, "{key}:");
+    for hour in 0..24 {
+        let s = snapshot_on(respondents, hour, day);
+        let _ = writeln!(y, "  - hour: \"{}\"", hour_label(hour));
+        let groups = Category::ALL.into_iter().map(Some).chain([None]);
+        for category in groups {
+            let key = category.map_or("other", Category::key);
+            let _ = writeln!(y, "    {key}:");
+            let _ = writeln!(y, "      percent: {:.1}", tenth(s.percent(category)));
+            let _ = writeln!(y, "      by_place:");
+            for ((c, place), (w, n)) in &s.cells {
+                if *c == category {
+                    let _ = writeln!(
+                        y,
+                        "        \"{place}\": {{percent: {:.1}, n: {n}}}",
+                        tenth(100.0 * w / s.total_weight)
+                    );
+                }
+            }
+        }
+    }
+}
+
+/// The report written to `.yidam/computed/`: the checks, then every hour's splits for all
+/// days and for each day type. If either check fails, the splits are withheld and the
+/// mismatches are the report.
 pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
     let mismatches = check_a3_2025(respondents);
+    let table4 = check_table4_2025(respondents);
     let mut y = String::new();
     let _ = writeln!(
         y,
@@ -327,10 +473,23 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
         "included. Places: the spell's own TEWHERE code, ungrouped; travel spells carry mode",
         "codes 12-21 and 99. Percents are rounded to one decimal, as A-3 publishes; `n` is the",
         "unweighted count of respondents in the cell.",
+        "Day types: Table 4's columns. Weekday is TUDIARYDAY 2-6 with TRHOLIDAY 0; Saturday,",
+        "Sunday and holiday is TUDIARYDAY 1 or 7, or TRHOLIDAY 1. Each day-type section is the",
+        "same estimator over that day type's respondents alone, so its percents are of persons",
+        "15+ on an average day of that type. The definition is tested by reproducing Table 4:",
+        "employed is TELFS 1 or 2, worked is any minutes coded 0501 (main and other jobs, travel",
+        "excluded, per its note), hours are weighted mean 0501 minutes over 60.",
     ] {
         let _ = writeln!(y, "  {line}");
     }
     let _ = writeln!(y, "respondents: {}", respondents.len());
+    let count = |d| respondents.iter().filter(|r| r.day == d).count();
+    let _ = writeln!(
+        y,
+        "respondents_by_day: {{weekday: {}, weekend_and_holiday: {}}}",
+        count(DayType::Weekday),
+        count(DayType::WeekendOrHoliday)
+    );
     let _ = writeln!(y, "check:");
     let _ = writeln!(
         y,
@@ -356,9 +515,30 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
                 m.tabulated
             );
         }
+    }
+    let _ = writeln!(y, "check_table4:");
+    let _ = writeln!(y, "  against: .yidam/catalog/bls-atus-2025-results.md");
+    let _ = writeln!(y, "  cells: {}", TABLE4_2025.len() * 2);
+    let _ = writeln!(y, "  reproduced: {}", TABLE4_2025.len() * 2 - table4.len());
+    if table4.is_empty() {
+        let _ = writeln!(y, "  mismatches: []");
+    } else {
+        let _ = writeln!(y, "  mismatches:");
+        for m in &table4 {
+            let _ = writeln!(
+                y,
+                "    - {{day: \"{}\", measure: \"{}\", published: {}, tabulated: {}}}",
+                m.day.map_or("All days", DayType::label),
+                m.measure,
+                m.published,
+                m.tabulated
+            );
+        }
+    }
+    if !mismatches.is_empty() || !table4.is_empty() {
         let _ = writeln!(
             y,
-            "hours: []  # withheld: the check did not reproduce the published table"
+            "hours: []  # withheld: a check did not reproduce the published table"
         );
         return y;
     }
@@ -372,26 +552,9 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
     for code in codes {
         let _ = writeln!(y, "  \"{code}\": \"{}\"", place_label(code));
     }
-    let _ = writeln!(y, "hours:");
-    for hour in 0..24 {
-        let s = snapshot(respondents, hour);
-        let _ = writeln!(y, "  - hour: \"{}\"", hour_label(hour));
-        let groups = Category::ALL.into_iter().map(Some).chain([None]);
-        for category in groups {
-            let key = category.map_or("other", Category::key);
-            let _ = writeln!(y, "    {key}:");
-            let _ = writeln!(y, "      percent: {:.1}", tenth(s.percent(category)));
-            let _ = writeln!(y, "      by_place:");
-            for ((c, place), (w, n)) in &s.cells {
-                if *c == category {
-                    let _ = writeln!(
-                        y,
-                        "        \"{place}\": {{percent: {:.1}, n: {n}}}",
-                        tenth(100.0 * w / s.total_weight)
-                    );
-                }
-            }
-        }
+    write_hours(&mut y, "hours", respondents, None);
+    for day in DayType::ALL {
+        write_hours(&mut y, day.key(), respondents, Some(day));
     }
     y
 }
