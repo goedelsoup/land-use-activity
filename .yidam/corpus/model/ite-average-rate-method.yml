@@ -13,8 +13,10 @@ properties:
   model_family: rate-table
   formulation: |
     T = r × X, where r is the average rate for the land use, period and setting, and X the
-    site's intensity in that land use's unit. Alternatively Ln(T) = a·Ln(X) + b, the fitted
-    curve where the page gives one.
+    site's intensity in that land use's unit. [inference] The page gives the rate per unit
+    of intensity, and T = r × X is what a rate per unit means.
+    Alternatively Ln(T) = a·Ln(X) + b, the fitted curve where the page gives one; for LU 210
+    it reads Ln(T) = 0.92 Ln(X) + 2.68. [verified]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts

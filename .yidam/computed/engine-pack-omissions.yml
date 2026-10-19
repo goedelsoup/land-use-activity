@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 864f496cfcaed6f4f4cffc9d5432f02102f2b209
+input_commit: bb30f368820cb27a06f109969b3eea2fb7b1393d
 exported:
-  models: 5
-  parameter_sets: 6
-  parameters: 155
+  models: 6
+  parameter_sets: 7
+  parameters: 157
   scenarios: 4
   fixtures: 5
   effects: 6
 omitted:
-  models: 2
-  parameters: 201
+  models: 1
+  parameters: 199
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [clifton-2015]
@@ -18,13 +18,13 @@ models:
     sets: [caltrans-2013]
   - model: model/handy-2013-smart-growth-adjustment.yml
     sets: [caltrans-2013]
+  - model: model/ite-average-rate-method.yml
+    sets: [ceqa-2024]
   - model: model/nchrp-684-internal-capture-estimator.yml
     sets: [nchrp-684-2011]
   - model: model/nchrp-758-person-trip-conversion-adjustment.yml
     sets: [table-4-3, table-5-1]
 omitted_models:
-  - node: model/ite-average-rate-method.yml
-    reason: "no formulation line carries [verified] or [inference]"
   - node: model/nts-2025-weekday-start-time-distribution.yml
     reason: "no exported parameter"
 omitted_parameters:
@@ -118,10 +118,6 @@ omitted_parameters:
     reason: "unit 'line-stops' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-sd-residential-population-0-5mi.yml
     reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/ite-average-rate-method-a-210-weekday.yml
-    reason: "its model is omitted: no formulation line carries [verified] or [inference]"
-  - node: parameter/ite-average-rate-method-b-210-weekday.yml
-    reason: "its model is omitted: no formulation line carries [verified] or [inference]"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
