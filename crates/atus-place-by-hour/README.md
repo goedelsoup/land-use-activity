@@ -12,7 +12,8 @@ Calculator. **Built**, and run by `yidam run atus-place-by-hour`.
 
 For each clock hour it computes the weighted share of persons 15+ in each Table A-3 major
 category (working, purchasing, educational, leisure and sports, sleeping, and everything
-else), split by the TEWHERE place code of the spell they were in at hh:00.
+else), split by the TEWHERE place code of the spell they were in at hh:00. It does this for all
+days, then separately for weekdays and for Saturdays, Sundays and holidays.
 
 ## Method
 
@@ -25,9 +26,21 @@ else), split by the TEWHERE place code of the spell they were in at hh:00.
   instead does not (8 AM working comes out at 26.3, against 22.7 published).
 - **Places:** ungrouped TEWHERE codes. Travel carries mode codes 12–21 and 99, and −1
   marks the codes TEWHERE is not collected for.
+- **Day types:** Table 4's two columns. A weekday is TUDIARYDAY 2–6 with TRHOLIDAY 0. A
+  Saturday, Sunday or holiday is TUDIARYDAY 1 or 7, or TRHOLIDAY 1. The technical note
+  says weekday estimates exclude holidays. Each day-type section applies the same estimator
+  to that day type's respondents only.
 
 ## The gate
 
 `tests/a3_2025.rs` reproduces every catalogued 2025 A-3 cell at one decimal: six hours by
 five categories, 30 of 30. The binary repeats the same check at run time. On any mismatch
 it withholds the splits and writes the mismatches as the report, as the decision requires.
+
+The day-type definition is gated the same way, against the six 2025 Table 4 cells: percent
+of employed persons who worked, at one decimal, and hours worked on days worked, at two.
+For each of weekdays, Saturdays/Sundays/holidays and all days, it reproduces 6 of 6. Here
+employed means TELFS 1 or 2, and worked means any minutes coded 0501, per the table's note
+("work at main and other job(s)", travel excluded). Two alternatives miss. Counting all of
+tier 05 gives 81.5% and 31.0%. Counting only 050101 and 050102 gives 8.01 and 5.40 hours.
+A Table 4 mismatch withholds every split, the all-days ones too.

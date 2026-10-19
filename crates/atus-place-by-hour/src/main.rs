@@ -3,7 +3,7 @@
 use std::path::Path;
 use std::process::ExitCode;
 
-use atus_place_by_hour::{check_a3_2025, parse, read_member, report};
+use atus_place_by_hour::{check_a3_2025, check_table4_2025, parse, read_member, report};
 
 fn run(args: &[String]) -> Result<bool, String> {
     let [act, resp, out] = args else {
@@ -22,7 +22,7 @@ fn run(args: &[String]) -> Result<bool, String> {
     let inputs = [name(act), name(resp)];
     let inputs: Vec<&str> = inputs.iter().map(String::as_str).collect();
     std::fs::write(out, report(&respondents, &inputs)).map_err(|e| format!("{out}: {e}"))?;
-    Ok(check_a3_2025(&respondents).is_empty())
+    Ok(check_a3_2025(&respondents).is_empty() && check_table4_2025(&respondents).is_empty())
 }
 
 fn main() -> ExitCode {
@@ -31,7 +31,9 @@ fn main() -> ExitCode {
         Ok(true) => ExitCode::SUCCESS,
         // The report is written either way: a mismatch is recorded, not hidden.
         Ok(false) => {
-            eprintln!("A-3 2025 not reproduced; splits withheld, mismatches in the report");
+            eprintln!(
+                "A-3 or Table 4 2025 not reproduced; splits withheld, mismatches in the report"
+            );
             ExitCode::SUCCESS
         }
         Err(e) => {
