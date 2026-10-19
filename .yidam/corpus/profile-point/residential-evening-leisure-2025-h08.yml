@@ -1,0 +1,26 @@
+class: profile-point
+label: "Evening leisure: 8 AM, 2025"
+description: |
+  One point of the [evening leisure
+  pattern](../activity-pattern/residential-evening-leisure.yml): 11.7 percent of persons 15+
+  in leisure and sports at 8 AM, United States, 2025 annual averages. [verified] Source: [ATUS
+  Table A-3, 2025](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md), the 8 AM row.
+  The value is a snapshot at the time indicated. The table states no day type and splits none
+  out. [verified] It is read as an average over all days of the week, on the grounds the
+  [2007–11 catalog entry](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md)
+  sets out for the same table. [inference] The 2007–11 value at this hour is 10.7, held in
+  [its own point](residential-evening-leisure-h08.yml); the two sets are told apart by
+  segment. [verified]
+properties:
+  period: "8 AM"
+  value: 11.7
+  unit: "percent of persons 15+ in leisure and sports"
+  segment: "United States, 2025 annual averages, all days of the week (inferred)"
+  standing: verified
+links:
+  - target: ../activity-pattern/residential-evening-leisure.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of
