@@ -5,24 +5,25 @@ verb: compute
 run:
 - sh
 - crates/atus-place-by-hour/run.sh
-input_state: 3ee7cc193aa27fe82a6d259e7c5d7278a14dacf48a5ba47fd42b8ce74f981c61
+input_state: e686585ca4a1cbb41855ffd972c669a6b94ea7d9e4283e7118daeb251026bab1
 input:
-  commit: 329dc8755313b02a8cd598dc9f12f15ecd1435ec
-  manifest_sha256: e8abd889a3a190b6cca2d40382872bcc17385f22baea87dc97d80b31419f37a3
+  commit: 210470d29dd10ad9da54710f39c67a1ad12255fa
+  manifest_sha256: 630ed58c17e454014288c108d63e5e3abb13b885118ee226b72e5558eb5c87b4
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
-  - crates/**
+  - crates/Cargo.toml
+  - crates/Cargo.lock
+  - crates/*/Cargo.toml
+  - crates/*/src/**
+  - crates/atus-place-by-hour/fixtures/**
+  - crates/atus-place-by-hour/run.sh
   files:
   - path: crates/Cargo.lock
     sha256: 9f7b332e1a9526c1b64ae0bc90783be173e7bad10bd7c66ed4951da70598ff98
   - path: crates/Cargo.toml
     sha256: c9ee0bc3f39bed5b18d22f32ae437ebdb295c4ca27229671908bf5131173251c
-  - path: crates/README.md
-    sha256: a88c8cbc43282f8873716f3e58bafe2a81466a265c436cd24071b6671e5c3abb
   - path: crates/atus-place-by-hour/Cargo.toml
     sha256: d197ed94911436f696f8343c13d9061821461cf0d12021e47abe6601ff9b54de
-  - path: crates/atus-place-by-hour/README.md
-    sha256: bbee597fcf0159492d4d60793a82ba37c13c8db4b7c47eed239f799e909c27a5
   - path: crates/atus-place-by-hour/fixtures/atusact-2025.zip
     sha256: 664314e9f0c7373534f10bb1450a1dfc2b50d04c7932ecfea090ff4a1c65bca3
   - path: crates/atus-place-by-hour/fixtures/atusresp-2025.zip
@@ -33,24 +34,16 @@ input:
     sha256: 9e616a7093845098cb97a4edf90aaefd45ba4e303d592ed0a6cdc539fb91a597
   - path: crates/atus-place-by-hour/src/main.rs
     sha256: ae3dbca64aa297d423975c5c43cc507387e16bc74ae1ece4f63d97e21853ab34
-  - path: crates/atus-place-by-hour/tests/a3_2025.rs
-    sha256: 7c66f2b72073ef13b9d9090fef488995e629393a495cec4a1a8684c7bb43e640
   - path: crates/atus/Cargo.toml
     sha256: fdf7bf1ed9bffa371b66dd57651d516d62052b6e807ddc3fa3544c7772d28478
-  - path: crates/atus/README.md
-    sha256: d5032259b979e0e17465d579b7fa6a210451aa780e67b0e53d4c414028c1a6cb
   - path: crates/atus/src/lib.rs
     sha256: bea3b1eed71ec0aec075f3a015133b4f3857fdd896cfeb0a5be7d719340c23af
   - path: crates/nhts/Cargo.toml
     sha256: 730511f623b279dcc8320d05ea120decd2e535ea64b3ffdb51a93e49478ab051
-  - path: crates/nhts/README.md
-    sha256: 3d57f6106bb097375af5765621d416dbe5c9d9dd61ce7dee808f795a4f572c9b
   - path: crates/nhts/src/lib.rs
     sha256: 22a5bbdaec9f4b9d4c2cf3361c6db36546432b2f3fa64d0dd7e6da0c9ba4aa77
   - path: crates/nts-england/Cargo.toml
     sha256: 397eb691c601d488c2a6768a714cd52365433575638af5cefba50a1d4c716ce8
-  - path: crates/nts-england/README.md
-    sha256: 8bdc82cb6ea97f686f36977d88e363043d8ce9ef1140f4635b399c8c63d70e08
   - path: crates/nts-england/src/lib.rs
     sha256: 43fc93553f6ce0588e1c5b448f9d1ed9646a97f68984e3890f3bdfdf1e4aac88
 writes:
