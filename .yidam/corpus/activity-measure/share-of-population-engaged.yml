@@ -5,9 +5,12 @@ description: |
   ATUS Table A-3 reports it for each hour as a "snapshot of the activities persons were doing
   at the time indicated". [verified] Source: [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md).
   It is the closest published measure to who is present at a kind of place at an hour.
-  However, it records what people are doing, not where, so working at 10:00 includes people
-  working from home. [inference] Turning it into the number of people at a land use needs a
-  location split the table does not give. [open]
+  However, the table reports what people are doing, not where, so working at 10:00 includes
+  people working from home. [inference] The survey itself records where: each diary activity
+  carries a place code, from the respondent's home or yard to a restaurant or bar. [verified]
+  Source: [ATUS data dictionary](../../catalog/bls-atus-data-dictionary-2003-2025.md),
+  TEWHERE. Turning the share into the number of people at a land use needs that place split by
+  hour, which none of the tables held here gives. [open]
 properties:
   measure_family: presence
   unit: percent of persons 15+ engaged, by hour
@@ -16,6 +19,8 @@ links:
     relationship: related-to
     claim_tag: inference
   - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-data-dictionary-2003-2025.md
     relationship: cites
   - target: ../activity-measure.ont.yml
     relationship: instance-of
