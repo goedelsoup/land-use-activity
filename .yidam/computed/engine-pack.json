@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "864f496cfcaed6f4f4cffc9d5432f02102f2b209",
+  "corpus_commit": "bb30f368820cb27a06f109969b3eea2fb7b1393d",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -422,6 +422,50 @@
                 "node": "parameter/handy-2013-smart-growth-adjustment-w-surface-parking-share.yml",
                 "span": "value: -0.08",
                 "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/ite-average-rate-method.yml",
+      "label": "ITE average-rate method — trip ends = average rate × units of intensity",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/ite-average-rate-method.yml",
+        "span": "T = r × X, where r is the average rate for the land use, period and setting, and X the",
+        "tier_span": "site's intensity in that land use's unit. [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "ceqa-2024",
+          "label": "ceqa-2024-ite-11-lu210-page-reproduction",
+          "parameters": [
+            {
+              "name": "a_210_weekday",
+              "symbol": "a_210_weekday",
+              "value": 0.92,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-a-210-weekday.yml",
+                "span": "value: 0.92",
+                "tier_span": "[ITE average-rate method](../model/ite-average-rate-method.yml): 0.92. [verified]"
+              }
+            },
+            {
+              "name": "b_210_weekday",
+              "symbol": "b_210_weekday",
+              "value": 2.68,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-b-210-weekday.yml",
+                "span": "value: 2.68",
+                "tier_span": "the [ITE average-rate method](../model/ite-average-rate-method.yml): 2.68. [verified]"
               }
             }
           ]
