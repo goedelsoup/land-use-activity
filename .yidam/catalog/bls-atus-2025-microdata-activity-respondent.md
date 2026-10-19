@@ -43,7 +43,7 @@ referrer, then hashed.
 and a short info file. The Activity info file says `atusact_2025.dat` "contains 30
 variables and 114,151 observations". The Respondent info file says `atusresp_2025.dat`
 "contains 175 variables and 6,146 observations". Both point to the 2025 interview data
-dictionary at https://www.bls.gov/tus/dictionaries/atusintcodebk25.pdf for definitions.
+dictionary for definitions.
 
 **Variables read.**
 - Activity file: TUCASEID, TUSTARTTIM (HH:MM:SS), TUACTDUR24 (minutes, truncated to the
