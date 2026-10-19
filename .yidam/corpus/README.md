@@ -27,11 +27,11 @@ Sorted by: kind, then alphabetically.
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips highest in December, lowest in summer and February | 6 | 3v / 3i / 3o | 2v / 1i / 0o | 45 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
-| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 7 | 3v / 2i / 1o | 2v / 1i / 0o | 36 |
-| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 13 | 6v / 3i / 2o | 5v / 1i / 0o | 69 |
+| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 8 | 4v / 2i / 1o | 2v / 1i / 0o | 38 |
+| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 14 | 7v / 4i / 2o | 5v / 1i / 0o | 74 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 7 | 4v / 1i / 2o | 3v / 1i / 0o | 45 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
-| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 9 | 4v / 2i / 1o | 0v / 4i / 0o | 45 |
+| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 10 | 5v / 4i / 1o | 0v / 4i / 0o | 53 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
 | [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 4 | 2v / 2i / 1o | 1v / 0i / 0o | 27 |
@@ -81,10 +81,10 @@ Sorted by: kind, then alphabetically.
 | [ewing-cervero-2010-vmt-elasticities.yml](finding/ewing-cervero-2010-vmt-elasticities.yml) | finding | Ewing and Cervero 2010 — built-environment elasticities of VMT are individually small, with destination accessibility the largest | 6 | 6v / 1i / 1o | 3v / 0i / 1o | 46 |
 | [handy-2013-smart-growth-factor-significance-depends-on-sample.yml](finding/handy-2013-smart-growth-factor-significance-depends-on-sample.yml) | finding | Handy et al. 2013 — the smart-growth factor is significant on 114 pooled sites, not on the 50 California sites alone | 7 | 4v / 3i / 1o | 3v / 2i / 0o | 53 |
 | [handy-2013-smart-growth-vehicle-trips-half-of-ite.yml](finding/handy-2013-smart-growth-vehicle-trips-half-of-ite.yml) | finding | Handy et al. 2013 — vehicle trips at 30 California smart-growth sites were about half of ITE predictions | 8 | 5v / 3i / 0o | 4v / 2i / 0o | 50 |
-| [nchrp-684-estimator-validation-against-cordon-counts.yml](finding/nchrp-684-estimator-validation-against-cordon-counts.yml) | finding | NCHRP 684 — against cordon counts, the internal-capture estimator's error was about a third of raw ITE's | 8 | 9v / 1i / 1o | 6v / 0i / 0o | 67 |
+| [nchrp-684-estimator-validation-against-cordon-counts.yml](finding/nchrp-684-estimator-validation-against-cordon-counts.yml) | finding | NCHRP 684 — against cordon counts, the internal-capture estimator's error was about a third of raw ITE's | 8 | 10v / 2i / 1o | 6v / 0i / 0o | 72 |
 | [nchrp-684-pm-internal-capture-at-surveyed-developments.yml](finding/nchrp-684-pm-internal-capture-at-surveyed-developments.yml) | finding | NCHRP 684 — 36–48% of PM peak trips stayed on site at three integrated mixed-use developments, 7–8% at a pod-style one | 9 | 6v / 2i / 0o | 5v / 2i / 0o | 57 |
-| [nchrp-758-infill-method-below-ite-but-misses-counts.yml](finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml) | finding | NCHRP 758 (2013) — counted infill vehicle trips fell well below ITE, and the person-trip method missed them both ways | 8 | 10v / 3i / 2o | 5v / 1i / 0o | 65 |
-| [nhts-2022-person-trip-rate-decline.yml](finding/nhts-2022-person-trip-rate-decline.yml) | finding | NHTS 2022 — US daily person trips fell from 3.37 to 2.28 per person between 2017 and 2022 | 5 | 4v / 1i / 2o | 2v / 0i / 1o | 38 |
+| [nchrp-758-infill-method-below-ite-but-misses-counts.yml](finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml) | finding | NCHRP 758 (2013) — counted infill vehicle trips fell well below ITE, and the person-trip method missed them both ways | 8 | 10v / 4i / 2o | 5v / 1i / 0o | 69 |
+| [nhts-2022-person-trip-rate-decline.yml](finding/nhts-2022-person-trip-rate-decline.yml) | finding | NHTS 2022 — US daily person trips fell from 3.37 to 2.28 per person between 2017 and 2022 | 4 | 7v / 2i / 2o | 2v / 0i / 0o | 42 |
 | [stevens-2017-meta-regression.yml](finding/stevens-2017-meta-regression.yml) | finding | Stevens 2017 — compact development reduces driving, but the effect is fairly small; land-use mix turns positive once bias is controlled | 8 | 5v / 2i / 1o | 4v / 0i / 1o | 51 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 1i / 0o | 2v / 0i / 0o | 23 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
@@ -96,9 +96,9 @@ Sorted by: kind, then alphabetically.
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
 | [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 8 | 2v / 2i / 0o | — | 34 |
-| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 9 | 12v / 0i / 1o | 5v / 0i / 0o | 74 |
+| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 14v / 1i / 1o | 5v / 0i / 0o | 89 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 7 | 7v / 1i / 1o | 4v / 0i / 0o | 55 |
-| [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 4 | 8v / 6i / 4o | — | 55 |
+| [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 10v / 8i / 2o | — | 65 |
 | [clifton-2015-urban-context-adjustment-beta-std-activity-density.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_activity_density | 4 | 2v / 0i / 0o | — | 25 |
 | [clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_high_frequency_bus | 4 | 2v / 0i / 0o | — | 26 |
 | [clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_transit_corridors | 4 | 2v / 0i / 0o | — | 26 |
@@ -448,11 +448,11 @@ Sorted by: kind, then alphabetically.
 | [nts-2025-weekday-start-time-distribution-s-shopping-h21.yml](parameter/nts-2025-weekday-start-time-distribution-s-shopping-h21.yml) | parameter | NTS 2025 start-time distribution s_shopping_h21 | 3 | 1v / 0i / 0o | — | 22 |
 | [nts-2025-weekday-start-time-distribution-s-shopping-h22.yml](parameter/nts-2025-weekday-start-time-distribution-s-shopping-h22.yml) | parameter | NTS 2025 start-time distribution s_shopping_h22 | 3 | 1v / 0i / 0o | — | 22 |
 | [nts-2025-weekday-start-time-distribution-s-shopping-h23.yml](parameter/nts-2025-weekday-start-time-distribution-s-shopping-h23.yml) | parameter | NTS 2025 start-time distribution s_shopping_h23 | 3 | 1v / 0i / 0o | — | 22 |
-| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_06_09 | 3 | 1v / 0i / 1o | — | 22 |
-| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_09_13 | 3 | 1v / 0i / 1o | — | 22 |
-| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_13_16 | 3 | 1v / 0i / 1o | — | 22 |
-| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_16_19 | 3 | 1v / 0i / 1o | — | 22 |
-| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_19_22 | 3 | 1v / 0i / 1o | — | 22 |
+| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_06_09 | 3 | 2v / 2i / 0o | — | 25 |
+| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_09_13 | 3 | 2v / 2i / 0o | — | 25 |
+| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_13_16 | 3 | 2v / 2i / 0o | — | 25 |
+| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_16_19 | 3 | 2v / 2i / 0o | — | 25 |
+| [nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml](parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml) | parameter | NTS 2025 start-time distribution s_us_all_purposes_19_22 | 3 | 2v / 2i / 0o | — | 25 |
 | [density-reduces-vmt.yml](pathway/density-reduces-vmt.yml) | pathway | Higher residential density reduces vehicle miles traveled | 5 | 3v / 3i / 1o | — | 32 |
 | [destination-accessibility-reduces-vmt.yml](pathway/destination-accessibility-reduces-vmt.yml) | pathway | Better destination accessibility reduces vehicle miles traveled | 5 | 3v / 4i / 0o | — | 31 |
 | [land-use-mix-reduces-vmt.yml](pathway/land-use-mix-reduces-vmt.yml) | pathway | A finer land-use mix reduces vehicle miles traveled | 5 | 2v / 4i / 1o | — | 31 |
@@ -470,17 +470,17 @@ Sorted by: kind, then alphabetically.
 | [december-shopping-peak-november.yml](profile-point/december-shopping-peak-november.yml) | profile-point | December shopping peak: November | 3 | 1v / 0i / 0o | — | 20 |
 | [december-shopping-peak-october.yml](profile-point/december-shopping-peak-october.yml) | profile-point | December shopping peak: October | 3 | 1v / 0i / 0o | — | 20 |
 | [december-shopping-peak-september.yml](profile-point/december-shopping-peak-september.yml) | profile-point | December shopping peak: September | 3 | 1v / 0i / 0o | — | 20 |
-| [residential-evening-leisure-h08.yml](profile-point/residential-evening-leisure-h08.yml) | profile-point | Evening leisure: 8 AM | 3 | 1v / 0i / 1o | — | 22 |
-| [residential-evening-leisure-h12.yml](profile-point/residential-evening-leisure-h12.yml) | profile-point | Evening leisure: 12 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [residential-evening-leisure-h15.yml](profile-point/residential-evening-leisure-h15.yml) | profile-point | Evening leisure: 3 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [residential-evening-leisure-h17.yml](profile-point/residential-evening-leisure-h17.yml) | profile-point | Evening leisure: 5 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [residential-evening-leisure-h20.yml](profile-point/residential-evening-leisure-h20.yml) | profile-point | Evening leisure: 8 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h08.yml](profile-point/retail-midday-and-weekend-peak-h08.yml) | profile-point | Retail activity: 8 AM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h10.yml](profile-point/retail-midday-and-weekend-peak-h10.yml) | profile-point | Retail activity: 10 AM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h12.yml](profile-point/retail-midday-and-weekend-peak-h12.yml) | profile-point | Retail activity: 12 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h15.yml](profile-point/retail-midday-and-weekend-peak-h15.yml) | profile-point | Retail activity: 3 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h17.yml](profile-point/retail-midday-and-weekend-peak-h17.yml) | profile-point | Retail activity: 5 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [retail-midday-and-weekend-peak-h20.yml](profile-point/retail-midday-and-weekend-peak-h20.yml) | profile-point | Retail activity: 8 PM | 3 | 1v / 0i / 1o | — | 22 |
+| [residential-evening-leisure-h08.yml](profile-point/residential-evening-leisure-h08.yml) | profile-point | Evening leisure: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
+| [residential-evening-leisure-h12.yml](profile-point/residential-evening-leisure-h12.yml) | profile-point | Evening leisure: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [residential-evening-leisure-h15.yml](profile-point/residential-evening-leisure-h15.yml) | profile-point | Evening leisure: 3 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [residential-evening-leisure-h17.yml](profile-point/residential-evening-leisure-h17.yml) | profile-point | Evening leisure: 5 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [residential-evening-leisure-h20.yml](profile-point/residential-evening-leisure-h20.yml) | profile-point | Evening leisure: 8 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h08.yml](profile-point/retail-midday-and-weekend-peak-h08.yml) | profile-point | Retail activity: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h10.yml](profile-point/retail-midday-and-weekend-peak-h10.yml) | profile-point | Retail activity: 10 AM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h12.yml](profile-point/retail-midday-and-weekend-peak-h12.yml) | profile-point | Retail activity: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h15.yml](profile-point/retail-midday-and-weekend-peak-h15.yml) | profile-point | Retail activity: 3 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h17.yml](profile-point/retail-midday-and-weekend-peak-h17.yml) | profile-point | Retail activity: 5 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [retail-midday-and-weekend-peak-h20.yml](profile-point/retail-midday-and-weekend-peak-h20.yml) | profile-point | Retail activity: 8 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [school-day-education-pulse-h07.yml](profile-point/school-day-education-pulse-h07.yml) | profile-point | School-day education pulse: 07:00–07:59 | 3 | 1v / 0i / 0o | — | 21 |
 | [school-day-education-pulse-h08.yml](profile-point/school-day-education-pulse-h08.yml) | profile-point | School-day education pulse: 08:00–08:59 | 3 | 1v / 0i / 0o | — | 21 |
 | [school-day-education-pulse-h15.yml](profile-point/school-day-education-pulse-h15.yml) | profile-point | School-day education pulse: 15:00–15:59 | 3 | 1v / 0i / 0o | — | 21 |
@@ -496,12 +496,12 @@ Sorted by: kind, then alphabetically.
 | [school-year-calendar-november.yml](profile-point/school-year-calendar-november.yml) | profile-point | School-year calendar: November | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-october.yml](profile-point/school-year-calendar-october.yml) | profile-point | School-year calendar: October | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-september.yml](profile-point/school-year-calendar-september.yml) | profile-point | School-year calendar: September | 3 | 1v / 0i / 0o | — | 20 |
-| [weekday-office-workday-h08.yml](profile-point/weekday-office-workday-h08.yml) | profile-point | Weekday workday at an office: 8 AM | 3 | 1v / 0i / 1o | — | 22 |
-| [weekday-office-workday-h10.yml](profile-point/weekday-office-workday-h10.yml) | profile-point | Weekday workday at an office: 10 AM | 3 | 1v / 0i / 1o | — | 22 |
-| [weekday-office-workday-h12.yml](profile-point/weekday-office-workday-h12.yml) | profile-point | Weekday workday at an office: 12 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [weekday-office-workday-h15.yml](profile-point/weekday-office-workday-h15.yml) | profile-point | Weekday workday at an office: 3 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [weekday-office-workday-h17.yml](profile-point/weekday-office-workday-h17.yml) | profile-point | Weekday workday at an office: 5 PM | 3 | 1v / 0i / 1o | — | 22 |
-| [weekday-office-workday-h20.yml](profile-point/weekday-office-workday-h20.yml) | profile-point | Weekday workday at an office: 8 PM | 3 | 1v / 0i / 1o | — | 22 |
+| [weekday-office-workday-h08.yml](profile-point/weekday-office-workday-h08.yml) | profile-point | Weekday workday at an office: 8 AM | 3 | 2v / 1i / 0o | — | 23 |
+| [weekday-office-workday-h10.yml](profile-point/weekday-office-workday-h10.yml) | profile-point | Weekday workday at an office: 10 AM | 3 | 2v / 1i / 0o | — | 23 |
+| [weekday-office-workday-h12.yml](profile-point/weekday-office-workday-h12.yml) | profile-point | Weekday workday at an office: 12 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [weekday-office-workday-h15.yml](profile-point/weekday-office-workday-h15.yml) | profile-point | Weekday workday at an office: 3 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [weekday-office-workday-h17.yml](profile-point/weekday-office-workday-h17.yml) | profile-point | Weekday workday at an office: 5 PM | 3 | 2v / 1i / 0o | — | 23 |
+| [weekday-office-workday-h20.yml](profile-point/weekday-office-workday-h20.yml) | profile-point | Weekday workday at an office: 8 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [ite-210-weekday-daily.yml](trip-generation-rate/ite-210-weekday-daily.yml) | trip-generation-rate | ITE 210 single-family detached — 9.43 weekday daily vehicle trip ends per dwelling unit | 6 | 2v / 1i / 0o | 1v / 1i / 0o | 33 |
 | [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 7 | 1v / 2i / 1o | 0v / 2i / 0o | 35 |
 | [ite-820-weekday-pm-peak.yml](trip-generation-rate/ite-820-weekday-pm-peak.yml) | trip-generation-rate | ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA | 5 | 1v / 1i / 1o | 0v / 1i / 0o | 30 |

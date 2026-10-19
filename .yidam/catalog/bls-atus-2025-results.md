@@ -14,6 +14,9 @@ location:
   - kind: url
     value: https://www.bls.gov/news.release/atus.t04.htm
     description: Table 4, as read
+  - kind: url
+    value: https://www.bls.gov/news.release/atus.tn.htm
+    description: technical note, as read 2026-10-19
 ---
 
 U.S. Bureau of Labor Statistics, "American Time Use Survey — 2025 Results", released 25 June
@@ -39,3 +42,12 @@ There are 167,443 thousand employed persons.
 
 The news release rounds the weekday share to "81 percent". Its 8.5 weekday hours are for
 full-time workers, not for all employed persons.
+
+**Technical note** (read 2026-10-19). "The estimates in this news release are based on annual
+average data from the American Time Use Survey (ATUS)." "Sample cases for the survey are
+selected monthly, and interviews are conducted continuously throughout the year." "Ten percent
+of designated people are assigned to report about each of the five weekdays. Twenty-five
+percent are assigned to report about each weekend day." "Estimates for weekdays are an average
+of reports about Monday through Friday, excluding holidays." The average day "reflects an
+average distribution across all people in the reference population and all days of the week."
+The note speaks for this release, not for the Table A-3 series.

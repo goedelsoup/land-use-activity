@@ -16,23 +16,31 @@ description: |
   commuting and a shopping centre's by shopping assumes each use's trips are of that one
   purpose. [inference] They are start times. A trip to the land use starts before it arrives,
   so arrivals lag the shares by the travel time. [inference]
-  The education share is 37.3% at 08:00 and 34.9% at 15:00. So the return from school is
-  counted under education, not as a trip home. [inference] How NTS assigns a purpose to a
-  trip home was not read, and is [open].
+  The education share is 37.3% at 08:00 and 34.9% at 15:00. NTS gives a trip home the purpose
+  of the place it left, so the return from school is counted under education, not as a trip
+  home. [verified]
+  Source: [NTS notes and definitions](../../catalog/dft-nts-2025-notes-and-definitions.md).
   The shares cover all modes. NTS0501's car-driver index differs from the all-trip index at
   the school peak: 275 against 306 at 08:00, and 161 against 135 at 07:00. [verified] Applying
   these shares to an ITE vehicle-trip rate would therefore overstate the 08:00 hour.
   [inference] This model predicts person trips only.
   NTS reports whole years, so holiday weekdays dilute the school peaks. In 2025 most diaries
   moved from paper to digital, which DfT says lowered recorded short trips. [verified]
-  Whether that move changed the hourly shape as well as the totals is [open].
+  DfT reports the losses by purpose: shopping, personal business and leisure trips
+  fell, while commuting and education trips did not. Of the documents on the change read here
+  (main findings, quality reports, NTS0502's cover sheet, NatCen's decomposition), none speaks
+  to the time of day. [verified] A loss concentrated in some purposes would shift the
+  all-purpose hourly shape toward commuting and school hours. [inference] Whether the shape
+  within each purpose changed is [open].
   In the US in 2022, 17.8% of person trips started 6–9 a.m., 23.4% 9 a.m.–1 p.m., 23.8%
   1–4 p.m., 22.0% 4–7 p.m. and 8.9% 7–10 p.m. [verified] Source:
   [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 8-1. England's
   weekday shares over the same bins are 21.1, 23.5, 23.7, 21.3 and 7.8. [inference] This is
-  arithmetic on the shares below. They agree within about a point except before 9 a.m. Whether
-  the NHTS table covers weekdays only, which would make the bins comparable, was not read, and
-  is [open]. So whether the English distribution transfers to US land uses is [open].
+  arithmetic on the shares below. They agree within about a point except before 9 a.m. NHTS
+  travel days span all seven days of the week, so Table 8-1 is read as an all-day
+  distribution. [inference] The comparison therefore sets US all days against English
+  weekdays, and agreement across that mismatch does not show transfer. [inference] Whether
+  the English distribution transfers to US land uses is [open].
 properties:
   model_family: time-of-day-distribution
   formulation: |
@@ -50,6 +58,8 @@ links:
 - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
   relationship: cites
 - target: ../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md
+  relationship: cites
+- target: ../../catalog/dft-nts-2025-notes-and-definitions.md
   relationship: cites
 - target: ../model.ont.yml
   relationship: instance-of

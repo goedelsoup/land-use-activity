@@ -18,8 +18,13 @@ description: |
   Station, PM exits). [verified]
   The proximity adjustment gave no measurable gain. Where it changed an estimate, it raised
   it. [verified]
-  The report's summary gives smaller errors than F-3: about +1% average, 13% absolute and 15%
-  SD. [verified] Which figures are right is [open]. Four of the seven developments also
+  The report gives smaller errors in two other places. Its summary (p. 3) has about +1%
+  average, 13% absolute and 15% SD. Its Chapter 4 conclusions (p. 107) have 13% for the new
+  method, 23% for ITE's existing method and 53% for raw rates. [verified] Only Appendix F
+  says what its figures are computed over: the five developments with directional counts,
+  each site's error averaged. The report marks none of the three sets as superseded.
+  [verified] This node holds Table F-3, because its basis is stated. [inference] What the
+  summary and p. 107 figures are computed over is [open]. Four of the seven developments also
   supplied the survey data behind the capture rates. Only Boca Center, Mizner Center and
   Southern Village are independent of it. [verified]
   Raw ITE rates over-predicted these developments' street traffic, much as they do at the

@@ -12,8 +12,14 @@ description: |
   since shift work is elsewhere. [inference] The office rate itself shows the same
   asymmetry at the driveway: 1.52 trip ends per 1,000 sq ft in the AM peak and 1.44 in
   the PM. [verified] Source: [San Mateo memo](../../catalog/san-mateo-2025-trip-generation-memo.md).
-  Remote work since 2020 changes how much of the ATUS 2007–11 work share is at the office.
-  By how much, at what hours, is [open].
+  Table A-3 states no day type and is read as an average over all days of the week, weekends
+  included. If so, a weekday's daytime work share is higher than these figures. [inference]
+  The same table for 2025 gives 22.7% at 8 AM, 29.6% at 10 AM, 23.5% at noon, 27.4% at 3 PM,
+  16.1% at 5 PM and 5.9% at 8 PM. [verified] Source: [ATUS Table A-3, 2025](../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md). That is 0.8 to 3.5 points below
+  2007–11 at each hour. [inference] This is arithmetic on the two tables.
+  ATUS counts work wherever it is done, so neither table shows how much of it moved from the
+  office to home after 2020. How much of the work share is at the office, and at what hours,
+  is [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -32,6 +38,8 @@ links:
   - target: ../activity-measure/share-of-population-engaged.yml
     relationship: quantified-by
   - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md
     relationship: cites
   - target: ../../catalog/bls-atus-2025-results.md
     relationship: cites
