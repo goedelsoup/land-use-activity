@@ -1,0 +1,61 @@
+class: finding
+label: DDOT 2014 — at 16 Washington, D.C. residential buildings, counted peak-hour person trips were about 1.5 times ITE's predicted vehicle trips
+description: |
+  At sixteen residential buildings in Petworth, Columbia Heights, Navy Yard and NoMa, nine
+  with ground-floor retail, counted by door in winter 2013–2014, the study set peak-hour
+  person trips against ITE 8th-edition vehicle-trip predictions. "On average, ITE vehicle
+  trip predictions under-estimate person trips by about 50%, suggesting an average vehicle
+  occupancy of 1.5 persons/vehicle." [verified] Source: [DDOT
+  2014](../../catalog/ddot-2014-trip-generation-data-collection-urban-areas.md), p. 40.
+  Multiplied by 1.13 persons per vehicle, the national journey-to-work occupancy, ITE's
+  predictions "consistently" under-predict person trips, and "with one exception, ITE
+  under-predicted trips for all purely residential uses." [verified] Source: the same, p. 43,
+  Figure 13. The outliers are the three buildings with the most fast-food and coffee floor
+  area, whose ITE morning rates are very high. [verified]
+  At 1.13 persons per vehicle, a person-trip figure of 1.13 times ITE's vehicle trips is
+  about 0.75 of the counted person trips on that average. [inference] That is close to the
+  0.72 a.m. and 0.82 p.m. found at twelve California apartment sites with each site's own
+  occupancy; see [the Caltrans apartment
+  finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  [inference] So at a second set of urban residential sites, in another city and counted by
+  other surveyors, people came and went more often than ITE's vehicle trips times a car
+  occupancy imply. [inference]
+  The test is looser than Caltrans's. The occupancy is a national figure, not one surveyed at
+  the sites, and the site values are plotted, not tabulated. Nine of the buildings mix
+  retail, which ITE was applied to by assumed shares of floor area. [verified] The report
+  reads the excess as urban residents making more, shorter trips, to shops and to each
+  other's homes; that reading is the report's own and is not tested. [verified]
+  For vehicle trips the result is the pathway's: ITE over-predicted them by about 196% in the
+  morning and 198% in the evening on average. [verified]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 1.5
+  effect_unit: ratio of counted peak-hour person trips to ITE 8th-edition predicted vehicle trips, on average over 16 Washington, D.C. residential sites, as the report states it
+  conditions: |
+    Washington, D.C., Petworth, Columbia Heights, Navy Yard and NoMa, winter 2013–2014;
+    sixteen residential buildings of 49 to 448 units, seven wholly residential and nine with
+    ground-floor retail; door counts in 15-minute intervals over 7–10 a.m. and 4–7 p.m., the
+    peak hour the highest four consecutive intervals, and intercept surveys for mode; ITE
+    Trip Generation, 8th edition, peak hour of adjacent street traffic, ITE 222 for the
+    housing and assumed codes for the retail. [verified]
+  standing: verified
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: ddot-2014-trip-generation-data-collection-urban-areas
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: ddot-2014-trip-generation-data-collection-urban-areas
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: inference
+    source: ddot-2014-trip-generation-data-collection-urban-areas
+  - target: ../../catalog/ddot-2014-trip-generation-data-collection-urban-areas.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

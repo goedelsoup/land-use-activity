@@ -33,7 +33,7 @@ description: |
   error at 8 offices from 109% to 56–68%. See
   [the office finding](../finding/currans-clifton-2015-constant-person-trip-adjustment-at-offices.yml).
   [verified] A method can beat ITE that way whether or not the assumption holds. [inference]
-  The one direct test found is Caltrans 2013's. At nine San Francisco and Oakland offices,
+  The most direct test found is Caltrans 2013's. At nine San Francisco and Oakland offices,
   ITE's vehicle trips times each site's car occupancy exceeded the actual p.m.-peak person
   trips at eight, by about 1.5 times summed. See
   [the Caltrans office finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
@@ -44,6 +44,13 @@ description: |
   See [the Caltrans apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
   [inference] So context changed how many people came as well as how, and the direction
   differed by use. [inference]
+  A second residential test points the same way. At sixteen Washington, D.C. residential
+  buildings, nine with ground-floor retail, counted peak-hour person trips averaged about 1.5
+  times ITE's predicted vehicle trips, and ITE times a national 1.13 persons per vehicle
+  under-predicted them at all but one wholly residential building. See
+  [the DDOT finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [verified] That test uses a national occupancy, not the sites' own. [verified] No second
+  office test has been found. [inference]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
