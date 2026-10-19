@@ -22,7 +22,7 @@ That settles what was earlier attested only by a Portland State/TREC poster.
 
 **How it was read.** Report pages 1–46 were fetched as page images and OCR'd. Every table
 used below was then read from the image, not the OCR. The Supplemental Technical Report
-(pp. 47–91) was not read.
+(pp. 47–91) was read only where noted below.
 
 **What it holds.** Page numbers are the report's own.
 
@@ -61,6 +61,14 @@ used below was then read from the image, not the OCR. The Supplemental Technical
   counted in November 2011 (§7.2.1). So the 14 are the 2011 Washington-area sites, infill and
   control. They exclude the 7 Bay Area sites, and Tables 5.2–5.5 show 9 of the 10 infill
   sites, with three residential sites against the four named (re-read 2026-10-19).
+- **Supplemental Technical Report §7.2.3, p. 23, and Appendix G, pp. 37–44 (read 2026-10-19).**
+  Besides vehicle trips and occupancy, counters recorded "the number of people entering and
+  exiting the site's building(s) regardless of their mode of access", and each person's mode,
+  "only if all of the building access points were visible". The report prints no person-trip
+  totals for the infill or the control sites, and compares only vehicle trips with ITE.
+  Appendix G gives sample data sheets for two sites, both restaurants (sites 9 and 14). So the
+  report holds no test of whether infill offices generate fewer person trips than suburban
+  ones.
 
 **A misstatement in the report.** The summary (p. 2) and §5.4.3 (p. 34) say that for retail
 the method's estimates are "two-thirds to three-quarters of the ITE estimates". Table 5.4
