@@ -10,7 +10,12 @@ description: |
   Each adjustment takes ITE's vehicle trips as person trips, with a 100% auto share and one
   person per car, and changes only the mode share and occupancy for the urban site. The paper
   states that assumption, lists it among the method's possible biases, and does not test it.
-  [verified]
+  [verified] ITE's 11th edition gives 1.3 to 1.4 person trips per vehicle trip at its 23
+  general urban/suburban office sites with person-trip counts, not one; see [the ITE
+  person-trip finding](../finding/ite-2021-office-person-trips-per-vehicle-trip-by-setting.yml).
+  So at office the assumption does not hold at ITE's own sites with counts. [inference] The
+  errors reported here are unsigned, so which way a larger baseline would move them is not
+  known. [inference]
   So the office result is evidence that urban offices generate fewer vehicle trips than ITE
   predicts. It is not a test of whether they generate the same person trips: a method that
   assumes so can beat ITE whether or not the assumption holds, and the remaining error could
