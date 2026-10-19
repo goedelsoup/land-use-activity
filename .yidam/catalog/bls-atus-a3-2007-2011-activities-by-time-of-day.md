@@ -8,12 +8,26 @@ location:
   - kind: url
     value: https://www.bls.gov/tus/tables/a3_0711.htm
     description: BLS table page, as read
+  - kind: url
+    value: https://www.bls.gov/tus/tables/a3_0711.pdf
+    description: the same table as PDF, text extracted 2026-10-19
 ---
 
 U.S. Bureau of Labor Statistics, American Time Use Survey, "Table A-3. Percent of the
 population engaging in selected activities by time of day, 2007-11". Notes: "Data refer to
 persons 15 years and over." "These data are a snapshot of the activities persons were doing
-at the time indicated." The page does not say whether weekdays and weekends are pooled.
+at the time indicated." Footnote 1: "Activities refers to an individual's main activity.
+Other activities done simultaneously are not included. All major activity categories (the
+activity names that are not indented) include related travel time."
+
+**Day type.** Neither the page nor the PDF says which days the table covers. It uses none of
+"weekday", "weekend", "holiday" or "day of the week", and it has no weekday or weekend
+columns or panels. Where BLS splits by day type it says so in the title: the tables index
+lists Table A-2 as "averages per day on weekdays and weekends". The survey's own definition of
+an average day covers "all days of the week", and its sample assigns 10% of respondents to
+each weekday and 25% to each weekend day ([ATUS technical note](bls-atus-2025-results.md)).
+So the table is read here as an average over all days of the week. That reading is an
+inference: the table does not state it.
 
 BLS refuses automated downloads, so the page was read through a page-to-text fetch. Values
 were requested verbatim and agreed with a second, independent read.
@@ -30,4 +44,7 @@ were requested verbatim and agreed with a second, independent read.
 Other hours were read only by the first fetch and are not quoted here. That fetch gave
 sleeping at 94.9% at 3 AM and leisure at 39.8% at 10 PM.
 
-No hourly table has been published since 2011 that was found.
+The statement once here, that no hourly table had been published since 2011, was wrong. The
+BLS tables index lists Table A-3 for each year 2021–2025 and for five-year pools 2003–07
+through 2015–19. The [2025 table](bls-atus-a3-2025-activities-by-time-of-day.md) is
+catalogued.

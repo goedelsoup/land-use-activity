@@ -63,7 +63,13 @@ cell for cell. The Excel estimator the report mentions was not obtained.
 - **Validation error.** The summary (p. 3) says the method over-estimates external trips by
   about 1% on average, with about 13% absolute error and a 15% standard deviation. Table F-3
   gives −4%, 17 and 20. Appendix F's text says the estimates "all exceed the counts", which
-  contradicts the negative sign in F-3 for the new method.
+  contradicts the negative sign in F-3 for the new method. A third set is in the Chapter 4
+  conclusions (p. 107): "about half the estimation error of the existing ITE method (13%
+  versus 23%, respectively), both of which are well below the error using just raw ITE trip
+  generation rates (53%)". Only Appendix F states what its figures are computed over: the
+  five developments with directional counts in both peaks, each site's error averaged
+  (pp. F-2, F-5). The summary and p. 107 state no basis, and the report marks none of the
+  three sets as superseded (re-read 2026-10-19).
 - **Office capture rates.** The PM entering rates to office in Table 102 sum to 124%. The
   report addresses this (p. 102): they cannot all occur at once, and any total over 100% is
   scaled down.

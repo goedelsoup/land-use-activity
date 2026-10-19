@@ -27,6 +27,17 @@ most travel diaries moved from paper to digital, which DfT says lowered recorded
 especially short walks and shopping, personal business and leisure trips. Changes from 2024
 need care.
 
+**The digital diary** (read 2026-10-19). The main findings: "In January 2025, the NTS digital
+diary was introduced as the primary tool for travel data collection for the NTS with 74% of
+households completing their diaries digitally." "Trips for shopping and leisure purposes
+appear to have lower rates of recording, whereas commuting and education trips have no
+apparent fall in recording. There appears to be no systematic effect on measures of trip
+length or duration". NTS0502's cover sheet: the change "has resulted in a fall in the overall
+average number of trips recorded per person, with the most notable impacts in short walks,
+trips by car, and trips made for shopping, personal business and leisure purposes." Neither
+these, nor the quality report, nor NatCen's decomposition of the fall says anything about
+the time of day at which trips start.
+
 **NTS0502, 2025, weekdays** (parsed):
 - **All trips.** 13% of weekday trips start 08:00–08:59, the peak hour, and 12% start
   15:00–15:59.

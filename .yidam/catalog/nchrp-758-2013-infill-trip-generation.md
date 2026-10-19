@@ -52,8 +52,15 @@ used below was then read from the image, not the OCR. The Supplemental Technical
   office, two retail and one restaurant. Each table compares the method's prediction, the
   count, and ITE.
 - **Table 5.7, p. 36.** Seven Bay Area sites from the Kimley-Horn Caltrans infill study.
-- **Conclusion, pp. 37–38.** The sample is too small to validate the method. The chapter
-  speaks of 14 sites across four codes, against the 9 + 7 in the tables.
+- **Conclusion, pp. 37–38.** The sample is too small to validate the method. "In this
+  research study, 14 sites were studied for four LUCs" (p. 38).
+- **Supplemental Technical Report §7.1.2, p. 23.** "14 sites were ultimately selected from
+  the candidate pool. Ten of the 14 locations represented urban infill developments (four
+  residential, three office, two retail, and one restaurant site). The remaining four sites
+  represented developments in suburban contexts for use as control sites." All 14 were
+  counted in November 2011 (§7.2.1). So the 14 are the 2011 Washington-area sites, infill and
+  control. They exclude the 7 Bay Area sites, and Tables 5.2–5.5 show 9 of the 10 infill
+  sites, with three residential sites against the four named (re-read 2026-10-19).
 
 **A misstatement in the report.** The summary (p. 2) and §5.4.3 (p. 34) say that for retail
 the method's estimates are "two-thirds to three-quarters of the ITE estimates". Table 5.4
