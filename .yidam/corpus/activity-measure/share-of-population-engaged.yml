@@ -10,7 +10,13 @@ description: |
   carries a place code, from the respondent's home or yard to a restaurant or bar. [verified]
   Source: [ATUS data dictionary](../../catalog/bls-atus-data-dictionary-2003-2025.md),
   TEWHERE. Turning the share into the number of people at a land use needs that place split by
-  hour, which none of the tables held here gives. [open]
+  hour. None of the published tables held here gives it. [verified] The corpus's own
+  tabulation of the [2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md) does, by clock
+  hour, A-3 category and TEWHERE code, after reproducing Table A-3. [inference] It is in [the
+  calculator's report](../../computed/atus-2025-place-by-hour.yml). The step from a place code
+  to a land use is still [open]: a workplace is not an office, and "other store/mall" is not
+  one retail use.
 properties:
   measure_family: presence
   unit: percent of persons 15+ engaged, by hour
@@ -21,6 +27,8 @@ links:
   - target: ../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md
     relationship: cites
   - target: ../../catalog/bls-atus-data-dictionary-2003-2025.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
     relationship: cites
   - target: ../activity-measure.ont.yml
     relationship: instance-of

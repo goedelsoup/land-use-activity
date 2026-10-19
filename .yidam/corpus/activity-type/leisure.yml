@@ -6,10 +6,15 @@ description: |
   sports at 8 PM in 2007–11, against 10.7% at 8 AM. [verified] Source:
   [ATUS Table A-3](../../catalog/bls-atus-a3-2007-2011-activities-by-time-of-day.md). On an average day in 2025 it took 5.16 hours, and 95.1% of people did
   some. [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md) Table 1. ATUS
-  records where each activity happens, but none of the tables held here splits leisure by
-  place. [verified] Source: [ATUS data
-  dictionary](../../catalog/bls-atus-data-dictionary-2003-2025.md), TEWHERE. How much of the 8
-  PM peak is at home and how much at venues is [open]. That split is what decides whether
+  records where each activity happens, but none of the published tables held here splits
+  leisure by place. [verified] Source: [ATUS data
+  dictionary](../../catalog/bls-atus-data-dictionary-2003-2025.md), TEWHERE. The corpus's own
+  tabulation of the [2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md) does: 43.8 of the
+  52.4 points in leisure at 8 PM were at the respondent's home or yard, and 0.5 at a
+  restaurant or bar. [inference] The split is held on the [evening leisure
+  pattern](../activity-pattern/residential-evening-leisure.yml). That split is what decides
+  whether
   leisure loads a residential land use or a recreational one. [inference]
 properties:
   activity_family: social-recreation
@@ -27,6 +32,8 @@ links:
   - target: ../../catalog/bls-atus-2025-results.md
     relationship: cites
   - target: ../../catalog/bls-atus-data-dictionary-2003-2025.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
     relationship: cites
   - target: ../activity-type.ont.yml
     relationship: instance-of
