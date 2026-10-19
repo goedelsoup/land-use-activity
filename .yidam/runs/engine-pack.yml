@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 44c4ce52bb3f1a8ddf704c7b9d34b17eb714e0d5c64b0b049dfe31ab6c17c403
+input_state: 0636fb7dc0215bc803721f3af9a2781322e4720ea9547be14a4673751b8a8b05
 input:
-  commit: ef75e8dccfa6f068dc02a0560d76ee13d9ed21ee
+  commit: b0993b62edd5e60ac821a17212487c2dc2c7f7f2
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 644e5ff2f38cdc379ebe29b222940fe92f6f78ce7ad0acc7404316ca47810a83
+    sha256: 4e4cf4a861470b91e60d0429671cf4eef9ff2c9a2ae620cb40c9fa1a942cb9cb
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -55,7 +55,7 @@ input:
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
     sha256: 29d56e99be2afc09f887fb3c241ee236bf540ef71c727d54444cfece888b4795
   - path: .yidam/corpus/model/nchrp-758-person-trip-conversion-adjustment.yml
-    sha256: 3c60d99ff8b1dd328a563aee3b0ee81ce90153a3953a2092340cb38333f18f76
+    sha256: 76f8e32d8a613ecc97bdac3118a94a8f7f226e3b56f7fbd821aad74f8d41c1ee
   - path: .yidam/corpus/model/nts-2025-weekday-start-time-distribution.yml
     sha256: 551e05e964e9e6082dcfaf0f97874d0e27045a507f7570508a99b740e9ea2f89
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -863,13 +863,13 @@ input:
   - path: .yidam/corpus/pathway/mixed-uses-internalize-trips.yml
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
-    sha256: cf7d4dc920986b8c174ec06114b1bd7afa122e1cbda5def2c9f780b6effe5364
+    sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
   resolved_graph_sha256: 12e83bf2ccea2037959a317cfbc79a19e22b7c75a8bdcff95433969f8f1158e5
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 97196a9ed03987522db7f72c81d161c598fddf8e036844534284fc21e9ee3325
+  sha256: dab10cc79c3c30103523ac744ce56d23b3b58fd2302db9b1a816960ffe3a2171
 - path: .yidam/computed/engine-pack.json
-  sha256: 2fafd6b46ac7a080463cec567d708e888bc27faaeb580c06ce3eae3c185a9355
+  sha256: 12a4cd7af8853926c096e3ab2318764bb95b304f9567f71dce43f8d6089922a4

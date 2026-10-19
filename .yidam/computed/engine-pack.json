@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "ef75e8dccfa6f068dc02a0560d76ee13d9ed21ee",
+  "corpus_commit": "b0993b62edd5e60ac821a17212487c2dc2c7f7f2",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -306,6 +306,18 @@
                 "node": "parameter/handy-2013-re-estimated-pm-adjustment-b0-pm.yml",
                 "span": "value: 0.03",
                 "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.03 ln ratio. [verified]"
+              }
+            },
+            {
+              "name": "b1_pm",
+              "symbol": "b1_pm",
+              "value": -0.24,
+              "unit": "ln/index",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-b1-pm.yml",
+                "span": "value: -0.24",
+                "tier_span": "ratio per unit SGF. [verified]"
               }
             },
             {
@@ -758,6 +770,30 @@
                 "node": "parameter/handy-2013-smart-growth-adjustment-b0-pm.yml",
                 "span": "value: -0.491",
                 "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): -0.491 ln ratio. [verified]"
+              }
+            },
+            {
+              "name": "b1_am",
+              "symbol": "b1_am",
+              "value": -0.096,
+              "unit": "ln/index",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-b1-am.yml",
+                "span": "value: -0.096",
+                "tier_span": "unit SGF. [verified]"
+              }
+            },
+            {
+              "name": "b1_pm",
+              "symbol": "b1_pm",
+              "value": -0.155,
+              "unit": "ln/index",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-b1-pm.yml",
+                "span": "value: -0.155",
+                "tier_span": "unit SGF. [verified]"
               }
             },
             {
@@ -4552,22 +4588,110 @@
     {
       "id": "smart-growth-residential-site-at-mean-sgf",
       "kind": "smart-growth-site",
-      "parameters": []
+      "parameters": [
+        {
+          "name": "sgf",
+          "value": 0,
+          "unit": "index",
+          "tier": "inference",
+          "source": {
+            "node": "model/handy-2013-smart-growth-adjustment.yml",
+            "span": "At a site of average smart-growth\n  character the SGF is zero.",
+            "tier_span": "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]",
+            "note": "The SGF is a weighted sum of measures standardized on the calibration sites, so 0 at their mean. The re-estimated model standardizes on its own 114 sites, so 0 is its mean too."
+          }
+        }
+      ]
     },
     {
       "id": "smart-growth-office-site-at-mean-sgf",
       "kind": "smart-growth-site",
-      "parameters": []
+      "parameters": [
+        {
+          "name": "sgf",
+          "value": 0,
+          "unit": "index",
+          "tier": "inference",
+          "source": {
+            "node": "model/handy-2013-smart-growth-adjustment.yml",
+            "span": "At a site of average smart-growth\n  character the SGF is zero.",
+            "tier_span": "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]",
+            "note": "The SGF is a weighted sum of measures standardized on the calibration sites, so 0 at their mean. The re-estimated model standardizes on its own 114 sites, so 0 is its mean too."
+          }
+        },
+        {
+          "name": "office",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "model/handy-2013-smart-growth-adjustment.yml",
+            "span": "on the SGF and on four dummies: office, coffee",
+            "tier_span": "single uses only. [verified]",
+            "note": "An office site takes the office dummy as 1."
+          }
+        }
+      ]
     },
     {
       "id": "los-angeles-office-site",
       "kind": "smart-growth-site",
-      "parameters": []
+      "parameters": [
+        {
+          "name": "sgf",
+          "value": 1.723,
+          "unit": "index",
+          "tier": "verified",
+          "source": {
+            "node": "model/handy-2013-smart-growth-adjustment.yml",
+            "span": "Check: the LA office site has an SGF of 1.723,",
+            "tier_span": "0.28 against an observed 0.32.\n  [verified]",
+            "note": "The report's Table 8, p. 318, the worked example."
+          }
+        },
+        {
+          "name": "office",
+          "value": 1,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "model/handy-2013-smart-growth-adjustment.yml",
+            "span": "on the SGF and on four dummies: office, coffee",
+            "tier_span": "single uses only. [verified]",
+            "note": "An office site takes the office dummy as 1."
+          }
+        }
+      ]
     },
     {
       "id": "dc-office-near-rail-no-baseline-data",
       "kind": "infill-site",
-      "parameters": []
+      "parameters": [
+        {
+          "name": "ite_land_use",
+          "value": 710,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "The factors below are the report's PM-peak values for office (710) and retail (820), from",
+            "tier_span": "single-family rate is not adjusted here. [verified]",
+            "note": "ITE general office."
+          }
+        },
+        {
+          "name": "near_rail",
+          "value": 1,
+          "unit": "1",
+          "tier": "inference",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "For office near rail in D.C., at occupancy 1.03, that",
+            "tier_span": "of the ITE estimate. [inference]",
+            "note": "The rail context, so the _rail factors."
+          }
+        }
+      ]
     }
   ],
   "fixtures": [
@@ -4679,7 +4803,7 @@
         "source": {
           "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
           "span": "gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference]",
-          "note": "Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero baseline non-auto trips. Both occupancies are persons per vehicle, which the pack does not carry. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+          "note": "Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero baseline non-auto trips. The report gives no value within 1.02–1.05, so the scenario leaves occ_base out and the fixture cannot run. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
         }
       }
     }

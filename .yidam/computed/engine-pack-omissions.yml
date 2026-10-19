@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ef75e8dccfa6f068dc02a0560d76ee13d9ed21ee
+input_commit: b0993b62edd5e60ac821a17212487c2dc2c7f7f2
 exported:
   models: 7
   parameter_sets: 17
-  parameters: 354
+  parameters: 357
   scenarios: 4
   fixtures: 5
   effects: 6
 omitted:
   models: 0
-  parameters: 47
+  parameters: 44
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -100,12 +100,6 @@ omitted_parameters:
     reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
   - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-3-intersection-density.yml
     reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-b1-pm.yml
-    reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b1-am.yml
-    reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-b1-pm.yml
-    reason: "unit 'ln ratio per unit SGF' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
