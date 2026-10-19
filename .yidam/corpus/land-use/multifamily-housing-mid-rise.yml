@@ -1,0 +1,24 @@
+class: land-use
+label: Multifamily housing, mid-rise (ITE 221)
+description: |
+  An apartment or condominium building of mid-rise height, counted in dwelling units. ITE's
+  11th edition splits its person-trip data for the code into sites close to and not close to
+  rail transit, all in the General Urban/Suburban setting. [verified] Source: [ITE residential
+  modal data plots](../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md).
+  The 8th edition's code 223, mid-rise apartment, is the use the Caltrans 2013 apartment sites
+  were classed under; that it corresponds to the 11th edition's 221 is taken here from the
+  names, not from an ITE concordance. [inference] See [the Caltrans apartment
+  finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  It is where the home activities of a day happen, as for detached housing. [inference]
+properties:
+  use_category: residential
+  intensity_unit: dwelling units
+  ite_code: "221"
+links:
+  - target: ../activity-type/leisure.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of
