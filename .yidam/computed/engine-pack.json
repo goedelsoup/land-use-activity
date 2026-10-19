@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "b0993b62edd5e60ac821a17212487c2dc2c7f7f2",
+  "corpus_commit": "8fd82758d84af9ca81bf76f0b03a0d853156ab46",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -4664,7 +4664,7 @@
       ]
     },
     {
-      "id": "dc-office-near-rail-no-baseline-data",
+      "id": "dc-office-near-rail-occ-base-low",
       "kind": "infill-site",
       "parameters": [
         {
@@ -4686,9 +4686,63 @@
           "tier": "inference",
           "source": {
             "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
-            "span": "For office near rail in D.C., at occupancy 1.03, that",
-            "tier_span": "of the ITE estimate. [inference]",
+            "span": "For office near rail in D.C., the low end gives",
+            "tier_span": "[inference] This is arithmetic on the verified factors.",
             "note": "The rail context, so the _rail factors."
+          }
+        },
+        {
+          "name": "occ_base",
+          "value": 1.02,
+          "unit": "persons/veh",
+          "tier": "verified",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "the low end gives 1.02",
+            "tier_span": "occupancy of 1.02–1.05. [verified]",
+            "note": "The low end of the baseline occupancy the report recommends with no baseline data, 1.02–1.05. It names no value within the range."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dc-office-near-rail-occ-base-high",
+      "kind": "infill-site",
+      "parameters": [
+        {
+          "name": "ite_land_use",
+          "value": 710,
+          "unit": "1",
+          "tier": "verified",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "The factors below are the report's PM-peak values for office (710) and retail (820), from",
+            "tier_span": "single-family rate is not adjusted here. [verified]",
+            "note": "ITE general office."
+          }
+        },
+        {
+          "name": "near_rail",
+          "value": 1,
+          "unit": "1",
+          "tier": "inference",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "For office near rail in D.C., the low end gives",
+            "tier_span": "[inference] This is arithmetic on the verified factors.",
+            "note": "The rail context, so the _rail factors."
+          }
+        },
+        {
+          "name": "occ_base",
+          "value": 1.05,
+          "unit": "persons/veh",
+          "tier": "verified",
+          "source": {
+            "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+            "span": "the high end gives 1.05",
+            "tier_span": "occupancy of 1.02–1.05. [verified]",
+            "note": "The high end of the baseline occupancy the report recommends with no baseline data, 1.02–1.05. It names no value within the range."
           }
         }
       ]
@@ -4786,24 +4840,48 @@
       }
     },
     {
-      "id": "nchrp-758-dc-office-near-rail",
+      "id": "nchrp-758-dc-office-near-rail-occ-base-low",
       "finding": "model/nchrp-758-person-trip-conversion-adjustment.yml",
       "kind": "derivation",
       "model": "model/nchrp-758-person-trip-conversion-adjustment.yml",
       "parameter_sets": [
         "table-5-1"
       ],
-      "scenario": "dc-office-near-rail-no-baseline-data",
+      "scenario": "dc-office-near-rail-occ-base-low",
       "measure": "ratio_to_ite_vehicle_trips",
       "target": {
-        "value": 0.46,
-        "stated": "0.46",
+        "value": 0.45,
+        "stated": "0.45",
         "unit": "1",
         "tier": "inference",
         "source": {
           "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
-          "span": "gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference]",
-          "note": "Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero baseline non-auto trips. The report gives no value within 1.02–1.05, so the scenario leaves occ_base out and the fixture cannot run. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+          "span": "the low end gives 1.02 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.45",
+          "tier_span": "[inference] This is arithmetic on the verified factors.",
+          "note": "Baseline occupancy 1.02 and zero baseline non-auto trips. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    },
+    {
+      "id": "nchrp-758-dc-office-near-rail-occ-base-high",
+      "finding": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+      "parameter_sets": [
+        "table-5-1"
+      ],
+      "scenario": "dc-office-near-rail-occ-base-high",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.47,
+        "stated": "0.47",
+        "unit": "1",
+        "tier": "inference",
+        "source": {
+          "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+          "span": "the high end gives 1.05 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.47.",
+          "tier_span": "[inference] This is arithmetic on the verified factors.",
+          "note": "Baseline occupancy 1.05 and zero baseline non-auto trips. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
         }
       }
     }
