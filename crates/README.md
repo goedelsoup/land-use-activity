@@ -43,6 +43,7 @@ something can invoke it, and this column is what tells the two apart.
 | Crate | Capability | Description |
 |---|---|---|
 | [atus](atus/) | — | Connector stub: BLS American Time Use Survey tables (US) |
+| [atus-place-by-hour](atus-place-by-hour/) | calculator `atus-place-by-hour` | Calculator: ATUS snapshot shares by hour, activity category and place, from the public microdata |
 | [nhts](nhts/) | — | Connector stub: FHWA National Household Travel Survey (US) |
 | [nts-england](nts-england/) | — | Connector stub: DfT National Travel Survey tables (England) |
 <!-- /REGEN -->
