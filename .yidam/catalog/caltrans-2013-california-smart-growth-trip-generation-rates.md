@@ -11,6 +11,14 @@ location:
   - kind: url
     value: https://itspubs.ucdavis.edu/publication_detail.php?id=2901
     description: UC Davis ITS record
+artifacts:
+  - sha256: 208ae8d66d63918df1e35d31d5adb03f5ec27b6d65ba0dc25fa403305a1b44c8
+    bytes: 22921450
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
+    vault: none
+    redistributable: false
 ---
 
 Susan L. Handy (UC Davis), Kevan Shafizadeh (CSU Sacramento) and Robert Schneider (UC
@@ -99,3 +107,26 @@ of the a11y file in brackets).
   p ≤ 0.002), university −0.19 (p 0.278), constant 0.03 (p 0.727). Adjusted R² 0.486.
 - **Validation of the final model**: 27 held-out sites. 96% of model estimates were closer to
   actual than ITE, against 88% at restaurants.
+
+**Person trips against ITE, read 2026-10-19** (Appendix E, UC Davis data collection; PDF pages of
+the a11y file in brackets, hashed above).
+- **Method** [pp. 214, 224]: door counts at every entrance to the targeted use, with people who
+  did not access it removed, and intercept surveys allocating each door's count by mode.
+  Automobile person trips divided by the site's surveyed car occupancy give its vehicle trips.
+- **Table 8** [p. 224, report p. 40] sets, site by site and for each peak hour, actual total
+  person trips against "ITE-estimated total person trips". Footnote 7: these "were calculated by
+  multiplying the ITE-estimated vehicle trips by the average automobile occupancy for each
+  site. This assumes that the ITE estimates are based sites with 100% automobile mode share."
+  ITE vehicle trips use the 2008 (8th edition) rates; for ITE 710 the report's site tables
+  give 1.55 a.m. and 1.49 p.m. per 1,000 sq ft, and the Discussion says percent occupancy of
+  residential and office sites was accounted for [p. 316].
+- **Nine ITE 710 offices**, in San Francisco and Oakland, have PM rows; eight have AM rows (Park
+  Plaza has none). Actual and ITE-estimated total person trips, PM: 343 Sansome 333 / 488,
+  Convention Plaza 491 / 541, Charles Schwab Building 401 / 848, Park Plaza 53 / 121, Park
+  Tower 566 / 744, Oakland City Center 221 / 366, 180 Grand Avenue 143 / 316, Emery Station
+  East 251 / 400, 181 Second Avenue 114 / 81. Checked against the page image.
+- **The text** [p. 223, report p. 39] reports only all-site weighted averages: ITE estimates of
+  total person trips "were only 1.1 times higher than actual person-trips in the morning and
+  1.3 times higher in the afternoon", and person-trip generation was "similar" to ITE's with
+  adjustments. For vehicle trips at offices, ITE was 2.9 times actual in the morning and 3.2
+  in the afternoon. No office-only person-trip average is stated.
