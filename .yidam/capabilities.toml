@@ -1,7 +1,7 @@
-# What may run in this repository. Every entry but atus-place-by-hour is declared and not
-# built: none of the others has a `run`, so `yidam run` refuses each by name until one is
-# written. Approved at bootstrap in .yidam/decisions/proposals.yml. The `scholarly` and
-# `archive` source packs need no entry.
+# What may run in this repository. Every entry but atus-place-by-hour and engine-pack is
+# declared and not built: none of the others has a `run`, so `yidam run` refuses each by
+# name until one is written. Approved at bootstrap in .yidam/decisions/proposals.yml. The
+# `scholarly` and `archive` source packs need no entry.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -64,4 +64,26 @@ run    = ["sh", "crates/atus-place-by-hour/run.sh"]
 reads  = ["crates/Cargo.toml", "crates/Cargo.lock", "crates/*/Cargo.toml", "crates/*/src/**",
           "crates/atus-place-by-hour/fixtures/**", "crates/atus-place-by-hour/run.sh"]
 writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# The corpus's models, parameter sets, scenarios, fixtures and effects → city-engine's pack
+# (schema/engine-pack.schema.json, pack_format 1), with every span checked before writing.
+# Built. Models and sets are generated from the parameter class; the rest is curated in the
+# script, and it reads the nodes the curated entries quote (decisions/engine-pack.yml).
+[capability.engine-pack]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/engine-pack.py"]
+reads  = [".yidam/capabilities/engine-pack.py", ".yidam/corpus/parameter/**", ".yidam/corpus/model/**",
+          ".yidam/corpus/pathway/density-reduces-vmt.yml",
+          ".yidam/corpus/pathway/destination-accessibility-reduces-vmt.yml",
+          ".yidam/corpus/pathway/land-use-mix-reduces-vmt.yml",
+          ".yidam/corpus/pathway/mixed-uses-internalize-trips.yml",
+          ".yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml",
+          ".yidam/corpus/built-environment-dimension/density.yml",
+          ".yidam/corpus/built-environment-dimension/destination-accessibility.yml",
+          ".yidam/corpus/built-environment-dimension/diversity.yml",
+          ".yidam/corpus/built-environment-dimension/distance-to-transit.yml",
+          ".yidam/corpus/activity-measure/vehicle-miles-traveled.yml",
+          ".yidam/corpus/activity-measure/vehicle-trip-ends.yml"]
+writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
