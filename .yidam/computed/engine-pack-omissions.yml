@@ -1,19 +1,19 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: bb30f368820cb27a06f109969b3eea2fb7b1393d
+input_commit: dc153ef69c052a5ef35d01d95236221e98d91a12
 exported:
   models: 6
-  parameter_sets: 7
-  parameters: 157
+  parameter_sets: 15
+  parameters: 163
   scenarios: 4
   fixtures: 5
   effects: 6
 omitted:
   models: 1
-  parameters: 199
+  parameters: 235
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
-    sets: [clifton-2015]
+    sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
   - model: model/handy-2013-re-estimated-pm-adjustment.yml
     sets: [caltrans-2013]
   - model: model/handy-2013-smart-growth-adjustment.yml
@@ -28,6 +28,78 @@ omitted_models:
   - node: model/nts-2025-weekday-start-time-distribution.yml
     reason: "no exported parameter"
 omitted_parameters:
+  - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-3-transit-corridors.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of number of transit corridors (count)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-b-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-b-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-b-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-b-beta-3-activity-density.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of activity density (residents and employees per 4047 square meters (1 acre))' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-c-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-c-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-c-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-c-beta-3-high-frequency-bus.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of number of high-frequency bus routes (count)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-d-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-d-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-d-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-d-beta-3-employment-density.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of employment density (employees per 4047 square meters (1 acre))' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-e-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-e-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-e-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-e-beta-3-lot-coverage.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of lot coverage (%)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-f-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-f-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-f-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-f-beta-3-bike-facilities.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of length of bike facilities (miles)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-g-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-g-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-g-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-g-beta-3-retail-service-index.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of retail and service employment index (count)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-h-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-h-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-h-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-h-beta-3-rail-access.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of rail access (binary)' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-0.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-1-convenience.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-2-restaurant.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
+  - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-3-intersection-density.yml
+    reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-b-coffee-shop-pm.yml
     reason: "unit 'ln ratio' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-b-convenience-store-pm.yml

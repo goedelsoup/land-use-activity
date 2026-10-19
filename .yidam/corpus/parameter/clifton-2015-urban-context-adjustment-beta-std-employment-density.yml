@@ -1,0 +1,26 @@
+class: parameter
+label: "Clifton 2015 urban-context adjustment beta_std_employment_density"
+description: |
+  Standardized coefficient on employment density in Model D of the [Clifton 2015 urban-context
+  adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.143. [verified] Source:
+  [Clifton et al. 2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table
+  9, p. 23. It compares the measure's weight in the adjustment with the other eight models'
+  and is not applied on its own; Model D's β0 to β3 are the coefficients that are. [verified]
+properties:
+  symbol: "beta_std_employment_density"
+  parameter_set: "Model D"
+  value: -0.143
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"
+  standing: verified
+links:
+  - target: ../model/clifton-2015-urban-context-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml
+    relationship: estimated-by
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

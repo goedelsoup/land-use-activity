@@ -1,19 +1,33 @@
 class: model
 label: Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates
 description: |
-  Nine regression models, each adjusting ITE vehicle trip rates by one built-environment
-  measure, with adjusted R² of 0.76–0.77. [verified] Source: [Clifton et al. 2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md).
-  In validation the models cut ITE's error at convenience markets from an MSE of 1121 to
+  Nine regression models, A to I, each adjusting ITE's weekday PM-peak vehicle trip rate by one
+  built-environment measure, with adjusted R² of 0.76–0.77. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Equation 2 and Table 9.
+  In verification the models cut ITE's error at convenience markets from an MSE of 1121 to
   36–45, and at drinking places from 30 to 8–24. [verified]
-  Only the standardized coefficients were read, so the model cannot yet be applied: the raw
-  coefficients and intercepts are [open].
+  Each model is its own parameter set, Model A to Model I, holding Table 9's intercept, two
+  land-use coefficients, built-environment coefficient and standardized coefficient. The
+  measures are highly correlated, so they were not combined, and the paper says a model may
+  not be valid outside Table 5's range of its measure. [verified]
+  The land-use coefficients are far larger than the built-environment ones: about −26 for a
+  convenience market and about +7 for a restaurant, against drinking places. [verified] So most
+  of the adjustment is a correction to ITE's rate for each land use, and the urban-context part
+  is the smaller term. [inference]
 properties:
   model_family: fitted-equation
   formulation: |
-    Vehicle trip rate regressed on land-use type and a single built-environment measure:
-    activity density, transit corridors, high-frequency bus lines, employment density, lot
-    coverage, bicycle facility length, rail within 0.5 mile, retail and service employment
-    index, or intersection density. [verified]
+    Adjustment = β0 + β1·DummyConvenience + β2·DummyRestaurant + β3·BE, where the adjustment
+    is the study's vehicle trip rate less ITE's, in vehicles per 1000 sq. ft. area, for the
+    weekday p.m. peak hour (5 to 6 p.m.). Drinking places are the base case. BE is one
+    measure over a 0.8 kilometer (0.5 mile) buffer: transit corridors (A), activity density
+    (B), high-frequency bus routes (C), employment density (D), lot coverage (E), length of
+    bike facilities (F), retail and service employment index (G), rail access (H) or
+    intersection density (I). Estimated by ordinary least squares on the pooled sample of 78
+    establishments. [verified]
+    Adjusted rate = ITE rate + Adjustment, as the paper applies the models in verification.
+    [verified]
+    Adjusted vehicle trips = adjusted rate × the site's floor area in 1000 sq. ft. [inference]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts

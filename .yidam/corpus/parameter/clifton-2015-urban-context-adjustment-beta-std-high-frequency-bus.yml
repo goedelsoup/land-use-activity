@@ -1,19 +1,20 @@
 class: parameter
 label: "Clifton 2015 urban-context adjustment beta_std_high_frequency_bus"
 description: |
-  Standardized coefficient on number of high-frequency bus lines, a parameter of the [Clifton
-  2015 urban-context adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.15.
+  Standardized coefficient on number of high-frequency bus routes in Model C of the [Clifton
+  2015 urban-context adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.150.
   [verified] Source: [Clifton et al.
-  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), standardized
-  coefficients, as read in the catalog entry. The raw coefficients and intercepts were not read,
-  so the value cannot be applied on its own. [verified]
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. It
+  compares the measure's weight in the adjustment with the other eight models' and is not
+  applied on its own; Model C's β0 to β3 are the coefficients that are. [verified]
 properties:
   symbol: "beta_std_high_frequency_bus"
-  value: -0.15
+  parameter_set: "Model C"
+  value: -0.150
   unit: "dimensionless"
   distribution: point
   basis: fitted
-  segment: "Portland establishments, weekday PM peak"
+  segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"
   standing: verified
 links:
   - target: ../model/clifton-2015-urban-context-adjustment.yml
