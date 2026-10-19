@@ -1,0 +1,44 @@
+class: finding
+label: Clifton et al. 2015 — PM-peak person trip rates per floor area did not differ across five Portland area types
+description: |
+  At 78 Portland-area establishments, the weekday p.m. peak hour (5 to 6 p.m.) person trip
+  rate per square foot of gross floor area was tested for differences across five area types,
+  from the central business district to suburban areas. One-way ANOVA failed to reject equal
+  means in every case: pooled, p = 0.652; convenience stores, p = 0.155; restaurants,
+  p = 0.121; drinking places, p = 0.189. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), §4.1 and footnote 4.
+  The authors read this as car and non-car trips being substitutes: context changes how
+  visitors arrive, not how many come. [verified]
+  A test that fails to reject does not show the rates equal, and the cells are small. Drinking
+  places were sampled in only three area types, and suburban town centers held 12
+  establishments in all. [inference] So the result is consistent with constant person trips
+  for small restaurants, bars and convenience markets in one region, and does not establish
+  it for other uses. [inference]
+  The test is stated in person trips per floor area, so the finding quantifies person trips.
+  [verified]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 0.652
+  effect_unit: p-value of a one-way ANOVA of weekday PM-peak person trip rates per square foot of gross floor area across five area types, pooled (F(4,73) = 0.62)
+  conditions: |
+    Portland, Oregon region, 2011; 39 high-turnover restaurants, 26 convenience markets and
+    13 drinking places, most under 3,000 sq ft gross floor area; area types from a k-means
+    clustering of the sample frame's built environment; 95 percent confidence. [verified]
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: clifton-2015-adjusting-ite-for-urban-context
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

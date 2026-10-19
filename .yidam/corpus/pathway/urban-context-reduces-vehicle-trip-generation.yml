@@ -20,7 +20,14 @@ description: |
   person-trip adjustment still over-predicted them by 64%. See
   [the NCHRP 758 finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
   [verified] That method assumes the visitor count does not change and only mode and
-  occupancy do. Whether infill sites also generate fewer person trips is [open].
+  occupancy do. [verified] Clifton et al. tested that assumption: at their 78 Portland
+  establishments, PM-peak person trip rates per floor area did not differ significantly
+  across five area types, for the three uses pooled or for any one. See
+  [the person-trip finding](../finding/clifton-2015-person-trip-rates-constant-across-area-types.yml).
+  [verified] That is consistent with the mechanism below for small restaurants, bars and
+  convenience markets, but a test that fails to reject does not show the rates equal.
+  [inference] Whether person trips stay constant at offices and other uses, as NCHRP 758
+  applies the assumption, is [open].
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
