@@ -8,7 +8,17 @@ description: |
   The method holds person trips per unit constant between ITE's suburban sites and the
   infill site. The report supports this mainly by assertion; its one test is 2000 Bay Area
   household trip rates across density categories, found not significant. [verified]
-  Whether a given infill site makes as many person trips as ITE's suburban sites is [open].
+  Whether a given infill site makes as many person trips as ITE's suburban sites is [open]
+  in general. Two tests elsewhere in the corpus bear on it. At 78 small Portland restaurants,
+  bars and convenience markets, person trip rates did not differ significantly across area
+  types; see [the Portland finding](../finding/clifton-2015-person-trip-rates-constant-across-area-types.yml).
+  [verified] At nine San Francisco and Oakland offices, ITE vehicle trips times each site's
+  car occupancy, which is Eq. 1 with no baseline non-auto trips, exceeded the actual person
+  trips at eight, by about 1.5 times summed; see
+  [the Caltrans office finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
+  [inference] So for office, one of the two uses the factors below cover, the step the
+  method holds constant was not constant at the one set of sites tested, and the method
+  would overstate person trips there before any mode shift is applied. [inference]
   It applies to sites in ITE/DWUT context zones CZ-3 to CZ-6. The site must be within ½ mile
   of rail, or ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours
   a day. [verified]
