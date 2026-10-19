@@ -1,6 +1,6 @@
 ---
 name: "BLS American Time Use Survey — 2025 Results (released 25 June 2026)"
-description: "Annual ATUS news release and tables for 2025: Table 1 (time per day and share engaged, by activity) and Table 4 (share of employed persons who worked, and hours worked, by day type). Read through a page-to-text fetch."
+description: "Annual ATUS news release and tables for 2025: Table 1 (time per day and share engaged, by activity), Table 4 (share of employed persons who worked, and hours worked, by day type) and Table 6 (work at the workplace and at home). Read through a page-to-text fetch."
 type: dataset
 obtained: true
 retrieved: 2026-10-18
@@ -17,6 +17,9 @@ location:
   - kind: url
     value: https://www.bls.gov/news.release/atus.tn.htm
     description: technical note, as read 2026-10-19
+  - kind: url
+    value: https://www.bls.gov/news.release/atus.t06.htm
+    description: Table 6, as read 2026-10-19
 ---
 
 U.S. Bureau of Labor Statistics, "American Time Use Survey — 2025 Results", released 25 June
@@ -51,3 +54,20 @@ percent are assigned to report about each weekend day." "Estimates for weekdays 
 of reports about Monday through Friday, excluding holidays." The average day "reflects an
 average distribution across all people in the reference population and all days of the week."
 The note speaks for this release, not for the Table A-3 series.
+
+**Table 6, employed persons 15+, "Total, 15 years and over" row** (read 2026-10-19, twice,
+and the two reads agree). Title: "Employed persons working at home, workplace, and time spent
+working at each location by full- and part-time status and sex, jobholding status, and
+educational attainment, 2025 annual averages". Numbers are in thousands.
+
+| Measure | Worked on an average day | At their workplace | At home |
+|---|---|---|---|
+| Number | 109,667 | 76,594 | 37,837 |
+| Percent | 65.5 of employed | 69.8 of those who worked | 34.5 of those who worked |
+| Average hours of work | 7.66 | 7.87 at workplace | 5.10 at home |
+
+Footnotes: "Individuals may have worked at more than one location." "Working at home includes
+any time people did work at home and is not restricted to people whose usual workplace is
+their home." The table has no weekday or weekend split; "an average day" is the annual
+average over all days. The release rounds the shares to 35 and 70 percent and gives no
+comparison with earlier years. The table's "workplace" is any workplace, not an office.
