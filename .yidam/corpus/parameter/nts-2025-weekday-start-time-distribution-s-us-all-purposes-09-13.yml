@@ -4,14 +4,17 @@ description: |
   Share of US person trips starting 09:00–13:00, a parameter of the [NTS 2025 start-time
   distribution](../model/nts-2025-weekday-start-time-distribution.yml): 23.4 percent. [verified]
   Source: [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md), Table 8-1.
-  Whether Table 8-1 covers weekdays only was not read, and is [open].
+  The table states no day type. The survey's travel days span "7 days of the week including
+  holidays" (Introduction, pp. 1–2) [verified], so the share is read as one of all days, not
+  weekdays. [inference] It is held for comparison with the English weekday shares, which it
+  does not match in day coverage. [inference]
 properties:
   symbol: "s_us_all_purposes_09_13"
   value: 23.4
   unit: "percent"
   distribution: point
   basis: derived
-  segment: "United States 2022, 9 a.m.–1 p.m., NHTS Table 8-1; day coverage not read"
+  segment: "United States 2022, 9 a.m.–1 p.m., NHTS Table 8-1; all days of the week (inferred)"
   standing: verified
 links:
   - target: ../model/nts-2025-weekday-start-time-distribution.yml
