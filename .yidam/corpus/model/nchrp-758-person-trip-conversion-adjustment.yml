@@ -19,6 +19,11 @@ description: |
   [inference] So for office, one of the two uses the factors below cover, the step the
   method holds constant was not constant at the one set of sites tested, and the method
   would overstate person trips there before any mode shift is applied. [inference]
+  At twelve apartment sites of the same study, ITE 222 and 223, the same step fell short of
+  the actual person trips, about 0.8 of them summed; see
+  [the Caltrans apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  [inference] The report's residential factors are for 220 and 223, so for 223 the method
+  would understate person trips at such sites before any mode shift. [inference]
   It applies to sites in ITE/DWUT context zones CZ-3 to CZ-6. The site must be within ½ mile
   of rail, or ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours
   a day. [verified]

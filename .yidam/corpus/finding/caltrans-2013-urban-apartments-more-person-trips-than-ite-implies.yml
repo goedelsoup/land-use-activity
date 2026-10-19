@@ -1,0 +1,62 @@
+class: finding
+label: Caltrans 2013 — at 12 California smart-growth apartment sites, actual peak-hour person trips exceeded ITE's vehicle trips times car occupancy
+description: |
+  At twelve mid- to high-density residential sites, ITE 222 and 223, in Los Angeles,
+  Pasadena, Oakland, Emeryville, San Francisco and Sacramento, counted in spring 2012, the
+  study set each site's actual peak-hour person trips against ITE's 2008 vehicle-trip
+  estimate multiplied by the site's own car occupancy, which assumes ITE's sites were all
+  reached by car. In the a.m. peak the ITE-based figure was the lower at eleven of twelve; in
+  the p.m. peak at eight of eleven, equal at one. [verified] Source: [Caltrans
+  2013](../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md),
+  Appendix E, Table 8, and Table 1 for the sites' cities.
+  Summed over the sites, the ITE-based person trips are 871 against 1,217 actual in the a.m.
+  peak, 0.72 times, and 980 against 1,189 in the p.m. peak, 0.82 times. Site ratios run from
+  0.21 to 1.15 in the a.m. peak and 0.32 to 1.53 in the p.m. peak. Without Terraces at Emery
+  Station, whose actual vehicle trips were about three times ITE's, the sums give 0.79 and
+  0.89. The report states no residential person-trip average; these are taken here from the
+  table's rows. [inference]
+  This runs the other way from the offices of the same study, where the ITE-based figure was
+  about 1.5 times actual; see [the office
+  finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
+  [inference] So the assumption that person trips stay at ITE's undercounts them at these
+  apartments and overcounts them at those offices. Neither use kept the person trips constant.
+  [inference] Why the apartments generated more is [open]. The report names economic
+  activity as a source of difference from ITE's sample, and says the percent occupancy of
+  residential sites was accounted for; ITE's own sites' car occupancy and non-auto share are
+  not known. [verified]
+  For vehicle trips the result is the pathway's: ITE's estimates were 1.4 times the actual
+  p.m.-peak vehicle trips at the residential sites, by the report's weighted average.
+  [verified]
+  The comparison is stated in person trips, so the finding quantifies person trips. [verified]
+properties:
+  measurement_method: person-intercept-survey
+  effect_value: 0.82
+  effect_unit: ratio of ITE-estimated to actual total person trips in the weekday PM peak hour, summed over 11 ITE 222 and 223 residential sites, ITE-estimated meaning ITE 2008 vehicle trips times each site's surveyed car occupancy
+  conditions: |
+    California smart-growth locations in Los Angeles, Pasadena, Oakland, Emeryville, San
+    Francisco and Sacramento, spring 2012; twelve residential buildings, ITE
+    land uses 222 and 223, eleven with p.m. data; door counts at every entrance, less
+    people who did not access the targeted use, and intercept surveys of at least 30 trips per period for
+    mode and car occupancy; ITE Trip Generation, 8th edition (2008). [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../urban-form/california-smart-growth-location.yml
+    relationship: observed-at
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

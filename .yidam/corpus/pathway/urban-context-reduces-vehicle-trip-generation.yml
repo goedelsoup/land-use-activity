@@ -39,6 +39,11 @@ description: |
   [the Caltrans office finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
   [verified] So at those offices person trips fell with context as well as car trips, and the
   assumption overstates them. [inference]
+  At twelve apartment sites in the same study it understates them: the ITE-based figure was
+  about 0.8 of actual person trips summed, and lower at eleven of twelve in the a.m. peak.
+  See [the Caltrans apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  [inference] So context changed how many people came as well as how, and the direction
+  differed by use. [inference]
 properties:
   mechanism: |
     Nearby residents and workers, and good transit, replace car arrivals with walking and
