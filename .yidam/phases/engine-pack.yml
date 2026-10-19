@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack
+type: Investigation
+input:
+  commit: 00dae6a916865c50ad1567afb7666da6ac95d965
+  manifest_sha256: 630ed58c17e454014288c108d63e5e3abb13b885118ee226b72e5558eb5c87b4
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
