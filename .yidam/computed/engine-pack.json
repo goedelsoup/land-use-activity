@@ -1,0 +1,2196 @@
+{
+  "pack_format": 1,
+  "corpus": "land-use-activity",
+  "corpus_commit": "ec461e9147a9e2e1ae38456824fda480eb5cf3c0",
+  "produced_by": {
+    "kind": "capability",
+    "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; scenarios, fixtures and effects are curated in the capability. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [
+    {
+      "node": "model/clifton-2015-urban-context-adjustment.yml",
+      "label": "Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/clifton-2015-urban-context-adjustment.yml",
+        "span": "Vehicle trip rate regressed on land-use type and a single built-environment measure:",
+        "tier_span": "index, or intersection density. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "clifton-2015",
+          "label": "clifton-2015-adjusting-ite-for-urban-context",
+          "parameters": [
+            {
+              "name": "beta_std_activity_density",
+              "symbol": "beta_std_activity_density",
+              "value": -0.149,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml",
+                "span": "value: -0.149",
+                "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.149. [verified]"
+              }
+            },
+            {
+              "name": "beta_std_high_frequency_bus",
+              "symbol": "beta_std_high_frequency_bus",
+              "value": -0.15,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml",
+                "span": "value: -0.15",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "beta_std_transit_corridors",
+              "symbol": "beta_std_transit_corridors",
+              "value": -0.153,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml",
+                "span": "value: -0.153",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/handy-2013-re-estimated-pm-adjustment.yml",
+      "label": "Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/handy-2013-re-estimated-pm-adjustment.yml",
+        "span": "SGF = Σ wᵢ · (xᵢ − meanᵢ) / sdᵢ over the same eight measures, with new weights and the",
+        "tier_span": "university dummy. Adjusted trips = ITE × exp(prediction). [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "caltrans-2013",
+          "label": "caltrans-2013-california-smart-growth-trip-generation-rates",
+          "parameters": [
+            {
+              "name": "adj_r2_pm",
+              "symbol": "adj_r2_pm",
+              "value": 0.486,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-adj-r2-pm.yml",
+                "span": "value: 0.486",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.486. [verified]"
+              }
+            },
+            {
+              "name": "mean_metered_parking_0_1mi",
+              "symbol": "mean_metered_parking_0_1mi",
+              "value": 0.35,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-mean-metered-parking-0-1mi.yml",
+                "span": "value: 0.35",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.35. [verified]"
+              }
+            },
+            {
+              "name": "mean_surface_parking_share",
+              "symbol": "mean_surface_parking_share",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-mean-surface-parking-share.yml",
+                "span": "value: 0.25",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.25. [verified]"
+              }
+            },
+            {
+              "name": "sd_metered_parking_0_1mi",
+              "symbol": "sd_metered_parking_0_1mi",
+              "value": 0.48,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-sd-metered-parking-0-1mi.yml",
+                "span": "value: 0.48",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.48. [verified]"
+              }
+            },
+            {
+              "name": "sd_surface_parking_share",
+              "symbol": "sd_surface_parking_share",
+              "value": 0.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-sd-surface-parking-share.yml",
+                "span": "value: 0.25",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.25. [verified]"
+              }
+            },
+            {
+              "name": "w_building_setback",
+              "symbol": "w_building_setback",
+              "value": -0.075,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-building-setback.yml",
+                "span": "value: -0.075",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_distance_to_cbd",
+              "symbol": "w_distance_to_cbd",
+              "value": -0.064,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-distance-to-cbd.yml",
+                "span": "value: -0.064",
+                "tier_span": "PM adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): -0.064. [verified]"
+              }
+            },
+            {
+              "name": "w_jobs_0_5mi",
+              "symbol": "w_jobs_0_5mi",
+              "value": 0.317,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-jobs-0-5mi.yml",
+                "span": "value: 0.317",
+                "tier_span": "PM adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.317. [verified]"
+              }
+            },
+            {
+              "name": "w_metered_parking_0_1mi",
+              "symbol": "w_metered_parking_0_1mi",
+              "value": 0.282,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-metered-parking-0-1mi.yml",
+                "span": "value: 0.282",
+                "tier_span": "0.282. [verified]"
+              }
+            },
+            {
+              "name": "w_pm_bus_stops_0_25mi",
+              "symbol": "w_pm_bus_stops_0_25mi",
+              "value": 0.221,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-pm-bus-stops-0-25mi.yml",
+                "span": "value: 0.221",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_pm_train_stops_0_5mi",
+              "symbol": "w_pm_train_stops_0_5mi",
+              "value": 0.111,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-pm-train-stops-0-5mi.yml",
+                "span": "value: 0.111",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_residential_population_0_5mi",
+              "symbol": "w_residential_population_0_5mi",
+              "value": 0.129,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-residential-population-0-5mi.yml",
+                "span": "value: 0.129",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_surface_parking_share",
+              "symbol": "w_surface_parking_share",
+              "value": -0.049,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-w-surface-parking-share.yml",
+                "span": "value: -0.049",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/handy-2013-smart-growth-adjustment.yml",
+      "label": "Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/handy-2013-smart-growth-adjustment.yml",
+        "span": "SGF = Σ wᵢ · (xᵢ − meanᵢ) / sdᵢ over the eight site measures, standardized by the 50 PM",
+        "tier_span": "multi-use set to 0 in application. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "caltrans-2013",
+          "label": "caltrans-2013-california-smart-growth-trip-generation-rates",
+          "parameters": [
+            {
+              "name": "adj_r2_am",
+              "symbol": "adj_r2_am",
+              "value": 0.294,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-adj-r2-am.yml",
+                "span": "value: 0.294",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.294. [verified]"
+              }
+            },
+            {
+              "name": "adj_r2_pm",
+              "symbol": "adj_r2_pm",
+              "value": 0.29,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-adj-r2-pm.yml",
+                "span": "value: 0.29",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.29. [verified]"
+              }
+            },
+            {
+              "name": "mean_metered_parking_0_1mi",
+              "symbol": "mean_metered_parking_0_1mi",
+              "value": 0.62,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-mean-metered-parking-0-1mi.yml",
+                "span": "value: 0.62",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.62. [verified]"
+              }
+            },
+            {
+              "name": "mean_surface_parking_share",
+              "symbol": "mean_surface_parking_share",
+              "value": 0.063,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-mean-surface-parking-share.yml",
+                "span": "value: 0.063",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.063. [verified]"
+              }
+            },
+            {
+              "name": "sd_metered_parking_0_1mi",
+              "symbol": "sd_metered_parking_0_1mi",
+              "value": 0.49,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-sd-metered-parking-0-1mi.yml",
+                "span": "value: 0.49",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.49. [verified]"
+              }
+            },
+            {
+              "name": "sd_surface_parking_share",
+              "symbol": "sd_surface_parking_share",
+              "value": 0.124,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-sd-surface-parking-share.yml",
+                "span": "value: 0.124",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.124. [verified]"
+              }
+            },
+            {
+              "name": "w_building_setback",
+              "symbol": "w_building_setback",
+              "value": -0.167,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-building-setback.yml",
+                "span": "value: -0.167",
+                "tier_span": "smart-growth adjustment](../model/handy-2013-smart-growth-adjustment.yml): -0.167. [verified]"
+              }
+            },
+            {
+              "name": "w_distance_to_cbd",
+              "symbol": "w_distance_to_cbd",
+              "value": -0.138,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-distance-to-cbd.yml",
+                "span": "value: -0.138",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): -0.138. [verified]"
+              }
+            },
+            {
+              "name": "w_jobs_0_5mi",
+              "symbol": "w_jobs_0_5mi",
+              "value": 0.324,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-jobs-0-5mi.yml",
+                "span": "value: 0.324",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.324. [verified]"
+              }
+            },
+            {
+              "name": "w_metered_parking_0_1mi",
+              "symbol": "w_metered_parking_0_1mi",
+              "value": 0.184,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-metered-parking-0-1mi.yml",
+                "span": "value: 0.184",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_pm_bus_stops_0_25mi",
+              "symbol": "w_pm_bus_stops_0_25mi",
+              "value": 0.227,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-pm-bus-stops-0-25mi.yml",
+                "span": "value: 0.227",
+                "tier_span": "smart-growth adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.227. [verified]"
+              }
+            },
+            {
+              "name": "w_pm_train_stops_0_5mi",
+              "symbol": "w_pm_train_stops_0_5mi",
+              "value": 0.053,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-pm-train-stops-0-5mi.yml",
+                "span": "value: 0.053",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_residential_population_0_5mi",
+              "symbol": "w_residential_population_0_5mi",
+              "value": 0.099,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-residential-population-0-5mi.yml",
+                "span": "value: 0.099",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "w_surface_parking_share",
+              "symbol": "w_surface_parking_share",
+              "value": -0.08,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-w-surface-parking-share.yml",
+                "span": "value: -0.08",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/nchrp-684-internal-capture-estimator.yml",
+      "label": "NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/nchrp-684-internal-capture-estimator.yml",
+        "span": "1. Screen: one integrated MXD, 3+ of office/retail/restaurant/residential/cinema/hotel,",
+        "tier_span": "[verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "nchrp-684-2011",
+          "label": "nchrp-684-2011-internal-trip-capture",
+          "parameters": [
+            {
+              "name": "ite_suburban_non_auto_share",
+              "symbol": "ite_suburban_non_auto_share",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-ite-suburban-non-auto-share.yml",
+                "span": "value: 0.02",
+                "tier_span": "0.02. [verified]"
+              }
+            },
+            {
+              "name": "prox_factor_floor",
+              "symbol": "prox_factor_floor",
+              "value": 0.1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-factor-floor.yml",
+                "span": "value: 0.1",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.1. [verified]"
+              }
+            },
+            {
+              "name": "prox_office_residential_to_retail_restaurant_far_intercept",
+              "symbol": "prox_office_residential_to_retail_restaurant_far_intercept",
+              "value": 1.52,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-far-intercept.yml",
+                "span": "value: 1.52",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 1.52. [verified]"
+              }
+            },
+            {
+              "name": "prox_office_residential_to_retail_restaurant_near_intercept",
+              "symbol": "prox_office_residential_to_retail_restaurant_near_intercept",
+              "value": 1.06,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-near-intercept.yml",
+                "span": "value: 1.06",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 1.06. [verified]"
+              }
+            },
+            {
+              "name": "prox_to_residential_intercept",
+              "symbol": "prox_to_residential_intercept",
+              "value": 1.23,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-to-residential-intercept.yml",
+                "span": "value: 1.23",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_hotel_from_office",
+              "symbol": "r_enter_am_hotel_from_office",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-hotel-from-office.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_hotel_from_residential",
+              "symbol": "r_enter_am_hotel_from_residential",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-hotel-from-residential.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_hotel_from_restaurant",
+              "symbol": "r_enter_am_hotel_from_restaurant",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-hotel-from-restaurant.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_hotel_from_retail",
+              "symbol": "r_enter_am_hotel_from_retail",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-hotel-from-retail.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_office_from_hotel",
+              "symbol": "r_enter_am_office_from_hotel",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-office-from-hotel.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_office_from_residential",
+              "symbol": "r_enter_am_office_from_residential",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-office-from-residential.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_office_from_restaurant",
+              "symbol": "r_enter_am_office_from_restaurant",
+              "value": 0.14,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-office-from-restaurant.yml",
+                "span": "value: 0.14",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.14. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_office_from_retail",
+              "symbol": "r_enter_am_office_from_retail",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-office-from-retail.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_residential_from_hotel",
+              "symbol": "r_enter_am_residential_from_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-residential-from-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_residential_from_office",
+              "symbol": "r_enter_am_residential_from_office",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-residential-from-office.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_residential_from_restaurant",
+              "symbol": "r_enter_am_residential_from_restaurant",
+              "value": 0.05,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-residential-from-restaurant.yml",
+                "span": "value: 0.05",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.05. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_residential_from_retail",
+              "symbol": "r_enter_am_residential_from_retail",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-residential-from-retail.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_restaurant_from_hotel",
+              "symbol": "r_enter_am_restaurant_from_hotel",
+              "value": 0.06,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-restaurant-from-hotel.yml",
+                "span": "value: 0.06",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.06. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_restaurant_from_office",
+              "symbol": "r_enter_am_restaurant_from_office",
+              "value": 0.23,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-restaurant-from-office.yml",
+                "span": "value: 0.23",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.23. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_restaurant_from_residential",
+              "symbol": "r_enter_am_restaurant_from_residential",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-restaurant-from-residential.yml",
+                "span": "value: 0.2",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.2. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_restaurant_from_retail",
+              "symbol": "r_enter_am_restaurant_from_retail",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-restaurant-from-retail.yml",
+                "span": "value: 0.5",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.5. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_retail_from_hotel",
+              "symbol": "r_enter_am_retail_from_hotel",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-retail-from-hotel.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_retail_from_office",
+              "symbol": "r_enter_am_retail_from_office",
+              "value": 0.32,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-retail-from-office.yml",
+                "span": "value: 0.32",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.32. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_retail_from_residential",
+              "symbol": "r_enter_am_retail_from_residential",
+              "value": 0.17,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-retail-from-residential.yml",
+                "span": "value: 0.17",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.17. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_am_retail_from_restaurant",
+              "symbol": "r_enter_am_retail_from_restaurant",
+              "value": 0.08,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-am-retail-from-restaurant.yml",
+                "span": "value: 0.08",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.08. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_cinema_from_hotel",
+              "symbol": "r_enter_pm_cinema_from_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-cinema-from-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_cinema_from_office",
+              "symbol": "r_enter_pm_cinema_from_office",
+              "value": 0.01,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-cinema-from-office.yml",
+                "span": "value: 0.01",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.01. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_cinema_from_residential",
+              "symbol": "r_enter_pm_cinema_from_residential",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-cinema-from-residential.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_cinema_from_restaurant",
+              "symbol": "r_enter_pm_cinema_from_restaurant",
+              "value": 0.32,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-cinema-from-restaurant.yml",
+                "span": "value: 0.32",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.32. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_cinema_from_retail",
+              "symbol": "r_enter_pm_cinema_from_retail",
+              "value": 0.26,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-cinema-from-retail.yml",
+                "span": "value: 0.26",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.26. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_hotel_from_cinema",
+              "symbol": "r_enter_pm_hotel_from_cinema",
+              "value": 0.01,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-hotel-from-cinema.yml",
+                "span": "value: 0.01",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.01. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_hotel_from_office",
+              "symbol": "r_enter_pm_hotel_from_office",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-hotel-from-office.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_hotel_from_residential",
+              "symbol": "r_enter_pm_hotel_from_residential",
+              "value": 0.12,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-hotel-from-residential.yml",
+                "span": "value: 0.12",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.12. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_hotel_from_restaurant",
+              "symbol": "r_enter_pm_hotel_from_restaurant",
+              "value": 0.71,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-hotel-from-restaurant.yml",
+                "span": "value: 0.71",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.71. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_hotel_from_retail",
+              "symbol": "r_enter_pm_hotel_from_retail",
+              "value": 0.17,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-hotel-from-retail.yml",
+                "span": "value: 0.17",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.17. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_office_from_cinema",
+              "symbol": "r_enter_pm_office_from_cinema",
+              "value": 0.06,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-office-from-cinema.yml",
+                "span": "value: 0.06",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.06. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_office_from_hotel",
+              "symbol": "r_enter_pm_office_from_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-office-from-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_office_from_residential",
+              "symbol": "r_enter_pm_office_from_residential",
+              "value": 0.57,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-office-from-residential.yml",
+                "span": "value: 0.57",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.57. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_office_from_restaurant",
+              "symbol": "r_enter_pm_office_from_restaurant",
+              "value": 0.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-office-from-restaurant.yml",
+                "span": "value: 0.3",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.3. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_office_from_retail",
+              "symbol": "r_enter_pm_office_from_retail",
+              "value": 0.31,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-office-from-retail.yml",
+                "span": "value: 0.31",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.31. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_residential_from_cinema",
+              "symbol": "r_enter_pm_residential_from_cinema",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-residential-from-cinema.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_residential_from_hotel",
+              "symbol": "r_enter_pm_residential_from_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-residential-from-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_residential_from_office",
+              "symbol": "r_enter_pm_residential_from_office",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-residential-from-office.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_residential_from_restaurant",
+              "symbol": "r_enter_pm_residential_from_restaurant",
+              "value": 0.16,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-residential-from-restaurant.yml",
+                "span": "value: 0.16",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.16. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_residential_from_retail",
+              "symbol": "r_enter_pm_residential_from_retail",
+              "value": 0.46,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-residential-from-retail.yml",
+                "span": "value: 0.46",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.46. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_restaurant_from_cinema",
+              "symbol": "r_enter_pm_restaurant_from_cinema",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-restaurant-from-cinema.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_restaurant_from_hotel",
+              "symbol": "r_enter_pm_restaurant_from_hotel",
+              "value": 0.05,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-restaurant-from-hotel.yml",
+                "span": "value: 0.05",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.05. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_restaurant_from_office",
+              "symbol": "r_enter_pm_restaurant_from_office",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-restaurant-from-office.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_restaurant_from_residential",
+              "symbol": "r_enter_pm_restaurant_from_residential",
+              "value": 0.14,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-restaurant-from-residential.yml",
+                "span": "value: 0.14",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.14. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_restaurant_from_retail",
+              "symbol": "r_enter_pm_restaurant_from_retail",
+              "value": 0.29,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-restaurant-from-retail.yml",
+                "span": "value: 0.29",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.29. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_retail_from_cinema",
+              "symbol": "r_enter_pm_retail_from_cinema",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-retail-from-cinema.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_retail_from_hotel",
+              "symbol": "r_enter_pm_retail_from_hotel",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-retail-from-hotel.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_retail_from_office",
+              "symbol": "r_enter_pm_retail_from_office",
+              "value": 0.08,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-retail-from-office.yml",
+                "span": "value: 0.08",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.08. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_retail_from_residential",
+              "symbol": "r_enter_pm_retail_from_residential",
+              "value": 0.1,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-retail-from-residential.yml",
+                "span": "value: 0.1",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.1. [verified]"
+              }
+            },
+            {
+              "name": "r_enter_pm_retail_from_restaurant",
+              "symbol": "r_enter_pm_retail_from_restaurant",
+              "value": 0.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-enter-pm-retail-from-restaurant.yml",
+                "span": "value: 0.5",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.5. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_hotel_to_office",
+              "symbol": "r_exit_am_hotel_to_office",
+              "value": 0.75,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-hotel-to-office.yml",
+                "span": "value: 0.75",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.75. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_hotel_to_residential",
+              "symbol": "r_exit_am_hotel_to_residential",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-hotel-to-residential.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_hotel_to_restaurant",
+              "symbol": "r_exit_am_hotel_to_restaurant",
+              "value": 0.09,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-hotel-to-restaurant.yml",
+                "span": "value: 0.09",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.09. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_hotel_to_retail",
+              "symbol": "r_exit_am_hotel_to_retail",
+              "value": 0.14,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-hotel-to-retail.yml",
+                "span": "value: 0.14",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.14. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_office_to_hotel",
+              "symbol": "r_exit_am_office_to_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-office-to-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_office_to_residential",
+              "symbol": "r_exit_am_office_to_residential",
+              "value": 0.01,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-office-to-residential.yml",
+                "span": "value: 0.01",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.01. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_office_to_restaurant",
+              "symbol": "r_exit_am_office_to_restaurant",
+              "value": 0.63,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-office-to-restaurant.yml",
+                "span": "value: 0.63",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.63. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_office_to_retail",
+              "symbol": "r_exit_am_office_to_retail",
+              "value": 0.28,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-office-to-retail.yml",
+                "span": "value: 0.28",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.28. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_residential_to_hotel",
+              "symbol": "r_exit_am_residential_to_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-residential-to-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_residential_to_office",
+              "symbol": "r_exit_am_residential_to_office",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-residential-to-office.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_residential_to_restaurant",
+              "symbol": "r_exit_am_residential_to_restaurant",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-residential-to-restaurant.yml",
+                "span": "value: 0.2",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.2. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_residential_to_retail",
+              "symbol": "r_exit_am_residential_to_retail",
+              "value": 0.01,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-residential-to-retail.yml",
+                "span": "value: 0.01",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.01. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_restaurant_to_hotel",
+              "symbol": "r_exit_am_restaurant_to_hotel",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-restaurant-to-hotel.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_restaurant_to_office",
+              "symbol": "r_exit_am_restaurant_to_office",
+              "value": 0.31,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-restaurant-to-office.yml",
+                "span": "value: 0.31",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.31. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_restaurant_to_residential",
+              "symbol": "r_exit_am_restaurant_to_residential",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-restaurant-to-residential.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_restaurant_to_retail",
+              "symbol": "r_exit_am_restaurant_to_retail",
+              "value": 0.14,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-restaurant-to-retail.yml",
+                "span": "value: 0.14",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.14. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_retail_to_hotel",
+              "symbol": "r_exit_am_retail_to_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-retail-to-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_retail_to_office",
+              "symbol": "r_exit_am_retail_to_office",
+              "value": 0.29,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-retail-to-office.yml",
+                "span": "value: 0.29",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.29. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_retail_to_residential",
+              "symbol": "r_exit_am_retail_to_residential",
+              "value": 0.14,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-retail-to-residential.yml",
+                "span": "value: 0.14",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.14. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_am_retail_to_restaurant",
+              "symbol": "r_exit_am_retail_to_restaurant",
+              "value": 0.13,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-am-retail-to-restaurant.yml",
+                "span": "value: 0.13",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.13. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_cinema_to_hotel",
+              "symbol": "r_exit_pm_cinema_to_hotel",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-cinema-to-hotel.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_cinema_to_office",
+              "symbol": "r_exit_pm_cinema_to_office",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-cinema-to-office.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_cinema_to_residential",
+              "symbol": "r_exit_pm_cinema_to_residential",
+              "value": 0.08,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-cinema-to-residential.yml",
+                "span": "value: 0.08",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.08. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_cinema_to_restaurant",
+              "symbol": "r_exit_pm_cinema_to_restaurant",
+              "value": 0.31,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-cinema-to-restaurant.yml",
+                "span": "value: 0.31",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.31. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_cinema_to_retail",
+              "symbol": "r_exit_pm_cinema_to_retail",
+              "value": 0.21,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-cinema-to-retail.yml",
+                "span": "value: 0.21",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.21. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_hotel_to_cinema",
+              "symbol": "r_exit_pm_hotel_to_cinema",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-hotel-to-cinema.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_hotel_to_office",
+              "symbol": "r_exit_pm_hotel_to_office",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-hotel-to-office.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_hotel_to_residential",
+              "symbol": "r_exit_pm_hotel_to_residential",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-hotel-to-residential.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_hotel_to_restaurant",
+              "symbol": "r_exit_pm_hotel_to_restaurant",
+              "value": 0.68,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-hotel-to-restaurant.yml",
+                "span": "value: 0.68",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.68. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_hotel_to_retail",
+              "symbol": "r_exit_pm_hotel_to_retail",
+              "value": 0.16,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-hotel-to-retail.yml",
+                "span": "value: 0.16",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.16. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_office_to_cinema",
+              "symbol": "r_exit_pm_office_to_cinema",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-office-to-cinema.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_office_to_hotel",
+              "symbol": "r_exit_pm_office_to_hotel",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-office-to-hotel.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_office_to_residential",
+              "symbol": "r_exit_pm_office_to_residential",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-office-to-residential.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_office_to_restaurant",
+              "symbol": "r_exit_pm_office_to_restaurant",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-office-to-restaurant.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_office_to_retail",
+              "symbol": "r_exit_pm_office_to_retail",
+              "value": 0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-office-to-retail.yml",
+                "span": "value: 0.2",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.2. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_residential_to_cinema",
+              "symbol": "r_exit_pm_residential_to_cinema",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-residential-to-cinema.yml",
+                "span": "value: 0.0",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.0. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_residential_to_hotel",
+              "symbol": "r_exit_pm_residential_to_hotel",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-residential-to-hotel.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_residential_to_office",
+              "symbol": "r_exit_pm_residential_to_office",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-residential-to-office.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_residential_to_restaurant",
+              "symbol": "r_exit_pm_residential_to_restaurant",
+              "value": 0.21,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-residential-to-restaurant.yml",
+                "span": "value: 0.21",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.21. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_residential_to_retail",
+              "symbol": "r_exit_pm_residential_to_retail",
+              "value": 0.42,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-residential-to-retail.yml",
+                "span": "value: 0.42",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.42. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_restaurant_to_cinema",
+              "symbol": "r_exit_pm_restaurant_to_cinema",
+              "value": 0.08,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-restaurant-to-cinema.yml",
+                "span": "value: 0.08",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.08. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_restaurant_to_hotel",
+              "symbol": "r_exit_pm_restaurant_to_hotel",
+              "value": 0.07,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-restaurant-to-hotel.yml",
+                "span": "value: 0.07",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.07. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_restaurant_to_office",
+              "symbol": "r_exit_pm_restaurant_to_office",
+              "value": 0.03,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-restaurant-to-office.yml",
+                "span": "value: 0.03",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.03. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_restaurant_to_residential",
+              "symbol": "r_exit_pm_restaurant_to_residential",
+              "value": 0.18,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-restaurant-to-residential.yml",
+                "span": "value: 0.18",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.18. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_restaurant_to_retail",
+              "symbol": "r_exit_pm_restaurant_to_retail",
+              "value": 0.41,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-restaurant-to-retail.yml",
+                "span": "value: 0.41",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.41. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_retail_to_cinema",
+              "symbol": "r_exit_pm_retail_to_cinema",
+              "value": 0.04,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-retail-to-cinema.yml",
+                "span": "value: 0.04",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.04. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_retail_to_hotel",
+              "symbol": "r_exit_pm_retail_to_hotel",
+              "value": 0.05,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-retail-to-hotel.yml",
+                "span": "value: 0.05",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.05. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_retail_to_office",
+              "symbol": "r_exit_pm_retail_to_office",
+              "value": 0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-retail-to-office.yml",
+                "span": "value: 0.02",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.02. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_retail_to_residential",
+              "symbol": "r_exit_pm_retail_to_residential",
+              "value": 0.26,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-retail-to-residential.yml",
+                "span": "value: 0.26",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.26. [verified]"
+              }
+            },
+            {
+              "name": "r_exit_pm_retail_to_restaurant",
+              "symbol": "r_exit_pm_retail_to_restaurant",
+              "value": 0.29,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-r-exit-pm-retail-to-restaurant.yml",
+                "span": "value: 0.29",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.29. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+      "label": "NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+        "span": "PersonTrips_base = VehTrips_ITE × Occ_base / (1 − Transit_base − WalkBike_base)   (Eq. 1)",
+        "tier_span": "[verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "table-4-3",
+          "label": "Table 4.3 (nchrp-758-2013-infill-trip-generation)",
+          "parameters": [
+            {
+              "name": "transit_infill_710_bus_table_4_3",
+              "symbol": "Transit_infill_710_bus",
+              "value": 0.224,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-4-3.yml",
+                "span": "value: 0.224",
+                "tier_span": "0.224. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_710_rail_table_4_3",
+              "symbol": "Transit_infill_710_rail",
+              "value": 0.206,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-rail-table-4-3.yml",
+                "span": "value: 0.206",
+                "tier_span": "0.206. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_bus_table_4_3",
+              "symbol": "Transit_infill_820_bus",
+              "value": 0.107,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-bus-table-4-3.yml",
+                "span": "value: 0.107",
+                "tier_span": "0.107. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_rail_table_4_3",
+              "symbol": "Transit_infill_820_rail",
+              "value": 0.117,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-rail-table-4-3.yml",
+                "span": "value: 0.117",
+                "tier_span": "0.117. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_bus_table_4_3",
+              "symbol": "WalkBike_infill_710_bus",
+              "value": 0.087,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-4-3.yml",
+                "span": "value: 0.087",
+                "tier_span": "0.087. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_rail_table_4_3",
+              "symbol": "WalkBike_infill_710_rail",
+              "value": 0.094,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-rail-table-4-3.yml",
+                "span": "value: 0.094",
+                "tier_span": "0.094. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_bus_table_4_3",
+              "symbol": "WalkBike_infill_820_bus",
+              "value": 0.153,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-bus-table-4-3.yml",
+                "span": "value: 0.153",
+                "tier_span": "0.153. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_rail_table_4_3",
+              "symbol": "WalkBike_infill_820_rail",
+              "value": 0.163,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-rail-table-4-3.yml",
+                "span": "value: 0.163",
+                "tier_span": "0.163. [verified]"
+              }
+            },
+            {
+              "name": "transit_base",
+              "symbol": "Transit_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_base",
+              "symbol": "WalkBike_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "table-5-1",
+          "label": "Table 5.1 (nchrp-758-2013-infill-trip-generation)",
+          "parameters": [
+            {
+              "name": "transit_infill_710_bus_table_5_1",
+              "symbol": "Transit_infill_710_bus",
+              "value": 0.31,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-5-1.yml",
+                "span": "value: 0.31",
+                "tier_span": "0.31. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_710_rail_table_5_1",
+              "symbol": "Transit_infill_710_rail",
+              "value": 0.356,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-rail-table-5-1.yml",
+                "span": "value: 0.356",
+                "tier_span": "0.356. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_bus_table_5_1",
+              "symbol": "Transit_infill_820_bus",
+              "value": 0.135,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-bus-table-5-1.yml",
+                "span": "value: 0.135",
+                "tier_span": "0.135. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_rail_table_5_1",
+              "symbol": "Transit_infill_820_rail",
+              "value": 0.165,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-rail-table-5-1.yml",
+                "span": "value: 0.165",
+                "tier_span": "0.165. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_bus_table_5_1",
+              "symbol": "WalkBike_infill_710_bus",
+              "value": 0.104,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-5-1.yml",
+                "span": "value: 0.104",
+                "tier_span": "0.104. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_rail_table_5_1",
+              "symbol": "WalkBike_infill_710_rail",
+              "value": 0.125,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-rail-table-5-1.yml",
+                "span": "value: 0.125",
+                "tier_span": "0.125. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_bus_table_5_1",
+              "symbol": "WalkBike_infill_820_bus",
+              "value": 0.19,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-bus-table-5-1.yml",
+                "span": "value: 0.19",
+                "tier_span": "0.19. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_rail_table_5_1",
+              "symbol": "WalkBike_infill_820_rail",
+              "value": 0.228,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-rail-table-5-1.yml",
+                "span": "value: 0.228",
+                "tier_span": "0.228. [verified]"
+              }
+            },
+            {
+              "name": "transit_base",
+              "symbol": "Transit_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_base",
+              "symbol": "WalkBike_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "density-decreases-vmt",
+      "cause": "built-environment-dimension/density.yml",
+      "mechanism": "pathway/density-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/density-reduces-vmt.yml",
+        "span": "The sign is agreed.",
+        "tier_span": "weighted average across 9 studies is −0.04. [verified]"
+      }
+    },
+    {
+      "id": "destination-accessibility-decreases-vmt",
+      "cause": "built-environment-dimension/destination-accessibility.yml",
+      "mechanism": "pathway/destination-accessibility-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/destination-accessibility-reduces-vmt.yml",
+        "span": "This is the strongest and least disputed of the D effects.",
+        "tier_span": "and −0.22 for distance to downtown across 3. [verified]"
+      }
+    },
+    {
+      "id": "land-use-mix-vmt-sign-disputed",
+      "cause": "built-environment-dimension/diversity.yml",
+      "mechanism": "pathway/land-use-mix-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "mixed",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/land-use-mix-reduces-vmt.yml",
+        "span": "This is the one D for which the two meta-analyses disagree on the sign.",
+        "tier_span": "self-selection. [verified]",
+        "note": "−0.09 uncontrolled; +0.03 and +0.11 controlling for self-selection."
+      }
+    },
+    {
+      "id": "mixed-uses-decrease-external-trip-ends",
+      "cause": "built-environment-dimension/diversity.yml",
+      "mechanism": "pathway/mixed-uses-internalize-trips.yml",
+      "measure": "activity-measure/vehicle-trip-ends.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/mixed-uses-internalize-trips.yml",
+        "span": "the site produces fewer external vehicle trip ends than the sum of its uses' single-use",
+        "tier_span": "rates. [verified]"
+      }
+    },
+    {
+      "id": "activity-density-decreases-site-trip-ends",
+      "cause": "built-environment-dimension/density.yml",
+      "mechanism": "pathway/urban-context-reduces-vehicle-trip-generation.yml",
+      "measure": "activity-measure/vehicle-trip-ends.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/urban-context-reduces-vehicle-trip-generation.yml",
+        "span": "Portland, transit corridors, high-frequency bus routes and activity density all lowered",
+        "tier_span": "vehicle trip rates, and ITE over-predicted at convenience markets by 195%. [verified]"
+      }
+    },
+    {
+      "id": "transit-service-decreases-site-trip-ends",
+      "cause": "built-environment-dimension/distance-to-transit.yml",
+      "mechanism": "pathway/urban-context-reduces-vehicle-trip-generation.yml",
+      "measure": "activity-measure/vehicle-trip-ends.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/urban-context-reduces-vehicle-trip-generation.yml",
+        "span": "Portland, transit corridors, high-frequency bus routes and activity density all lowered",
+        "tier_span": "vehicle trip rates, and ITE over-predicted at convenience markets by 195%. [verified]",
+        "note": "Transit corridors and high-frequency bus routes are the transit measures; the pathway files them under distance to transit."
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "smart-growth-residential-site-at-mean-sgf",
+      "kind": "smart-growth-site",
+      "parameters": []
+    },
+    {
+      "id": "smart-growth-office-site-at-mean-sgf",
+      "kind": "smart-growth-site",
+      "parameters": []
+    },
+    {
+      "id": "los-angeles-office-site",
+      "kind": "smart-growth-site",
+      "parameters": []
+    },
+    {
+      "id": "dc-office-near-rail-no-baseline-data",
+      "kind": "infill-site",
+      "parameters": []
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "handy-residential-at-mean-sgf",
+      "finding": "model/handy-2013-smart-growth-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/handy-2013-smart-growth-adjustment.yml",
+      "parameter_sets": [
+        "caltrans-2013"
+      ],
+      "scenario": "smart-growth-residential-site-at-mean-sgf",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.61,
+        "stated": "0.61",
+        "unit": "1",
+        "tier": "inference",
+        "source": {
+          "node": "model/handy-2013-smart-growth-adjustment.yml",
+          "span": "The model then predicts PM vehicle trips at exp(−0.491) ≈ 0.61 of",
+          "tier_span": "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]",
+          "note": "PM peak, smart-growth factor at zero, its mean over the 50 calibration sites. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    },
+    {
+      "id": "handy-office-at-mean-sgf",
+      "finding": "model/handy-2013-smart-growth-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/handy-2013-smart-growth-adjustment.yml",
+      "parameter_sets": [
+        "caltrans-2013"
+      ],
+      "scenario": "smart-growth-office-site-at-mean-sgf",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.36,
+        "stated": "0.36",
+        "unit": "1",
+        "tier": "inference",
+        "source": {
+          "node": "model/handy-2013-smart-growth-adjustment.yml",
+          "span": "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]",
+          "note": "PM peak, smart-growth factor at zero, its mean over the 50 calibration sites. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    },
+    {
+      "id": "handy-los-angeles-office",
+      "finding": "model/handy-2013-smart-growth-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/handy-2013-smart-growth-adjustment.yml",
+      "parameter_sets": [
+        "caltrans-2013"
+      ],
+      "scenario": "los-angeles-office-site",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.28,
+        "stated": "0.28",
+        "unit": "1",
+        "tier": "verified",
+        "source": {
+          "node": "model/handy-2013-smart-growth-adjustment.yml",
+          "span": "≈ 0.28. That matches the report's PM output for the site, 0.28 against an observed 0.32.",
+          "tier_span": "0.28 against an observed 0.32.\n  [verified]",
+          "note": "The LA office site's smart-growth factor is 1.723; the 0.32 is the count, not a target. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    },
+    {
+      "id": "handy-re-estimated-office-at-mean-sgf",
+      "finding": "model/handy-2013-re-estimated-pm-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/handy-2013-re-estimated-pm-adjustment.yml",
+      "parameter_sets": [
+        "caltrans-2013"
+      ],
+      "scenario": "smart-growth-office-site-at-mean-sgf",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.44,
+        "stated": "0.44",
+        "unit": "1",
+        "tier": "inference",
+        "source": {
+          "node": "model/handy-2013-re-estimated-pm-adjustment.yml",
+          "span": "exp(0.03 − 0.85) ≈ 0.44 of ITE, against ≈ 0.36 from the original model. [inference]",
+          "note": "PM peak, smart-growth factor at its sample mean of zero over the 114 sites. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    },
+    {
+      "id": "nchrp-758-dc-office-near-rail",
+      "finding": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+      "kind": "derivation",
+      "model": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+      "parameter_sets": [
+        "table-5-1"
+      ],
+      "scenario": "dc-office-near-rail-no-baseline-data",
+      "measure": "ratio_to_ite_vehicle_trips",
+      "target": {
+        "value": 0.46,
+        "stated": "0.46",
+        "unit": "1",
+        "tier": "inference",
+        "source": {
+          "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
+          "span": "gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference]",
+          "note": "Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero baseline non-auto trips. Both occupancies are persons per vehicle, which the pack does not carry. A ratio of the adjusted to the ITE estimate of PM-peak vehicle trips, so of like counts."
+        }
+      }
+    }
+  ]
+}
