@@ -30,7 +30,11 @@ description: |
   separate them. It is not a person-trip rate per 1,000 sq ft, so it does not test whether an
   urban office makes as many person trips per unit of floor area as a suburban one.
   [inference] The ratio rises with the setting's urbanity, as fewer of the person trips come
-  by car. [inference] The vehicle-trip rates for the denser settings were not read. [open]
+  by car. [inference] ITE's own modal appendix gives person-trip rates per 1,000 sq ft for
+  General Urban/Suburban offices only, 1.50 in the p.m. peak; see [the ITE person-trip
+  rate](../trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml). [verified] The
+  vehicle-trip rates for the denser settings, which with these ratios would give person trips
+  per 1,000 sq ft there, were not found. [open]
 properties:
   measurement_method: person-intercept-survey
   effect_value: 1.3
