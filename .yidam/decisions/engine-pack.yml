@@ -217,8 +217,10 @@ rationale: |
   would come in if the schema or the corpus changed.
   Gaps noted, not patched. The nodes were not edited to make spans fit. These are candidate
   [open] questions for later phases:
-  - the ITE average-rate model's formulation property carries no claim tag, so the model
-    and its two fitted-curve coefficients are left out;
+  - the ITE average-rate model was left out at 864f496 for an untagged formulation. Its
+    formulation is now tagged, and the model and its two fitted-curve coefficients come in;
+    its three average rates, in vehicle trip ends per dwelling unit, per 1,000 sq ft GFA and
+    per 1,000 sq ft GLA, are left out on unit, so the pack has the curve but not the rates;
   - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
     slopes, or the corpus should state equivalents, is for city-engine's schema and is not
     decided here. It took percent, feet and miles at 097b804, log ratios, persons per
