@@ -19,9 +19,17 @@ description: |
   2007–11 at each hour. [inference] This is arithmetic on the two tables. Its profile points
   hold both years as separate sets at the same hours, told apart by segment. [verified] The
   peak is at 10 AM with a 3 PM shoulder in both. [inference] This is read off the two tables.
-  ATUS counts work wherever it is done, so neither table shows how much of it moved from the
-  office to home after 2020. How much of the work share is at the office, and at what hours,
-  is [open].
+  Table A-3 counts work wherever it is done. Table 6 of the annual release splits it between
+  the workplace and home. Of employed people who worked on an average day in 2019, 81.9%
+  worked at their workplace, for 7.86 hours, and 23.7% at home, for 3.27 hours. In 2025 the
+  figures were 69.8% at the workplace, for 7.87 hours, and 34.5% at home, for 5.10 hours. Some
+  people worked at both. [verified] Source: [ATUS
+  2019](../../catalog/bls-atus-2019-results.md) and [ATUS
+  2025](../../catalog/bls-atus-2025-results.md), Table 6. Weighted by hours, the workplace
+  held about 84% of work time in 2019 and 72% in 2025, and home about 10% and 23%. The table
+  does not place the other 5% or so. [inference] This is arithmetic on the two tables. Table 6
+  has no hourly or day-type split, and its workplace is any workplace, not an office. How much
+  of the work share is at an office, and at what hours, is [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -44,6 +52,8 @@ links:
   - target: ../../catalog/bls-atus-a3-2025-activities-by-time-of-day.md
     relationship: cites
   - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2019-results.md
     relationship: cites
   - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
     relationship: cites
