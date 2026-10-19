@@ -28,8 +28,16 @@ description: |
   2025](../../catalog/bls-atus-2025-results.md), Table 6. Weighted by hours, the workplace
   held about 84% of work time in 2019 and 72% in 2025, and home about 10% and 23%. The table
   does not place the other 5% or so. [inference] This is arithmetic on the two tables. Table 6
-  has no hourly or day-type split, and its workplace is any workplace, not an office. How much
-  of the work share is at an office, and at what hours, is [open].
+  has no hourly or day-type split, and its workplace is any workplace, not an office. The
+  corpus's own tabulation of the [2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md) places work by
+  hour. Of the share working, the respondent's workplace held 15.0 points at 8 AM, 19.8 at 10
+  AM, 15.5 at noon, 18.1 at 3 PM, 8.7 at 5 PM and 3.0 at 8 PM. That is about two-thirds of
+  work from 8 AM to 3 PM and about half at 5 PM and 8 PM. [inference] The tabulation is in
+  [the calculator's report](../../computed/atus-2025-place-by-hour.yml). The calculator first
+  reproduces 2025 Table A-3, and these figures form a third set of profile points, apart from
+  the two published ones. [inference] A workplace is still any workplace, so how much of this
+  is at an office is [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -54,6 +62,8 @@ links:
   - target: ../../catalog/bls-atus-2025-results.md
     relationship: cites
   - target: ../../catalog/bls-atus-2019-results.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
     relationship: cites
   - target: ../../catalog/san-mateo-2025-trip-generation-memo.md
     relationship: cites

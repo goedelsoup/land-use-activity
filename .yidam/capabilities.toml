@@ -1,6 +1,7 @@
-# What may run in this repository. Every entry is declared and not built: none has a `run`,
-# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
-# .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
+# What may run in this repository. Every entry but atus-place-by-hour is declared and not
+# built: none of the others has a `run`, so `yidam run` refuses each by name until one is
+# written. Approved at bootstrap in .yidam/decisions/proposals.yml. The `scholarly` and
+# `archive` source packs need no entry.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -49,5 +50,18 @@ verb   = "compute"
 [capability.effect-spread]
 kind   = "calculator"
 reads  = [".yidam/corpus/pathway/**", ".yidam/corpus/finding/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# ATUS 2025 Activity and Respondent microdata → TUFINLWGT-weighted snapshot shares by clock
+# hour, A-3 major category and TEWHERE place code, after reproducing the published 2025
+# Table A-3 cells (decisions/own-tabulations.yml). Built. It reads every member's manifest
+# and sources, because the workspace manifest and lock name them all, and no README, because
+# `regen` rewrites crates/README.md and would make the step stale on every refresh.
+[capability.atus-place-by-hour]
+kind   = "calculator"
+run    = ["sh", "crates/atus-place-by-hour/run.sh"]
+reads  = ["crates/Cargo.toml", "crates/Cargo.lock", "crates/*/Cargo.toml", "crates/*/src/**",
+          "crates/atus-place-by-hour/fixtures/**", "crates/atus-place-by-hour/run.sh"]
 writes = [".yidam/computed/**"]
 verb   = "compute"

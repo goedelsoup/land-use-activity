@@ -1,0 +1,3 @@
+[workspace]
+resolver = "2"
+members = ["atus", "atus-place-by-hour", "nhts", "nts-england"]

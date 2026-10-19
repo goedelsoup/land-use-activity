@@ -1,0 +1,1995 @@
+# Written by crates/atus-place-by-hour. A report, not a signal table: its
+# rows are hours, categories and places, none of them corpus nodes.
+source: .yidam/catalog/bls-atus-2025-microdata-activity-respondent.md
+inputs: [atusact-2025.zip, atusresp-2025.zip]
+method: |
+  Respondents: every record on the 2025 Respondent file, weighted by TUFINLWGT (User's
+  Guide, chapter 7). Share at a clock hour hh: the sum of weights of respondents whose
+  diary spell covering hh:00 (start <= hh:00 < start + TUACTDUR24, diary day from
+  4 a.m.) is in the category, over the sum of all weights, as a percent. Categories:
+  the User's Guide Appendix H bridge for the A-3 major categories, related travel
+  included. Places: the spell's own TEWHERE code, ungrouped; travel spells carry mode
+  codes 12-21 and 99. Percents are rounded to one decimal, as A-3 publishes; `n` is the
+  unweighted count of respondents in the cell.
+respondents: 6146
+check:
+  against: .yidam/catalog/bls-atus-a3-2025-activities-by-time-of-day.md
+  cells: 30
+  reproduced: 30
+  mismatches: []
+places:
+  "-3": "other value (see the data dictionary)"
+  "-1": "not collected (0101xx, 0102xx, 0104xx, 500105, 500106)"
+  "1": "respondent's home or yard"
+  "2": "respondent's workplace"
+  "3": "someone else's home"
+  "4": "restaurant or bar"
+  "5": "place of worship"
+  "6": "grocery store"
+  "7": "other store/mall"
+  "8": "school"
+  "9": "outdoors away from home"
+  "10": "library"
+  "11": "other place"
+  "12": "a mode of transportation"
+  "13": "a mode of transportation"
+  "14": "a mode of transportation"
+  "15": "a mode of transportation"
+  "16": "a mode of transportation"
+  "17": "a mode of transportation"
+  "18": "a mode of transportation"
+  "19": "a mode of transportation"
+  "20": "a mode of transportation"
+  "21": "a mode of transportation"
+  "30": "bank"
+  "31": "gym/health club"
+  "32": "post office"
+  "89": "unspecified place"
+hours:
+  - hour: "12 AM"
+    working:
+      percent: 1.5
+      by_place:
+        "1": {percent: 0.3, n: 11}
+        "2": {percent: 0.9, n: 44}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.1, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.1, n: 6}
+        "14": {percent: 0.1, n: 2}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.2
+      by_place:
+        "1": {percent: 0.0, n: 1}
+        "12": {percent: 0.2, n: 6}
+        "13": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.2
+      by_place:
+        "1": {percent: 0.2, n: 8}
+        "9": {percent: 0.0, n: 1}
+    leisure:
+      percent: 7.1
+      by_place:
+        "1": {percent: 5.6, n: 362}
+        "2": {percent: 0.2, n: 6}
+        "3": {percent: 0.5, n: 22}
+        "4": {percent: 0.1, n: 7}
+        "9": {percent: 0.1, n: 4}
+        "11": {percent: 0.3, n: 10}
+        "12": {percent: 0.1, n: 10}
+        "13": {percent: 0.0, n: 3}
+        "14": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 86.8
+      by_place:
+        "-1": {percent: 86.8, n: 5390}
+    other:
+      percent: 4.1
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 1.5, n: 85}
+        "1": {percent: 1.8, n: 117}
+        "2": {percent: 0.2, n: 7}
+        "3": {percent: 0.1, n: 5}
+        "4": {percent: 0.1, n: 5}
+        "6": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 4}
+        "12": {percent: 0.1, n: 7}
+        "13": {percent: 0.0, n: 4}
+        "14": {percent: 0.0, n: 2}
+        "15": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 1}
+        "89": {percent: 0.1, n: 3}
+  - hour: "1 AM"
+    working:
+      percent: 1.6
+      by_place:
+        "1": {percent: 0.3, n: 8}
+        "2": {percent: 1.1, n: 48}
+        "4": {percent: 0.1, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.1, n: 6}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.0
+      by_place:
+        "1": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.1
+      by_place:
+        "1": {percent: 0.1, n: 5}
+        "9": {percent: 0.0, n: 1}
+    leisure:
+      percent: 3.5
+      by_place:
+        "1": {percent: 2.8, n: 169}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.3, n: 14}
+        "4": {percent: 0.1, n: 5}
+        "9": {percent: 0.1, n: 3}
+        "11": {percent: 0.1, n: 5}
+        "12": {percent: 0.2, n: 5}
+        "13": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 92.4
+      by_place:
+        "-1": {percent: 92.4, n: 5713}
+    other:
+      percent: 2.4
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 1.0, n: 57}
+        "1": {percent: 1.2, n: 76}
+        "2": {percent: 0.0, n: 3}
+        "3": {percent: 0.1, n: 5}
+        "4": {percent: 0.0, n: 1}
+        "6": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.0, n: 4}
+        "13": {percent: 0.0, n: 3}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+  - hour: "2 AM"
+    working:
+      percent: 1.2
+      by_place:
+        "1": {percent: 0.1, n: 6}
+        "2": {percent: 0.9, n: 46}
+        "4": {percent: 0.1, n: 1}
+        "12": {percent: 0.1, n: 5}
+        "13": {percent: 0.1, n: 1}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.0
+      by_place:
+        "1": {percent: 0.0, n: 1}
+        "13": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.0
+      by_place:
+        "1": {percent: 0.0, n: 2}
+    leisure:
+      percent: 2.1
+      by_place:
+        "1": {percent: 1.7, n: 98}
+        "2": {percent: 0.1, n: 2}
+        "3": {percent: 0.1, n: 7}
+        "4": {percent: 0.0, n: 1}
+        "9": {percent: 0.1, n: 1}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.0, n: 2}
+        "13": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 94.4
+      by_place:
+        "-1": {percent: 94.4, n: 5831}
+    other:
+      percent: 2.2
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 0.8, n: 50}
+        "1": {percent: 1.1, n: 69}
+        "2": {percent: 0.1, n: 4}
+        "4": {percent: 0.0, n: 1}
+        "6": {percent: 0.0, n: 1}
+        "12": {percent: 0.1, n: 5}
+        "13": {percent: 0.1, n: 3}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+  - hour: "3 AM"
+    working:
+      percent: 1.5
+      by_place:
+        "1": {percent: 0.1, n: 6}
+        "2": {percent: 0.9, n: 43}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.4, n: 16}
+        "16": {percent: 0.1, n: 1}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.0
+      by_place:
+        "11": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.0
+      by_place:
+        "1": {percent: 0.0, n: 1}
+    leisure:
+      percent: 1.6
+      by_place:
+        "1": {percent: 1.3, n: 72}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.1, n: 6}
+        "4": {percent: 0.0, n: 1}
+        "9": {percent: 0.1, n: 1}
+        "11": {percent: 0.1, n: 2}
+        "12": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 94.9
+      by_place:
+        "-1": {percent: 94.9, n: 5851}
+    other:
+      percent: 2.0
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 0.8, n: 61}
+        "1": {percent: 0.8, n: 64}
+        "2": {percent: 0.1, n: 3}
+        "3": {percent: 0.0, n: 1}
+        "6": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.1, n: 4}
+        "13": {percent: 0.0, n: 2}
+        "89": {percent: 0.0, n: 1}
+  - hour: "4 AM"
+    working:
+      percent: 1.9
+      by_place:
+        "1": {percent: 0.1, n: 8}
+        "2": {percent: 1.5, n: 71}
+        "4": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 4}
+        "12": {percent: 0.2, n: 11}
+        "19": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.2
+      by_place:
+        "1": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.0, n: 2}
+        "13": {percent: 0.0, n: 2}
+        "14": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.0
+      by_place:
+        "1": {percent: 0.0, n: 1}
+    leisure:
+      percent: 1.3
+      by_place:
+        "1": {percent: 1.2, n: 86}
+        "3": {percent: 0.0, n: 2}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.0, n: 3}
+        "13": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 91.4
+      by_place:
+        "-1": {percent: 91.4, n: 5666}
+    other:
+      percent: 5.2
+      by_place:
+        "-1": {percent: 2.1, n: 95}
+        "1": {percent: 2.6, n: 157}
+        "2": {percent: 0.1, n: 1}
+        "3": {percent: 0.0, n: 2}
+        "4": {percent: 0.0, n: 1}
+        "9": {percent: 0.1, n: 4}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.2, n: 10}
+        "13": {percent: 0.0, n: 1}
+        "15": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 1}
+  - hour: "5 AM"
+    working:
+      percent: 3.9
+      by_place:
+        "1": {percent: 0.4, n: 21}
+        "2": {percent: 2.3, n: 105}
+        "4": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 5}
+        "12": {percent: 1.0, n: 41}
+        "13": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.1
+      by_place:
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.0, n: 2}
+        "13": {percent: 0.1, n: 4}
+        "15": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.1
+      by_place:
+        "1": {percent: 0.1, n: 4}
+        "11": {percent: 0.0, n: 1}
+        "15": {percent: 0.1, n: 1}
+    leisure:
+      percent: 2.6
+      by_place:
+        "1": {percent: 2.0, n: 137}
+        "2": {percent: 0.0, n: 2}
+        "3": {percent: 0.0, n: 3}
+        "9": {percent: 0.0, n: 4}
+        "11": {percent: 0.1, n: 7}
+        "12": {percent: 0.2, n: 12}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.2, n: 10}
+        "89": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 84.3
+      by_place:
+        "-1": {percent: 84.3, n: 5285}
+    other:
+      percent: 8.9
+      by_place:
+        "-1": {percent: 3.6, n: 173}
+        "1": {percent: 4.8, n: 284}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.0, n: 3}
+        "4": {percent: 0.0, n: 1}
+        "9": {percent: 0.1, n: 5}
+        "11": {percent: 0.2, n: 10}
+        "12": {percent: 0.1, n: 10}
+        "14": {percent: 0.0, n: 2}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 1}
+  - hour: "6 AM"
+    working:
+      percent: 8.1
+      by_place:
+        "1": {percent: 1.1, n: 58}
+        "2": {percent: 4.7, n: 199}
+        "3": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 7}
+        "12": {percent: 1.8, n: 78}
+        "13": {percent: 0.2, n: 4}
+        "14": {percent: 0.0, n: 1}
+        "15": {percent: 0.1, n: 2}
+        "16": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.1, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.4
+      by_place:
+        "4": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 6}
+        "12": {percent: 0.2, n: 12}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.3
+      by_place:
+        "1": {percent: 0.3, n: 9}
+        "8": {percent: 0.1, n: 1}
+        "11": {percent: 0.0, n: 1}
+    leisure:
+      percent: 5.5
+      by_place:
+        "1": {percent: 4.0, n: 279}
+        "2": {percent: 0.1, n: 8}
+        "3": {percent: 0.1, n: 7}
+        "5": {percent: 0.0, n: 1}
+        "9": {percent: 0.4, n: 23}
+        "11": {percent: 0.2, n: 14}
+        "12": {percent: 0.3, n: 17}
+        "14": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.2, n: 12}
+        "89": {percent: 0.1, n: 5}
+    sleeping:
+      percent: 65.9
+      by_place:
+        "-1": {percent: 65.9, n: 4230}
+    other:
+      percent: 19.8
+      by_place:
+        "-1": {percent: 8.5, n: 411}
+        "1": {percent: 10.0, n: 653}
+        "2": {percent: 0.0, n: 2}
+        "3": {percent: 0.1, n: 10}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.0, n: 4}
+        "8": {percent: 0.0, n: 1}
+        "9": {percent: 0.3, n: 17}
+        "11": {percent: 0.2, n: 14}
+        "12": {percent: 0.5, n: 29}
+        "13": {percent: 0.1, n: 4}
+        "14": {percent: 0.0, n: 4}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 3}
+  - hour: "7 AM"
+    working:
+      percent: 14.7
+      by_place:
+        "1": {percent: 2.2, n: 104}
+        "2": {percent: 9.2, n: 394}
+        "3": {percent: 0.0, n: 3}
+        "4": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.1, n: 3}
+        "9": {percent: 0.1, n: 4}
+        "11": {percent: 0.1, n: 7}
+        "12": {percent: 2.6, n: 111}
+        "13": {percent: 0.1, n: 4}
+        "14": {percent: 0.1, n: 3}
+        "15": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 1.3
+      by_place:
+        "1": {percent: 0.2, n: 6}
+        "4": {percent: 0.0, n: 2}
+        "6": {percent: 0.1, n: 8}
+        "7": {percent: 0.0, n: 5}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 12}
+        "12": {percent: 0.6, n: 29}
+        "13": {percent: 0.1, n: 6}
+        "14": {percent: 0.0, n: 1}
+        "15": {percent: 0.0, n: 1}
+    educational:
+      percent: 1.4
+      by_place:
+        "1": {percent: 0.5, n: 15}
+        "8": {percent: 0.3, n: 6}
+        "11": {percent: 0.3, n: 4}
+        "12": {percent: 0.1, n: 4}
+        "13": {percent: 0.1, n: 1}
+        "14": {percent: 0.0, n: 1}
+        "15": {percent: 0.1, n: 2}
+    leisure:
+      percent: 8.4
+      by_place:
+        "1": {percent: 6.8, n: 488}
+        "2": {percent: 0.1, n: 3}
+        "3": {percent: 0.1, n: 6}
+        "4": {percent: 0.0, n: 1}
+        "8": {percent: 0.0, n: 1}
+        "9": {percent: 0.4, n: 24}
+        "11": {percent: 0.4, n: 26}
+        "12": {percent: 0.3, n: 21}
+        "13": {percent: 0.0, n: 3}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.1, n: 3}
+        "17": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.1, n: 7}
+        "89": {percent: 0.0, n: 5}
+    sleeping:
+      percent: 42.5
+      by_place:
+        "-1": {percent: 42.5, n: 2766}
+    other:
+      percent: 31.8
+      by_place:
+        "-1": {percent: 8.8, n: 537}
+        "1": {percent: 19.0, n: 1262}
+        "2": {percent: 0.2, n: 8}
+        "3": {percent: 0.4, n: 34}
+        "4": {percent: 0.1, n: 8}
+        "5": {percent: 0.1, n: 10}
+        "7": {percent: 0.1, n: 1}
+        "8": {percent: 0.1, n: 8}
+        "9": {percent: 0.5, n: 33}
+        "11": {percent: 0.5, n: 35}
+        "12": {percent: 1.7, n: 83}
+        "13": {percent: 0.1, n: 6}
+        "14": {percent: 0.1, n: 8}
+        "15": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 2}
+        "89": {percent: 0.1, n: 4}
+  - hour: "8 AM"
+    working:
+      percent: 22.7
+      by_place:
+        "1": {percent: 4.6, n: 230}
+        "2": {percent: 15.0, n: 630}
+        "3": {percent: 0.2, n: 8}
+        "5": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.1, n: 5}
+        "9": {percent: 0.1, n: 3}
+        "11": {percent: 0.7, n: 19}
+        "12": {percent: 1.6, n: 86}
+        "13": {percent: 0.0, n: 2}
+        "14": {percent: 0.2, n: 8}
+        "15": {percent: 0.1, n: 5}
+        "16": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 2.2
+      by_place:
+        "1": {percent: 0.1, n: 7}
+        "4": {percent: 0.0, n: 3}
+        "6": {percent: 0.2, n: 18}
+        "7": {percent: 0.2, n: 12}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.6, n: 37}
+        "12": {percent: 0.9, n: 59}
+        "13": {percent: 0.1, n: 9}
+        "14": {percent: 0.0, n: 2}
+        "21": {percent: 0.0, n: 1}
+        "32": {percent: 0.0, n: 1}
+    educational:
+      percent: 2.8
+      by_place:
+        "1": {percent: 0.7, n: 22}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.0, n: 1}
+        "8": {percent: 1.4, n: 26}
+        "11": {percent: 0.5, n: 6}
+        "12": {percent: 0.1, n: 3}
+        "13": {percent: 0.1, n: 1}
+        "14": {percent: 0.1, n: 2}
+        "15": {percent: 0.1, n: 1}
+    leisure:
+      percent: 11.7
+      by_place:
+        "1": {percent: 8.9, n: 673}
+        "2": {percent: 0.2, n: 7}
+        "3": {percent: 0.2, n: 15}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.0, n: 1}
+        "9": {percent: 0.7, n: 47}
+        "11": {percent: 0.5, n: 43}
+        "12": {percent: 0.4, n: 33}
+        "13": {percent: 0.1, n: 9}
+        "14": {percent: 0.1, n: 6}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 2}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 22}
+        "89": {percent: 0.1, n: 5}
+    sleeping:
+      percent: 25.0
+      by_place:
+        "-1": {percent: 25.0, n: 1511}
+    other:
+      percent: 35.7
+      by_place:
+        "-1": {percent: 7.8, n: 538}
+        "1": {percent: 22.1, n: 1598}
+        "2": {percent: 0.4, n: 20}
+        "3": {percent: 0.7, n: 57}
+        "4": {percent: 0.2, n: 17}
+        "5": {percent: 0.3, n: 42}
+        "6": {percent: 0.0, n: 1}
+        "8": {percent: 0.3, n: 12}
+        "9": {percent: 0.4, n: 38}
+        "11": {percent: 0.8, n: 68}
+        "12": {percent: 2.1, n: 122}
+        "13": {percent: 0.1, n: 9}
+        "14": {percent: 0.2, n: 10}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.0, n: 1}
+        "89": {percent: 0.2, n: 7}
+  - hour: "9 AM"
+    working:
+      percent: 28.0
+      by_place:
+        "1": {percent: 6.7, n: 321}
+        "2": {percent: 18.5, n: 811}
+        "3": {percent: 0.2, n: 9}
+        "4": {percent: 0.0, n: 1}
+        "5": {percent: 0.0, n: 4}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.2, n: 7}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.9, n: 26}
+        "12": {percent: 1.1, n: 62}
+        "13": {percent: 0.1, n: 2}
+        "14": {percent: 0.0, n: 3}
+        "15": {percent: 0.1, n: 2}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 4.5
+      by_place:
+        "1": {percent: 0.3, n: 19}
+        "3": {percent: 0.0, n: 2}
+        "4": {percent: 0.0, n: 1}
+        "6": {percent: 0.6, n: 42}
+        "7": {percent: 0.5, n: 38}
+        "9": {percent: 0.0, n: 3}
+        "11": {percent: 1.0, n: 60}
+        "12": {percent: 1.5, n: 97}
+        "13": {percent: 0.3, n: 18}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 1}
+    educational:
+      percent: 3.9
+      by_place:
+        "1": {percent: 0.9, n: 36}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.0, n: 1}
+        "8": {percent: 2.2, n: 44}
+        "9": {percent: 0.0, n: 1}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.4, n: 6}
+        "12": {percent: 0.2, n: 5}
+        "14": {percent: 0.1, n: 1}
+        "15": {percent: 0.1, n: 2}
+    leisure:
+      percent: 14.9
+      by_place:
+        "1": {percent: 10.9, n: 868}
+        "2": {percent: 0.4, n: 12}
+        "3": {percent: 0.4, n: 31}
+        "4": {percent: 0.0, n: 3}
+        "5": {percent: 0.0, n: 7}
+        "8": {percent: 0.1, n: 4}
+        "9": {percent: 0.9, n: 61}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.9, n: 83}
+        "12": {percent: 0.6, n: 54}
+        "13": {percent: 0.1, n: 9}
+        "14": {percent: 0.0, n: 2}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 2}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 28}
+        "89": {percent: 0.0, n: 7}
+    sleeping:
+      percent: 13.6
+      by_place:
+        "-1": {percent: 13.6, n: 766}
+    other:
+      percent: 35.2
+      by_place:
+        "-1": {percent: 5.9, n: 389}
+        "1": {percent: 22.5, n: 1645}
+        "2": {percent: 0.8, n: 29}
+        "3": {percent: 0.8, n: 62}
+        "4": {percent: 0.4, n: 28}
+        "5": {percent: 0.9, n: 106}
+        "6": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.1, n: 5}
+        "9": {percent: 0.3, n: 33}
+        "11": {percent: 1.0, n: 79}
+        "12": {percent: 1.5, n: 124}
+        "13": {percent: 0.3, n: 30}
+        "14": {percent: 0.3, n: 7}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.1, n: 1}
+        "31": {percent: 0.0, n: 4}
+        "89": {percent: 0.2, n: 5}
+  - hour: "10 AM"
+    working:
+      percent: 29.6
+      by_place:
+        "1": {percent: 7.2, n: 334}
+        "2": {percent: 19.8, n: 873}
+        "3": {percent: 0.2, n: 11}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.0, n: 4}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.2, n: 7}
+        "9": {percent: 0.1, n: 3}
+        "11": {percent: 0.8, n: 28}
+        "12": {percent: 0.9, n: 43}
+        "14": {percent: 0.2, n: 6}
+        "15": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "30": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.2
+      by_place:
+        "1": {percent: 0.3, n: 21}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.0, n: 3}
+        "6": {percent: 1.0, n: 64}
+        "7": {percent: 0.8, n: 67}
+        "9": {percent: 0.0, n: 3}
+        "11": {percent: 1.3, n: 82}
+        "12": {percent: 2.1, n: 146}
+        "13": {percent: 0.5, n: 23}
+        "14": {percent: 0.1, n: 8}
+        "21": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 4}
+    educational:
+      percent: 4.5
+      by_place:
+        "1": {percent: 1.3, n: 50}
+        "5": {percent: 0.1, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 2.5, n: 52}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 0.4, n: 8}
+        "15": {percent: 0.1, n: 2}
+    leisure:
+      percent: 18.8
+      by_place:
+        "1": {percent: 13.7, n: 1006}
+        "2": {percent: 0.5, n: 21}
+        "3": {percent: 0.7, n: 57}
+        "4": {percent: 0.1, n: 5}
+        "5": {percent: 0.1, n: 8}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.2, n: 7}
+        "9": {percent: 0.8, n: 59}
+        "10": {percent: 0.0, n: 3}
+        "11": {percent: 1.1, n: 104}
+        "12": {percent: 0.6, n: 58}
+        "13": {percent: 0.5, n: 18}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 26}
+        "89": {percent: 0.0, n: 3}
+    sleeping:
+      percent: 7.2
+      by_place:
+        "-1": {percent: 7.2, n: 375}
+    other:
+      percent: 33.7
+      by_place:
+        "-1": {percent: 3.7, n: 268}
+        "1": {percent: 21.5, n: 1584}
+        "2": {percent: 0.7, n: 30}
+        "3": {percent: 1.0, n: 80}
+        "4": {percent: 0.5, n: 38}
+        "5": {percent: 1.4, n: 162}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 3}
+        "8": {percent: 0.2, n: 7}
+        "9": {percent: 0.5, n: 38}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 1.6, n: 109}
+        "12": {percent: 1.8, n: 134}
+        "13": {percent: 0.6, n: 43}
+        "14": {percent: 0.1, n: 7}
+        "15": {percent: 0.0, n: 2}
+        "16": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 4}
+        "31": {percent: 0.2, n: 8}
+        "89": {percent: 0.0, n: 1}
+  - hour: "11 AM"
+    working:
+      percent: 29.4
+      by_place:
+        "1": {percent: 6.8, n: 323}
+        "2": {percent: 20.4, n: 893}
+        "3": {percent: 0.2, n: 11}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.1, n: 6}
+        "6": {percent: 0.0, n: 2}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.2, n: 6}
+        "9": {percent: 0.1, n: 3}
+        "11": {percent: 0.9, n: 31}
+        "12": {percent: 0.7, n: 40}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 7.4
+      by_place:
+        "1": {percent: 0.3, n: 25}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.0, n: 3}
+        "6": {percent: 1.2, n: 80}
+        "7": {percent: 1.6, n: 101}
+        "8": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 1.3, n: 80}
+        "12": {percent: 2.3, n: 152}
+        "13": {percent: 0.5, n: 28}
+        "14": {percent: 0.1, n: 5}
+        "17": {percent: 0.0, n: 2}
+        "30": {percent: 0.0, n: 4}
+        "31": {percent: 0.0, n: 1}
+    educational:
+      percent: 4.6
+      by_place:
+        "1": {percent: 1.5, n: 53}
+        "5": {percent: 0.1, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 2.4, n: 47}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 0.3, n: 7}
+        "12": {percent: 0.1, n: 1}
+        "13": {percent: 0.1, n: 1}
+        "14": {percent: 0.1, n: 2}
+        "15": {percent: 0.1, n: 1}
+    leisure:
+      percent: 20.4
+      by_place:
+        "1": {percent: 14.0, n: 1097}
+        "2": {percent: 0.5, n: 16}
+        "3": {percent: 1.1, n: 85}
+        "4": {percent: 0.2, n: 10}
+        "5": {percent: 0.1, n: 9}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.1, n: 6}
+        "9": {percent: 0.7, n: 60}
+        "10": {percent: 0.1, n: 4}
+        "11": {percent: 1.7, n: 120}
+        "12": {percent: 0.6, n: 58}
+        "13": {percent: 0.4, n: 28}
+        "14": {percent: 0.0, n: 3}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 3}
+        "20": {percent: 0.0, n: 2}
+        "30": {percent: 0.0, n: 1}
+        "31": {percent: 0.7, n: 29}
+        "32": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 3}
+    sleeping:
+      percent: 4.6
+      by_place:
+        "-1": {percent: 4.6, n: 250}
+    other:
+      percent: 33.6
+      by_place:
+        "-1": {percent: 3.1, n: 182}
+        "1": {percent: 21.1, n: 1514}
+        "2": {percent: 1.2, n: 56}
+        "3": {percent: 1.2, n: 93}
+        "4": {percent: 0.7, n: 55}
+        "5": {percent: 1.5, n: 170}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 8}
+        "8": {percent: 0.3, n: 15}
+        "9": {percent: 0.4, n: 37}
+        "10": {percent: 0.1, n: 2}
+        "11": {percent: 1.6, n: 108}
+        "12": {percent: 1.5, n: 123}
+        "13": {percent: 0.4, n: 37}
+        "14": {percent: 0.1, n: 9}
+        "15": {percent: 0.1, n: 4}
+        "16": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 4}
+        "32": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 3}
+  - hour: "12 PM"
+    working:
+      percent: 23.5
+      by_place:
+        "1": {percent: 5.7, n: 248}
+        "2": {percent: 15.5, n: 694}
+        "3": {percent: 0.2, n: 9}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.2, n: 6}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.8, n: 29}
+        "12": {percent: 0.7, n: 41}
+        "13": {percent: 0.1, n: 4}
+        "14": {percent: 0.1, n: 2}
+        "15": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 7.2
+      by_place:
+        "1": {percent: 0.4, n: 31}
+        "2": {percent: 0.1, n: 2}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.1, n: 8}
+        "6": {percent: 1.2, n: 82}
+        "7": {percent: 1.6, n: 112}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.9, n: 55}
+        "12": {percent: 2.0, n: 149}
+        "13": {percent: 0.6, n: 44}
+        "14": {percent: 0.1, n: 9}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 2}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 3}
+    educational:
+      percent: 4.4
+      by_place:
+        "1": {percent: 1.2, n: 37}
+        "5": {percent: 0.2, n: 2}
+        "8": {percent: 2.3, n: 48}
+        "9": {percent: 0.0, n: 1}
+        "10": {percent: 0.1, n: 2}
+        "11": {percent: 0.2, n: 6}
+        "12": {percent: 0.1, n: 2}
+        "14": {percent: 0.2, n: 1}
+        "15": {percent: 0.1, n: 1}
+    leisure:
+      percent: 20.8
+      by_place:
+        "1": {percent: 14.2, n: 1020}
+        "2": {percent: 0.6, n: 25}
+        "3": {percent: 1.5, n: 109}
+        "4": {percent: 0.2, n: 13}
+        "5": {percent: 0.1, n: 13}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.1, n: 6}
+        "9": {percent: 0.9, n: 63}
+        "10": {percent: 0.1, n: 5}
+        "11": {percent: 1.4, n: 115}
+        "12": {percent: 0.9, n: 74}
+        "13": {percent: 0.4, n: 27}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 3}
+        "20": {percent: 0.0, n: 2}
+        "21": {percent: 0.1, n: 2}
+        "31": {percent: 0.2, n: 21}
+        "89": {percent: 0.0, n: 6}
+    sleeping:
+      percent: 3.5
+      by_place:
+        "-1": {percent: 3.5, n: 195}
+    other:
+      percent: 40.6
+      by_place:
+        "-1": {percent: 2.4, n: 160}
+        "1": {percent: 23.7, n: 1707}
+        "2": {percent: 5.3, n: 211}
+        "3": {percent: 1.2, n: 101}
+        "4": {percent: 1.0, n: 81}
+        "5": {percent: 1.1, n: 112}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.2, n: 10}
+        "8": {percent: 0.2, n: 11}
+        "9": {percent: 0.4, n: 37}
+        "10": {percent: 0.1, n: 2}
+        "11": {percent: 1.6, n: 110}
+        "12": {percent: 2.1, n: 164}
+        "13": {percent: 0.8, n: 51}
+        "14": {percent: 0.2, n: 13}
+        "15": {percent: 0.0, n: 3}
+        "16": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 3}
+        "32": {percent: 0.0, n: 2}
+        "89": {percent: 0.1, n: 4}
+  - hour: "1 PM"
+    working:
+      percent: 28.5
+      by_place:
+        "1": {percent: 6.7, n: 312}
+        "2": {percent: 19.3, n: 823}
+        "3": {percent: 0.2, n: 11}
+        "4": {percent: 0.1, n: 5}
+        "5": {percent: 0.0, n: 2}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.2, n: 6}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.7, n: 25}
+        "12": {percent: 0.9, n: 53}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.1, n: 5}
+        "21": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.4
+      by_place:
+        "1": {percent: 0.3, n: 20}
+        "3": {percent: 0.0, n: 2}
+        "4": {percent: 0.1, n: 8}
+        "6": {percent: 1.2, n: 98}
+        "7": {percent: 1.3, n: 98}
+        "9": {percent: 0.1, n: 4}
+        "11": {percent: 1.0, n: 61}
+        "12": {percent: 1.6, n: 119}
+        "13": {percent: 0.5, n: 35}
+        "14": {percent: 0.1, n: 7}
+        "15": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+    educational:
+      percent: 4.0
+      by_place:
+        "1": {percent: 1.4, n: 39}
+        "3": {percent: 0.0, n: 1}
+        "5": {percent: 0.1, n: 1}
+        "8": {percent: 1.7, n: 33}
+        "9": {percent: 0.0, n: 1}
+        "10": {percent: 0.2, n: 3}
+        "11": {percent: 0.4, n: 9}
+        "12": {percent: 0.1, n: 2}
+    leisure:
+      percent: 24.2
+      by_place:
+        "1": {percent: 17.5, n: 1213}
+        "2": {percent: 0.3, n: 16}
+        "3": {percent: 2.0, n: 159}
+        "4": {percent: 0.1, n: 9}
+        "5": {percent: 0.3, n: 14}
+        "7": {percent: 0.2, n: 5}
+        "8": {percent: 0.2, n: 9}
+        "9": {percent: 0.9, n: 71}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 1.4, n: 128}
+        "12": {percent: 0.8, n: 59}
+        "13": {percent: 0.3, n: 19}
+        "14": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 3}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 11}
+        "89": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 4.0
+      by_place:
+        "-1": {percent: 4.0, n: 269}
+    other:
+      percent: 32.9
+      by_place:
+        "-1": {percent: 1.7, n: 126}
+        "1": {percent: 20.8, n: 1522}
+        "2": {percent: 2.0, n: 85}
+        "3": {percent: 1.1, n: 86}
+        "4": {percent: 1.5, n: 118}
+        "5": {percent: 0.6, n: 52}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 5}
+        "8": {percent: 0.6, n: 15}
+        "9": {percent: 0.5, n: 38}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 1.5, n: 104}
+        "12": {percent: 1.9, n: 144}
+        "13": {percent: 0.4, n: 32}
+        "14": {percent: 0.1, n: 10}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 1}
+        "18": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 6}
+        "32": {percent: 0.0, n: 1}
+        "89": {percent: 0.1, n: 2}
+  - hour: "2 PM"
+    working:
+      percent: 29.9
+      by_place:
+        "1": {percent: 7.6, n: 348}
+        "2": {percent: 20.1, n: 852}
+        "3": {percent: 0.3, n: 12}
+        "4": {percent: 0.1, n: 5}
+        "5": {percent: 0.0, n: 2}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.1, n: 5}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.6, n: 23}
+        "12": {percent: 0.9, n: 43}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.1, n: 4}
+        "16": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "89": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.4
+      by_place:
+        "1": {percent: 0.4, n: 27}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.0, n: 3}
+        "6": {percent: 1.1, n: 77}
+        "7": {percent: 1.5, n: 118}
+        "9": {percent: 0.0, n: 2}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 1.3, n: 67}
+        "12": {percent: 1.2, n: 102}
+        "13": {percent: 0.5, n: 36}
+        "14": {percent: 0.1, n: 9}
+        "15": {percent: 0.0, n: 2}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "21": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 2}
+    educational:
+      percent: 3.9
+      by_place:
+        "1": {percent: 1.1, n: 39}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.1, n: 1}
+        "5": {percent: 0.1, n: 1}
+        "8": {percent: 2.0, n: 39}
+        "10": {percent: 0.1, n: 2}
+        "11": {percent: 0.3, n: 7}
+        "12": {percent: 0.1, n: 3}
+        "13": {percent: 0.0, n: 1}
+    leisure:
+      percent: 27.8
+      by_place:
+        "1": {percent: 20.1, n: 1462}
+        "2": {percent: 0.6, n: 23}
+        "3": {percent: 2.2, n: 171}
+        "4": {percent: 0.1, n: 9}
+        "5": {percent: 0.2, n: 8}
+        "7": {percent: 0.1, n: 2}
+        "8": {percent: 0.2, n: 6}
+        "9": {percent: 1.0, n: 77}
+        "10": {percent: 0.0, n: 3}
+        "11": {percent: 1.6, n: 140}
+        "12": {percent: 1.0, n: 72}
+        "13": {percent: 0.3, n: 23}
+        "14": {percent: 0.2, n: 5}
+        "15": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 3}
+        "18": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.2, n: 16}
+        "89": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 4.8
+      by_place:
+        "-1": {percent: 4.8, n: 300}
+    other:
+      percent: 27.2
+      by_place:
+        "-1": {percent: 1.5, n: 101}
+        "1": {percent: 18.0, n: 1319}
+        "2": {percent: 0.9, n: 44}
+        "3": {percent: 0.9, n: 83}
+        "4": {percent: 1.0, n: 81}
+        "5": {percent: 0.3, n: 28}
+        "6": {percent: 0.0, n: 2}
+        "7": {percent: 0.1, n: 9}
+        "8": {percent: 0.2, n: 9}
+        "9": {percent: 0.4, n: 30}
+        "11": {percent: 1.2, n: 83}
+        "12": {percent: 1.7, n: 124}
+        "13": {percent: 0.5, n: 28}
+        "14": {percent: 0.2, n: 7}
+        "20": {percent: 0.1, n: 5}
+        "21": {percent: 0.1, n: 5}
+        "30": {percent: 0.0, n: 1}
+        "31": {percent: 0.1, n: 4}
+        "32": {percent: 0.0, n: 2}
+        "89": {percent: 0.2, n: 7}
+  - hour: "3 PM"
+    working:
+      percent: 27.4
+      by_place:
+        "1": {percent: 6.6, n: 316}
+        "2": {percent: 18.1, n: 774}
+        "3": {percent: 0.2, n: 12}
+        "4": {percent: 0.1, n: 4}
+        "5": {percent: 0.0, n: 2}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.1, n: 5}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.6, n: 22}
+        "12": {percent: 1.3, n: 63}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.0, n: 2}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.3
+      by_place:
+        "1": {percent: 0.3, n: 24}
+        "4": {percent: 0.1, n: 8}
+        "6": {percent: 0.8, n: 62}
+        "7": {percent: 1.2, n: 99}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 1.1, n: 68}
+        "12": {percent: 1.9, n: 126}
+        "13": {percent: 0.7, n: 31}
+        "14": {percent: 0.0, n: 4}
+        "15": {percent: 0.0, n: 2}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "30": {percent: 0.0, n: 2}
+        "31": {percent: 0.0, n: 1}
+    educational:
+      percent: 2.7
+      by_place:
+        "1": {percent: 0.9, n: 39}
+        "3": {percent: 0.0, n: 1}
+        "8": {percent: 1.1, n: 21}
+        "10": {percent: 0.1, n: 3}
+        "11": {percent: 0.1, n: 4}
+        "12": {percent: 0.1, n: 3}
+        "13": {percent: 0.0, n: 1}
+        "15": {percent: 0.3, n: 6}
+    leisure:
+      percent: 30.2
+      by_place:
+        "1": {percent: 22.1, n: 1619}
+        "2": {percent: 0.5, n: 21}
+        "3": {percent: 2.3, n: 194}
+        "4": {percent: 0.1, n: 11}
+        "5": {percent: 0.1, n: 4}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.2, n: 6}
+        "9": {percent: 0.9, n: 77}
+        "10": {percent: 0.1, n: 4}
+        "11": {percent: 1.8, n: 139}
+        "12": {percent: 0.9, n: 56}
+        "13": {percent: 0.3, n: 26}
+        "14": {percent: 0.2, n: 5}
+        "15": {percent: 0.1, n: 3}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 3}
+        "18": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 12}
+        "89": {percent: 0.1, n: 5}
+    sleeping:
+      percent: 4.5
+      by_place:
+        "-1": {percent: 4.5, n: 282}
+    other:
+      percent: 29.0
+      by_place:
+        "-1": {percent: 2.1, n: 133}
+        "1": {percent: 18.6, n: 1279}
+        "2": {percent: 0.5, n: 23}
+        "3": {percent: 1.1, n: 86}
+        "4": {percent: 0.7, n: 60}
+        "5": {percent: 0.1, n: 14}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 7}
+        "8": {percent: 0.3, n: 15}
+        "9": {percent: 0.6, n: 40}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 1.0, n: 74}
+        "12": {percent: 2.7, n: 158}
+        "13": {percent: 0.4, n: 27}
+        "14": {percent: 0.1, n: 8}
+        "15": {percent: 0.1, n: 3}
+        "17": {percent: 0.0, n: 1}
+        "20": {percent: 0.1, n: 5}
+        "21": {percent: 0.1, n: 1}
+        "31": {percent: 0.1, n: 6}
+        "32": {percent: 0.0, n: 1}
+        "89": {percent: 0.1, n: 7}
+  - hour: "4 PM"
+    working:
+      percent: 22.9
+      by_place:
+        "1": {percent: 5.2, n: 265}
+        "2": {percent: 13.5, n: 581}
+        "3": {percent: 0.1, n: 6}
+        "4": {percent: 0.0, n: 2}
+        "5": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 2}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.5, n: 19}
+        "12": {percent: 2.8, n: 129}
+        "13": {percent: 0.2, n: 6}
+        "14": {percent: 0.2, n: 7}
+        "15": {percent: 0.2, n: 6}
+        "17": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "30": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.7
+      by_place:
+        "1": {percent: 0.5, n: 30}
+        "2": {percent: 0.1, n: 2}
+        "3": {percent: 0.1, n: 3}
+        "4": {percent: 0.1, n: 6}
+        "6": {percent: 0.7, n: 52}
+        "7": {percent: 1.5, n: 91}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 1.1, n: 52}
+        "12": {percent: 1.9, n: 130}
+        "13": {percent: 0.5, n: 31}
+        "14": {percent: 0.1, n: 6}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "21": {percent: 0.0, n: 1}
+    educational:
+      percent: 1.9
+      by_place:
+        "1": {percent: 1.0, n: 38}
+        "3": {percent: 0.0, n: 1}
+        "8": {percent: 0.4, n: 5}
+        "10": {percent: 0.1, n: 2}
+        "11": {percent: 0.4, n: 7}
+        "12": {percent: 0.0, n: 2}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.0, n: 1}
+    leisure:
+      percent: 31.9
+      by_place:
+        "1": {percent: 24.0, n: 1732}
+        "2": {percent: 0.4, n: 14}
+        "3": {percent: 2.2, n: 180}
+        "4": {percent: 0.2, n: 11}
+        "5": {percent: 0.0, n: 4}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.3, n: 8}
+        "9": {percent: 1.0, n: 77}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 1.6, n: 125}
+        "12": {percent: 0.8, n: 68}
+        "13": {percent: 0.5, n: 31}
+        "14": {percent: 0.0, n: 3}
+        "15": {percent: 0.1, n: 2}
+        "16": {percent: 0.0, n: 3}
+        "17": {percent: 0.0, n: 3}
+        "18": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.6, n: 19}
+        "89": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 4.4
+      by_place:
+        "-1": {percent: 4.4, n: 253}
+    other:
+      percent: 32.3
+      by_place:
+        "-1": {percent: 2.3, n: 145}
+        "1": {percent: 21.9, n: 1439}
+        "2": {percent: 0.4, n: 18}
+        "3": {percent: 1.2, n: 83}
+        "4": {percent: 0.6, n: 52}
+        "5": {percent: 0.3, n: 26}
+        "6": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.2, n: 9}
+        "9": {percent: 0.5, n: 33}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 1.5, n: 104}
+        "12": {percent: 2.6, n: 142}
+        "13": {percent: 0.5, n: 31}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.0, n: 3}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 3}
+        "89": {percent: 0.1, n: 4}
+  - hour: "5 PM"
+    working:
+      percent: 16.1
+      by_place:
+        "1": {percent: 3.4, n: 180}
+        "2": {percent: 8.7, n: 383}
+        "3": {percent: 0.1, n: 4}
+        "4": {percent: 0.0, n: 1}
+        "5": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 1}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.4, n: 14}
+        "12": {percent: 3.1, n: 132}
+        "13": {percent: 0.1, n: 4}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.0, n: 2}
+        "16": {percent: 0.1, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 6.4
+      by_place:
+        "1": {percent: 0.5, n: 29}
+        "4": {percent: 0.1, n: 8}
+        "5": {percent: 0.0, n: 1}
+        "6": {percent: 1.0, n: 63}
+        "7": {percent: 1.0, n: 61}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.9, n: 40}
+        "12": {percent: 2.0, n: 122}
+        "13": {percent: 0.7, n: 28}
+        "14": {percent: 0.1, n: 7}
+        "17": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+    educational:
+      percent: 1.9
+      by_place:
+        "1": {percent: 1.2, n: 40}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.0, n: 1}
+        "8": {percent: 0.4, n: 5}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 5}
+        "12": {percent: 0.1, n: 2}
+        "13": {percent: 0.0, n: 2}
+    leisure:
+      percent: 33.9
+      by_place:
+        "1": {percent: 24.9, n: 1735}
+        "2": {percent: 0.4, n: 13}
+        "3": {percent: 2.6, n: 191}
+        "4": {percent: 0.2, n: 18}
+        "5": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.3, n: 7}
+        "9": {percent: 1.1, n: 65}
+        "11": {percent: 1.6, n: 122}
+        "12": {percent: 1.5, n: 78}
+        "13": {percent: 0.5, n: 24}
+        "14": {percent: 0.1, n: 6}
+        "15": {percent: 0.0, n: 2}
+        "16": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 4}
+        "18": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 18}
+        "89": {percent: 0.1, n: 5}
+    sleeping:
+      percent: 3.4
+      by_place:
+        "-1": {percent: 3.4, n: 175}
+    other:
+      percent: 38.3
+      by_place:
+        "-1": {percent: 2.9, n: 154}
+        "1": {percent: 26.6, n: 1771}
+        "2": {percent: 0.3, n: 15}
+        "3": {percent: 1.0, n: 85}
+        "4": {percent: 1.2, n: 81}
+        "5": {percent: 0.4, n: 38}
+        "6": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.1, n: 7}
+        "9": {percent: 0.7, n: 48}
+        "11": {percent: 1.5, n: 97}
+        "12": {percent: 2.3, n: 148}
+        "13": {percent: 0.6, n: 41}
+        "14": {percent: 0.1, n: 8}
+        "15": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 2}
+        "19": {percent: 0.1, n: 2}
+        "20": {percent: 0.0, n: 4}
+        "31": {percent: 0.3, n: 8}
+        "89": {percent: 0.1, n: 6}
+  - hour: "6 PM"
+    working:
+      percent: 9.5
+      by_place:
+        "1": {percent: 1.6, n: 95}
+        "2": {percent: 5.4, n: 235}
+        "3": {percent: 0.1, n: 4}
+        "4": {percent: 0.1, n: 3}
+        "5": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.2, n: 9}
+        "12": {percent: 1.7, n: 79}
+        "13": {percent: 0.0, n: 2}
+        "14": {percent: 0.0, n: 1}
+        "15": {percent: 0.1, n: 4}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 4.5
+      by_place:
+        "1": {percent: 0.3, n: 24}
+        "2": {percent: 0.0, n: 1}
+        "4": {percent: 0.2, n: 11}
+        "6": {percent: 0.7, n: 42}
+        "7": {percent: 0.6, n: 36}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.5, n: 22}
+        "12": {percent: 1.4, n: 78}
+        "13": {percent: 0.6, n: 22}
+        "14": {percent: 0.1, n: 6}
+        "15": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+        "31": {percent: 0.0, n: 1}
+    educational:
+      percent: 1.6
+      by_place:
+        "1": {percent: 1.2, n: 39}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.0, n: 1}
+        "8": {percent: 0.1, n: 4}
+        "11": {percent: 0.2, n: 3}
+        "12": {percent: 0.1, n: 3}
+        "13": {percent: 0.0, n: 1}
+    leisure:
+      percent: 37.6
+      by_place:
+        "1": {percent: 28.1, n: 1882}
+        "2": {percent: 0.4, n: 14}
+        "3": {percent: 2.6, n: 173}
+        "4": {percent: 0.3, n: 17}
+        "5": {percent: 0.3, n: 6}
+        "7": {percent: 0.0, n: 3}
+        "8": {percent: 0.5, n: 9}
+        "9": {percent: 1.0, n: 53}
+        "10": {percent: 0.0, n: 2}
+        "11": {percent: 2.0, n: 113}
+        "12": {percent: 1.1, n: 75}
+        "13": {percent: 0.5, n: 27}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.1, n: 3}
+        "16": {percent: 0.0, n: 1}
+        "17": {percent: 0.0, n: 2}
+        "18": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 2}
+        "31": {percent: 0.6, n: 21}
+        "89": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 2.9
+      by_place:
+        "-1": {percent: 2.9, n: 149}
+    other:
+      percent: 43.9
+      by_place:
+        "-1": {percent: 2.6, n: 151}
+        "1": {percent: 31.5, n: 2055}
+        "2": {percent: 0.2, n: 13}
+        "3": {percent: 1.5, n: 102}
+        "4": {percent: 1.9, n: 141}
+        "5": {percent: 0.4, n: 31}
+        "6": {percent: 0.1, n: 3}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.3, n: 11}
+        "9": {percent: 0.7, n: 42}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 1.5, n: 99}
+        "12": {percent: 2.1, n: 135}
+        "13": {percent: 0.5, n: 33}
+        "14": {percent: 0.1, n: 6}
+        "15": {percent: 0.2, n: 3}
+        "16": {percent: 0.1, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 4}
+        "21": {percent: 0.1, n: 1}
+        "31": {percent: 0.2, n: 9}
+        "89": {percent: 0.0, n: 2}
+  - hour: "7 PM"
+    working:
+      percent: 6.7
+      by_place:
+        "1": {percent: 1.6, n: 97}
+        "2": {percent: 4.0, n: 176}
+        "3": {percent: 0.1, n: 4}
+        "4": {percent: 0.1, n: 2}
+        "5": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 2}
+        "9": {percent: 0.0, n: 2}
+        "11": {percent: 0.1, n: 6}
+        "12": {percent: 0.7, n: 31}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 3.0
+      by_place:
+        "1": {percent: 0.2, n: 19}
+        "3": {percent: 0.1, n: 2}
+        "4": {percent: 0.1, n: 9}
+        "6": {percent: 0.3, n: 21}
+        "7": {percent: 0.4, n: 23}
+        "11": {percent: 0.3, n: 13}
+        "12": {percent: 1.0, n: 61}
+        "13": {percent: 0.5, n: 15}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.0, n: 2}
+        "20": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+    educational:
+      percent: 1.3
+      by_place:
+        "1": {percent: 1.0, n: 36}
+        "3": {percent: 0.0, n: 1}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.0, n: 2}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 4}
+        "12": {percent: 0.0, n: 2}
+    leisure:
+      percent: 45.1
+      by_place:
+        "1": {percent: 35.3, n: 2392}
+        "2": {percent: 0.2, n: 10}
+        "3": {percent: 3.1, n: 184}
+        "4": {percent: 0.4, n: 26}
+        "5": {percent: 0.1, n: 4}
+        "7": {percent: 0.1, n: 4}
+        "8": {percent: 0.5, n: 11}
+        "9": {percent: 1.0, n: 51}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 2.1, n: 114}
+        "12": {percent: 1.3, n: 65}
+        "13": {percent: 0.3, n: 23}
+        "14": {percent: 0.1, n: 9}
+        "15": {percent: 0.0, n: 3}
+        "16": {percent: 0.0, n: 2}
+        "18": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.5, n: 17}
+        "89": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 3.5
+      by_place:
+        "-1": {percent: 3.5, n: 200}
+    other:
+      percent: 40.4
+      by_place:
+        "-1": {percent: 3.0, n: 193}
+        "1": {percent: 28.4, n: 1756}
+        "2": {percent: 0.2, n: 12}
+        "3": {percent: 1.3, n: 82}
+        "4": {percent: 1.9, n: 129}
+        "5": {percent: 0.7, n: 45}
+        "6": {percent: 0.1, n: 4}
+        "7": {percent: 0.0, n: 4}
+        "8": {percent: 0.2, n: 9}
+        "9": {percent: 0.5, n: 33}
+        "10": {percent: 0.1, n: 1}
+        "11": {percent: 1.3, n: 84}
+        "12": {percent: 1.7, n: 87}
+        "13": {percent: 0.4, n: 25}
+        "14": {percent: 0.0, n: 3}
+        "15": {percent: 0.2, n: 3}
+        "16": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 4}
+        "89": {percent: 0.1, n: 5}
+  - hour: "8 PM"
+    working:
+      percent: 5.9
+      by_place:
+        "1": {percent: 1.8, n: 89}
+        "2": {percent: 3.0, n: 133}
+        "3": {percent: 0.0, n: 2}
+        "4": {percent: 0.1, n: 2}
+        "5": {percent: 0.0, n: 2}
+        "6": {percent: 0.0, n: 1}
+        "9": {percent: 0.0, n: 2}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 4}
+        "12": {percent: 0.8, n: 35}
+        "13": {percent: 0.0, n: 1}
+        "15": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 1.8
+      by_place:
+        "1": {percent: 0.2, n: 12}
+        "4": {percent: 0.1, n: 5}
+        "6": {percent: 0.3, n: 12}
+        "7": {percent: 0.4, n: 23}
+        "11": {percent: 0.1, n: 5}
+        "12": {percent: 0.5, n: 27}
+        "13": {percent: 0.3, n: 8}
+        "14": {percent: 0.0, n: 2}
+    educational:
+      percent: 1.1
+      by_place:
+        "1": {percent: 1.0, n: 34}
+        "8": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 2}
+    leisure:
+      percent: 52.4
+      by_place:
+        "1": {percent: 43.8, n: 2948}
+        "2": {percent: 0.1, n: 6}
+        "3": {percent: 3.0, n: 172}
+        "4": {percent: 0.5, n: 30}
+        "5": {percent: 0.1, n: 5}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.4, n: 7}
+        "9": {percent: 0.5, n: 34}
+        "11": {percent: 2.1, n: 118}
+        "12": {percent: 0.9, n: 43}
+        "13": {percent: 0.3, n: 13}
+        "14": {percent: 0.0, n: 4}
+        "15": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 2}
+        "17": {percent: 0.0, n: 1}
+        "31": {percent: 0.4, n: 13}
+        "89": {percent: 0.1, n: 2}
+    sleeping:
+      percent: 7.6
+      by_place:
+        "-1": {percent: 7.6, n: 455}
+    other:
+      percent: 31.2
+      by_place:
+        "-1": {percent: 3.7, n: 220}
+        "1": {percent: 21.5, n: 1297}
+        "2": {percent: 0.1, n: 8}
+        "3": {percent: 0.9, n: 58}
+        "4": {percent: 1.0, n: 63}
+        "5": {percent: 0.6, n: 36}
+        "6": {percent: 0.0, n: 2}
+        "7": {percent: 0.0, n: 4}
+        "8": {percent: 0.1, n: 7}
+        "9": {percent: 0.3, n: 19}
+        "10": {percent: 0.1, n: 1}
+        "11": {percent: 0.9, n: 48}
+        "12": {percent: 1.4, n: 88}
+        "13": {percent: 0.2, n: 14}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.2, n: 4}
+        "20": {percent: 0.0, n: 3}
+        "21": {percent: 0.0, n: 1}
+        "31": {percent: 0.1, n: 1}
+        "89": {percent: 0.1, n: 5}
+  - hour: "9 PM"
+    working:
+      percent: 5.1
+      by_place:
+        "1": {percent: 2.0, n: 94}
+        "2": {percent: 2.6, n: 108}
+        "3": {percent: 0.0, n: 2}
+        "4": {percent: 0.0, n: 1}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 5}
+        "12": {percent: 0.4, n: 20}
+        "14": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.8
+      by_place:
+        "1": {percent: 0.2, n: 11}
+        "4": {percent: 0.0, n: 3}
+        "6": {percent: 0.1, n: 7}
+        "7": {percent: 0.2, n: 9}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 1}
+        "12": {percent: 0.2, n: 13}
+        "13": {percent: 0.2, n: 6}
+    educational:
+      percent: 1.5
+      by_place:
+        "1": {percent: 1.3, n: 39}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.2, n: 3}
+    leisure:
+      percent: 48.5
+      by_place:
+        "1": {percent: 42.8, n: 2831}
+        "2": {percent: 0.0, n: 3}
+        "3": {percent: 2.1, n: 133}
+        "4": {percent: 0.3, n: 23}
+        "5": {percent: 0.0, n: 1}
+        "7": {percent: 0.1, n: 3}
+        "8": {percent: 0.1, n: 3}
+        "9": {percent: 0.2, n: 15}
+        "11": {percent: 1.4, n: 90}
+        "12": {percent: 0.8, n: 47}
+        "13": {percent: 0.2, n: 11}
+        "14": {percent: 0.1, n: 6}
+        "16": {percent: 0.0, n: 1}
+        "19": {percent: 0.0, n: 1}
+        "31": {percent: 0.1, n: 7}
+        "89": {percent: 0.0, n: 2}
+    sleeping:
+      percent: 21.1
+      by_place:
+        "-1": {percent: 21.1, n: 1290}
+    other:
+      percent: 23.0
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 5.7, n: 345}
+        "1": {percent: 13.7, n: 795}
+        "2": {percent: 0.1, n: 5}
+        "3": {percent: 0.5, n: 26}
+        "4": {percent: 0.9, n: 49}
+        "5": {percent: 0.1, n: 9}
+        "6": {percent: 0.0, n: 2}
+        "7": {percent: 0.0, n: 1}
+        "8": {percent: 0.0, n: 2}
+        "9": {percent: 0.1, n: 9}
+        "11": {percent: 0.4, n: 24}
+        "12": {percent: 0.9, n: 53}
+        "13": {percent: 0.4, n: 21}
+        "14": {percent: 0.1, n: 5}
+        "15": {percent: 0.2, n: 2}
+        "20": {percent: 0.0, n: 3}
+        "89": {percent: 0.0, n: 1}
+  - hour: "10 PM"
+    working:
+      percent: 3.6
+      by_place:
+        "1": {percent: 1.3, n: 66}
+        "2": {percent: 1.8, n: 79}
+        "3": {percent: 0.1, n: 3}
+        "4": {percent: 0.1, n: 1}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.3, n: 16}
+        "13": {percent: 0.0, n: 1}
+        "14": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.7
+      by_place:
+        "1": {percent: 0.2, n: 9}
+        "4": {percent: 0.0, n: 1}
+        "6": {percent: 0.1, n: 2}
+        "7": {percent: 0.1, n: 4}
+        "11": {percent: 0.0, n: 2}
+        "12": {percent: 0.2, n: 8}
+        "13": {percent: 0.1, n: 4}
+    educational:
+      percent: 1.0
+      by_place:
+        "1": {percent: 0.8, n: 28}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 2}
+        "12": {percent: 0.0, n: 1}
+    leisure:
+      percent: 31.8
+      by_place:
+        "1": {percent: 28.6, n: 1862}
+        "2": {percent: 0.1, n: 5}
+        "3": {percent: 1.1, n: 70}
+        "4": {percent: 0.2, n: 15}
+        "7": {percent: 0.0, n: 2}
+        "8": {percent: 0.1, n: 2}
+        "9": {percent: 0.2, n: 11}
+        "11": {percent: 0.6, n: 47}
+        "12": {percent: 0.5, n: 32}
+        "13": {percent: 0.2, n: 10}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.0, n: 1}
+        "21": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 47.1
+      by_place:
+        "-1": {percent: 47.1, n: 2911}
+    other:
+      percent: 15.8
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 6.0, n: 365}
+        "1": {percent: 7.7, n: 463}
+        "2": {percent: 0.1, n: 4}
+        "3": {percent: 0.2, n: 17}
+        "4": {percent: 0.4, n: 23}
+        "5": {percent: 0.0, n: 1}
+        "6": {percent: 0.0, n: 1}
+        "9": {percent: 0.1, n: 5}
+        "10": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 8}
+        "12": {percent: 0.6, n: 33}
+        "13": {percent: 0.1, n: 8}
+        "14": {percent: 0.1, n: 4}
+        "15": {percent: 0.2, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 3}
+        "89": {percent: 0.0, n: 1}
+  - hour: "11 PM"
+    working:
+      percent: 2.6
+      by_place:
+        "1": {percent: 0.6, n: 33}
+        "2": {percent: 1.5, n: 61}
+        "3": {percent: 0.0, n: 1}
+        "4": {percent: 0.1, n: 1}
+        "11": {percent: 0.1, n: 3}
+        "12": {percent: 0.2, n: 12}
+        "13": {percent: 0.0, n: 2}
+        "14": {percent: 0.1, n: 2}
+        "15": {percent: 0.0, n: 2}
+        "16": {percent: 0.0, n: 1}
+    purchasing:
+      percent: 0.4
+      by_place:
+        "1": {percent: 0.0, n: 3}
+        "4": {percent: 0.1, n: 2}
+        "6": {percent: 0.0, n: 3}
+        "7": {percent: 0.0, n: 1}
+        "11": {percent: 0.1, n: 1}
+        "12": {percent: 0.1, n: 3}
+        "13": {percent: 0.1, n: 4}
+        "14": {percent: 0.0, n: 1}
+    educational:
+      percent: 0.4
+      by_place:
+        "1": {percent: 0.4, n: 14}
+        "9": {percent: 0.0, n: 1}
+        "11": {percent: 0.0, n: 1}
+    leisure:
+      percent: 16.2
+      by_place:
+        "1": {percent: 14.2, n: 893}
+        "2": {percent: 0.0, n: 3}
+        "3": {percent: 0.8, n: 44}
+        "4": {percent: 0.1, n: 7}
+        "9": {percent: 0.1, n: 4}
+        "11": {percent: 0.5, n: 26}
+        "12": {percent: 0.2, n: 14}
+        "13": {percent: 0.1, n: 6}
+        "14": {percent: 0.0, n: 1}
+        "16": {percent: 0.0, n: 1}
+        "19": {percent: 0.1, n: 3}
+        "31": {percent: 0.0, n: 1}
+    sleeping:
+      percent: 72.8
+      by_place:
+        "-1": {percent: 72.8, n: 4528}
+    other:
+      percent: 7.6
+      by_place:
+        "-3": {percent: 0.0, n: 1}
+        "-1": {percent: 3.1, n: 184}
+        "1": {percent: 3.3, n: 212}
+        "2": {percent: 0.0, n: 1}
+        "3": {percent: 0.1, n: 8}
+        "4": {percent: 0.2, n: 11}
+        "5": {percent: 0.0, n: 1}
+        "6": {percent: 0.0, n: 1}
+        "9": {percent: 0.2, n: 8}
+        "11": {percent: 0.1, n: 2}
+        "12": {percent: 0.4, n: 25}
+        "13": {percent: 0.0, n: 4}
+        "15": {percent: 0.0, n: 1}
+        "20": {percent: 0.0, n: 2}
+        "31": {percent: 0.1, n: 1}
+        "89": {percent: 0.0, n: 1}
