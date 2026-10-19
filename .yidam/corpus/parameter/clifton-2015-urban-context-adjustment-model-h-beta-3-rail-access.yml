@@ -1,0 +1,32 @@
+class: parameter
+label: "Clifton 2015 urban-context adjustment Model H beta_3_rail_access"
+description: |
+  Coefficient β3 on rail access (binary) in Model H of the [Clifton 2015 urban-context
+  adjustment](../model/clifton-2015-urban-context-adjustment.yml): -3.99, significant at
+  p ≤ 0.05. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. Each
+  unit of the measure moves the adjustment, the study's vehicle trip rate less ITE's, by this
+  much. [verified] Table 9 writes no unit for the coefficient. The unit here is the
+  adjustment's, vehicles per 1000 sq. ft. area (Table 7), per unit of the measure as Table 9
+  writes it. [inference] Over the 78 sites the measure ranges from No to Yes (Table 5), and
+  the paper says the model may not be valid outside that range. [verified] The measure is the
+  presence of a rail station within 0.8 kilometer (0.5 mile), which Table 5 ranges from No to
+  Yes; that it enters as 1 for Yes and 0 for No is [inference].
+properties:
+  symbol: "beta_3_rail_access"
+  parameter_set: "Model H"
+  value: -3.99
+  unit: "vehicles per 1000 sq. ft. area per unit of rail access (binary)"
+  distribution: point
+  basis: fitted
+  segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"
+  standing: verified
+links:
+  - target: ../model/clifton-2015-urban-context-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml
+    relationship: estimated-by
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

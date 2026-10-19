@@ -1,0 +1,29 @@
+class: parameter
+label: "Clifton 2015 urban-context adjustment Model H beta_2_restaurant"
+description: |
+  Coefficient β2 on the restaurant dummy in Model H of the [Clifton 2015 urban-context
+  adjustment](../model/clifton-2015-urban-context-adjustment.yml), the model on rail access
+  (binary): 8.09, significant at p ≤ 0.01. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. It is
+  a high-turnover restaurant's adjustment less a drinking place's at the same value of the
+  measure. [verified] Table 9 writes no unit for the coefficient. The unit here is the
+  adjustment's, the study's vehicle trip rate less ITE's, both in vehicles per 1000 sq. ft.
+  area (Table 7). [inference]
+properties:
+  symbol: "beta_2_restaurant"
+  parameter_set: "Model H"
+  value: 8.09
+  unit: "vehicles per 1000 sq. ft. area"
+  distribution: point
+  basis: fitted
+  segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"
+  standing: verified
+links:
+  - target: ../model/clifton-2015-urban-context-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/clifton-2015-ite-overpredicts-urban-pm-peak.yml
+    relationship: estimated-by
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
