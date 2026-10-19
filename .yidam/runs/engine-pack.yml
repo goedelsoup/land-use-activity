@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: deb41eacf6c6c58cbb6ffa873ace9140a0d393824698388a4909919b105d44db
+input_state: 46deb357f8ec7ff848e8911a98282f10c71966138f0fde3178cdc32047a06775
 input:
-  commit: dc153ef69c052a5ef35d01d95236221e98d91a12
+  commit: 65a9d070d1c465eaf1b5df998038186390910575
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 5e8f0d2d075c1d9f63b09e138e7fe4b5b0cf6ff27d9d6112526241f416c0802e
+    sha256: 7591fe22ea7e654ed7ec7ded1c2fc1a835baffabed69250fee3a8ed4de045068
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -863,13 +863,13 @@ input:
   - path: .yidam/corpus/pathway/mixed-uses-internalize-trips.yml
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
-    sha256: 2e8b79ae8c2313a7f3527ef0a822f1009fb4c5e7cdee5c8dbb45964929c8ba8b
-  resolved_graph_sha256: c8256b8417efdda48f3b4cdc268853f1cd5affcf2a9ed0c8fb6ee2fda00ec008
+    sha256: 97f2e5617c72111f3a16f9ac757b0b19ffbd80b1b8c2eb6c393cd6f8bb47f7e6
+  resolved_graph_sha256: 12e83bf2ccea2037959a317cfbc79a19e22b7c75a8bdcff95433969f8f1158e5
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c2f614b4a37976cf99a5588bd0610a66f70c1597cc56a209c20295160902076d
+  sha256: 795f6eb936f44ce60fefdbd180f22bda40327e266e64c3e323621487e0c679c6
 - path: .yidam/computed/engine-pack.json
-  sha256: e111519749ad7202b4ea28238298650d13121020e435c0a0eea3dd0820f0300c
+  sha256: 2ce5ec72971dd22e3ca5e5f38bfe4a01091629c8be3ef3578f1bd6918facd7a9

@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "dc153ef69c052a5ef35d01d95236221e98d91a12",
+  "corpus_commit": "65a9d070d1c465eaf1b5df998038186390910575",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -213,6 +213,30 @@
               }
             },
             {
+              "name": "mean_building_setback",
+              "symbol": "mean_building_setback",
+              "value": 56.68,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-mean-building-setback.yml",
+                "span": "value: 56.68",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 56.68 ft. [verified]"
+              }
+            },
+            {
+              "name": "mean_distance_to_cbd",
+              "symbol": "mean_distance_to_cbd",
+              "value": 5.78,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-mean-distance-to-cbd.yml",
+                "span": "value: 5.78",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 5.78 mi. [verified]"
+              }
+            },
+            {
               "name": "mean_metered_parking_0_1mi",
               "symbol": "mean_metered_parking_0_1mi",
               "value": 0.35,
@@ -234,6 +258,30 @@
                 "node": "parameter/handy-2013-re-estimated-pm-adjustment-mean-surface-parking-share.yml",
                 "span": "value: 0.25",
                 "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 0.25. [verified]"
+              }
+            },
+            {
+              "name": "sd_building_setback",
+              "symbol": "sd_building_setback",
+              "value": 85.86,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-sd-building-setback.yml",
+                "span": "value: 85.86",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 85.86 ft. [verified]"
+              }
+            },
+            {
+              "name": "sd_distance_to_cbd",
+              "symbol": "sd_distance_to_cbd",
+              "value": 7.14,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-re-estimated-pm-adjustment-sd-distance-to-cbd.yml",
+                "span": "value: 7.14",
+                "tier_span": "adjustment](../model/handy-2013-re-estimated-pm-adjustment.yml): 7.14 mi. [verified]"
               }
             },
             {
@@ -401,6 +449,30 @@
               }
             },
             {
+              "name": "mean_building_setback",
+              "symbol": "mean_building_setback",
+              "value": 76.02,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-mean-building-setback.yml",
+                "span": "value: 76.02",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 76.02 ft. [verified]"
+              }
+            },
+            {
+              "name": "mean_distance_to_cbd",
+              "symbol": "mean_distance_to_cbd",
+              "value": 7.746,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-mean-distance-to-cbd.yml",
+                "span": "value: 7.746",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 7.746 mi. [verified]"
+              }
+            },
+            {
               "name": "mean_metered_parking_0_1mi",
               "symbol": "mean_metered_parking_0_1mi",
               "value": 0.62,
@@ -422,6 +494,30 @@
                 "node": "parameter/handy-2013-smart-growth-adjustment-mean-surface-parking-share.yml",
                 "span": "value: 0.063",
                 "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 0.063. [verified]"
+              }
+            },
+            {
+              "name": "sd_building_setback",
+              "symbol": "sd_building_setback",
+              "value": 115.644,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-sd-building-setback.yml",
+                "span": "value: 115.644",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 115.644 ft. [verified]"
+              }
+            },
+            {
+              "name": "sd_distance_to_cbd",
+              "symbol": "sd_distance_to_cbd",
+              "value": 9.489,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/handy-2013-smart-growth-adjustment-sd-distance-to-cbd.yml",
+                "span": "value: 9.489",
+                "tier_span": "adjustment](../model/handy-2013-smart-growth-adjustment.yml): 9.489 mi. [verified]"
               }
             },
             {
@@ -645,6 +741,30 @@
               }
             },
             {
+              "name": "prox_office_residential_to_retail_restaurant_floor_above_ft",
+              "symbol": "prox_office_residential_to_retail_restaurant_floor_above_ft",
+              "value": 2360,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-floor-above-ft.yml",
+                "span": "value: 2360",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 2360 ft. [verified]"
+              }
+            },
+            {
+              "name": "prox_office_residential_to_retail_restaurant_full_below_ft",
+              "symbol": "prox_office_residential_to_retail_restaurant_full_below_ft",
+              "value": 190,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-full-below-ft.yml",
+                "span": "value: 190",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 190 ft. [verified]"
+              }
+            },
+            {
               "name": "prox_office_residential_to_retail_restaurant_near_intercept",
               "symbol": "prox_office_residential_to_retail_restaurant_near_intercept",
               "value": 1.06,
@@ -654,6 +774,30 @@
                 "node": "parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-near-intercept.yml",
                 "span": "value: 1.06",
                 "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 1.06. [verified]"
+              }
+            },
+            {
+              "name": "prox_to_residential_floor_above_ft",
+              "symbol": "prox_to_residential_floor_above_ft",
+              "value": 3760,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-to-residential-floor-above-ft.yml",
+                "span": "value: 3760",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 3760 ft. [verified]"
+              }
+            },
+            {
+              "name": "prox_to_residential_full_below_ft",
+              "symbol": "prox_to_residential_full_below_ft",
+              "value": 770,
+              "unit": "ft",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-prox-to-residential-full-below-ft.yml",
+                "span": "value: 770",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 770 ft. [verified]"
               }
             },
             {
@@ -1985,6 +2129,30 @@
               }
             },
             {
+              "name": "bus_max_distance",
+              "symbol": "bus_max_distance",
+              "value": 0.25,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
+                "span": "value: 0.25",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "rail_max_distance",
+              "symbol": "rail_max_distance",
+              "value": 0.5,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-rail-max-distance.yml",
+                "span": "value: 0.5",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0.5 mile. [verified]"
+              }
+            },
+            {
               "name": "transit_base",
               "symbol": "Transit_base",
               "value": 0,
@@ -2111,6 +2279,30 @@
               }
             },
             {
+              "name": "bus_max_distance",
+              "symbol": "bus_max_distance",
+              "value": 0.25,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
+                "span": "value: 0.25",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "rail_max_distance",
+              "symbol": "rail_max_distance",
+              "value": 0.5,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-rail-max-distance.yml",
+                "span": "value: 0.5",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0.5 mile. [verified]"
+              }
+            },
+            {
               "name": "transit_base",
               "symbol": "Transit_base",
               "value": 0,
@@ -2132,6 +2324,1533 @@
                 "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml",
                 "span": "value: 0",
                 "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/nts-2025-weekday-start-time-distribution.yml",
+      "label": "NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England)",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/nts-2025-weekday-start-time-distribution.yml",
+        "span": "Trips(h, p, weekday) = DailyTrips(p, weekday) × s(p, h) / 100",
+        "tier_span": "[verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "dft-nts-2025",
+          "label": "dft-nts-2025-trips-by-time-and-purpose",
+          "parameters": [
+            {
+              "name": "s_all_purposes_h00",
+              "symbol": "s_all_purposes_h00",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h00.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h01",
+              "symbol": "s_all_purposes_h01",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h01.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h02",
+              "symbol": "s_all_purposes_h02",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h02.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h03",
+              "symbol": "s_all_purposes_h03",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h03.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h04",
+              "symbol": "s_all_purposes_h04",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h04.yml",
+                "span": "value: 0.2",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h05",
+              "symbol": "s_all_purposes_h05",
+              "value": 0.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h05.yml",
+                "span": "value: 0.8",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h06",
+              "symbol": "s_all_purposes_h06",
+              "value": 2.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h06.yml",
+                "span": "value: 2.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h07",
+              "symbol": "s_all_purposes_h07",
+              "value": 6.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h07.yml",
+                "span": "value: 6.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h08",
+              "symbol": "s_all_purposes_h08",
+              "value": 12.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h08.yml",
+                "span": "value: 12.9",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h09",
+              "symbol": "s_all_purposes_h09",
+              "value": 5.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h09.yml",
+                "span": "value: 5.6",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h10",
+              "symbol": "s_all_purposes_h10",
+              "value": 6.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h10.yml",
+                "span": "value: 6.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h11",
+              "symbol": "s_all_purposes_h11",
+              "value": 6.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h11.yml",
+                "span": "value: 6.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h12",
+              "symbol": "s_all_purposes_h12",
+              "value": 5.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h12.yml",
+                "span": "value: 5.9",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h13",
+              "symbol": "s_all_purposes_h13",
+              "value": 5.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h13.yml",
+                "span": "value: 5.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h14",
+              "symbol": "s_all_purposes_h14",
+              "value": 6.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h14.yml",
+                "span": "value: 6.3",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h15",
+              "symbol": "s_all_purposes_h15",
+              "value": 12.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h15.yml",
+                "span": "value: 12.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h16",
+              "symbol": "s_all_purposes_h16",
+              "value": 8.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h16.yml",
+                "span": "value: 8.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h17",
+              "symbol": "s_all_purposes_h17",
+              "value": 7.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h17.yml",
+                "span": "value: 7.8",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h18",
+              "symbol": "s_all_purposes_h18",
+              "value": 5.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h18.yml",
+                "span": "value: 5.5",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h19",
+              "symbol": "s_all_purposes_h19",
+              "value": 3.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h19.yml",
+                "span": "value: 3.9",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h20",
+              "symbol": "s_all_purposes_h20",
+              "value": 2.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h20.yml",
+                "span": "value: 2.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h21",
+              "symbol": "s_all_purposes_h21",
+              "value": 1.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h21.yml",
+                "span": "value: 1.5",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h22",
+              "symbol": "s_all_purposes_h22",
+              "value": 1.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h22.yml",
+                "span": "value: 1.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_all_purposes_h23",
+              "symbol": "s_all_purposes_h23",
+              "value": 0.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h23.yml",
+                "span": "value: 0.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h00",
+              "symbol": "s_commuting_h00",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h00.yml",
+                "span": "value: 0.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h01",
+              "symbol": "s_commuting_h01",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h01.yml",
+                "span": "value: 0.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h02",
+              "symbol": "s_commuting_h02",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h02.yml",
+                "span": "value: 0.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h03",
+              "symbol": "s_commuting_h03",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h03.yml",
+                "span": "value: 0.3",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.3 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h04",
+              "symbol": "s_commuting_h04",
+              "value": 1.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h04.yml",
+                "span": "value: 1.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h05",
+              "symbol": "s_commuting_h05",
+              "value": 3.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h05.yml",
+                "span": "value: 3.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 3.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h06",
+              "symbol": "s_commuting_h06",
+              "value": 7.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h06.yml",
+                "span": "value: 7.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 7.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h07",
+              "symbol": "s_commuting_h07",
+              "value": 15.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h07.yml",
+                "span": "value: 15.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 15.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h08",
+              "symbol": "s_commuting_h08",
+              "value": 12.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h08.yml",
+                "span": "value: 12.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 12.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h09",
+              "symbol": "s_commuting_h09",
+              "value": 3.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h09.yml",
+                "span": "value: 3.7",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 3.7 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h10",
+              "symbol": "s_commuting_h10",
+              "value": 1.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h10.yml",
+                "span": "value: 1.8",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.8 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h11",
+              "symbol": "s_commuting_h11",
+              "value": 1.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h11.yml",
+                "span": "value: 1.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h12",
+              "symbol": "s_commuting_h12",
+              "value": 2.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h12.yml",
+                "span": "value: 2.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 2.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h13",
+              "symbol": "s_commuting_h13",
+              "value": 2.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h13.yml",
+                "span": "value: 2.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 2.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h14",
+              "symbol": "s_commuting_h14",
+              "value": 3.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h14.yml",
+                "span": "value: 3.7",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 3.7 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h15",
+              "symbol": "s_commuting_h15",
+              "value": 5.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h15.yml",
+                "span": "value: 5.5",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 5.5 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h16",
+              "symbol": "s_commuting_h16",
+              "value": 10.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h16.yml",
+                "span": "value: 10.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 10.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h17",
+              "symbol": "s_commuting_h17",
+              "value": 13.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h17.yml",
+                "span": "value: 13.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 13.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h18",
+              "symbol": "s_commuting_h18",
+              "value": 5.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h18.yml",
+                "span": "value: 5.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 5.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h19",
+              "symbol": "s_commuting_h19",
+              "value": 2.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h19.yml",
+                "span": "value: 2.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 2.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h20",
+              "symbol": "s_commuting_h20",
+              "value": 1.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h20.yml",
+                "span": "value: 1.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h21",
+              "symbol": "s_commuting_h21",
+              "value": 1.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h21.yml",
+                "span": "value: 1.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h22",
+              "symbol": "s_commuting_h22",
+              "value": 1.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h22.yml",
+                "span": "value: 1.5",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.5 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_commuting_h23",
+              "symbol": "s_commuting_h23",
+              "value": 0.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-commuting-h23.yml",
+                "span": "value: 0.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h00",
+              "symbol": "s_education_h00",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h00.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h01",
+              "symbol": "s_education_h01",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h01.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h02",
+              "symbol": "s_education_h02",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h02.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h03",
+              "symbol": "s_education_h03",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h03.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h04",
+              "symbol": "s_education_h04",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h04.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h05",
+              "symbol": "s_education_h05",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h05.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h06",
+              "symbol": "s_education_h06",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h06.yml",
+                "span": "value: 0.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h07",
+              "symbol": "s_education_h07",
+              "value": 10.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h07.yml",
+                "span": "value: 10.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 10.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h08",
+              "symbol": "s_education_h08",
+              "value": 37.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h08.yml",
+                "span": "value: 37.3",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 37.3 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h09",
+              "symbol": "s_education_h09",
+              "value": 1.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h09.yml",
+                "span": "value: 1.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h10",
+              "symbol": "s_education_h10",
+              "value": 1.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h10.yml",
+                "span": "value: 1.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h11",
+              "symbol": "s_education_h11",
+              "value": 0.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h11.yml",
+                "span": "value: 0.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h12",
+              "symbol": "s_education_h12",
+              "value": 1.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h12.yml",
+                "span": "value: 1.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h13",
+              "symbol": "s_education_h13",
+              "value": 1.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h13.yml",
+                "span": "value: 1.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h14",
+              "symbol": "s_education_h14",
+              "value": 2.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h14.yml",
+                "span": "value: 2.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 2.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h15",
+              "symbol": "s_education_h15",
+              "value": 34.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h15.yml",
+                "span": "value: 34.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 34.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h16",
+              "symbol": "s_education_h16",
+              "value": 6.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h16.yml",
+                "span": "value: 6.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 6.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h17",
+              "symbol": "s_education_h17",
+              "value": 1.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h17.yml",
+                "span": "value: 1.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h18",
+              "symbol": "s_education_h18",
+              "value": 0.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h18.yml",
+                "span": "value: 0.5",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.5 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h19",
+              "symbol": "s_education_h19",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h19.yml",
+                "span": "value: 0.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h20",
+              "symbol": "s_education_h20",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h20.yml",
+                "span": "value: 0.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h21",
+              "symbol": "s_education_h21",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h21.yml",
+                "span": "value: 0.1",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.1 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h22",
+              "symbol": "s_education_h22",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h22.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_education_h23",
+              "symbol": "s_education_h23",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-education-h23.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h00",
+              "symbol": "s_escort_education_h00",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h00.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h01",
+              "symbol": "s_escort_education_h01",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h01.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h02",
+              "symbol": "s_escort_education_h02",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h02.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h03",
+              "symbol": "s_escort_education_h03",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h03.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h04",
+              "symbol": "s_escort_education_h04",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h04.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h05",
+              "symbol": "s_escort_education_h05",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h05.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h06",
+              "symbol": "s_escort_education_h06",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h06.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h07",
+              "symbol": "s_escort_education_h07",
+              "value": 5.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h07.yml",
+                "span": "value: 5.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h08",
+              "symbol": "s_escort_education_h08",
+              "value": 40.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h08.yml",
+                "span": "value: 40.2",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h09",
+              "symbol": "s_escort_education_h09",
+              "value": 3.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h09.yml",
+                "span": "value: 3.8",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h10",
+              "symbol": "s_escort_education_h10",
+              "value": 0.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h10.yml",
+                "span": "value: 0.6",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h11",
+              "symbol": "s_escort_education_h11",
+              "value": 0.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h11.yml",
+                "span": "value: 0.8",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h12",
+              "symbol": "s_escort_education_h12",
+              "value": 0.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h12.yml",
+                "span": "value: 0.5",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h13",
+              "symbol": "s_escort_education_h13",
+              "value": 0.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h13.yml",
+                "span": "value: 0.7",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h14",
+              "symbol": "s_escort_education_h14",
+              "value": 9.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h14.yml",
+                "span": "value: 9.3",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h15",
+              "symbol": "s_escort_education_h15",
+              "value": 31.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h15.yml",
+                "span": "value: 31.2",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h16",
+              "symbol": "s_escort_education_h16",
+              "value": 4.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h16.yml",
+                "span": "value: 4.9",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h17",
+              "symbol": "s_escort_education_h17",
+              "value": 2.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h17.yml",
+                "span": "value: 2.4",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h18",
+              "symbol": "s_escort_education_h18",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h18.yml",
+                "span": "value: 0.3",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h19",
+              "symbol": "s_escort_education_h19",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h19.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h20",
+              "symbol": "s_escort_education_h20",
+              "value": 0.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h20.yml",
+                "span": "value: 0.1",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h21",
+              "symbol": "s_escort_education_h21",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h21.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h22",
+              "symbol": "s_escort_education_h22",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h22.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_escort_education_h23",
+              "symbol": "s_escort_education_h23",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h23.yml",
+                "span": "value: 0.0",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h00",
+              "symbol": "s_shopping_h00",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h00.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h01",
+              "symbol": "s_shopping_h01",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h01.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h02",
+              "symbol": "s_shopping_h02",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h02.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h03",
+              "symbol": "s_shopping_h03",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h03.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h04",
+              "symbol": "s_shopping_h04",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h04.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h05",
+              "symbol": "s_shopping_h05",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h05.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h06",
+              "symbol": "s_shopping_h06",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h06.yml",
+                "span": "value: 0.3",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.3 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h07",
+              "symbol": "s_shopping_h07",
+              "value": 1.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h07.yml",
+                "span": "value: 1.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h08",
+              "symbol": "s_shopping_h08",
+              "value": 3.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h08.yml",
+                "span": "value: 3.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 3.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h09",
+              "symbol": "s_shopping_h09",
+              "value": 7.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h09.yml",
+                "span": "value: 7.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 7.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h10",
+              "symbol": "s_shopping_h10",
+              "value": 11.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h10.yml",
+                "span": "value: 11.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 11.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h11",
+              "symbol": "s_shopping_h11",
+              "value": 13.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h11.yml",
+                "span": "value: 13.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 13.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h12",
+              "symbol": "s_shopping_h12",
+              "value": 11.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h12.yml",
+                "span": "value: 11.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 11.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h13",
+              "symbol": "s_shopping_h13",
+              "value": 10.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h13.yml",
+                "span": "value: 10.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 10.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h14",
+              "symbol": "s_shopping_h14",
+              "value": 8.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h14.yml",
+                "span": "value: 8.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 8.9 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h15",
+              "symbol": "s_shopping_h15",
+              "value": 7.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h15.yml",
+                "span": "value: 7.6",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 7.6 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h16",
+              "symbol": "s_shopping_h16",
+              "value": 7.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h16.yml",
+                "span": "value: 7.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 7.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h17",
+              "symbol": "s_shopping_h17",
+              "value": 6.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h17.yml",
+                "span": "value: 6.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 6.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h18",
+              "symbol": "s_shopping_h18",
+              "value": 5.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h18.yml",
+                "span": "value: 5.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 5.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h19",
+              "symbol": "s_shopping_h19",
+              "value": 4.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h19.yml",
+                "span": "value: 4.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 4.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h20",
+              "symbol": "s_shopping_h20",
+              "value": 1.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h20.yml",
+                "span": "value: 1.8",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 1.8 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h21",
+              "symbol": "s_shopping_h21",
+              "value": 0.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h21.yml",
+                "span": "value: 0.8",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.8 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h22",
+              "symbol": "s_shopping_h22",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h22.yml",
+                "span": "value: 0.2",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.2 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_shopping_h23",
+              "symbol": "s_shopping_h23",
+              "value": 0.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-shopping-h23.yml",
+                "span": "value: 0.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 0.0 percent. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "fhwa-nhts-2022",
+          "label": "fhwa-nhts-2022-summary-of-travel-trends",
+          "parameters": [
+            {
+              "name": "s_us_all_purposes_06_09",
+              "symbol": "s_us_all_purposes_06_09",
+              "value": 17.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml",
+                "span": "value: 17.8",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 17.8 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_us_all_purposes_09_13",
+              "symbol": "s_us_all_purposes_09_13",
+              "value": 23.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml",
+                "span": "value: 23.4",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 23.4 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_us_all_purposes_13_16",
+              "symbol": "s_us_all_purposes_13_16",
+              "value": 23.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml",
+                "span": "value: 23.8",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 23.8 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_us_all_purposes_16_19",
+              "symbol": "s_us_all_purposes_16_19",
+              "value": 22.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml",
+                "span": "value: 22.0",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 22.0 percent. [verified]"
+              }
+            },
+            {
+              "name": "s_us_all_purposes_19_22",
+              "symbol": "s_us_all_purposes_19_22",
+              "value": 8.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml",
+                "span": "value: 8.9",
+                "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 8.9 percent. [verified]"
               }
             }
           ]

@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: dc153ef69c052a5ef35d01d95236221e98d91a12
+input_commit: 65a9d070d1c465eaf1b5df998038186390910575
 exported:
-  models: 6
-  parameter_sets: 15
-  parameters: 163
+  models: 7
+  parameter_sets: 17
+  parameters: 304
   scenarios: 4
   fixtures: 5
   effects: 6
 omitted:
-  models: 1
-  parameters: 235
+  models: 0
+  parameters: 96
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -24,9 +24,9 @@ models:
     sets: [nchrp-684-2011]
   - model: model/nchrp-758-person-trip-conversion-adjustment.yml
     sets: [table-4-3, table-5-1]
-omitted_models:
-  - node: model/nts-2025-weekday-start-time-distribution.yml
-    reason: "no exported parameter"
+  - model: model/nts-2025-weekday-start-time-distribution.yml
+    sets: [dft-nts-2025, fhwa-nhts-2022]
+omitted_models: []
 omitted_parameters:
   - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml
     reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
@@ -118,10 +118,6 @@ omitted_parameters:
     reason: "unit 'ln ratio' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-b1-pm.yml
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-building-setback.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-distance-to-cbd.yml
-    reason: "unit 'mi' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-jobs-0-5mi.yml
     reason: "unit 'thousand jobs' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-pm-bus-stops-0-25mi.yml
@@ -130,10 +126,6 @@ omitted_parameters:
     reason: "unit 'line-stops' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-mean-residential-population-0-5mi.yml
     reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-building-setback.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-distance-to-cbd.yml
-    reason: "unit 'mi' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-jobs-0-5mi.yml
     reason: "unit 'thousand jobs' has no engine unit"
   - node: parameter/handy-2013-re-estimated-pm-adjustment-sd-pm-bus-stops-0-25mi.yml
@@ -166,10 +158,6 @@ omitted_parameters:
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-b1-pm.yml
     reason: "unit 'ln ratio per unit SGF' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-building-setback.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-mean-distance-to-cbd.yml
-    reason: "unit 'mi' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-mean-jobs-0-5mi.yml
     reason: "unit 'thousand jobs' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-mean-pm-bus-stops-0-25mi.yml
@@ -178,10 +166,6 @@ omitted_parameters:
     reason: "unit 'line-stops' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-mean-residential-population-0-5mi.yml
     reason: "unit 'thousand residents' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-building-setback.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/handy-2013-smart-growth-adjustment-sd-distance-to-cbd.yml
-    reason: "unit 'mi' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-sd-jobs-0-5mi.yml
     reason: "unit 'thousand jobs' has no engine unit"
   - node: parameter/handy-2013-smart-growth-adjustment-sd-pm-bus-stops-0-25mi.yml
@@ -198,16 +182,8 @@ omitted_parameters:
     reason: "unit 'vehicle trip ends per 1,000 sq ft GLA' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-far-slope.yml
     reason: "unit 'per ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-floor-above-ft.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-full-below-ft.yml
-    reason: "unit 'ft' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-near-slope.yml
     reason: "unit 'per ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-to-residential-floor-above-ft.yml
-    reason: "unit 'ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-prox-to-residential-full-below-ft.yml
-    reason: "unit 'ft' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-prox-to-residential-slope.yml
     reason: "unit 'per ft' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-screen-max-site-area.yml
@@ -216,8 +192,6 @@ omitted_parameters:
     reason: "unit 'sq ft' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-screen-min-uses.yml
     reason: "unit 'land uses' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml
-    reason: "unit 'mile' has no engine unit"
   - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml
     reason: "unit 'minutes' has no engine unit"
   - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml
@@ -240,261 +214,9 @@ omitted_parameters:
     reason: "unit 'persons per vehicle' has no engine unit"
   - node: parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-rail-table-5-1.yml
     reason: "unit 'persons per vehicle' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-rail-max-distance.yml
-    reason: "unit 'mile' has no engine unit"
   - node: parameter/nts-2025-weekday-start-time-distribution-i-monday-to-friday.yml
     reason: "unit 'index' has no engine unit"
   - node: parameter/nts-2025-weekday-start-time-distribution-i-saturday.yml
     reason: "unit 'index' has no engine unit"
   - node: parameter/nts-2025-weekday-start-time-distribution-i-sunday.yml
     reason: "unit 'index' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h00.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h01.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h02.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h03.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h04.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h05.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h06.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h07.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h08.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h10.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h11.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h12.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h14.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h15.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h17.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h18.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h20.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h21.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h22.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-all-purposes-h23.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h00.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h01.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h02.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h03.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h04.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h05.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h06.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h07.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h08.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h10.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h11.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h12.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h14.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h15.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h17.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h18.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h20.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h21.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h22.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-commuting-h23.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h00.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h01.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h02.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h03.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h04.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h05.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h06.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h07.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h08.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h10.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h11.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h12.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h14.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h15.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h17.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h18.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h20.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h21.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h22.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-education-h23.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h00.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h01.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h02.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h03.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h04.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h05.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h06.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h07.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h08.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h10.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h11.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h12.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h14.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h15.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h17.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h18.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h20.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h21.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h22.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-escort-education-h23.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h00.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h01.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h02.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h03.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h04.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h05.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h06.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h07.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h08.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h10.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h11.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h12.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h14.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h15.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h17.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h18.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h20.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h21.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h22.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-shopping-h23.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-06-09.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-09-13.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-13-16.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-16-19.yml
-    reason: "unit 'percent' has no engine unit"
-  - node: parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml
-    reason: "unit 'percent' has no engine unit"
