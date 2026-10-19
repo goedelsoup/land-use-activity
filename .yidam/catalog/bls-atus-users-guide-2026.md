@@ -18,7 +18,11 @@ activities, starting at 4 a.m. the previous day and ending at 4 a.m. on the inte
 For most activities the interviewer also asks "where the activity took place".
 
 **Weights**, chapter 7, "Combining ATUS single-year data files": "2021 and later: use
-TUFINLWGT".
+TUFINLWGT". The sample is about 25 percent on each weekend day and 10 percent on each
+weekday, and "The weights (variable TUFINLWGT) were constructed so that each day of the
+week is correctly represented for the sample month (in 2003 and 2004) or the sample quarter
+(in 2005 and later)." A tabulation weighted by TUFINLWGT is therefore an average over all
+days of the week.
 
 **Estimator**, chapter 7: "Daily participation rates. Pj, the percentage of the population
 engaging in activity j on an average day, is computed using Pj = Σ fwgtᵢ Iᵢⱼ / Σ fwgtᵢ",
