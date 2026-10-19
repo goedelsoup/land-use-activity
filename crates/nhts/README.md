@@ -12,4 +12,5 @@ Reads person trips by purpose and by start hour, weighted to the population. It 
 `src/lib.rs` defines the contract: a query type, a record type, and a `Connector` trait whose
 `fetch` returns records or an error. Per the crates conventions, the implementation must be
 async-capable, cache locally, and fall back to committed fixtures in offline mode. Nothing here
-fetches yet. There is no `crates/Cargo.toml` workspace, so CI does not build this crate.
+fetches yet. It is a member of the `crates/Cargo.toml` workspace, so CI builds it, though it
+has nothing to test.

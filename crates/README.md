@@ -7,7 +7,11 @@ wholesale into context.
 See [crates conventions](../.yidam/.vendor/prelude/guidelines/directories.md#crates) for the three
 capability types (connectors, calculators, feature engineering) and the index layer.
 
-The domain computer starts with no crate built. Evidence enters through two vendored source
+The domain computer started with no crate built. The first is the calculator
+[`atus-place-by-hour`](atus-place-by-hour/). It tabulates the ATUS 2025 microdata into
+shares by hour, activity and place, under the
+[own-tabulations](../.yidam/decisions/own-tabulations.yml) decision. It also brought in the
+`Cargo.toml` workspace, which puts every crate here under CI. Evidence enters through two vendored source
 packs: `scholarly` for the journal literature (the 5D meta-analyses, Clifton, Handy) and
 `archive` for pinned copies of agency pages and rate reproductions, which change between
 editions. Neither needs a crate. Three connectors are stubbed, one per national survey whose

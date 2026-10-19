@@ -1,0 +1,53 @@
+//! The gate the own-tabulations decision sets: before any split is used, the tabulation
+//! reproduces the published 2025 Table A-3 cells at one decimal.
+
+use std::path::Path;
+
+use atus_place_by_hour::{
+    category, check_a3_2025, diary_offset, parse, read_member, snapshot, Category,
+};
+
+fn fixtures() -> Vec<atus_place_by_hour::Respondent> {
+    let dir = Path::new(env!("CARGO_MANIFEST_DIR")).join("fixtures");
+    parse(
+        &read_member(&dir.join("atusact-2025.zip"), "atusact_2025.dat").unwrap(),
+        &read_member(&dir.join("atusresp-2025.zip"), "atusresp_2025.dat").unwrap(),
+    )
+    .unwrap()
+}
+
+#[test]
+fn reproduces_every_catalogued_a3_2025_cell() {
+    let respondents = fixtures();
+    assert_eq!(respondents.len(), 6146);
+    assert_eq!(check_a3_2025(&respondents), vec![]);
+}
+
+#[test]
+fn place_splits_sum_to_the_category() {
+    let s = snapshot(&fixtures(), 20);
+    let leisure: f64 = s
+        .cells
+        .iter()
+        .filter(|((c, _), _)| *c == Some(Category::Leisure))
+        .map(|(_, v)| 100.0 * v.0 / s.total_weight)
+        .sum();
+    assert!((leisure - s.percent(Some(Category::Leisure))).abs() < 1e-9);
+}
+
+#[test]
+fn bridge_follows_appendix_h() {
+    assert_eq!(category("050101"), Some(Category::Working));
+    assert_eq!(category("180501"), Some(Category::Working));
+    assert_eq!(category("100304"), Some(Category::Purchasing));
+    assert_eq!(category("100201"), None); // civic obligations: organizational, not purchasing
+    assert_eq!(category("181201"), Some(Category::Leisure));
+    assert_eq!(category("010201"), None); // grooming is personal care, not sleeping
+}
+
+#[test]
+fn diary_day_starts_at_four() {
+    assert_eq!(diary_offset("04:00:00"), Ok(0));
+    assert_eq!(diary_offset("03:59:00"), Ok(1439));
+    assert_eq!(diary_offset("00:00:00"), Ok(1200));
+}
