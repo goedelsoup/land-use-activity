@@ -1,0 +1,51 @@
+class: finding
+label: Currans and Clifton 2015 — at 8 offices, an adjustment that holds person trips fixed cut ITE's error from 109% to 56–68%
+description: |
+  Three urban-context adjustments of ITE vehicle trips were checked against 195 establishment
+  counts. At 8 ITE 710 general offices, their normalized root-mean-squared errors were 56%, 68%
+  and 63%, against 109% for ITE's handbook. Across all 195 points they were 28%, 27% and 22%,
+  against 110%. [verified] Source: [Currans and Clifton
+  2015](../../catalog/currans-clifton-2015-household-travel-surveys-adjust-ite.md), Table 7,
+  p. 105.
+  Each adjustment takes ITE's vehicle trips as person trips, with a 100% auto share and one
+  person per car, and changes only the mode share and occupancy for the urban site. The paper
+  states that assumption, lists it among the method's possible biases, and does not test it.
+  [verified]
+  So the office result is evidence that urban offices generate fewer vehicle trips than ITE
+  predicts. It is not a test of whether they generate the same person trips: a method that
+  assumes so can beat ITE whether or not the assumption holds, and the remaining error could
+  come from either the mode shares or the person trips. [inference] Eight points is a small
+  sample, and NRMSE is inflated where the sample or the range of counts is small. [verified]
+  The comparison is made in vehicle trips, so the finding quantifies vehicle trip ends.
+  [verified]
+properties:
+  measurement_method: driveway-count
+  effect_value: 56
+  effect_unit: normalized root-mean-squared error (%) of Adjustment A's vehicle trip estimates against counts at 8 ITE 710 general offices, against 109% for ITE's handbook
+  conditions: |
+    195 establishment counts, 71% in the Portland region, 24% in California and the rest in
+    Maryland and Vermont, about 86% at the p.m. peak hour of adjacent street traffic; mode
+    shares and occupancies from household travel surveys for Portland (2011), Seattle (2006)
+    and Baltimore (2001). Which of the 8 offices lie in which region is not reported in the
+    sections read. [verified]
+  standing: verified
+links:
+  - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
+    relationship: supports
+    claim_tag: verified
+    source: currans-clifton-2015-household-travel-surveys-adjust-ite
+  - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: currans-clifton-2015-household-travel-surveys-adjust-ite
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: currans-clifton-2015-household-travel-surveys-adjust-ite
+  - target: ../../catalog/currans-clifton-2015-household-travel-surveys-adjust-ite.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
