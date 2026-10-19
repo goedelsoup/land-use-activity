@@ -96,8 +96,8 @@ def src(node, span, tier_span=None, note=None):
 # index Handy's formulation defines, a weighted sum of standardized site measures, so `index`;
 # a land-use dummy is 0 or 1, so `1`. Neither is a unit the nodes write, and the decision says
 # so. A use the model has no coefficient for is its reference category and is left out:
-# residential, in the 50-site PM model. The infill site's baseline occupancy is left out: the
-# report recommends a range, 1.02–1.05, and states no value within it.
+# residential, in the 50-site PM model. The infill site's baseline occupancy is a range the
+# report recommends, 1.02–1.05, with no value within it, so the site is run at each end.
 HANDY_DUMMIES = "on the SGF and on four dummies: office, coffee"
 HANDY_DUMMIES_TAG = "single uses only. [verified]"
 SGF_AT_MEAN = "At a site of average smart-growth\n  character the SGF is zero."
@@ -125,15 +125,26 @@ SCENARIOS = [
                            "0.28 against an observed 0.32.\n  [verified]",
                            "The report's Table 8, p. 318, the worked example.")),
         OFFICE]},
-    {"id": "dc-office-near-rail-no-baseline-data", "kind": "infill-site", "parameters": [
-        scenario_param("ite_land_use", 710, "1", "verified",
-                       src(NCHRP_758, "The factors below are the report's PM-peak values for office (710) and retail (820), from",
-                           "single-family rate is not adjusted here. [verified]", "ITE general office.")),
-        scenario_param("near_rail", 1, "1", "inference",
-                       src(NCHRP_758, "For office near rail in D.C., at occupancy 1.03, that",
-                           "of the ITE estimate. [inference]", "The rail context, so the _rail factors.")),
-    ]},
 ]
+
+NCHRP_TAG = "[inference] This is arithmetic on the verified factors."
+DC_OFFICE_NEAR_RAIL = [
+    scenario_param("ite_land_use", 710, "1", "verified",
+                   src(NCHRP_758, "The factors below are the report's PM-peak values for office (710) and retail (820), from",
+                       "single-family rate is not adjusted here. [verified]", "ITE general office.")),
+    scenario_param("near_rail", 1, "1", "inference",
+                   src(NCHRP_758, "For office near rail in D.C., the low end gives", NCHRP_TAG,
+                       "The rail context, so the _rail factors.")),
+]
+OCC_RANGE = "occupancy of 1.02–1.05. [verified]"
+for end, occ, span in (("low", 1.02, "the low end gives 1.02"), ("high", 1.05, "the high end gives 1.05")):
+    SCENARIOS.append({"id": f"dc-office-near-rail-occ-base-{end}", "kind": "infill-site", "parameters": [
+        *DC_OFFICE_NEAR_RAIL,
+        scenario_param("occ_base", occ, "persons/veh", "verified",
+                       src(NCHRP_758, span, OCC_RANGE,
+                           f"The {end} end of the baseline occupancy the report recommends with no baseline "
+                           "data, 1.02–1.05. It names no value within the range.")),
+    ]})
 
 AT_MEAN_SGF = "ITE for residential and exp(−1.020) ≈ 0.36 for office. [inference]"
 AT_MEAN_SGF_NOTE = "PM peak, smart-growth factor at zero, its mean over the 50 calibration sites."
@@ -164,12 +175,14 @@ FIXTURES = [
                   "smart-growth-office-site-at-mean-sgf", 0.44, "0.44", "inference",
                   src(HANDY_RE, "exp(0.03 − 0.85) ≈ 0.44 of ITE, against ≈ 0.36 from the original model. [inference]",
                       note="PM peak, smart-growth factor at its sample mean of zero over the 114 sites. " + RATIO_NOTE)),
-    ratio_fixture("nchrp-758-dc-office-near-rail", NCHRP_758, ["table-5-1"],
-                  "dc-office-near-rail-no-baseline-data", 0.46, "0.46", "inference",
-                  src(NCHRP_758, "gives 1.03 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.46 of the ITE estimate. [inference]",
-                      note="Baseline occupancy 1.03, from the report's 1.02–1.05 for no baseline data, and zero "
-                           "baseline non-auto trips. The report gives no value within 1.02–1.05, so the scenario "
-                           "leaves occ_base out and the fixture cannot run. " + RATIO_NOTE)),
+    ratio_fixture("nchrp-758-dc-office-near-rail-occ-base-low", NCHRP_758, ["table-5-1"],
+                  "dc-office-near-rail-occ-base-low", 0.45, "0.45", "inference",
+                  src(NCHRP_758, "the low end gives 1.02 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.45", NCHRP_TAG,
+                      "Baseline occupancy 1.02 and zero baseline non-auto trips. " + RATIO_NOTE)),
+    ratio_fixture("nchrp-758-dc-office-near-rail-occ-base-high", NCHRP_758, ["table-5-1"],
+                  "dc-office-near-rail-occ-base-high", 0.47, "0.47", "inference",
+                  src(NCHRP_758, "the high end gives 1.05 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.47.", NCHRP_TAG,
+                      "Baseline occupancy 1.05 and zero baseline non-auto trips. " + RATIO_NOTE)),
 ]
 
 PORTLAND = "Portland, transit corridors, high-frequency bus routes and activity density all lowered"
