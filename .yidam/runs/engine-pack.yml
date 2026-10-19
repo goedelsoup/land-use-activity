@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 8b25914c9b2c8249995b0620f904f1a016dd9354fc10d65501c0d6a84c891cc3
+input_state: deb41eacf6c6c58cbb6ffa873ace9140a0d393824698388a4909919b105d44db
 input:
-  commit: bb30f368820cb27a06f109969b3eea2fb7b1393d
+  commit: dc153ef69c052a5ef35d01d95236221e98d91a12
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -45,7 +45,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: a75deb12eaa268490aa3ced3d10e81e63635dd5d95fa990dcc6f7ed3507808f5
   - path: .yidam/corpus/model/clifton-2015-urban-context-adjustment.yml
-    sha256: 50790bf56065a7163376ca620ae07d8a82edaa950ed893d423e1cfec9a28ee6d
+    sha256: 36c7abcc1b1f3a1d0d6128317e8cd50fa52f74a11f680b14dd428fea6c77560f
   - path: .yidam/corpus/model/handy-2013-re-estimated-pm-adjustment.yml
     sha256: 08a1063cb49e5c72ff3fbb9a7ead5ca66ead445ed6d231a99f476ca3bb3130cb
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
@@ -63,11 +63,95 @@ input:
   - path: .yidam/corpus/parameter/README.md
     sha256: 4eefe9b48834f7c8b342155f46bfffc039a8c47b454ba2c16e33b983813e2b16
   - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml
-    sha256: 11a5bb44af2ab5b1d9d508c26c24dabc3b4764ef00199adcacdcb3e49cb248d2
+    sha256: bb9e1c0e67a41cfd221db2e1c64ee4885f401ece62e2caa227dd141584b4c0d5
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml
+    sha256: 3f6011edadf91d2f516b16cd459c470207ce4e6b8534a5f5b56f332f621f38d6
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-employment-density.yml
+    sha256: 4adc8c78dd9e9dad0b67dbd44be1b65103bd4691be5987b5536d77e8fea3abc0
   - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml
-    sha256: 7d5e946979909d84edc40ac870c844ab0a6d3ac54fa88014be48a8ada572c6a0
+    sha256: 08c1450744640e26008ad02ad2139b8bb967689ff7e026fc00af2301a2ccaf38
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-intersection-density.yml
+    sha256: 2110fa0a1b010f1320b72d49fb50fcb2cf82fc34f6d9d6456c299498b969cf2f
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-lot-coverage.yml
+    sha256: a4351961e9dea9210b78f5a32f12a19845a4e53f71e7b95a228d8fe4e3056b95
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-rail-access.yml
+    sha256: 903860f5f1ff5390c9abd1b7a8e184d8b66aafc4643df8f7e051fa44ad8655f5
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-retail-service-index.yml
+    sha256: f1a05cdce6ef65ec4d4ebe93c577169bd2d30858da1627af3623c1277b710034
   - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml
-    sha256: 3be2134ba5a7b051984d25dd831e9c21ca57b32a990c65fe4de02bfe97653627
+    sha256: 3cf18c010cefe797ac1890097ef633ba4c8730fe295943f44ad583fc9bba6e64
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml
+    sha256: 6c647ab471092fed865945fc5f2114fb387d203d3664076ffc31b95b11c79e1b
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-a-beta-1-convenience.yml
+    sha256: c035258a55aec925497b366d4f31965e155c0abfa1fac442dc62fd57d6d4a1eb
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-a-beta-2-restaurant.yml
+    sha256: 33f6de3602e8c7c0f85388e213e8cdd0ec0f26254030604ff7293a616b1a3a08
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-a-beta-3-transit-corridors.yml
+    sha256: fde8789cd1403b305d67c056bf9d09819c26ca31fd7172a42de4c6663c11f6f5
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-b-beta-0.yml
+    sha256: 6790317051366f712f98068f19c61a3963376513e3eeb60f870c8c22056d36f4
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-b-beta-1-convenience.yml
+    sha256: cfb824f349cc343f95742d7f4349f7d8d157cf9be0a9fb3167857d6153e241eb
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-b-beta-2-restaurant.yml
+    sha256: ecbfb437919a47c098c16674f1a02e76b7d6e10d23f6c14880f48804de5a57ab
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-b-beta-3-activity-density.yml
+    sha256: 221976f7cc06aca162c9bcc132cc3e82873faba4ea98c6edfd542b2f20010898
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-c-beta-0.yml
+    sha256: 2bc92debe4e26888d742fc944ca8e5c855e2077a27034e8af243d86edb3a165c
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-c-beta-1-convenience.yml
+    sha256: a0d6079d1c328025ba7efaf344a21eb9980f3b4f61aee7714d669e0ef5be5b5a
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-c-beta-2-restaurant.yml
+    sha256: 6e123324c36fbf7f661fb3ecd699e010f77546e9138585e1ce3f1448d9597592
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-c-beta-3-high-frequency-bus.yml
+    sha256: dddcc4db070a687bf7effb5e02c0a4fb560c1c5c8be4d06bfaa49d910c5a7e18
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-d-beta-0.yml
+    sha256: 264907e1a6c56567de812e7e9a940d8a88b21acc8af9cdf673affbbafc441d02
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-d-beta-1-convenience.yml
+    sha256: a48b9af0e9e107b4d5a697f4a54e3f7d44b33f725a8e35b4fffc4d596b1375ca
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-d-beta-2-restaurant.yml
+    sha256: 537cbc311e11dddc933336fe49646ccd39a3dcf0355059618f766c7c5a4b26e9
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-d-beta-3-employment-density.yml
+    sha256: 1ee3e9c53c681f06cb37a1e3a1b0b35df41ddcf5b049b1043ac9c586925762ac
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-e-beta-0.yml
+    sha256: e1bfc53d8c1b7ed90e9130edc87f8377ec283c0a95e0964e11d4dabe6f06c2c0
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-e-beta-1-convenience.yml
+    sha256: 8be9a5ae5fe5b3fbdf02eb9d93b5374c780afc14aa1c14b69fc2722966885d7c
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-e-beta-2-restaurant.yml
+    sha256: 2e8ae436e667aac9a7c1c92a130b1b1b2db8dd99689f24d7949954d162b5507d
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-e-beta-3-lot-coverage.yml
+    sha256: 6782a844f176cce6d30cdaacb3e313962ed1ca5367608de09b62d9db376fedeb
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-f-beta-0.yml
+    sha256: 5c110f36f39d1166eda51e9e0bf5c6b0fb89c854b9bb234c09eb95f16eeeb8e5
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-f-beta-1-convenience.yml
+    sha256: 550c152d2f61c1fdb6eea66f252b80d5f2a9bc90144de29a0da02f86f08cc09c
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-f-beta-2-restaurant.yml
+    sha256: c4bfd67fe5d5c5e2a7b0ec5b196d25033e34b53033987b2a7207123de0d33ce4
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-f-beta-3-bike-facilities.yml
+    sha256: 04051a29c8544bbfd94b6ca69e150905343aa6c7d811a74ec0cc2643efd722b7
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-g-beta-0.yml
+    sha256: c0e6e43b6bd6909efab89b7d1441bb0a76bdfe59fc2745ef332502a6e3af405e
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-g-beta-1-convenience.yml
+    sha256: 3e308cc464bbab2a2c4429184c6ed44af612fa673578c13a1616d04b82259ebd
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-g-beta-2-restaurant.yml
+    sha256: 5ae807a20606ec499b2ae1a608aa36633fc090cb4886a07816bd8d3b76c5a645
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-g-beta-3-retail-service-index.yml
+    sha256: 7eef2ac6e4e9f659800d40d1c170b571d3e1a1ec7c6c2178c432de615767786c
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-h-beta-0.yml
+    sha256: 9a151f4319e41d6df007205c06906014ba373daa296dce549f8db7379b470d4b
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-h-beta-1-convenience.yml
+    sha256: f4301a4a5e448fbc3710ec1b9e0e6b04ba6bf6788f90fb8a6aaefca8dadbbc04
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-h-beta-2-restaurant.yml
+    sha256: 3ac8ea1f2ec4e5f433f8c92f5d4f086d9730ca6a20ee8656513d802681d5c39e
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-h-beta-3-rail-access.yml
+    sha256: 93e43390301a95e0dc65400db5f92b3c1a1dbd25e80095a42d56a508d5c430c0
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-i-beta-0.yml
+    sha256: e9b6689a4bdbb4f6a0c1ac91b7a00b2c9fd343103b5c3703d2ec1bba95f1a454
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-i-beta-1-convenience.yml
+    sha256: 414aca1c5eff08e793d2cb1d9d34019dc7d9ae87c859efbfdc5ece3515ac06ae
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-i-beta-2-restaurant.yml
+    sha256: e679ca44ad42a19ea9273ec7d5d3048d65033edac57721ccfd13fa51aad9106c
+  - path: .yidam/corpus/parameter/clifton-2015-urban-context-adjustment-model-i-beta-3-intersection-density.yml
+    sha256: 0501eb3a2564caaff0164b4a8486326e0bde96c6658c5de393907f738218651b
   - path: .yidam/corpus/parameter/handy-2013-re-estimated-pm-adjustment-adj-r2-pm.yml
     sha256: 0a42e5214eeba9f025963ef4b43d49c9d60e1fdfeb2e7f4661d7628f2c30a147
   - path: .yidam/corpus/parameter/handy-2013-re-estimated-pm-adjustment-b-coffee-shop-pm.yml
@@ -780,12 +864,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 2e8b79ae8c2313a7f3527ef0a822f1009fb4c5e7cdee5c8dbb45964929c8ba8b
-  resolved_graph_sha256: 1098da7cbedd02f911e3eb5f5bce96c68a2c0cc7475a08467ce6be6485a538c0
+  resolved_graph_sha256: c8256b8417efdda48f3b4cdc268853f1cd5affcf2a9ed0c8fb6ee2fda00ec008
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: db61ab63c67b988b0833db3b59ab0ad75108fa249e5bf107535035e93a60f66f
+  sha256: c2f614b4a37976cf99a5588bd0610a66f70c1597cc56a209c20295160902076d
 - path: .yidam/computed/engine-pack.json
-  sha256: 544ded9f1bf06956bbfab75c8e1a4ad4d2af02a3c8367a4e4362fb3594ffdc6c
+  sha256: e111519749ad7202b4ea28238298650d13121020e435c0a0eea3dd0820f0300c

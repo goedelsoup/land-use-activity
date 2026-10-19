@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "bb30f368820cb27a06f109969b3eea2fb7b1393d",
+  "corpus_commit": "dc153ef69c052a5ef35d01d95236221e98d91a12",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -16,13 +16,13 @@
       ],
       "formulation": {
         "node": "model/clifton-2015-urban-context-adjustment.yml",
-        "span": "Vehicle trip rate regressed on land-use type and a single built-environment measure:",
-        "tier_span": "index, or intersection density. [verified]"
+        "span": "Adjustment = β0 + β1·DummyConvenience + β2·DummyRestaurant + β3·BE, where the adjustment",
+        "tier_span": "[verified]"
       },
       "parameter_sets": [
         {
-          "id": "clifton-2015",
-          "label": "clifton-2015-adjusting-ite-for-urban-context",
+          "id": "model-b",
+          "label": "Model B (clifton-2015-adjusting-ite-for-urban-context)",
           "parameters": [
             {
               "name": "beta_std_activity_density",
@@ -35,7 +35,49 @@
                 "span": "value: -0.149",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.149. [verified]"
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "model-f",
+          "label": "Model F (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_bike_facilities",
+              "symbol": "beta_std_bike_facilities",
+              "value": -0.131,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml",
+                "span": "value: -0.131",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-d",
+          "label": "Model D (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_employment_density",
+              "symbol": "beta_std_employment_density",
+              "value": -0.143,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-employment-density.yml",
+                "span": "value: -0.143",
+                "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.143. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-c",
+          "label": "Model C (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
             {
               "name": "beta_std_high_frequency_bus",
               "symbol": "beta_std_high_frequency_bus",
@@ -44,10 +86,88 @@
               "tier": "verified",
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml",
-                "span": "value: -0.15",
+                "span": "value: -0.150",
                 "tier_span": "[verified]"
               }
-            },
+            }
+          ]
+        },
+        {
+          "id": "model-i",
+          "label": "Model I (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_intersection_density",
+              "symbol": "beta_std_intersection_density",
+              "value": -0.117,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-intersection-density.yml",
+                "span": "value: -0.117",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-e",
+          "label": "Model E (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_lot_coverage",
+              "symbol": "beta_std_lot_coverage",
+              "value": -0.131,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-lot-coverage.yml",
+                "span": "value: -0.131",
+                "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.131. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-h",
+          "label": "Model H (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_rail_access",
+              "symbol": "beta_std_rail_access",
+              "value": -0.116,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-rail-access.yml",
+                "span": "value: -0.116",
+                "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.116. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-g",
+          "label": "Model G (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
+            {
+              "name": "beta_std_retail_service_index",
+              "symbol": "beta_std_retail_service_index",
+              "value": -0.141,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-retail-service-index.yml",
+                "span": "value: -0.141",
+                "tier_span": "[verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "model-a",
+          "label": "Model A (clifton-2015-adjusting-ite-for-urban-context)",
+          "parameters": [
             {
               "name": "beta_std_transit_corridors",
               "symbol": "beta_std_transit_corridors",
