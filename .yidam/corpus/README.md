@@ -22,19 +22,19 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [person-trips.yml](activity-measure/person-trips.yml) | activity-measure | Person trips | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 23 |
-| [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 3 | 1v / 1i / 1o | 0v / 1i / 0o | 21 |
+| [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 4 | 2v / 1i / 1o | 0v / 1i / 0o | 26 |
 | [vehicle-miles-traveled.yml](activity-measure/vehicle-miles-traveled.yml) | activity-measure | Vehicle miles traveled | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 21 |
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips highest in December, lowest in summer and February | 6 | 3v / 3i / 3o | 2v / 1i / 0o | 45 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
-| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 8 | 5v / 3i / 1o | 2v / 1i / 0o | 42 |
+| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 9 | 6v / 4i / 1o | 2v / 1i / 0o | 49 |
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 14 | 8v / 5i / 2o | 5v / 1i / 0o | 77 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 7 | 4v / 1i / 2o | 3v / 1i / 0o | 45 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
-| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 10 | 6v / 5i / 1o | 0v / 4i / 0o | 55 |
+| [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 11 | 7v / 6i / 1o | 0v / 4i / 0o | 65 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
-| [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 4 | 2v / 2i / 1o | 1v / 0i / 0o | 27 |
+| [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 5 | 3v / 2i / 1o | 1v / 0i / 0o | 32 |
 | [shopping.yml](activity-type/shopping.yml) | activity-type | Shopping and errands | 6 | 3v / 2i / 0o | 2v / 0i / 0o | 36 |
 | [who-owns-activity-scheduling.yml](activity-type/who-owns-activity-scheduling.yml) | activity-type | ? Who owns activity scheduling — when a person does an activity, as against when a place hosts it | 5 | 1v / 3i / 2o | 0v / 0i / 2o | 34 |
 | [work.yml](activity-type/work.yml) | activity-type | Work | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 29 |
