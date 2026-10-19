@@ -16,7 +16,9 @@ description: |
   included. [inference]
   The comparison rests on the same assumption as NCHRP 758 and Currans and Clifton, and here
   it is tested rather than applied: these urban offices generated fewer person trips than ITE
-  implies, not the same number. [inference] The gap does not hang on the occupancy figure.
+  implies, not the same number. [inference] The same study's apartments ran the other way;
+  see [the apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  [inference] The gap does not hang on the occupancy figure.
   ITE's vehicle trips alone, with no occupancy applied, sum to 2,969 in the p.m. peak against
   2,573 actual person trips, and 2,989 against 2,788 in the a.m. peak. [inference]
   What the gap is owed to is [open]. The report names economic activity as a source of
@@ -50,6 +52,10 @@ links:
     source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+    claim_tag: inference
+    source: caltrans-2013-california-smart-growth-trip-generation-rates
+  - target: ../urban-form/california-smart-growth-location.yml
+    relationship: observed-at
     claim_tag: inference
     source: caltrans-2013-california-smart-growth-trip-generation-rates
   - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md

@@ -125,6 +125,15 @@ the a11y file in brackets, hashed above).
   Convention Plaza 491 / 541, Charles Schwab Building 401 / 848, Park Plaza 53 / 121, Park
   Tower 566 / 744, Oakland City Center 221 / 366, 180 Grand Avenue 143 / 316, Emery Station
   East 251 / 400, 181 Second Avenue 114 / 81. Checked against the page image.
+- **Twelve residential sites**, ITE 222 (Pegasus, Argenta) and 223 (the rest): four in Los
+  Angeles, three in Pasadena, two in Oakland, and one each in Emeryville, San Francisco and
+  Sacramento [p. 201, Table 1]. All twelve have AM rows; Pegasus has no PM row. Actual and
+  ITE-estimated total person trips, AM then PM: Pegasus 136 / 109; Sakura Crossing 106 / 73,
+  152 / 95; Argenta 89 / 71, 107 / 83; Fremont Building 50 / 25, 42 / 32; Artisan on 2nd
+  62 / 44, 51 / 56; Terraces Apartment Homes 88 / 101, 85 / 130; Holly Street Village
+  175 / 142, 185 / 185; Broadway Grand 72 / 50, 85 / 66; Archstone at Del Mar Station 98 / 86,
+  102 / 113; The Sierra 121 / 97, 166 / 126; Terraces at Emery Station 159 / 34, 138 / 44;
+  Victor on Venice 61 / 39, 76 / 50. Checked against the page image.
 - **The text** [p. 223, report p. 39] reports only all-site weighted averages: ITE estimates of
   total person trips "were only 1.1 times higher than actual person-trips in the morning and
   1.3 times higher in the afternoon", and person-trip generation was "similar" to ITE's with
