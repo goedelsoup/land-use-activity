@@ -1,0 +1,46 @@
+id: own-tabulations
+summary: the corpus may hold figures it tabulates from a source's public microdata, as [inference], once the tabulation reproduces what the source publishes
+context: |
+  Two open questions wait on figures no published table gives. How much of the 8 PM leisure
+  peak is out of the home, and how much work is at a workplace at each hour, are both
+  answerable from the ATUS microdata. Its Activity file codes a place, TEWHERE, for nearly
+  every diary activity (catalog: bls-atus-data-dictionary-2003-2025). No table held here
+  splits activity by place and hour.
+  Until now the corpus has held only figures a source states, plus arithmetic on them,
+  tagged [inference]. A tabulation of microdata is a larger step. The figure is the
+  corpus's own, computed with the source's data and weights, and no source states it.
+  The prelude provides for this. Calculators are pure and deterministic, live in the domain
+  computer under crates/, write to .yidam/computed/, leave a receipt in .yidam/runs/, and
+  commit under `compute:`. None has been built here yet.
+decision: |
+  The corpus may hold a figure it tabulated from a source's public microdata, on these terms.
+  - The microdata are catalogued like any source, with the file, its release and its
+    retrieval date. The tabulation uses the weights and estimator the source's own
+    documentation prescribes, and no others.
+  - The tabulation is a calculator, declared in .yidam/capabilities.toml and built in
+    crates/. Its output goes to .yidam/computed/ with a run receipt and is committed under
+    `compute:`. Nodes drawn from it follow in their own commit.
+  - Before any new split is used, the calculator must reproduce a figure the source
+    publishes from the same data, at the published precision. For ATUS that is Table A-3 or
+    Table 6 for the same year. If it does not, the new splits are not used, and the mismatch
+    is recorded.
+  - A node drawn from a tabulation carries [inference] and declares standing inference. It
+    cites the microdata's catalog entry, so under point-sets its points form their own set,
+    apart from the published table's.
+  - Units and categories are the source's own. Places are grouped only as the source's
+    codes group them, or each grouping is stated in the node as the corpus's.
+  This licenses tabulating a source. It does not license engine output, which stays outside
+  the evidence, or estimating a model the source did not estimate.
+rationale: |
+  The corpus already treats arithmetic on two tables as [inference]: the operations are
+  shown, and the figure is not the source's. A tabulation is the same kind of act at a
+  larger scale. It stays checkable because the calculator is deterministic, its inputs are
+  catalogued and its receipt names the bytes it produced. Reproducing a published figure
+  first is the test that the weights and universe were read correctly. Without it, a wrong
+  tabulation would look as good as a right one.
+  Keeping the figures [inference] and in their own point set means a reader, or an engine,
+  can always tell what a source said from what the corpus worked out.
+  The first use would be an ATUS place-by-hour calculator for leisure and work. Building it
+  is a later phase, and this decision does not build it.
+  Proposed by the agent in phase own-tabulations. goedelsoup, the single elector, ratifies it
+  by merging the phase, or declines it by not merging.
