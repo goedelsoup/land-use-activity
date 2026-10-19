@@ -1,0 +1,29 @@
+id: stated-absences
+summary: ite_code, area_type and sample_size are declared required false; peak, permitted_uses and intensity_limits stay silent
+context: |
+  Seven missing-property warnings came from properties declared neither required nor
+  optional, which the prelude reports and does not gate. Four were absences the source
+  imposes:
+  - The school node has no ITE code because the ITE school codes were not in the
+    reproductions held. Its prose says so, [open].
+  - The 710 and 820 rates have no study count, and the 820 rate has no setting, because
+    neither the San Mateo memo nor Palm Beach County's table states them. Their prose says so.
+  A search today for public reproductions of the 710 and 820 PM-peak pages found none. A
+  Cherry Hill, NJ assessment reproduces 11th-edition pages, but for 720 and 712.
+  The other three were on the two question nodes, for activity-pattern `peak` and
+  zoning-designation `permitted_uses` and `intensity_limits`.
+decision: |
+  `ite_code` on land-use, and `area_type` and `sample_size` on trip-generation-rate, are
+  declared `required: false`. A land use often has no ITE code, and a rate quoted in a local
+  table often omits its setting and study count. The class licenses that absence, and each
+  node's prose keeps the [open].
+  `peak`, `permitted_uses` and `intensity_limits` are left without a declaration. Every
+  pattern and designation that is not a question carries them, and the warning on the
+  question nodes is accurate: a question has no peak and permits nothing.
+rationale: |
+  A warning is worth keeping when it points at something a reader could supply. These four
+  point at what the sources withhold, which the prose already records, so a reader seeing
+  them learns nothing new. The other three would point at the next pattern or designation
+  that forgot its peak or its permitted uses, so they stay.
+  Proposed by the agent in phase stated-absences. goedelsoup, the single elector, ratifies it
+  by merging the phase, or declines it by not merging.
