@@ -59,6 +59,17 @@ Attachment B's own page numbers are given with the PDF page in brackets, which i
   surveyors did not block the screenline or affect individual movement patterns in the
   immediate vicinity of each doorway; as such, there is some risk that travel patterns
   differed between the dates of the surveys and the dates of counts."
+- **Extended PM peak mode split** [pp. 64–65 (90–91)]: from intercept surveys "during the
+  extended PM peak period (3:00 to 7:00 PM)", so they "reflect travel patterns during that
+  time period"; "CHTS data were used to supplement mode split data for residential uses
+  only." Each site's survey shares are applied to its video door counts, garage vehicles
+  are split by CHTS, and sites are combined "as a simple average of each site's mode
+  splits". No a.m. mode split is given.
+- **Table 12, Mode Split by Place Type and Land Use (Summary)** [p. 67 (93)]: residential,
+  Place Type 1, four sites, 366 responses: auto 25%, taxi/TNC 6%, public transit 28%,
+  private transit 0%, walk 38%, bike 3%; Place Type 2, nine sites, 392: 39%, 4%, 19%, 0%,
+  34%, 4%; Place Type 3, two sites, 177: 32%, 4%, 30%, 1%, 28%, 5%. Auto is drive alone, HOV
+  driver and HOV passenger. Table 11 [p. 66 (92)] gives the modes unaggregated.
 - **Peak hours** [p. 44 (70)]: counts on a typical Tuesday, Wednesday or Thursday, when
   schools were in session. "In accordance with standard trip generation analysis practices",
   citing ITE's 4th edition, the a.m. peak hour is "the four consecutive 15-minute periods

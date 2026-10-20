@@ -68,7 +68,11 @@ description: |
   the sites. Nine of the buildings mix retail, which ITE was applied to by assumed shares of
   floor area. [verified] The report
   reads the excess as urban residents making more, shorter trips, to shops and to each
-  other's homes; that reading is the report's own and is not tested. [verified]
+  other's homes; the report does not test that reading. [verified] In the p.m. peak, about
+  60% of these seven buildings' excess over San Francisco's per unit is walk trips, and
+  about a third by car; see [the mode
+  finding](../finding/dc-sf-residential-pm-excess-mostly-walking.yml). [inference] So it
+  holds in part for the p.m.; for the a.m. there is no split to compare. [inference]
   For vehicle trips the result is the pathway's: ITE over-predicted them by about 196% in the
   morning and 198% in the evening on average. [verified]
 properties:

@@ -1,0 +1,69 @@
+class: finding
+label: DDOT 2015 and SF Planning 2019 — of the p.m. person trips per unit by which seven wholly residential Washington, D.C. buildings exceeded San Francisco's apartments, about 60% were walk trips; no a.m. comparison by mode is possible
+description: |
+  DDOT's Table B.2 gives each site's peak-hour counts split by mode, each door's count
+  taken in the shares surveyed there in the site's peak hour. It has five modes: drive,
+  drive passenger, walk, bike and transit. Its walk trips include those observed walking
+  into garages, and recreational trips, such as dog walks and smoke breaks, are assumed to
+  be walk trips. [verified] Source: [DDOT
+  2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), pp. 23, 71–73, 83 and
+  125. At the seven wholly residential Phase 1 buildings, 1,646 units counted in winter
+  2013–2014, the p.m. peak hour's 1,087 person trips split into 404 by car, as driver or
+  passenger, 460 walk, 210 transit and 13 bike. The a.m.'s 1,207 split into 499, 365, 313
+  and 33. [verified] Per unit that is 0.25 by car, 0.28 walk and 0.13 transit in the p.m.,
+  and 0.30, 0.22 and 0.19 in the a.m. [inference]
+  San Francisco's residential mode split is from intercept surveys over 3 to 7 p.m. at
+  fifteen sites. It is a simple average of the sites, not of the trips, and no a.m. split is
+  given. [verified] Source: [SF Planning
+  2019](../../catalog/sf-planning-2019-tia-travel-demand-memo.md), Attachment B, pp. 64–67,
+  Table 12. Averaged over the fifteen sites, it is 34% walk, 34% auto, 5% taxi or TNC, 23%
+  public transit and 4% bike. Applied to the nineteen buildings' 0.45 p.m. person trips per
+  unit, that gives about 0.15 walk, 0.17 by car or taxi, 0.10 transit and 0.02 bike; see
+  [the San Francisco
+  finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml). [inference]
+  So of D.C.'s p.m. excess, 0.66 against 0.45 per unit, about 0.12 is walk, 0.07 car and
+  0.03 transit. Walk is about 60%, at 1.8 times San Francisco's per unit, against 1.4 by car
+  and 1.2 by transit. [inference] Six of the seven D.C. p.m. peak hours run past 6, beyond
+  San Francisco's 4-to-6 window. [verified] San Francisco's busiest hour between 4 and 7 is
+  about an eighth above its busiest between 4 and 6. [inference] Against that, the excess is about
+  0.15, and walk about 70% of it, if that hour's modes are like the 3-to-7 split.
+  [inference] Either way D.C.'s residents walked more, and more often by car too, so the
+  excess is not walking alone. [inference] That fits the DDOT 2014 report's reading of more,
+  shorter trips in part; see [the DDOT 2014
+  finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [inference] D.C.'s walk trips include recreational ones, and neither report gives their
+  share. [verified] Whether recreational trips account for D.C.'s extra walking is [open].
+  San Francisco gives no a.m. mode split, so whether D.C.'s higher a.m. rate is also mostly
+  walking is [open].
+  The test is loose. Seven buildings, counted in winter, stand against fifteen in spring.
+  D.C.'s split is weighted by trips and San Francisco's by sites. D.C.'s table has no taxi
+  column, so San Francisco's taxi trips are put with car. [inference]
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 0.6
+  effect_unit: share of the difference in weekday p.m. peak-hour person trips per unit, seven wholly residential Washington, D.C. buildings less nineteen San Francisco apartment buildings, that is walk trips, D.C. by Table B.2's estimates by mode and San Francisco by Table 12's 3-to-7 p.m. residential split averaged over fifteen sites
+  conditions: |
+    Washington, D.C., winter 2013–2014, seven wholly residential buildings of 49 to 448
+    units, door and garage counts with each door's peak-hour surveyed mode shares; San
+    Francisco, spring 2017, nineteen apartment buildings' video door counts, highest hour
+    between 4 and 6 p.m., with the 3–7 p.m. intercept-survey residential split of fifteen
+    sites. [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
+    relationship: cites
+  - target: ../../catalog/sf-planning-2019-tia-travel-demand-memo.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
