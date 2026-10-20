@@ -1,0 +1,54 @@
+class: trip-generation-rate
+label: ITE 210 single-family detached — 0.94 weekday PM peak-hour vehicle trip ends per dwelling unit
+description: |
+  The ITE 11th-edition average rate for single-family detached housing in the weekday peak
+  hour of adjacent street traffic, one hour between 4 and 6 p.m., is 0.94 vehicle trip ends
+  per dwelling unit, General Urban/Suburban. It comes from sites averaging 248 dwelling units,
+  with rates from 0.35 to 2.98, a standard deviation of 0.31, and 63% of trips entering. The
+  fitted curve is Ln(T) = 0.94 Ln(X) + 0.27, R² 0.92. [verified] Source: [ITE 210
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 19.
+  The number of studies reads as 200 or 208 in a low-resolution screenshot, so it is [open]
+  and left out of the properties.
+  The AM street-peak hour, one hour between 7 and 9 a.m., gives 0.70 from 192 studies
+  averaging 226 units, with 25% entering. [verified] Same source. The weekday rate is 9.43;
+  see the [weekday rate](ite-210-weekday-daily.yml). Palm Beach County's 2022 table gives
+  210 as 0.94 with 63/37 and 0.70 in the AM peak, the same figures and split. [verified]
+  Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The screenshots' own sums agree. At the 312 units the letter enters, 0.94 × 312 is 293 and
+  the curve gives 290, as the panel shows. At the average 248 units the curve gives about 233
+  trips, 0.94 per unit, so curve and average agree at the mean. [inference]
+  The PM hour is about 10% of the weekday's trip ends and the AM hour about 7%. [inference]
+  Those shares mix samples, 174 studies for the weekday against about 200 for each peak.
+  The direction turns over between the peaks: a quarter of AM trips enter and nearly two
+  thirds of PM trips do. That fits homes that people leave in the morning and come back to
+  in the evening. [inference] The curve's slope is just under one, so larger subdivisions
+  generate slightly fewer PM trips per house than the average rate implies. [inference]
+  The trip ends count vehicles at the subdivision's access points, not people. [inference]
+  The sites are from ITE's database, whose land-use pages in this corpus cover mostly U.S.
+  states. The screenshots do not list the sites' locations, so the link to the United States
+  below is an approximation. [inference]
+properties:
+  rate_value: 0.94
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  standing: verified
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

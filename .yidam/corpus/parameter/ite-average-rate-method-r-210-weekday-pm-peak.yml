@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE average-rate method r_210_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 210 single-family detached housing, a parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): 0.94 vehicle trip ends
+  per dwelling unit, in the peak hour of adjacent street traffic between 4 and 6 p.m.
+  [verified] Source: [ITE 210 statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md),
+  PDF p. 19. The fitted curve is Ln(T) = 0.94 Ln(X) + 0.27, R² 0.92. [verified] See the
+  [rate](../trip-generation-rate/ite-210-weekday-pm-peak.yml).
+properties:
+  symbol: "r_210_weekday_pm_peak"
+  value: 0.94
+  unit: "vehicle trip ends per dwelling unit"
+  distribution: point
+  basis: derived
+  segment: "LU 210, General Urban/Suburban, weekday peak hour of adjacent street traffic 4–6 p.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
