@@ -37,6 +37,12 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   highest-volume four consecutive 15-minute periods", with ins and outs added; it "will vary
   by site". Phase 2 applies the peak hour's mode share, where Phase 1 applied the
   three-hour share. The driver of a hired vehicle counts as two person trips.
+- **Environmental variables** [pp. 23–24 (28–29)]: six multimodal accessibility (MMA)
+  scores from NCHRP Report 770, computed for the census block of each site, "two types of
+  accessibility (job access and retail access) for three modes (auto, transit, and walk)",
+  each the jobs or retail establishments reachable, "decayed by friction factors derived
+  from the MWCOG Household Travel Survey for each mode". Also tested: the census block
+  group's share of households with zero or one car, and population.
 - **Data preparation** [pp. 19–21 (24–26)]: the sites are numbered "according to the date
   of the first count", Phase 1 first. "In a few cases, details on Phase 1 sites differed
   between the spreadsheet obtained from the contractor and the final report. The
@@ -94,6 +100,13 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   33 (38)]: regressed on dwelling units and retail KGSF, 1.087 person
   trips per unit in the a.m. peak hour and 1.124 in the p.m.; "Preliminary findings; not
   recommended for use in CTR process."
+- **Table B.2, environmental columns** [p. 73 (78)]: after the counts by mode, each site's
+  MMA auto, transit and walk scores for HBW and HBO, adjusted and new walk scores,
+  "1/4-mile population", and "SLD" shares of zero-car, one-car and fewer-than-two-car
+  households. At the twenty Residential Parking Only sites the zero-car share runs from 20%
+  to 75%, walk HBW from 17,698 to 141,671, walk HBO from 37 to 1,376 and the quarter-mile
+  population from 1,706 to 12,262; auto and transit HBW vary by no more than a third. Site
+  16's zero-car and one-car shares read 0.
 - **Table B.3, Retail Summary** [pp. 74–76 (79–81)]: one row for each of the 152 retail
   doorways, "multiple tenants accessed by shared doorways … considered as one record" [p.
   20 (25)], with its tenant, ITE code and square feet, and its AM Peak Person Counts and PM
@@ -105,6 +118,14 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   segregation to residential or retail attempted"; garage segregation information was
   "only available for 14 sites". Doorways serving both residential and retail were
   treated like garages; "site/doorways D5/P6 only such case noted".
+- **Examination of Environmental Variables** [pp. 44–45 (49–50), Section 4.3.4]: "several
+  tests failed to prove these hypotheses, as the environmental variables did not have a
+  strong causative relationship as measured by t-statistics or p-values". Added to the
+  units-and-retail regression, "None of the eight variables had p-values lower than 0.200".
+  The report's explanations: "The magnitude of retail trip generation tends to dominate the
+  relationships between the site trip generation and any independent variable"; "nearly
+  all the sites are still representative of the Washington, D.C. urban fabric at its
+  finest"; and market conditions at the retail.
 - **Comparison with ITE** [pp. 46–47 (51–52), Table 4.6]: over the 55 residential sites,
   vehicle trips were 39% of ITE's in the a.m. peak hour and 38% in the p.m., and person
   trips 23% and 61% above ITE's vehicle trips. Its rows give each site's AM and PM Peak
