@@ -26,8 +26,9 @@ description: |
   mid-rise sites not close to rail, or slightly fewer. [inference] The twelve California
   apartments of Caltrans 2013 came to 0.51 a.m. and 0.58 p.m.; see [the Caltrans apartment
   finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
-  [inference] San Francisco's made a little over half the 0.88 a.m. and 0.79 p.m. of the
-  seven Residential Only buildings of DDOT 2014 in Washington, D.C.; see [the DDOT
+  [inference] San Francisco's made about five-eighths the 0.73 a.m. and two-thirds the 0.66
+  p.m. of the seven Residential Only buildings of DDOT 2014 in Washington, D.C., on DDOT
+  Phase 2's units; see [the DDOT
   finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
   [inference]
   This bears on how D.C.'s figures were counted. Like DDOT, San Francisco counted everyone
@@ -38,10 +39,12 @@ description: |
   hour, 7:45 to 8:45, is the same whether sought between 7 and 9 or between 7 and 10. Its
   busiest p.m. hour between 4 and 7 is 6 to 7, about an eighth above the busiest between 4
   and 6. [inference] So in San Francisco a third hour would raise the p.m. figure by about an
-  eighth and the a.m. not at all, and would not close D.C.'s a.m. gap of nearly double if
-  D.C.'s buildings peak as these do. [inference] What remains between the two is the places,
-  the season, winter against spring, and whatever else differs in the counting; which of
-  these is [open].
+  eighth and the a.m. not at all. [inference] D.C.'s buildings peak at like times: all
+  seven of their a.m. peak hours lie within 7 to 9, and six of their p.m. peak hours run past
+  6; see [DDOT 2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), Table
+  B.1. [verified] So the third hour did not give D.C. its higher a.m. rate. [inference] What
+  remains between the two is the places, the season, winter against spring, and whatever
+  else differs in the counting; which of these is [open].
   The test is loose. The site values are read from plots, not tabulated, and Appendices D and
   J, with each site's data, are not in the PDF. The buildings "tended to be newer
   construction, market rate". Place types are set by each neighbourhood's auto mode share, not
@@ -76,6 +79,8 @@ links:
     claim_tag: verified
     source: sf-planning-2019-tia-travel-demand-memo
   - target: ../../catalog/sf-planning-2019-tia-travel-demand-memo.md
+    relationship: cites
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
