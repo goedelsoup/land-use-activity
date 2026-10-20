@@ -5,6 +5,10 @@ description: |
   1,000 sq ft gross leasable area in the weekday PM peak hour for shopping centres over
   150,000 sq ft. The daily rate is 37.01, the AM peak rate 0.84, and 24% of trips are
   pass-by. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  That 24% is not ITE's. ITE gives 29% for centres of 150,000–300,000 sq ft and 19% for
+  300,000–900,000, and no single rate. [verified] Source: [ITE pass-by
+  tables](../../catalog/ite-2021-trip-generation-11-pass-by-tables.md). See the [shopping centre](../land-use/shopping-center.yml) for how
+  the county's figure relates to them.
   A second local table, posted by the City of Phoenix, Oregon, gives the same 3.40 per 1,000 sq
   ft GLA under the heading "ITE Average PM Peak Hour Trip Rate", for the PM peak hour of the
   adjacent street. It lists the rate twice, for centres of 150,000–300,000 and 300,000–900,000
@@ -46,6 +50,8 @@ links:
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
     relationship: cites
   - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
