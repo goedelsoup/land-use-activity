@@ -5,8 +5,9 @@
 //! The estimator is the User's Guide's participation rate, Σ fwgtᵢ Iᵢⱼ / Σ fwgtᵢ, with
 //! Iᵢⱼ the indicator that respondent i's diary spell covering the instant is in category j
 //! (start ≤ t < stop). Categories follow the guide's Appendix H bridge, related travel
-//! included. Nothing is used until [`check_a3_2025`] reproduces the published cells, and
-//! the day-type splits not until [`check_table4_2025`] reproduces Table 4.
+//! included. Nothing is used until [`check_a3_2025`] reproduces the published cells, the
+//! day-type splits not until [`check_table4_2025`] reproduces Table 4, and the occupation
+//! splits not until [`check_table7_2025`] reproduces Table 7.
 
 use std::collections::{BTreeMap, HashMap};
 use std::fmt::Write as _;
@@ -121,6 +122,8 @@ pub struct Spell {
     pub category: Option<Category>,
     /// TEWHERE as the file codes it; -1 where it is not collected.
     pub place: i32,
+    /// TRCODE 050101, work at the main job: the scope of Table 7.
+    pub main_job: bool,
 }
 
 /// One respondent's weight and diary.
@@ -133,6 +136,10 @@ pub struct Respondent {
     pub day: DayType,
     /// Minutes coded 0501, work at main and other jobs, the scope of Table 4's note.
     pub job_minutes: u32,
+    /// TRMJOCC1, major occupation of the main job; `None` where not employed (-1).
+    pub occupation: Option<u8>,
+    /// Minutes coded 050101 in all, at TEWHERE 2 (workplace) and at TEWHERE 1 (home).
+    pub main_minutes: [u32; 3],
     pub spells: Vec<Spell>,
 }
 
@@ -181,7 +188,14 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
     let mut lines = respondent_csv.lines();
     let c = columns(
         lines.next().ok_or("empty respondent file")?,
-        &["TUCASEID", "TUFINLWGT", "TELFS", "TUDIARYDAY", "TRHOLIDAY"],
+        &[
+            "TUCASEID",
+            "TUFINLWGT",
+            "TELFS",
+            "TUDIARYDAY",
+            "TRHOLIDAY",
+            "TRMJOCC1",
+        ],
     )?;
     let mut respondents = Vec::new();
     let mut index = HashMap::new();
@@ -198,6 +212,9 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
             int(3, "TUDIARYDAY")?,
             int(4, "TRHOLIDAY")?,
         );
+        let occupation: i32 = f[c[5]]
+            .parse()
+            .map_err(|_| format!("bad TRMJOCC1 in {line}"))?;
         index.insert(f[c[0]].to_string(), respondents.len());
         respondents.push(Respondent {
             case_id: f[c[0]].to_string(),
@@ -205,6 +222,8 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
             employed: matches!(telfs, 1 | 2),
             day: DayType::of(diary_day, holiday == 1),
             job_minutes: 0,
+            occupation: u8::try_from(occupation).ok(),
+            main_minutes: [0; 3],
             spells: Vec::new(),
         });
     }
@@ -229,11 +248,22 @@ pub fn parse(activity_csv: &str, respondent_csv: &str) -> Result<Vec<Respondent>
         if f[c[3]].starts_with("0501") {
             respondents[i].job_minutes += duration;
         }
+        let main_job = f[c[3]] == "050101";
+        if main_job {
+            let m = &mut respondents[i].main_minutes;
+            m[0] += duration;
+            match place {
+                2 => m[1] += duration,
+                1 => m[2] += duration,
+                _ => {}
+            }
+        }
         respondents[i].spells.push(Spell {
             start,
             stop: start + duration,
             category: category(f[c[3]]),
             place,
+            main_job,
         });
     }
     Ok(respondents)
@@ -383,6 +413,171 @@ pub fn check_table4_2025(respondents: &[Respondent]) -> Vec<Table4Mismatch> {
     out
 }
 
+/// The 2025 Table 7 cells catalogued in bls-atus-2025-results, by TRMJOCC1: percent of
+/// employed who worked on the main job and their hours; percent of those at the workplace
+/// and hours there; percent at home and hours there. `None` is a cell Table 7 suppresses.
+pub const TABLE7_2025: [(u8, [Option<f64>; 6]); 2] = [
+    (
+        9,
+        [
+            Some(55.1),
+            Some(8.26),
+            Some(94.7),
+            Some(7.89),
+            Some(12.9),
+            Some(4.62),
+        ],
+    ),
+    (
+        10,
+        [
+            Some(61.9),
+            Some(7.99),
+            Some(90.7),
+            Some(8.04),
+            Some(6.5),
+            None,
+        ],
+    ),
+];
+
+const TABLE7_MEASURES: [&str; 6] = [
+    "percent of employed who worked",
+    "average hours of work",
+    "percent at workplace of those who worked",
+    "average hours of work at workplace",
+    "percent at home of those who worked",
+    "average hours of work at home",
+];
+
+/// A Table 7 cell the tabulation does not reproduce.
+#[derive(Debug, Clone, PartialEq)]
+pub struct Table7Mismatch {
+    pub occupation: u8,
+    pub measure: &'static str,
+    pub published: f64,
+    pub tabulated: f64,
+}
+
+/// Table 7's six measures for employed persons in one major occupation, all days, main job
+/// only: worked is any 050101 minutes, at the workplace any at TEWHERE 2, at home any at
+/// TEWHERE 1, and hours are weighted mean minutes at each over 60.
+pub fn main_job_worked(respondents: &[Respondent], occupation: u8) -> [f64; 6] {
+    let (mut employed, mut n, mut m) = (0.0, [0.0; 3], [0.0; 3]);
+    for r in respondents
+        .iter()
+        .filter(|r| r.employed && r.occupation == Some(occupation))
+    {
+        employed += r.weight;
+        for k in 0..3 {
+            if r.main_minutes[k] > 0 {
+                n[k] += r.weight;
+                m[k] += r.weight * f64::from(r.main_minutes[k]);
+            }
+        }
+    }
+    [
+        100.0 * n[0] / employed,
+        m[0] / n[0] / 60.0,
+        100.0 * n[1] / n[0],
+        m[1] / n[1] / 60.0,
+        100.0 * n[2] / n[0],
+        m[2] / n[2] / 60.0,
+    ]
+}
+
+/// Compares the tabulation with every catalogued, unsuppressed 2025 Table 7 cell, percents
+/// at one decimal and hours at two. This tests the occupation recode and the main-job scope.
+pub fn check_table7_2025(respondents: &[Respondent]) -> Vec<Table7Mismatch> {
+    let mut out = Vec::new();
+    for (occupation, row) in TABLE7_2025 {
+        let t = main_job_worked(respondents, occupation);
+        for (k, published) in row.into_iter().enumerate() {
+            let Some(published) = published else { continue };
+            let scale = if k % 2 == 0 { 10.0 } else { 100.0 };
+            if (t[k] * scale).round() != (published * scale).round() {
+                out.push(Table7Mismatch {
+                    occupation,
+                    measure: TABLE7_MEASURES[k],
+                    published,
+                    tabulated: (t[k] * scale).round() / scale,
+                });
+            }
+        }
+    }
+    out
+}
+
+/// TRMJOCC1 labels as the data dictionary gives them.
+pub fn occupation_label(code: u8) -> &'static str {
+    match code {
+        1 => "Management, business, and financial occupations",
+        2 => "Professional and related occupations",
+        3 => "Service occupations",
+        4 => "Sales and related occupations",
+        5 => "Office and administrative support occupations",
+        6 => "Farming, fishing, and forestry occupations",
+        7 => "Construction and extraction occupations",
+        8 => "Installation, maintenance, and repair occupations",
+        9 => "Production occupations",
+        10 => "Transportation and material moving occupations",
+        _ => "other value (see the data dictionary)",
+    }
+}
+
+/// Percent of employed weekday respondents in `occupation` (`None` is every occupation)
+/// whose spell covering hh:00 is main-job work at TEWHERE 2, with the unweighted counts
+/// of respondents in the cell and in the universe.
+pub fn main_job_at_workplace(
+    respondents: &[Respondent],
+    hour: u32,
+    occupation: Option<u8>,
+) -> (f64, u32, u32) {
+    let t = (hour * 60 + DAY - DIARY_START) % DAY;
+    let (mut total, mut w, mut n, mut universe) = (0.0, 0.0, 0, 0);
+    for r in respondents.iter().filter(|r| {
+        r.employed
+            && r.day == DayType::Weekday
+            && occupation.is_none_or(|o| r.occupation == Some(o))
+    }) {
+        total += r.weight;
+        universe += 1;
+        if r.spells
+            .iter()
+            .find(|sp| sp.start <= t && t < sp.stop)
+            .is_some_and(|sp| sp.main_job && sp.place == 2)
+        {
+            w += r.weight;
+            n += 1;
+        }
+    }
+    (100.0 * w / total, n, universe)
+}
+
+/// Writes the weekday occupation section: every occupation's hourly share at the workplace.
+fn write_occupations(y: &mut String, respondents: &[Respondent]) {
+    let _ = writeln!(y, "weekday_main_job_at_workplace_by_occupation:");
+    let groups = [None].into_iter().chain((1..=10).map(Some));
+    for occupation in groups {
+        let label = occupation.map_or("All employed", occupation_label);
+        let code = occupation.map_or("all".to_string(), |o| o.to_string());
+        let (_, _, universe) = main_job_at_workplace(respondents, 0, occupation);
+        let _ = writeln!(y, "  - occupation: \"{label}\"");
+        let _ = writeln!(y, "    code: {code}");
+        let _ = writeln!(y, "    respondents: {universe}");
+        let _ = writeln!(y, "    hours:");
+        for hour in 0..24 {
+            let (p, n, _) = main_job_at_workplace(respondents, hour, occupation);
+            let _ = writeln!(
+                y,
+                "      - {{hour: \"{}\", percent: {:.1}, n: {n}}}",
+                hour_label(hour),
+                tenth(p)
+            );
+        }
+    }
+}
+
 /// A clock hour as A-3 labels it.
 pub fn hour_label(hour: u32) -> String {
     match hour {
@@ -448,6 +643,7 @@ fn write_hours(y: &mut String, key: &str, respondents: &[Respondent], day: Optio
 pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
     let mismatches = check_a3_2025(respondents);
     let table4 = check_table4_2025(respondents);
+    let table7 = check_table7_2025(respondents);
     let mut y = String::new();
     let _ = writeln!(
         y,
@@ -479,6 +675,11 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
         "15+ on an average day of that type. The definition is tested by reproducing Table 4:",
         "employed is TELFS 1 or 2, worked is any minutes coded 0501 (main and other jobs, travel",
         "excluded, per its note), hours are weighted mean 0501 minutes over 60.",
+        "Occupations: TRMJOCC1, the main job's major occupation. The weekday occupation",
+        "section gives, for employed weekday respondents (TELFS 1 or 2) of each occupation,",
+        "the percent whose spell covering hh:00 is main-job work (TRCODE 050101) at TEWHERE 2,",
+        "the respondent's workplace. The main-job scope and the recode are tested by",
+        "reproducing Table 7's unsuppressed cells for two occupations, over all days.",
     ] {
         let _ = writeln!(y, "  {line}");
     }
@@ -535,7 +736,30 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
             );
         }
     }
-    if !mismatches.is_empty() || !table4.is_empty() {
+    let _ = writeln!(y, "check_table7:");
+    let _ = writeln!(y, "  against: .yidam/catalog/bls-atus-2025-results.md");
+    let cells7: usize = TABLE7_2025
+        .iter()
+        .map(|(_, row)| row.iter().flatten().count())
+        .sum();
+    let _ = writeln!(y, "  cells: {cells7}");
+    let _ = writeln!(y, "  reproduced: {}", cells7 - table7.len());
+    if table7.is_empty() {
+        let _ = writeln!(y, "  mismatches: []");
+    } else {
+        let _ = writeln!(y, "  mismatches:");
+        for m in &table7 {
+            let _ = writeln!(
+                y,
+                "    - {{occupation: \"{}\", measure: \"{}\", published: {}, tabulated: {}}}",
+                occupation_label(m.occupation),
+                m.measure,
+                m.published,
+                m.tabulated
+            );
+        }
+    }
+    if !mismatches.is_empty() || !table4.is_empty() || !table7.is_empty() {
         let _ = writeln!(
             y,
             "hours: []  # withheld: a check did not reproduce the published table"
@@ -556,5 +780,6 @@ pub fn report(respondents: &[Respondent], inputs: &[&str]) -> String {
     for day in DayType::ALL {
         write_hours(&mut y, day.key(), respondents, Some(day));
     }
+    write_occupations(&mut y, respondents);
     y
 }
