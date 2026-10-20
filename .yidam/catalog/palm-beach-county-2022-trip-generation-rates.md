@@ -51,6 +51,11 @@ and rate; PM in/out and rate):
   0.37; 61/39, 0.39.
 Neither row names a rail-transit subcategory.
 
+Read again 2026-10-20 for the fuel row. **"Gas Station w/Convenience Store"** gives no ITE
+code; its unit column reads "FDOT FP, 1000 S.F.". Daily is "14.3*PM Trips", pass-by 61%, AM
+50/50 with note f ("Use PM rates"), and PM 50/50 with the equation "12.3*FP+15.5*(X)". Note e
+defines FP as fueling position and says to use both it and the store's size in the equation.
+
 The table's columns are headed only "AM Peak Hour" and "PM Peak Hour", without saying whether
 they are the adjacent street's or the generator's.
 
