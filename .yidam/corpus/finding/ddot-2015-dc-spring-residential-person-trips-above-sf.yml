@@ -1,0 +1,80 @@
+class: finding
+label: DDOT 2015 — at 20 Washington, D.C. residential buildings with retail and residential-only parking, counted in spring 2015, the residential doors and garages made at least about 0.61 a.m. peak-hour person trips per unit
+description: |
+  DDOT's Phase 2 counted 45 Washington, D.C. sites between April 1 and June 19, 2015, with
+  schools in session, at every door and garage over 7–10 a.m. and 4–7 p.m. Each site's peak
+  hour is its highest four consecutive 15-minute periods. Table 4.6 gives each site's
+  peak-hour person counts. Table B.3 gives the person counts at each of the 152 retail
+  doorways. Table B.1 gives each site's units and a Parking Type. [verified] Source: [DDOT
+  2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), pp. 15, 47–49 and
+  71–76. Every Phase 2 residential site has retail, and the report's rates come from a
+  regression on units and retail floor area that it calls preliminary. Its own list of
+  further work names separating retail entrances from residential and garage entrances,
+  and it does not do so. Its garages were not split between residential and retail, and
+  many sites had mixed parking. [verified]
+  At twenty of the sites the Parking Type is Residential Parking Only. Their garages carry
+  no retail parking, so the site count less the retail doorway counts leaves the
+  residential doors and garages. [inference] The twenty hold 3,709 units. In the a.m. peak
+  hour they counted 3,769 persons, 1,522 of them at retail doorways; in the p.m., 4,464 and
+  2,429. [verified] That leaves 2,247 a.m. and 2,035 p.m., 0.61 and 0.55 person trips per
+  unit, with sites from 0.32 to 0.89 in the a.m. and 0.22 to 0.96 in the p.m. One p.m.
+  doorway count reads "7-"; read as 7, the p.m. figure is still 0.55. [inference]
+  These are lower bounds on the buildings' own residential peak hours. The hour is the
+  whole site's, chosen with the retail in it, and the residential doors' own busiest hour
+  can only hold as many or more. [inference] That holds if Table B.3 lists every retail
+  door and no residential door carries shoppers. The 152 doorways are the report's own count,
+  and the one shared residential and retail doorway its appendix names is at site 5, not
+  among these. [verified] The p.m. bound is weak. Where the retail is busy the site's p.m.
+  hour follows it; site 55's begins at 4:00 and leaves 0.22 per unit. [inference]
+  Twelve of the twenty have their a.m. peak hour starting by 8:00, so within 7 to 9 like
+  ITE's and San Francisco's. They hold 2,641 units and leave 1,659 a.m. person trips, 0.63
+  per unit. [inference]
+  San Francisco's nineteen apartment buildings, counted in spring 2017 at every door with no
+  one removed, made about 0.46 a.m. person trips per unit within 7 to 9; see [the San
+  Francisco finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml).
+  [inference] ITE's General Urban/Suburban person-trip rates are 0.48 a.m. for mid-rise not
+  close to rail, 0.58 close to rail and 0.34 for high-rise not close to rail; see [the ITE
+  221 person-trip rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml).
+  [verified] So in spring, as in winter, D.C.'s buildings made more a.m. person trips per
+  unit than San Francisco's, by at least about a third, and at least as many as ITE's
+  suburban mid-rise sites close to rail.
+  [inference] Phase 1's seven wholly residential buildings, counted in winter 2013–2014,
+  made 0.73; see [the DDOT 2014
+  finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [inference] So the season does not account for D.C.'s higher a.m. rate. [inference] What
+  remains is the places and whatever differs in the counting besides the window; which of
+  these is [open].
+  The test is loose. The twenty are a selection by parking type, not a sample. The site
+  counts include visitors and anyone else through the residential doors. The day of the
+  week is not given. [verified]
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 0.61
+  effect_unit: lower bound on a.m. peak-hour person trips per dwelling unit at the residential doors and garages, in each site's a.m. peak hour, summed over 20 Washington, D.C. residential sites with retail and residential-only parking, site counts less retail doorway counts
+  conditions: |
+    Washington, D.C., April 1 to June 19, 2015, with schools in session; twenty residential
+    buildings of 80 to 469 units with ground-floor retail of 1,100 to 56,834 sq ft and
+    parking for residents only; door and garage person counts in 15-minute intervals over
+    7–10 a.m. and 4–7 p.m., the peak hour the site's highest four consecutive intervals;
+    retail doorway counts removed in that hour. [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
