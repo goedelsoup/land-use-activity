@@ -30,8 +30,23 @@ description: |
   fell, while commuting and education trips did not. Of the documents on the change read here
   (main findings, quality reports, NTS0502's cover sheet, NatCen's decomposition), none speaks
   to the time of day. [verified] A loss concentrated in some purposes would shift the
-  all-purpose hourly shape toward commuting and school hours. [inference] Whether the shape
-  within each purpose changed is [open].
+  all-purpose hourly shape toward commuting and school hours. [inference]
+  NTS0502b holds every year since 2002 to 2006, so 2025 can be set against the single years
+  before it. [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md),
+  NTS0502b, earlier years. From 2024 to 2025, no hour's share of commuting, education, escort
+  education or shopping trips moved by more than 1.21 points. [inference] This is arithmetic
+  on the table. Among 2022, 2023 and 2024 alone, the widest spread in any one hour is 2.24
+  points for education, 3.67 for escort education and 1.55 for shopping. Each exceeds that
+  purpose's largest 2024-to-2025 move. [inference] Two hours stand out. Commuting's 08:00
+  share fell to 12.2%, against 13.2 to 14.3% in 2022–24 and 13.2% in 2015–19. Education's
+  15:00 share rose to 34.9%, against 31.7 to 33.8% and 32.1%. [verified] The all-purpose
+  08:00 share, at 12.9%, lies within 2022–24's 12.3 to 13.7%. [verified] So the shift toward
+  school hours that the lost purposes would cause is not yet larger than the variation from
+  year to year. [inference] DfT says 2020 to 2022 were affected by the pandemic and gives no
+  confidence intervals for this table. [verified] Whether the shape within each purpose
+  changed in 2025 is therefore not shown. [inference] Whether commuting's lower 08:00 share and
+  education's higher 15:00 share come from the diary, from sampling or from behaviour is
+  [open].
   In the US in 2022, 17.8% of person trips started 6–9 a.m., 23.4% 9 a.m.–1 p.m., 23.8%
   1–4 p.m., 22.0% 4–7 p.m. and 8.9% 7–10 p.m. [verified] Source:
   [NHTS 2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 8-1. England's
