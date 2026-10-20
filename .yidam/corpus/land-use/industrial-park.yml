@@ -1,0 +1,26 @@
+class: land-use
+label: Industrial park (ITE 130)
+description: |
+  Several industrial or related facilities on one site, a mix of manufacturing, service and
+  warehouse uses whose proportions vary widely from one park to another, counted in 1,000 sq
+  ft of gross floor area. General light industrial (110) and manufacturing (140) are the
+  related ITE codes. [verified] Source: [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md),
+  p. 47.
+  It hosts work, and its peak hours are almost one-way: 81% of the 7–9 a.m. peak-hour trips
+  enter and 78% of the 4–6 p.m. trips leave. [verified] Same source, pp. 49–50. That fits
+  people arriving for a working day and leaving at its end, as at an office. [inference]
+  The weekday rate is 3.37 vehicle trip ends per 1,000 sq ft, against 10.84 for a [general
+  office building](general-office-building.yml), so a square foot of industrial park holds
+  fewer people, or generates fewer trips per person. [inference]
+properties:
+  use_category: industrial
+  intensity_unit: 1,000 sq ft gross floor area
+  ite_code: "130"
+links:
+  - target: ../activity-type/work.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of
