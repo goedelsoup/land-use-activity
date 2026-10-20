@@ -108,14 +108,15 @@ Sorted by: kind, then alphabetically.
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
 | [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 6 | 4v / 2i / 0o | 0v / 1i / 0o | 41 |
-| [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 4 | 3v / 2i / 0o | 0v / 1i / 0o | 32 |
+| [multifamily-housing-low-rise.yml](land-use/multifamily-housing-low-rise.yml) | land-use | Multifamily housing, low-rise (ITE 220) | 4 | 3v / 1i / 1o | 0v / 1i / 0o | 30 |
+| [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 4 | 3v / 2i / 0o | 0v / 1i / 0o | 33 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
 | [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 8 | 6v / 7i / 1o | 0v / 2i / 0o | 60 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 6v / 2i / 0o | 2v / 0i / 0o | 45 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 17 | 4v / 3i / 0o | — | 56 |
+| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 18 | 4v / 3i / 0o | — | 58 |
 | [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 14v / 1i / 1o | 5v / 0i / 0o | 89 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 7 | 11v / 7i / 2o | 4v / 0i / 0o | 85 |
 | [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 14v / 12i / 2o | — | 80 |
@@ -242,6 +243,7 @@ Sorted by: kind, then alphabetically.
 | [ite-average-rate-method-r-140-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-140-weekday-pm-peak.yml) | parameter | ITE average-rate method r_140_weekday_pm_peak | 3 | 2v / 1i / 0o | — | 25 |
 | [ite-average-rate-method-r-210-weekday-daily.yml](parameter/ite-average-rate-method-r-210-weekday-daily.yml) | parameter | ITE average-rate method r_210_weekday_daily | 3 | 1v / 0i / 0o | — | 23 |
 | [ite-average-rate-method-r-210-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-210-weekday-pm-peak.yml) | parameter | ITE average-rate method r_210_weekday_pm_peak | 3 | 2v / 0i / 0o | — | 24 |
+| [ite-average-rate-method-r-220-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-220-weekday-pm-peak.yml) | parameter | ITE average-rate method r_220_weekday_pm_peak | 3 | 2v / 0i / 0o | — | 25 |
 | [ite-average-rate-method-r-221-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml) | parameter | ITE average-rate method r_221_weekday_pm_peak | 3 | 2v / 0i / 0o | — | 25 |
 | [ite-average-rate-method-r-520-weekday-am-peak.yml](parameter/ite-average-rate-method-r-520-weekday-am-peak.yml) | parameter | ITE average-rate method r_520_weekday_am_peak | 3 | 2v / 0i / 0o | — | 23 |
 | [ite-average-rate-method-r-710-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml) | parameter | ITE average-rate method r_710_weekday_pm_peak | 3 | 1v / 0i / 0o | — | 22 |
@@ -727,6 +729,7 @@ Sorted by: kind, then alphabetically.
 | [ite-140-weekday-pm-peak.yml](trip-generation-rate/ite-140-weekday-pm-peak.yml) | trip-generation-rate | ITE 140 manufacturing — 0.31 weekday PM peak-hour vehicle trip ends per employee | 8 | 6v / 7i / 1o | 1v / 1i / 0o | 64 |
 | [ite-210-weekday-daily.yml](trip-generation-rate/ite-210-weekday-daily.yml) | trip-generation-rate | ITE 210 single-family detached — 9.43 weekday daily vehicle trip ends per dwelling unit | 6 | 2v / 1i / 0o | 1v / 1i / 0o | 33 |
 | [ite-210-weekday-pm-peak.yml](trip-generation-rate/ite-210-weekday-pm-peak.yml) | trip-generation-rate | ITE 210 single-family detached — 0.94 weekday PM peak-hour vehicle trip ends per dwelling unit | 7 | 3v / 6i / 1o | 1v / 1i / 0o | 54 |
+| [ite-220-weekday-pm-peak.yml](trip-generation-rate/ite-220-weekday-pm-peak.yml) | trip-generation-rate | ITE 220 low-rise multifamily — 0.51 weekday PM peak-hour vehicle trip ends per dwelling unit, not close to rail, General Urban/Suburban | 7 | 3v / 8i / 1o | 1v / 1i / 0o | 62 |
 | [ite-221-weekday-pm-peak-person-trips.yml](trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml) | trip-generation-rate | ITE 221 mid-rise multifamily — 0.53 weekday PM peak-hour person trip ends per dwelling unit, not close to rail, General Urban/Suburban, 8 studies | 6 | 4v / 2i / 0o | 1v / 1i / 0o | 44 |
 | [ite-221-weekday-pm-peak.yml](trip-generation-rate/ite-221-weekday-pm-peak.yml) | trip-generation-rate | ITE 221 mid-rise multifamily — 0.39 weekday PM peak-hour vehicle trip ends per dwelling unit, not close to rail, General Urban/Suburban | 7 | 3v / 8i / 1o | 1v / 1i / 0o | 58 |
 | [ite-520-weekday-am-peak.yml](trip-generation-rate/ite-520-weekday-am-peak.yml) | trip-generation-rate | ITE 520 elementary school — 0.74 weekday AM peak-hour vehicle trip ends per student | 7 | 4v / 8i / 0o | 1v / 1i / 0o | 59 |
