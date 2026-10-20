@@ -20,7 +20,7 @@ Reads: the git history (authored commits only — merges and `regen:` commits ar
 | `472d39d` | 2026-10-19 | 171 | 19.3% | 0.0% | phases ok · vocabulary ok |
 | `4727225` | 2026-10-20 | 213 | 18.8% | 0.0% | phases ok · vocabulary ok |
 | `c083c07` | 2026-10-20 | 256 | 18.4% | 0.0% | phases ok · vocabulary ok |
-| `169bb05` | 2026-10-20 | 299 | 18.7% | 0.0% | phases ok · vocabulary ok |
+| `87f1e75` | 2026-10-20 | 299 | 18.7% | 0.0% | phases ok · vocabulary ok |
 
 The population is authored commits: merges and `regen:` commits are outside it, so the commit that carries this document is never counted by it. A `diverges` reading is a question for a person, not a defect — a kuten binds nobody. `yidam kuten check` reads today's corpus in full, including the corpus-state metrics no historical point can reconstruct.
 <!-- /REGEN -->
