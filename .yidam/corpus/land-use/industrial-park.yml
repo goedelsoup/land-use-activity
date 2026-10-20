@@ -12,6 +12,13 @@ description: |
   The weekday rate is 3.37 vehicle trip ends per 1,000 sq ft, against 10.84 for a [general
   office building](general-office-building.yml), so a square foot of industrial park holds
   fewer people, or generates fewer trips per person. [inference]
+  ITE publishes no hourly distribution for 130. Its two related uses differ. Manufacturing
+  (140) peaks at 6:00–7:00 AM entering and 3:00–4:00 PM exiting, with trips through the
+  night, while general light industrial (110) peaks at 7:30–8:30 AM and 4:30–5:30 PM, with
+  none. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 110
+  and 140. A park's own peak hour therefore depends on its mix, and may fall before the
+  street's. [inference] See [manufacturing](manufacturing.yml).
 properties:
   use_category: industrial
   intensity_unit: 1,000 sq ft gross floor area
@@ -21,6 +28,8 @@ links:
     relationship: hosts
     claim_tag: inference
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
