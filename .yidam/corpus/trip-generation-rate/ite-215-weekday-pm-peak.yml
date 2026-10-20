@@ -1,0 +1,53 @@
+class: trip-generation-rate
+label: ITE 215 single-family attached — 0.57 weekday PM peak-hour vehicle trip ends per dwelling unit, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for single-family attached housing in the weekday peak
+  hour of adjacent street traffic, one hour between 4 and 6 p.m., is 0.57 vehicle trip ends
+  per dwelling unit, General Urban/Suburban. It comes from 51 studies averaging 136 dwelling
+  units, with rates from 0.17 to 1.25, a standard deviation of 0.18, and 59% of trips
+  entering. The fitted curve is T = 0.60(X) − 3.93, R² 0.91. [verified] Source: [ITE 215
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 20.
+  The AM street-peak hour gives 0.48 from 46 studies, with 25% entering, and the weekday 7.20
+  from 22 studies. [verified] Same source. The weekday sites' average size reads as 120 or
+  130 units, so it is [open]. No second source for 215 has been read.
+  At the average site the curve and the average rate agree: 0.60 × 136 − 3.93 is about 78
+  trips, 0.57 per unit. The intercept is small and negative, so small sites generate a little
+  less per unit. At 44 units the curve gives 22 trips, about 0.50 per unit. [inference] The
+  standard deviation is about a third of the average, as for 210. [inference]
+  Per unit, the PM rate is about 60% of a single-family detached home's 0.94, about a tenth
+  above low-rise multifamily's 0.51, and about half again mid-rise's 0.39. The weekday rate,
+  7.20, sits between detached's 9.43 and low-rise's 6.74 in the same way. See the [210
+  rate](ite-210-weekday-pm-peak.yml), the [220 rate](ite-220-weekday-pm-peak.yml) and the
+  [221 rate](ite-221-weekday-pm-peak.yml). [inference] Among these four housing codes, PM
+  vehicle trips per unit fall from detached through attached and low-rise to mid-rise. Each
+  rests on its own set of sites, and dwelling size and household size are not given, so the
+  order is not shown to follow from the building form itself. [inference]
+  The direction turns over between the peaks: a quarter in at the AM peak, three fifths in at
+  the PM. [inference] The PM hour is about 8% of the weekday rate, but the weekday rests on
+  22 studies against 51. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 0.57
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 51
+  standing: verified
+links:
+  - target: ../land-use/single-family-attached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
