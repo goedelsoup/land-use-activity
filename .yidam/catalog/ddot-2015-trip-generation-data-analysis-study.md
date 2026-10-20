@@ -85,6 +85,15 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   331, 841; 7, 358, 591; 8, 201, 172; 9, 116, 133; 10, 258, 242; 11, 177, 118; 12, 1,000,
   1,272; 13, 132, 310; 14, 144, 229; 15, 68, 135; 16, 404, 422. Sites 5 and 10 have the
   same totals but different estimates by mode.
+- **Table B.2, estimates by mode** [p. 73 (78)]: after each period's total, its estimated
+  Drive, Drive Pax, Walk, Bike and Transit counts, in that order by the rotated column
+  heads; there is no separate hired-car or carshare column. At the seven wholly residential
+  Phase 1 sites, 2, 3, 4, 8, 10, 11 and 16, the a.m. estimates sum to 408 drive, 91
+  passenger, 365 walk, 33 bike and 313 transit, of 1,207 counted; the p.m., 317, 87, 460, 13
+  and 210, of 1,087. Each site's estimates sum to its total within two.
+- **Appendix C, Database Metadata** [p. 83 (88)]: WalkOnly is the "Number of people surveyed
+  who arrived or departed by walk. Also includes people observed walking into garages";
+  RecTrip, those "making 'recreational' trip (to/from same destination)".
 - **Which Phase 1 site is which**: not stated. Matched in order to DDOT 2014's sites,
   Petworth-1 to NoMa-12, then Petworth-14, Navy Yard-15, NoMa-16 and NoMa-13, the counts come
   within six persons of those read from DDOT 2014's Figure 7 at eleven of the sixteen,
