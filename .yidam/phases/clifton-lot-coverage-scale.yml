@@ -1,0 +1,9 @@
+format_version: 1
+phase: clifton-lot-coverage-scale
+type: Investigation
+input:
+  commit: 9266e57faf0aaccd611a09aab7df3a9e3215924a
+  manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
