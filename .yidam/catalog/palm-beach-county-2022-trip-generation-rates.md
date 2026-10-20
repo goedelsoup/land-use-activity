@@ -7,7 +7,15 @@ retrieved: 2026-10-18
 location:
   - kind: url
     value: https://discover.pbc.gov/engineering/traffic/PDF/Traffic%20Documents/Trip_Generation_Rates.pdf
-    description: county table PDF, as read
+    description: county table PDF, as read; downloaded again and hashed on 2026-10-20
+artifacts:
+  - sha256: 019bdf070b70d901cdb7d592178589ca9f0f86d36e75a54c3760b8fb72f1b725
+    bytes: 447172
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
+    vault: none
+    redistributable: false
 ---
 
 Palm Beach County Engineering, "Trip Generation Rates", headed "updated with ITE TGM 11th
@@ -22,3 +30,15 @@ Rows read:
 - **710, general office (10k–250k sq ft).** Daily 10.84, AM 1.52, PM 1.44 per 1,000 sq ft.
 - **820, shopping center (>150k sq ft).** Daily 37.01, AM 0.84, PM 3.40 per 1,000 sq ft GLA;
   24% pass-by.
+
+Read again 2026-10-20 for the institutional rows, rates per student (daily; AM peak hour with
+in/out split; PM peak hour with in/out split), pass-by 0%:
+- **520, Elementary School.** 2.27; 0.74, 54/46; 0.16, 46/54.
+- **522, Middle/Junior School.** 2.1; 0.67, 54/46; 0.15, 48/52.
+- **525, High School.** 1.94; 0.52, 68/32; 0.14, 48/52.
+- **530, Private School (K-8).** 3.17, footnoted "Based on Daily to AM peak ratio for LUC 532
+  (Private School (K-12)"; 1.01, 56/44; 0.26, 46/54.
+
+The table's columns are headed only "AM Peak Hour" and "PM Peak Hour", without saying whether
+they are the adjacent street's or the generator's.
+

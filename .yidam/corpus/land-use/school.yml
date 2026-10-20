@@ -12,6 +12,16 @@ description: |
   [Redmond High School
   memo](../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md), p. 3.
   The secondary part is the [high school](high-school.yml) node. [inference]
+  Palm Beach County's 2022 table gives ITE rates per student for each level: daily 2.27 at
+  elementary, 2.1 at middle or junior high and 1.94 at high school; AM peak hour 0.74, 0.67
+  and 0.52; PM peak hour 0.16, 0.15 and 0.14. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). So vehicle trips
+  per student fall with each level, most in the morning, where the high school rate is about
+  70% of the elementary. [inference] That fits ITE's note that high school students are
+  dropped off less and walk, cycle or drive more, if fewer drop-offs outweigh the students'
+  own cars. [inference] The private K-8 school, LU 530, is higher, 1.01 in the AM peak.
+  [verified] No middle school node is made. Its rates here come only from the county table.
+  [inference]
   It hosts education. Its activity is the sharpest in this corpus: on English weekdays 37% of
   education trips start in the 08:00 hour and 35% in the 15:00 hour. [verified] Source:
   [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502.
@@ -28,6 +38,8 @@ links:
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
     relationship: cites
   - target: ../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

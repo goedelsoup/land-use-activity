@@ -5,8 +5,12 @@ description: |
   ITE's 11th edition gives it as Land Use Code 525, with rates per student: 1.94 vehicle trip
   ends on a weekday and 0.51 in the AM peak hour. [verified] Source: [Redmond High School
   memo](../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md), pp. 3
-  and 51, which quotes them. The ITE pages themselves were not read, so their setting, sample,
-  peak-hour definition and description are [open].
+  and 51, which quotes them. Palm Beach County's 2022 table gives LU 525 as 1.94 daily, 0.52
+  AM with 68/32 and 0.14 PM with 48/52. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). The daily rates agree
+  and the AM rates differ by 0.01. Whether one source misquotes, or they read different peak
+  hours, as ITE 520's street and generator AM rates also differ by 0.01, is [open]. The ITE
+  pages themselves were not read, so their setting, sample and description are [open].
   It hosts education. [inference] ITE's elementary page says high school students "were apt
   to walk longer distances, ride bicycles, or, in some cases, drive to school". [verified]
   Source: [ITE 520 pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), p. 325.
@@ -24,6 +28,8 @@ links:
   - target: ../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md
     relationship: cites
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
