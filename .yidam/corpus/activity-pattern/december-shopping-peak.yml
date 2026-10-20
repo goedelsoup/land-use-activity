@@ -1,5 +1,5 @@
 class: activity-pattern
-label: December shopping peak — shopping trips highest in December, lowest in summer and February
+label: December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days
 description: |
   Shopping trips in England rise towards December. In 2025 people made 14.40 shopping trips
   per person in December, against 10.58 in July, 10.99 in February and 145.6 over the year.
@@ -7,13 +7,25 @@ description: |
   NTS0504d. December is about 19% above an average month. [inference] In the pooled 2015–19
   figures December is also the highest month, at 16.35 against 13.91 in February. [verified]
   That is about 6% above that pool's average month. [inference]
+  Note 8 says the monthly figure "takes account of the number of days in each month", but not
+  how, and the NTS technical report does not say either. [verified] Source: [NTS 2025
+  technical report](../../catalog/dft-nts-2025-technical-report.md). The table shows it. In
+  every five-year pool from 2002–06 to 2015–19, February's trips for all purposes are 0.90 to
+  0.92 of the mean of January and March, about what its 28.25 days against 31 give, 0.91.
+  Over all twenty year groups the 30-day months are a median 0.98 of their 31-day
+  neighbours, against the 0.97 that month length gives. [inference] So each month's figure is
+  the trips made over its own days, not a rate scaled to a common month, and February's low
+  is its length. [inference] Per day, February's shopping is 0.98 of the year's daily
+  average in both 2025 and 2015–19. [inference]
+  Per day, December is about 16% above the year's daily average in 2025 and about 5% in
+  2015–19. The lowest daily rate is July's in 2025, about 14% below, and January's in
+  2015–19, about 6% below. [inference] By note 8 a month here is the month in which the
+  travel week ended, so its figure can hold days of the month before. [verified]
   So the size of the December rise is unsettled. The 2025 single year has about 24,000
   trips in its December sample, and no confidence interval was read. Whether the 2025 rise is
   sharper than 2015–19's, or is sampling noise, is [open].
-  Note 8 says the monthly figure "takes account of the number of days in each month", but not
-  how. So whether February's low reflects its 28 days is [open].
   traffic-design holds a pre-Christmas footfall profile with a rise of about 40% on the
-  street. This node holds shopping trips by residents, which rise by 6–19%. Footfall counts
+  street. This node holds shopping trips by residents, which rise by about 5–16% per day. Footfall counts
   passes, including browsing and leisure, at a few high streets, so the two need not agree.
   [inference] Whether they describe the same season from two sides is [open] until the two
   corpora are gathered.
@@ -23,7 +35,7 @@ properties:
   temporal_resolution: season
   peak: |
     December, at 14.40 shopping trips per person (England 2025) and 16.35 (2015–19).
-    [verified]
+    [verified] Per day, about 16% and 5% above the year's daily average. [inference]
   standing: verified
 links:
   - target: ../land-use/shopping-center.yml
@@ -36,6 +48,8 @@ links:
   - target: ../activity-measure/person-trips.yml
     relationship: quantified-by
   - target: ../../catalog/dft-nts-2025-trips-by-day-and-month.md
+    relationship: cites
+  - target: ../../catalog/dft-nts-2025-technical-report.md
     relationship: cites
   - target: ../jurisdiction/england.yml
     relationship: observed-in
