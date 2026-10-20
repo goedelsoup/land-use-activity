@@ -30,6 +30,8 @@ links:
     relationship: cites
   - target: ../trip-generation-rate/ite-210-weekday-daily.yml
     relationship: applies
+  - target: ../trip-generation-rate/ite-210-weekday-pm-peak.yml
+    relationship: applies
   - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
@@ -45,6 +47,8 @@ links:
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
     relationship: cites
   - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
