@@ -1,0 +1,29 @@
+class: land-use
+label: High school (ITE 525)
+description: |
+  A school for the upper grades, the secondary part of the broader [school](school.yml) node.
+  ITE's 11th edition gives it as Land Use Code 525, with rates per student: 1.94 vehicle trip
+  ends on a weekday and 0.51 in the AM peak hour. [verified] Source: [Redmond High School
+  memo](../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md), pp. 3
+  and 51, which quotes them. The ITE pages themselves were not read, so their setting, sample,
+  peak-hour definition and description are [open].
+  It hosts education. [inference] ITE's elementary page says high school students "were apt
+  to walk longer distances, ride bicycles, or, in some cases, drive to school". [verified]
+  Source: [ITE 520 pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), p. 325.
+  One counted high school, Redmond's, with 2,194 students, drew 0.62 vehicle trips per student
+  in its AM peak hour, above the quoted ITE rate; see [the Redmond
+  finding](../finding/redmond-schools-afternoon-peak-before-four.yml). [inference]
+properties:
+  use_category: institutional
+  intensity_unit: students
+  ite_code: "525"
+links:
+  - target: ../activity-type/education.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md
+    relationship: cites
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

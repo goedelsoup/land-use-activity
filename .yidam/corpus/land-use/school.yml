@@ -8,8 +8,10 @@ description: |
   538. [verified] Source: [ITE 520
   pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), p. 325. The primary
   part is the [elementary school](elementary-school.yml) node, with its rates per student.
-  [inference] ITE's high school code was not on the pages read, so no secondary node is
-  made. [open]
+  [inference] ITE's high school is 525, as a Redmond traffic memo quotes it. [verified] Source:
+  [Redmond High School
+  memo](../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md), p. 3.
+  The secondary part is the [high school](high-school.yml) node. [inference]
   It hosts education. Its activity is the sharpest in this corpus: on English weekdays 37% of
   education trips start in the 08:00 hour and 35% in the 15:00 hour. [verified] Source:
   [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502.
@@ -24,6 +26,8 @@ links:
   - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
     relationship: cites
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

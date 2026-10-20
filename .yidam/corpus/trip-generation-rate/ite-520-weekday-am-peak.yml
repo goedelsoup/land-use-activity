@@ -14,7 +14,10 @@ description: |
   differ by 0.01. In the afternoon they part. The street-peak rate is about a third of the
   generator's, so most of the dismissal traffic falls before 4 p.m. [inference] That fits
   the English pattern of education trips starting in the 08:00 and 15:00 hours; see [the
-  school-day pulse](../activity-pattern/school-day-education-pulse.yml). [inference]
+  school-day pulse](../activity-pattern/school-day-education-pulse.yml). [inference] At one
+  counted elementary school letting out at 3:20, the driveways carried 2.8 times as many trips
+  between 3 and 4 as in the busier hour between 4 and 6, the same ratio as ITE's; see [the
+  Redmond finding](../finding/redmond-schools-afternoon-peak-before-four.yml). [inference]
   The AM generator hour is about a third of the weekday rate, and the PM generator hour
   about a fifth. [inference] Those shares mix samples, 46 and 54 studies against the daily
   page's 16, so they are loose. [inference]
