@@ -7,6 +7,15 @@ description: |
   the 11th edition](../../catalog/deldot-2022-trip-generation-11th-edition-presentation.md).
   So an 820 rate from the 10th edition describes a different, mixed-size set of sites, and
   the two cannot be compared directly. [inference]
+  ITE's 11th-edition description says that a centre of this size "typically contains more
+  than retail merchandising facilities. Office space, a movie theater, restaurants, a post
+  office, banks, a health club, and recreational facilities are common tenants." Its trips
+  are indexed to the centre's total GLA, and outparcels at the edge of the site were not
+  recorded: "it can be assumed that some of the data show their effect". The 150,000 sq ft
+  threshold comes from the trip data. Below it, whether a plaza has a supermarket measurably
+  changes its trips; above it, the other major tenants mask that effect. [verified] Source:
+  [ITE 820 description page](../../catalog/whitestown-2025-ite-11-description-pages.md), pp. 175–176. So an 820 site hosts leisure and
+  work as well as shopping, and its driveway counts mix all three. [inference]
   A share of its trips are pass-by trips, drivers already on the road who stop in: 24%
   in Palm Beach County's adaptation. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). Those
   trips are counted at the driveway but add no new travel to the network. [inference]
@@ -34,6 +43,9 @@ links:
   - target: ../activity-type/shopping.yml
     relationship: hosts
     claim_tag: inference
+  - target: ../activity-type/leisure.yml
+    relationship: hosts
+    claim_tag: inference
   - target: ../../catalog/deldot-2022-trip-generation-11th-edition-presentation.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
@@ -41,6 +53,8 @@ links:
   - target: ../../catalog/phoenix-oregon-2023-ite-11-pm-peak-net-new-trips.md
     relationship: cites
   - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

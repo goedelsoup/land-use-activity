@@ -45,7 +45,12 @@ description: |
   holidays, so it does not test the English finding that Sunday is no heavier than a weekday.
   [inference] The midday cells rest on 24 to 74 respondents, unweighted, and the 8 AM and 8 PM
   cells on 5 to 12, so the edges of the shape are thin. [inference] Whether a store or mall in
-  the diary is the shopping centre this pattern arises at is [open].
+  the diary is the shopping centre this pattern arises at is [open]. ITE's description of
+  820 widens the gap. A centre's common tenants include restaurants, a movie theater, a
+  health club and offices as well as shops. [verified] Source: [ITE 820 description
+  page](../../catalog/whitestown-2025-ite-11-description-pages.md), p. 175. So its driveway hours count diners, film-goers and staff,
+  whom the diary would code at a restaurant or a workplace and not as purchasing at a store.
+  [inference]
   At the driveway, ITE's hourly distribution for shopping centers over 150,000 sq ft, over 24
   weekday General Urban/Suburban sites, holds near its peak from noon to 6 PM: 8.9% of the
   day's trips at 12:00–1:00 PM, 7.9% at 2:00–4:00 PM and 8.5% at 5:00–6:00 PM. It is still
@@ -109,6 +114,8 @@ links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: quantified-by
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of
