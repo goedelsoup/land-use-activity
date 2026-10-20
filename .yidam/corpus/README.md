@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days | 7 | 5v / 8i / 2o | 2v / 1i / 0o | 59 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
 | [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 15 | 13v / 14i / 2o | 2v / 4i / 0o | 106 |
-| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 18 | 11v / 13i / 3o | 5v / 1i / 0o | 114 |
+| [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 19 | 12v / 14i / 3o | 5v / 1i / 0o | 121 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 10 | 8v / 5i / 3o | 3v / 1i / 0o | 76 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
 | [weekday-manufacturing-shift-change.yml](activity-pattern/weekday-manufacturing-shift-change.yml) | activity-pattern | Weekday shift change at a manufacturing site — in at 6 AM, out at 3 PM, a night shift's trickle | 7 | 4v / 5i / 1o | 3v / 1i / 0o | 60 |
@@ -107,10 +107,10 @@ Sorted by: kind, then alphabetically.
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
 | [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 35 |
-| [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 5 | 3v / 1i / 1o | 0v / 1i / 0o | 32 |
+| [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 6 | 4v / 2i / 0o | 0v / 1i / 0o | 40 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 4 | 3v / 2i / 0o | 0v / 1i / 0o | 32 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
-| [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 6 | 5v / 6i / 1o | 0v / 1i / 0o | 46 |
+| [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 8 | 6v / 7i / 1o | 0v / 2i / 0o | 60 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 6v / 2i / 0o | 2v / 0i / 0o | 45 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
