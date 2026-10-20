@@ -1,6 +1,6 @@
 ---
-name: "ITE Trip Generation Manual 11th ed., LU 210 statistics — ITETripGen screenshots in a Spokane trip generation letter"
-description: "The Volkman PUD Subdivision Trip Generation & Distribution Letter (October 31, 2025), posted by the City of Spokane. Its appendix holds screenshots of ITE's ITETripGen web app showing the 11th-edition data statistics for Land Use 210 Single-Family Detached Housing, General Urban/Suburban, per dwelling unit: weekday, and the adjacent street's AM and PM peak hours."
+name: "ITE Trip Generation Manual 11th ed., LU 210 and 221 statistics — ITETripGen screenshots in a Spokane trip generation letter"
+description: "The Volkman PUD Subdivision Trip Generation & Distribution Letter (October 31, 2025), posted by the City of Spokane. Its appendix holds screenshots of ITE's ITETripGen web app showing the 11th-edition data statistics for Land Use 210 Single-Family Detached Housing, General Urban/Suburban, per dwelling unit: weekday, and the adjacent street's AM and PM peak hours; and the same three for Land Use 221 Multifamily Housing (Mid-Rise), Not Close to Rail Transit."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -42,9 +42,27 @@ eye. The "Data Statistics" panel of each:
   4.45–22.61, standard deviation 2.13, Ln(T) = 0.92 Ln(X) + 2.68, R² 0.95, half entering.
   These match the [reproduced weekday page](ceqa-2024-ite-11-lu210-page-reproduction.md).
 
+**LU 221, read 2026-10-20.** PDF page 22 holds three more screenshots: land use 221
+Multifamily Housing (Mid-Rise), subcategory "Not Close to Rail Transit", General
+Urban/Suburban, vehicle, dwelling units. Read the same way:
+- **AM street peak, one hour between 7 and 9 a.m.** 30 studies, 173 dwelling units on
+  average. Average rate 0.37, range 0.15–0.53, standard deviation 0.09. Fitted curve T =
+  0.44(X) − 11.61, R² 0.91. 23% entering, 77% exiting. Calculated: 120 by the average rate,
+  131 by the curve.
+- **PM street peak, one hour between 4 and 6 p.m.** 31 studies. The average number of
+  dwelling units reads as 169 or 199 and cannot be settled at this resolution. Average rate
+  0.39, range 0.19–0.57, standard deviation 0.08. Fitted curve T = 0.39(X) + 0.34, R² 0.91.
+  61% entering, 39% exiting. Calculated: 126 by the average rate (77 in, 49 out), 127 by the
+  curve.
+- **Weekday.** 11 studies, 201 dwelling units on average. Average rate 4.54, range
+  3.76–5.40, standard deviation 0.51. Fitted curve T = 4.77(X) − 46.46, R² 0.93. Half
+  entering. Calculated: 1,471 by the average rate, 1,499 by the curve.
+The input in the query box is not legible on these three. By arithmetic, every calculated total fits 324
+dwelling units for all three periods.
+
 **Not held:** the printed manual pages, the generator peak hours and other settings.
 **Also held, not read here:** later pages carry screenshots for other land uses, which by
-OCR include 215, 220 and 221, and the letter's own trip tables. Those tables are the
+OCR include 215, 220 and 945, and the letter's own trip tables. Those tables are the
 consultant's application, not ITE data.
 
 **Redistribution.** ITE data shown in a public document. No licence was read, so
