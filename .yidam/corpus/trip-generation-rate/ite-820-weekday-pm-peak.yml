@@ -5,8 +5,20 @@ description: |
   1,000 sq ft gross leasable area in the weekday PM peak hour for shopping centres over
   150,000 sq ft. The daily rate is 37.01, the AM peak rate 0.84, and 24% of trips are
   pass-by. [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
-  This is one local table, and it does not state the setting. Whether 3.40 is ITE's own
-  average or the county's reading of the plots is [open].
+  A second local table, posted by the City of Phoenix, Oregon, gives the same 3.40 per 1,000 sq
+  ft GLA under the heading "ITE Average PM Peak Hour Trip Rate", for the PM peak hour of the
+  adjacent street. It lists the rate twice, for centres of 150,000–300,000 and 300,000–900,000
+  sq ft. [verified] Source: [Phoenix, Oregon](../../catalog/phoenix-oregon-2023-ite-11-pm-peak-net-new-trips.md).
+  Palm Beach County's table carries no footnote on the 820 row; its "PBC analysis of ITE TGM
+  data plots" note is on the office rows. Where its rows can be checked against reproduced
+  ITE pages, they repeat ITE's General Urban/Suburban averages to the digit: 0.74 and 0.16 for
+  the 520 elementary school, and 1.52 and 1.44 for the 710 office, footnoted as they are.
+  [verified] Sources: [ITE 520 pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md);
+  [ITE 710 pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md).
+  So 3.40 is very probably ITE's own General Urban/Suburban average for the PM peak hour of
+  adjacent street traffic, and not a county reading of the plots. [inference]
+  No ITE 820 page has been read. The number of studies, the range, the standard deviation
+  and the directional split are [open].
   The PM peak is four times the AM peak, which fits retail activity building through the day
   instead of starting with the working day. [inference] See the
   [retail pattern](../activity-pattern/retail-midday-and-weekend-peak.yml).
@@ -21,10 +33,19 @@ links:
     relationship: rate-of
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: inference
   - target: ../jurisdiction/united-states.yml
     relationship: measured-in
     claim_tag: inference
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/phoenix-oregon-2023-ite-11-pm-peak-net-new-trips.md
+    relationship: cites
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
