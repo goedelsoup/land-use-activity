@@ -39,6 +39,20 @@ say whether that means scaling to a common month length.
 **NTS0504d, 2015–2019:** Education 0.26 in August; shopping highest in December at 16.35;
 holiday or day trip highest in August at 6.07; all purposes 74.1 in August to 85.0 in May.
 
+**NTS0504d, monthly values read 2026-10-20** to test how note 8's month length is handled.
+Every row of sheet (d) was parsed again. Its year labels are rolling five-year pools, 2002 to
+2006 through 2015 to 2019, then single years 2020 to 2025. The sheet has separate 2023 and
+2024 rows, although note 2 says 2023 to 2024 "are presented as two years combined". Trips per
+person per month, January to December:
+- **All purposes, 2015 to 2019**: 77.80, 74.81, 84.74, 79.48, 84.96, 81.34, 82.93, 74.05,
+  79.68, 81.83, 79.81, 78.62; sum 960.1.
+- **All purposes, 2025**: 69.29, 65.95, 72.75, 65.35, 72.25, 69.11, 68.41, 68.94, 72.36,
+  74.58, 69.88, 72.46; sum 841.3.
+- **Shopping, 2015 to 2019**: 14.76, 13.91, 15.43, 15.78, 16.19, 14.90, 15.50, 15.88, 15.33,
+  15.58, 14.81, 16.35; sum 184.4.
+- **Shopping, 2025**: 12.43, 10.99, 12.36, 11.58, 11.02, 11.82, 10.58, 13.73, 11.51, 13.59,
+  11.56, 14.40; sum 145.6.
+
 **NTS0504b, 2025, trips per person per year by day of week:**
 - **Shopping.** 30.1 on Saturday, 22.0 on Friday, 17.6–20.0 Monday to Thursday and 19.0 on
   Sunday.
