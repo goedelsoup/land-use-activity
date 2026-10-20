@@ -41,15 +41,16 @@ description: |
   rate; see [the office
   finding](../finding/caltrans-2013-urban-offices-fewer-person-trips-than-ite-implies.yml).
   [inference]
-  It does not carry to Washington, D.C. There, seven residential buildings made about 0.88 a.m.
-  and 0.79 p.m. person trips per unit, above ITE's own rates, counted at the doors without
-  removing non-users and in the highest hour of a three-hour window; see [the DDOT
-  finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  It does not carry to Washington, D.C. in the a.m. There, seven residential buildings made
+  about 0.73 a.m. and 0.66 p.m. person trips per unit, counted at the doors without removing
+  non-users, with every a.m. peak hour within 7 to 9. That is above ITE's own rates in the
+  a.m., and in the p.m. between its mid-rise rates not close to rail and close to it; see
+  [the DDOT finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
   [inference] In San Francisco, counted at every door with no one removed, nineteen apartment
   buildings made about 0.46 a.m. and 0.45 p.m. per unit, near ITE's own rates; see [the San
   Francisco finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml).
   [inference] So urban apartments matched ITE's own person trips per unit in two studies and
-  exceeded them in the third. [inference]
+  in the third exceeded them in the a.m. peak. [inference]
   The test is loose. ITE's 8th-edition 223, mid-rise apartment, is set against the 11th
   edition's 221 by name. ITE's pages do not define close to rail, nor give their sites'
   occupancy, dates or counting method. A few sites stand on each side. [inference]
