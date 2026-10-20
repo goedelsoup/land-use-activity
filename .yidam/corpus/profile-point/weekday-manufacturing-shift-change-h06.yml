@@ -1,0 +1,21 @@
+class: profile-point
+label: "Weekday shift change at a manufacturing site: 6:00 - 7:00 AM"
+description: |
+  One point of the [weekday manufacturing shift-change
+  pattern](../activity-pattern/weekday-manufacturing-shift-change.yml): 9.9 percent of 24-hour vehicle trips, entering and
+  exiting together, fell in 6:00 - 7:00 AM at ITE land use 140 Manufacturing sites on a weekday,
+  General Urban/Suburban, 20 data sites. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140, Total column.
+properties:
+  period: "6:00 - 7:00 AM"
+  value: 9.9
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 140 Manufacturing, weekday, General Urban/Suburban, 20 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/weekday-manufacturing-shift-change.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

@@ -38,7 +38,18 @@ description: |
   7 AM and much of the departure between 2 and 4 PM, both outside those windows. The
   site's own peak hour would then come earlier than the street's, and ITE's 0.34 trip ends
   per 1,000 sq ft in each peak would understate it. [inference] ITE's generator-peak pages
-  for LU 130 are not held, so this is [open].
+  for LU 130 are not held, and ITE publishes no hourly distribution for it, so for an
+  industrial park this is [open]. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), which
+  has no 130 sheet.
+  ITE's driveway counts for [manufacturing](../land-use/manufacturing.yml) (140), a related
+  use, show the same timing, independently of the diaries. Entering trips peak at 6:00–7:00
+  AM and exiting trips at 3:00–4:00 PM, the day's busiest hour, and every night hour carries
+  some trips. [verified] Same source, LU 140; see the [shift-change
+  pattern](weekday-manufacturing-shift-change.yml). General light industrial (110) does
+  not: it peaks at 7:30–8:30 AM and 4:30–5:30 PM, with nothing overnight. [verified] Same
+  source, LU 110. So production workers' hours match manufacturing's driveways but not
+  every industrial use's, and a park's timing depends on its mix. [inference]
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -62,6 +73,8 @@ links:
   - target: ../../catalog/bls-atus-2025-results.md
     relationship: cites
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in

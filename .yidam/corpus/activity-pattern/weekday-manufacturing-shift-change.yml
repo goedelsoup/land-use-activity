@@ -1,0 +1,60 @@
+class: activity-pattern
+label: Weekday shift change at a manufacturing site — in at 6 AM, out at 3 PM, a night shift's trickle
+description: |
+  The hourly vehicle trips at the driveways of a [manufacturing](../land-use/manufacturing.yml)
+  site on a weekday, as ITE distributes them over 20 General Urban/Suburban data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140. As a percent of 24-hour
+  vehicle trips:
+  - **Morning.** Entering trips peak at 6:00–7:00 AM at 17.1%, then 13.7% at 7:00–8:00 and
+    6.2% at 8:00–9:00. The busiest morning window is 6:30–7:30 AM, at 10.9% of all trips.
+  - **Afternoon.** Exiting trips peak at 3:00–4:00 PM at 20.6%, then 11.5% at 4:00–5:00 and
+    9.6% at 5:00–6:00. That hour, 14.9% of all trips, is the day's busiest.
+  - **Night.** Every hour from 7:00 PM to 4:00 AM carries 0.5–2.3% of trips.
+  - **Midday.** 12:00–1:00 PM carries 7.6%.
+  [verified] Same source.
+  The pattern reads as a day shift of about 6:30 AM to 3:00 PM, a later or longer shift
+  leaving through 6 PM, and a smaller night shift. [inference] The sheet gives no shift
+  times. The night share runs at roughly a tenth of the daytime peak, so night shifts are
+  small or at only some of the sites. [inference] ITE does not say how the 20 sites' trips
+  are pooled, so whether a typical site has a night shift is [open].
+  General light industrial (ITE 110) is a related use with
+  a different shape. Its busiest windows are 7:30–8:30 AM (11.1%) and 4:30–5:30 PM (11.3%),
+  and every hour from 7:00 PM to 4:00 AM shows 0.0%. [verified] Same source, LU 110, 27
+  sites. That is a single day shift ending around 5 PM, much like an office. [inference]
+  Both of manufacturing's peaks start before the adjacent-street peak windows, which are
+  one hour between 7 and 9 a.m. and one between 4 and 6 p.m. Its 3:00–4:00 PM hour falls
+  wholly outside them. A street-peak rate therefore misses manufacturing's own peak hour,
+  and the miss is largest in the afternoon. [inference]
+  Time-use diaries give the same timing for the people. On weekdays, employed people in
+  production occupations reach their workplace before 7 AM and are mostly gone by 4 PM,
+  with a night tail; see the [production workday
+  pattern](weekday-production-workday.yml). [inference] The two sources are independent: a
+  survey of persons and a count of driveways.
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    3:00–4:00 PM, 14.9% of 24-hour vehicle trips, 20.6% of exiting; the morning peak is
+    6:00–7:00 AM for entering trips, 17.1%. [verified]
+  standing: verified
+links:
+  - target: ../land-use/manufacturing.yml
+    relationship: arises-at
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../activity-type/work.yml
+    relationship: involves
+    claim_tag: inference
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../context/general-urban-suburban.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

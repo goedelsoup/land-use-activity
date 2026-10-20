@@ -1,0 +1,32 @@
+class: land-use
+label: Manufacturing (ITE 140)
+description: |
+  ITE's land use 140, a site where goods are made. General light industrial (110) is a
+  related use, and both are named as related to an [industrial
+  park](industrial-park.yml). [verified] Source: [ITE 130
+  pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 47. ITE's description
+  page for 140 is not held, so its definition is [open].
+  ITE indexes its trips by 1,000 sq ft of gross floor area, by employees and by acres; its
+  truck data plots use all three. [verified] Source: [ITE truck data
+  plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), pp. 16–30.
+  Its weekday vehicle trips come in a shift pattern, with the busiest hour 3:00 to 4:00 PM
+  and trips at every hour of the night. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140. It hosts work, round the clock at some sites.
+  [inference] The shape is in the [weekday manufacturing shift-change
+  pattern](../activity-pattern/weekday-manufacturing-shift-change.yml).
+properties:
+  use_category: industrial
+  intensity_unit: 1,000 sq ft gross floor area
+  ite_code: "140"
+links:
+  - target: ../activity-type/work.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

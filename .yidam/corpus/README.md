@@ -31,8 +31,9 @@ Sorted by: kind, then alphabetically.
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 16 | 8v / 10i / 3o | 5v / 1i / 0o | 98 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 7 | 4v / 1i / 2o | 3v / 1i / 0o | 45 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
+| [weekday-manufacturing-shift-change.yml](activity-pattern/weekday-manufacturing-shift-change.yml) | activity-pattern | Weekday shift change at a manufacturing site — in at 6 AM, out at 3 PM, a night shift's trickle | 7 | 4v / 5i / 1o | 3v / 1i / 0o | 60 |
 | [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 12 | 7v / 11i / 1o | 0v / 4i / 0o | 84 |
-| [weekday-production-workday.yml](activity-pattern/weekday-production-workday.yml) | activity-pattern | Weekday workday of production workers — an early start, a lunch dip, out by 4 PM, a night tail | 9 | 2v / 7i / 2o | 0v / 4i / 0o | 71 |
+| [weekday-production-workday.yml](activity-pattern/weekday-production-workday.yml) | activity-pattern | Weekday workday of production workers — an early start, a lunch dip, out by 4 PM, a night tail | 10 | 5v / 8i / 2o | 0v / 4i / 0o | 84 |
 | [activity-type-trip-purpose-correspondence.yml](activity-type/activity-type-trip-purpose-correspondence.yml) | activity-type | ? How this corpus's activity types correspond to travel-demand's trip purposes | 6 | 1v / 2i / 1o | 0v / 0i / 3o | 36 |
 | [education.yml](activity-type/education.yml) | activity-type | Education | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 30 |
 | [leisure.yml](activity-type/leisure.yml) | activity-type | Leisure and recreation | 6 | 3v / 3i / 0o | 1v / 0i / 0o | 39 |
@@ -105,7 +106,8 @@ Sorted by: kind, then alphabetically.
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 5 | 3v / 2i / 2o | 0v / 1i / 0o | 35 |
-| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 26 |
+| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 35 |
+| [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 5 | 3v / 1i / 1o | 0v / 1i / 0o | 32 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 24 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
 | [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 5 | 3v / 3i / 1o | 0v / 1i / 0o | 35 |
@@ -596,6 +598,19 @@ Sorted by: kind, then alphabetically.
 | [school-year-calendar-november.yml](profile-point/school-year-calendar-november.yml) | profile-point | School-year calendar: November | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-october.yml](profile-point/school-year-calendar-october.yml) | profile-point | School-year calendar: October | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-september.yml](profile-point/school-year-calendar-september.yml) | profile-point | School-year calendar: September | 3 | 1v / 0i / 0o | — | 20 |
+| [weekday-manufacturing-shift-change-h00.yml](profile-point/weekday-manufacturing-shift-change-h00.yml) | profile-point | Weekday shift change at a manufacturing site: 12:00 - 1:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h05.yml](profile-point/weekday-manufacturing-shift-change-h05.yml) | profile-point | Weekday shift change at a manufacturing site: 5:00 - 6:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h06.yml](profile-point/weekday-manufacturing-shift-change-h06.yml) | profile-point | Weekday shift change at a manufacturing site: 6:00 - 7:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h07.yml](profile-point/weekday-manufacturing-shift-change-h07.yml) | profile-point | Weekday shift change at a manufacturing site: 7:00 - 8:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h08.yml](profile-point/weekday-manufacturing-shift-change-h08.yml) | profile-point | Weekday shift change at a manufacturing site: 8:00 - 9:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h10.yml](profile-point/weekday-manufacturing-shift-change-h10.yml) | profile-point | Weekday shift change at a manufacturing site: 10:00 - 11:00 AM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h12.yml](profile-point/weekday-manufacturing-shift-change-h12.yml) | profile-point | Weekday shift change at a manufacturing site: 12:00 - 1:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h14.yml](profile-point/weekday-manufacturing-shift-change-h14.yml) | profile-point | Weekday shift change at a manufacturing site: 2:00 - 3:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h15.yml](profile-point/weekday-manufacturing-shift-change-h15.yml) | profile-point | Weekday shift change at a manufacturing site: 3:00 - 4:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h16.yml](profile-point/weekday-manufacturing-shift-change-h16.yml) | profile-point | Weekday shift change at a manufacturing site: 4:00 - 5:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h17.yml](profile-point/weekday-manufacturing-shift-change-h17.yml) | profile-point | Weekday shift change at a manufacturing site: 5:00 - 6:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h18.yml](profile-point/weekday-manufacturing-shift-change-h18.yml) | profile-point | Weekday shift change at a manufacturing site: 6:00 - 7:00 PM | 3 | 1v / 0i / 0o | — | 21 |
+| [weekday-manufacturing-shift-change-h23.yml](profile-point/weekday-manufacturing-shift-change-h23.yml) | profile-point | Weekday shift change at a manufacturing site: 11:00 - 12:00 AM | 3 | 1v / 0i / 0o | — | 21 |
 | [weekday-office-workday-2025-h08.yml](profile-point/weekday-office-workday-2025-h08.yml) | profile-point | Weekday workday at an office: 8 AM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
 | [weekday-office-workday-2025-h10.yml](profile-point/weekday-office-workday-2025-h10.yml) | profile-point | Weekday workday at an office: 10 AM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
 | [weekday-office-workday-2025-h12.yml](profile-point/weekday-office-workday-2025-h12.yml) | profile-point | Weekday workday at an office: 12 PM, 2025 | 3 | 3v / 1i / 0o | — | 25 |
