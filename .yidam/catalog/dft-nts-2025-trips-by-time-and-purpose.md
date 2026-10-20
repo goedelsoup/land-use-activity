@@ -97,6 +97,11 @@ for all purposes. Shares at the peak hours, read to one decimal:
 | All purposes, 08:00 | 12.0 | 13.7 | 12.6 | 12.3 | 12.9 |
 | All purposes, 15:00 | 11.3 | 12.0 | 11.5 | 11.7 | 12.0 |
 
+**NTS0502a, 2025, the school purposes by hour, read 2026-10-20** from the same file.
+Education and escort education together are 55.68% of weekday trips starting 08:00–08:59,
+51.37% of those starting 15:00–15:59 and 18.65% of all weekday trips. In NTS0502b, all
+purposes' 2025 row gives 12.94% of weekday trips starting at 08:00 and 12.03% at 15:00.
+
 The table gives no confidence intervals. The cover sheet says the results are weighted, that
 "Data for 2020 to 2022 were affected by changes in the methodology of data collection,
 changes in travel behaviour and a reduction of data collected due to the coronavirus
