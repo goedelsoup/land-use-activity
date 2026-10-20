@@ -17,6 +17,11 @@ method: |
   15+ on an average day of that type. The definition is tested by reproducing Table 4:
   employed is TELFS 1 or 2, worked is any minutes coded 0501 (main and other jobs, travel
   excluded, per its note), hours are weighted mean 0501 minutes over 60.
+  Occupations: TRMJOCC1, the main job's major occupation. The weekday occupation
+  section gives, for employed weekday respondents (TELFS 1 or 2) of each occupation,
+  the percent whose spell covering hh:00 is main-job work (TRCODE 050101) at TEWHERE 2,
+  the respondent's workplace. The main-job scope and the recode are tested by
+  reproducing Table 7's unsuppressed cells for two occupations, over all days.
 respondents: 6146
 respondents_by_day: {weekday: 3024, weekend_and_holiday: 3122}
 check:
@@ -28,6 +33,11 @@ check_table4:
   against: .yidam/catalog/bls-atus-2025-results.md
   cells: 6
   reproduced: 6
+  mismatches: []
+check_table7:
+  against: .yidam/catalog/bls-atus-2025-results.md
+  cells: 11
+  reproduced: 11
   mismatches: []
 places:
   "-3": "other value (see the data dictionary)"
@@ -5331,3 +5341,312 @@ weekend_and_holiday_hours:
         "13": {percent: 0.1, n: 3}
         "15": {percent: 0.0, n: 1}
         "20": {percent: 0.0, n: 1}
+weekday_main_job_at_workplace_by_occupation:
+  - occupation: "All employed"
+    code: all
+    respondents: 1658
+    hours:
+      - {hour: "12 AM", percent: 1.6, n: 26}
+      - {hour: "1 AM", percent: 2.1, n: 33}
+      - {hour: "2 AM", percent: 1.7, n: 29}
+      - {hour: "3 AM", percent: 1.6, n: 25}
+      - {hour: "4 AM", percent: 2.6, n: 42}
+      - {hour: "5 AM", percent: 4.4, n: 69}
+      - {hour: "6 AM", percent: 9.8, n: 153}
+      - {hour: "7 AM", percent: 19.7, n: 324}
+      - {hour: "8 AM", percent: 32.8, n: 540}
+      - {hour: "9 AM", percent: 40.2, n: 683}
+      - {hour: "10 AM", percent: 42.9, n: 734}
+      - {hour: "11 AM", percent: 44.1, n: 748}
+      - {hour: "12 PM", percent: 33.0, n: 560}
+      - {hour: "1 PM", percent: 42.0, n: 689}
+      - {hour: "2 PM", percent: 43.5, n: 713}
+      - {hour: "3 PM", percent: 38.3, n: 631}
+      - {hour: "4 PM", percent: 28.1, n: 462}
+      - {hour: "5 PM", percent: 16.9, n: 277}
+      - {hour: "6 PM", percent: 9.7, n: 152}
+      - {hour: "7 PM", percent: 6.9, n: 99}
+      - {hour: "8 PM", percent: 5.1, n: 70}
+      - {hour: "9 PM", percent: 4.7, n: 63}
+      - {hour: "10 PM", percent: 3.2, n: 50}
+      - {hour: "11 PM", percent: 2.9, n: 43}
+  - occupation: "Management, business, and financial occupations"
+    code: 1
+    respondents: 341
+    hours:
+      - {hour: "12 AM", percent: 0.2, n: 1}
+      - {hour: "1 AM", percent: 0.2, n: 1}
+      - {hour: "2 AM", percent: 0.2, n: 1}
+      - {hour: "3 AM", percent: 0.0, n: 0}
+      - {hour: "4 AM", percent: 0.2, n: 2}
+      - {hour: "5 AM", percent: 0.9, n: 5}
+      - {hour: "6 AM", percent: 4.8, n: 18}
+      - {hour: "7 AM", percent: 10.0, n: 39}
+      - {hour: "8 AM", percent: 25.8, n: 91}
+      - {hour: "9 AM", percent: 34.9, n: 129}
+      - {hour: "10 AM", percent: 40.1, n: 143}
+      - {hour: "11 AM", percent: 41.9, n: 148}
+      - {hour: "12 PM", percent: 28.6, n: 105}
+      - {hour: "1 PM", percent: 40.5, n: 139}
+      - {hour: "2 PM", percent: 41.1, n: 139}
+      - {hour: "3 PM", percent: 38.6, n: 132}
+      - {hour: "4 PM", percent: 30.8, n: 106}
+      - {hour: "5 PM", percent: 17.4, n: 62}
+      - {hour: "6 PM", percent: 6.3, n: 24}
+      - {hour: "7 PM", percent: 3.1, n: 11}
+      - {hour: "8 PM", percent: 2.2, n: 7}
+      - {hour: "9 PM", percent: 1.7, n: 5}
+      - {hour: "10 PM", percent: 1.2, n: 3}
+      - {hour: "11 PM", percent: 0.8, n: 2}
+  - occupation: "Professional and related occupations"
+    code: 2
+    respondents: 497
+    hours:
+      - {hour: "12 AM", percent: 1.2, n: 5}
+      - {hour: "1 AM", percent: 1.2, n: 5}
+      - {hour: "2 AM", percent: 1.3, n: 6}
+      - {hour: "3 AM", percent: 1.6, n: 7}
+      - {hour: "4 AM", percent: 2.7, n: 11}
+      - {hour: "5 AM", percent: 2.4, n: 12}
+      - {hour: "6 AM", percent: 4.7, n: 24}
+      - {hour: "7 AM", percent: 12.6, n: 70}
+      - {hour: "8 AM", percent: 30.4, n: 157}
+      - {hour: "9 AM", percent: 42.4, n: 217}
+      - {hour: "10 AM", percent: 46.7, n: 239}
+      - {hour: "11 AM", percent: 44.9, n: 228}
+      - {hour: "12 PM", percent: 33.9, n: 173}
+      - {hour: "1 PM", percent: 40.1, n: 204}
+      - {hour: "2 PM", percent: 44.3, n: 224}
+      - {hour: "3 PM", percent: 40.8, n: 201}
+      - {hour: "4 PM", percent: 30.0, n: 151}
+      - {hour: "5 PM", percent: 14.3, n: 69}
+      - {hour: "6 PM", percent: 5.2, n: 30}
+      - {hour: "7 PM", percent: 3.1, n: 19}
+      - {hour: "8 PM", percent: 2.5, n: 13}
+      - {hour: "9 PM", percent: 2.5, n: 12}
+      - {hour: "10 PM", percent: 2.1, n: 11}
+      - {hour: "11 PM", percent: 1.5, n: 7}
+  - occupation: "Service occupations"
+    code: 3
+    respondents: 216
+    hours:
+      - {hour: "12 AM", percent: 3.6, n: 9}
+      - {hour: "1 AM", percent: 3.5, n: 8}
+      - {hour: "2 AM", percent: 2.7, n: 8}
+      - {hour: "3 AM", percent: 2.7, n: 7}
+      - {hour: "4 AM", percent: 1.4, n: 5}
+      - {hour: "5 AM", percent: 5.3, n: 10}
+      - {hour: "6 AM", percent: 11.9, n: 26}
+      - {hour: "7 AM", percent: 21.7, n: 49}
+      - {hour: "8 AM", percent: 27.5, n: 61}
+      - {hour: "9 AM", percent: 33.7, n: 77}
+      - {hour: "10 AM", percent: 37.0, n: 86}
+      - {hour: "11 AM", percent: 38.5, n: 90}
+      - {hour: "12 PM", percent: 36.8, n: 79}
+      - {hour: "1 PM", percent: 39.0, n: 84}
+      - {hour: "2 PM", percent: 36.9, n: 75}
+      - {hour: "3 PM", percent: 30.4, n: 63}
+      - {hour: "4 PM", percent: 21.3, n: 47}
+      - {hour: "5 PM", percent: 20.9, n: 48}
+      - {hour: "6 PM", percent: 16.7, n: 38}
+      - {hour: "7 PM", percent: 13.7, n: 27}
+      - {hour: "8 PM", percent: 7.9, n: 16}
+      - {hour: "9 PM", percent: 8.4, n: 17}
+      - {hour: "10 PM", percent: 5.2, n: 11}
+      - {hour: "11 PM", percent: 4.4, n: 9}
+  - occupation: "Sales and related occupations"
+    code: 4
+    respondents: 130
+    hours:
+      - {hour: "12 AM", percent: 2.4, n: 2}
+      - {hour: "1 AM", percent: 3.2, n: 3}
+      - {hour: "2 AM", percent: 1.7, n: 2}
+      - {hour: "3 AM", percent: 0.0, n: 0}
+      - {hour: "4 AM", percent: 2.6, n: 4}
+      - {hour: "5 AM", percent: 3.2, n: 5}
+      - {hour: "6 AM", percent: 6.1, n: 8}
+      - {hour: "7 AM", percent: 9.4, n: 14}
+      - {hour: "8 AM", percent: 21.5, n: 29}
+      - {hour: "9 AM", percent: 31.3, n: 43}
+      - {hour: "10 AM", percent: 28.1, n: 42}
+      - {hour: "11 AM", percent: 35.1, n: 48}
+      - {hour: "12 PM", percent: 26.9, n: 41}
+      - {hour: "1 PM", percent: 40.6, n: 49}
+      - {hour: "2 PM", percent: 42.0, n: 51}
+      - {hour: "3 PM", percent: 39.8, n: 48}
+      - {hour: "4 PM", percent: 36.9, n: 40}
+      - {hour: "5 PM", percent: 23.7, n: 29}
+      - {hour: "6 PM", percent: 18.2, n: 18}
+      - {hour: "7 PM", percent: 17.1, n: 15}
+      - {hour: "8 PM", percent: 15.5, n: 12}
+      - {hour: "9 PM", percent: 10.4, n: 8}
+      - {hour: "10 PM", percent: 3.8, n: 4}
+      - {hour: "11 PM", percent: 3.7, n: 4}
+  - occupation: "Office and administrative support occupations"
+    code: 5
+    respondents: 159
+    hours:
+      - {hour: "12 AM", percent: 0.4, n: 1}
+      - {hour: "1 AM", percent: 1.6, n: 2}
+      - {hour: "2 AM", percent: 0.4, n: 1}
+      - {hour: "3 AM", percent: 1.6, n: 2}
+      - {hour: "4 AM", percent: 1.6, n: 2}
+      - {hour: "5 AM", percent: 1.2, n: 1}
+      - {hour: "6 AM", percent: 6.7, n: 3}
+      - {hour: "7 AM", percent: 25.6, n: 27}
+      - {hour: "8 AM", percent: 39.0, n: 53}
+      - {hour: "9 AM", percent: 44.4, n: 66}
+      - {hour: "10 AM", percent: 47.6, n: 67}
+      - {hour: "11 AM", percent: 49.6, n: 75}
+      - {hour: "12 PM", percent: 38.5, n: 55}
+      - {hour: "1 PM", percent: 46.7, n: 66}
+      - {hour: "2 PM", percent: 47.5, n: 74}
+      - {hour: "3 PM", percent: 41.0, n: 66}
+      - {hour: "4 PM", percent: 30.3, n: 52}
+      - {hour: "5 PM", percent: 17.1, n: 25}
+      - {hour: "6 PM", percent: 9.9, n: 14}
+      - {hour: "7 PM", percent: 8.3, n: 8}
+      - {hour: "8 PM", percent: 4.0, n: 5}
+      - {hour: "9 PM", percent: 2.8, n: 2}
+      - {hour: "10 PM", percent: 1.8, n: 3}
+      - {hour: "11 PM", percent: 1.4, n: 2}
+  - occupation: "Farming, fishing, and forestry occupations"
+    code: 6
+    respondents: 32
+    hours:
+      - {hour: "12 AM", percent: 0.0, n: 0}
+      - {hour: "1 AM", percent: 0.0, n: 0}
+      - {hour: "2 AM", percent: 0.0, n: 0}
+      - {hour: "3 AM", percent: 0.0, n: 0}
+      - {hour: "4 AM", percent: 0.0, n: 0}
+      - {hour: "5 AM", percent: 4.3, n: 1}
+      - {hour: "6 AM", percent: 5.9, n: 2}
+      - {hour: "7 AM", percent: 19.7, n: 7}
+      - {hour: "8 AM", percent: 41.4, n: 10}
+      - {hour: "9 AM", percent: 32.4, n: 9}
+      - {hour: "10 AM", percent: 43.5, n: 10}
+      - {hour: "11 AM", percent: 40.6, n: 10}
+      - {hour: "12 PM", percent: 21.5, n: 5}
+      - {hour: "1 PM", percent: 51.6, n: 12}
+      - {hour: "2 PM", percent: 46.6, n: 11}
+      - {hour: "3 PM", percent: 36.9, n: 9}
+      - {hour: "4 PM", percent: 37.0, n: 7}
+      - {hour: "5 PM", percent: 10.8, n: 2}
+      - {hour: "6 PM", percent: 10.4, n: 2}
+      - {hour: "7 PM", percent: 7.0, n: 1}
+      - {hour: "8 PM", percent: 7.0, n: 1}
+      - {hour: "9 PM", percent: 7.0, n: 1}
+      - {hour: "10 PM", percent: 0.0, n: 0}
+      - {hour: "11 PM", percent: 0.0, n: 0}
+  - occupation: "Construction and extraction occupations"
+    code: 7
+    respondents: 51
+    hours:
+      - {hour: "12 AM", percent: 3.1, n: 2}
+      - {hour: "1 AM", percent: 3.1, n: 2}
+      - {hour: "2 AM", percent: 2.0, n: 1}
+      - {hour: "3 AM", percent: 0.0, n: 0}
+      - {hour: "4 AM", percent: 2.0, n: 1}
+      - {hour: "5 AM", percent: 6.0, n: 4}
+      - {hour: "6 AM", percent: 20.9, n: 13}
+      - {hour: "7 AM", percent: 52.9, n: 27}
+      - {hour: "8 AM", percent: 65.6, n: 33}
+      - {hour: "9 AM", percent: 61.5, n: 30}
+      - {hour: "10 AM", percent: 70.4, n: 35}
+      - {hour: "11 AM", percent: 71.8, n: 34}
+      - {hour: "12 PM", percent: 35.6, n: 21}
+      - {hour: "1 PM", percent: 47.2, n: 26}
+      - {hour: "2 PM", percent: 55.4, n: 29}
+      - {hour: "3 PM", percent: 41.7, n: 22}
+      - {hour: "4 PM", percent: 13.7, n: 9}
+      - {hour: "5 PM", percent: 11.5, n: 7}
+      - {hour: "6 PM", percent: 9.5, n: 5}
+      - {hour: "7 PM", percent: 6.6, n: 3}
+      - {hour: "8 PM", percent: 1.0, n: 1}
+      - {hour: "9 PM", percent: 1.0, n: 1}
+      - {hour: "10 PM", percent: 1.0, n: 1}
+      - {hour: "11 PM", percent: 3.1, n: 2}
+  - occupation: "Installation, maintenance, and repair occupations"
+    code: 8
+    respondents: 45
+    hours:
+      - {hour: "12 AM", percent: 0.0, n: 0}
+      - {hour: "1 AM", percent: 0.0, n: 0}
+      - {hour: "2 AM", percent: 0.0, n: 0}
+      - {hour: "3 AM", percent: 0.0, n: 0}
+      - {hour: "4 AM", percent: 1.1, n: 1}
+      - {hour: "5 AM", percent: 1.1, n: 1}
+      - {hour: "6 AM", percent: 5.3, n: 3}
+      - {hour: "7 AM", percent: 23.3, n: 10}
+      - {hour: "8 AM", percent: 47.7, n: 21}
+      - {hour: "9 AM", percent: 54.5, n: 24}
+      - {hour: "10 AM", percent: 53.3, n: 24}
+      - {hour: "11 AM", percent: 46.5, n: 22}
+      - {hour: "12 PM", percent: 45.1, n: 17}
+      - {hour: "1 PM", percent: 51.9, n: 22}
+      - {hour: "2 PM", percent: 56.4, n: 24}
+      - {hour: "3 PM", percent: 43.4, n: 19}
+      - {hour: "4 PM", percent: 35.4, n: 14}
+      - {hour: "5 PM", percent: 27.1, n: 10}
+      - {hour: "6 PM", percent: 18.1, n: 5}
+      - {hour: "7 PM", percent: 11.2, n: 4}
+      - {hour: "8 PM", percent: 5.6, n: 2}
+      - {hour: "9 PM", percent: 7.6, n: 3}
+      - {hour: "10 PM", percent: 4.4, n: 2}
+      - {hour: "11 PM", percent: 4.4, n: 2}
+  - occupation: "Production occupations"
+    code: 9
+    respondents: 83
+    hours:
+      - {hour: "12 AM", percent: 1.6, n: 2}
+      - {hour: "1 AM", percent: 6.3, n: 6}
+      - {hour: "2 AM", percent: 5.3, n: 5}
+      - {hour: "3 AM", percent: 3.0, n: 3}
+      - {hour: "4 AM", percent: 4.6, n: 5}
+      - {hour: "5 AM", percent: 8.1, n: 7}
+      - {hour: "6 AM", percent: 23.6, n: 20}
+      - {hour: "7 AM", percent: 36.0, n: 34}
+      - {hour: "8 AM", percent: 42.7, n: 41}
+      - {hour: "9 AM", percent: 45.0, n: 41}
+      - {hour: "10 AM", percent: 47.5, n: 45}
+      - {hour: "11 AM", percent: 52.1, n: 48}
+      - {hour: "12 PM", percent: 26.3, n: 25}
+      - {hour: "1 PM", percent: 46.5, n: 43}
+      - {hour: "2 PM", percent: 50.8, n: 43}
+      - {hour: "3 PM", percent: 34.5, n: 31}
+      - {hour: "4 PM", percent: 13.3, n: 13}
+      - {hour: "5 PM", percent: 7.4, n: 7}
+      - {hour: "6 PM", percent: 6.0, n: 5}
+      - {hour: "7 PM", percent: 2.3, n: 3}
+      - {hour: "8 PM", percent: 6.3, n: 5}
+      - {hour: "9 PM", percent: 7.3, n: 6}
+      - {hour: "10 PM", percent: 6.3, n: 6}
+      - {hour: "11 PM", percent: 7.1, n: 7}
+  - occupation: "Transportation and material moving occupations"
+    code: 10
+    respondents: 104
+    hours:
+      - {hour: "12 AM", percent: 3.8, n: 4}
+      - {hour: "1 AM", percent: 5.8, n: 6}
+      - {hour: "2 AM", percent: 5.1, n: 5}
+      - {hour: "3 AM", percent: 6.5, n: 6}
+      - {hour: "4 AM", percent: 12.6, n: 11}
+      - {hour: "5 AM", percent: 22.9, n: 23}
+      - {hour: "6 AM", percent: 34.6, n: 36}
+      - {hour: "7 AM", percent: 43.3, n: 47}
+      - {hour: "8 AM", percent: 44.4, n: 44}
+      - {hour: "9 AM", percent: 46.9, n: 47}
+      - {hour: "10 AM", percent: 39.2, n: 43}
+      - {hour: "11 AM", percent: 43.1, n: 45}
+      - {hour: "12 PM", percent: 34.7, n: 39}
+      - {hour: "1 PM", percent: 41.3, n: 44}
+      - {hour: "2 PM", percent: 39.5, n: 43}
+      - {hour: "3 PM", percent: 38.6, n: 40}
+      - {hour: "4 PM", percent: 25.3, n: 23}
+      - {hour: "5 PM", percent: 14.9, n: 18}
+      - {hour: "6 PM", percent: 9.4, n: 11}
+      - {hour: "7 PM", percent: 5.6, n: 8}
+      - {hour: "8 PM", percent: 6.3, n: 8}
+      - {hour: "9 PM", percent: 6.7, n: 8}
+      - {hour: "10 PM", percent: 8.6, n: 9}
+      - {hour: "11 PM", percent: 9.1, n: 8}
