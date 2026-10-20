@@ -20,6 +20,7 @@ description: |
   distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140. It hosts work, round the clock at some sites.
   [inference] The shape is in the [weekday manufacturing shift-change
   pattern](../activity-pattern/weekday-manufacturing-shift-change.yml).
+  Its weekday PM street-peak rate per employee is in the [ITE 140 rate](../trip-generation-rate/ite-140-weekday-pm-peak.yml).
 properties:
   use_category: industrial
   intensity_unit: 1,000 sq ft gross floor area

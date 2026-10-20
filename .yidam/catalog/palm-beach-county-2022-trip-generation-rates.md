@@ -39,6 +39,10 @@ in/out split; PM peak hour with in/out split), pass-by 0%:
 - **530, Private School (K-8).** 3.17, footnoted "Based on Daily to AM peak ratio for LUC 532
   (Private School (K-12)"; 1.01, 56/44; 0.26, 46/54.
 
+Read again 2026-10-20 for the industrial row, per 1,000 sq ft (daily; pass-by; AM in/out and
+rate; PM in/out and rate):
+- **140, Manufacturing.** 4.75; 10%; 76/24, 0.68; 31/69, 0.74.
+
 The table's columns are headed only "AM Peak Hour" and "PM Peak Hour", without saying whether
 they are the adjacent street's or the generator's.
 

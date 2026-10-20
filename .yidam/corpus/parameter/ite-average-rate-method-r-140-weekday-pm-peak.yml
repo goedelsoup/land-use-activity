@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE average-rate method r_140_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 140 manufacturing, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.31 vehicle trip ends per
+  employee, in the peak hour of adjacent street traffic between 4 and 6 p.m. [verified]
+  Source: [ITE 140 pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF
+  p. 14. The page also gives a linear fitted curve, T = 0.21(X) + 33.45, R² = 0.90.
+  [verified] Its intercept makes it give more trips per employee than the average rate for
+  sites smaller than the 334-employee average; see the [rate](../trip-generation-rate/ite-140-weekday-pm-peak.yml). [inference]
+properties:
+  symbol: "r_140_weekday_pm_peak"
+  value: 0.31
+  unit: "vehicle trip ends per employee"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, weekday peak hour of adjacent street traffic 4–6 p.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
