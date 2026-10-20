@@ -1,6 +1,6 @@
 ---
 name: "ITE (2022) — Trip Generation Manual 11th edition, vehicle time-of-day distribution appendix"
-description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110 General Light Industrial and LU 140 Manufacturing, weekday, General Urban/Suburban."
+description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 520, 710 and 820, General Urban/Suburban."
 type: dataset
 obtained: true
 retrieved: 2026-10-20
@@ -78,6 +78,89 @@ Read 2026-10-20.
   The hours from 7:00 PM to 4:00 AM run from 0.5 to 2.3 total. The largest window totals
   are 3:00 - 4:00 PM (14.9; 9.4 entering, 20.6 exiting) and, in the morning, 6:30 - 7:30 AM
   (10.9; 18.0 entering, 3.6 exiting).
+
+Read again 2026-10-20 for four more land uses, all General Urban/Suburban. Values are total /
+entering / exiting, percent of 24-hour vehicle trips. Hours not listed are given in the
+sheet. A cell holding the integer 0 rather than a computed fraction is read as 0.0.
+- **LU 710 General Office Building**, weekday, 11 data sites:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.1 | 0.2 | 0.1 |
+  | 6:00 - 7:00 AM | 2.6 | 4.8 | 0.5 |
+  | 7:00 - 8:00 AM | 7.8 | 13.6 | 2.0 |
+  | 8:00 - 9:00 AM | 8.9 | 14.3 | 3.4 |
+  | 10:00 - 11:00 AM | 5.7 | 5.5 | 6.0 |
+  | 11:00 - 12:00 PM | 8.1 | 6.0 | 10.3 |
+  | 12:00 - 1:00 PM | 10.2 | 10.2 | 10.1 |
+  | 2:00 - 3:00 PM | 7.4 | 8.3 | 6.5 |
+  | 3:00 - 4:00 PM | 7.8 | 7.3 | 8.4 |
+  | 4:00 - 5:00 PM | 10.3 | 5.4 | 15.2 |
+  | 5:00 - 6:00 PM | 9.9 | 4.0 | 15.8 |
+  | 7:00 - 8:00 PM | 1.6 | 0.9 | 2.3 |
+  | 9:00 - 10:00 PM | 1.1 | 0.5 | 1.6 |
+
+  The largest window total is 4:30 - 5:30 PM (11.6; 5.0 entering, 18.1 exiting); the
+  largest morning window is 7:30 - 8:30 AM (10.9; 18.6 entering, 3.2 exiting).
+- **LU 820 Shopping Center (>150k)**, starred as revised. Weekday, 24 data sites:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.1 | 0.1 | 0.1 |
+  | 6:00 - 7:00 AM | 0.6 | 0.8 | 0.5 |
+  | 7:00 - 8:00 AM | 1.5 | 1.9 | 1.2 |
+  | 8:00 - 9:00 AM | 2.3 | 2.8 | 1.8 |
+  | 10:00 - 11:00 AM | 5.9 | 6.8 | 5.0 |
+  | 12:00 - 1:00 PM | 8.9 | 9.3 | 8.5 |
+  | 2:00 - 3:00 PM | 7.9 | 7.5 | 8.2 |
+  | 3:00 - 4:00 PM | 7.9 | 7.8 | 8.1 |
+  | 4:00 - 5:00 PM | 8.3 | 8.3 | 8.3 |
+  | 5:00 - 6:00 PM | 8.5 | 8.4 | 8.5 |
+  | 7:00 - 8:00 PM | 6.5 | 6.3 | 6.6 |
+  | 9:00 - 10:00 PM | 3.1 | 1.8 | 4.4 |
+
+  Saturday, 1 data site: 8.8 total at 12:00 - 1:00 PM, 9.8 at 1:00 - 2:00, 9.9 at 2:00 -
+  3:00, 9.7 at 3:00 - 4:00 and 9.6 at 4:00 - 5:00 PM. The revised sheet gives clock hours
+  only.
+- **LU 520 Elementary School**, weekday, 13 data sites:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.0 | 0.0 | 0.0 |
+  | 6:00 - 7:00 AM | 2.3 | 3.2 | 1.4 |
+  | 7:00 - 8:00 AM | 31.0 | 35.7 | 26.3 |
+  | 8:00 - 9:00 AM | 13.0 | 11.6 | 14.4 |
+  | 10:00 - 11:00 AM | 2.0 | 1.9 | 2.1 |
+  | 12:00 - 1:00 PM | 2.4 | 2.7 | 2.2 |
+  | 2:00 - 3:00 PM | 15.4 | 14.7 | 16.0 |
+  | 3:00 - 4:00 PM | 10.3 | 8.5 | 12.1 |
+  | 4:00 - 5:00 PM | 8.2 | 7.0 | 9.4 |
+  | 5:00 - 6:00 PM | 5.2 | 4.9 | 5.6 |
+  | 7:00 - 8:00 PM | 0.2 | 0.2 | 0.2 |
+  | 9:00 - 10:00 PM | 0.0 | 0.0 | 0.0 |
+
+  The largest window total is 7:15 - 8:15 AM (35.5; 38.3 entering, 32.7 exiting).
+- **LU 210 Single-Family Detached Housing**: weekday 7 data sites, Saturday 3, Sunday 2.
+  Weekday:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.3 | 0.5 | 0.2 |
+  | 6:00 - 7:00 AM | 3.7 | 1.6 | 5.8 |
+  | 7:00 - 8:00 AM | 6.5 | 3.1 | 10.0 |
+  | 8:00 - 9:00 AM | 6.2 | 3.8 | 8.5 |
+  | 10:00 - 11:00 AM | 4.9 | 4.2 | 5.6 |
+  | 12:00 - 1:00 PM | 5.7 | 5.7 | 5.7 |
+  | 2:00 - 3:00 PM | 6.6 | 7.1 | 6.1 |
+  | 3:00 - 4:00 PM | 7.5 | 8.7 | 6.2 |
+  | 4:00 - 5:00 PM | 8.9 | 10.5 | 7.4 |
+  | 5:00 - 6:00 PM | 8.7 | 10.0 | 7.3 |
+  | 7:00 - 8:00 PM | 5.1 | 6.1 | 4.2 |
+  | 9:00 - 10:00 PM | 3.3 | 4.4 | 2.3 |
+
+  Saturday's largest hours are 3:00 - 4:00 PM (9.2), 5:00 - 6:00 PM (8.4) and 10:00 -
+  11:00 AM (8.2); Sunday's are
+  10:00 - 11:00 AM (11.5), and 1:00 - 2:00 PM and 5:00 - 6:00 PM (9.8 each).
 
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.

@@ -16,6 +16,18 @@ description: |
   claim seen from two sides is [open] until the gather runs.
   NTS reports whole years, so the share is diluted by holiday weekdays. The pulse on a
   term-time day is sharper than these figures, and by how much is [open].
+  At the driveway of a US elementary school the pulse comes an hour earlier. ITE's hourly
+  distribution, over 13 weekday General Urban/Suburban sites, puts 31.0% of the day's
+  vehicle trips at 7:00–8:00 AM and 15.4% at 2:00–3:00 PM. The afternoon then tails off
+  through 3:00–6:00 PM (10.3%, 8.2% and 5.2%), and the hours from 9:00 PM to 6:00 AM carry
+  almost nothing. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 520. Its points form a separate set, in
+  percent of 24-hour vehicle trips. [verified] The morning pulse is about twice as sharp as
+  the afternoon one, since pick-ups spread across after-school hours. In the 7:00 AM hour
+  26.3% of the day's exits accompany 35.7% of its entries, which reads as drop-offs
+  entering and leaving within the hour. [inference] The comparison with England is loose.
+  It sets driveway vehicle trip ends at one school level against education trip starts
+  for all pupils, in a different country, so the hour's shift is not attributed to any one
+  cause. [inference]
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -41,5 +53,9 @@ links:
     relationship: observed-in
     claim_tag: verified
     source: dft-nts-2025-trips-by-time-and-purpose
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

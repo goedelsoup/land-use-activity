@@ -1,0 +1,20 @@
+class: profile-point
+label: "Shopping Center (>150k) driveway trips, ITE 820, weekday: 5:00 - 6:00 PM"
+description: |
+  One point of the [retail midday and weekend peak pattern](../activity-pattern/retail-midday-and-weekend-peak.yml), in its ITE driveway set:
+  8.5 percent of 24-hour vehicle trips, entering and exiting together, fell in 5:00 - 6:00 PM at
+  a shopping center over 150,000 sq ft (ITE land use 820) on a weekday, General Urban/Suburban, 24 data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 820, Total column.
+properties:
+  period: "5:00 - 6:00 PM"
+  value: 8.5
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 820 Shopping Center (>150k), weekday, General Urban/Suburban, 24 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/retail-midday-and-weekend-peak.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

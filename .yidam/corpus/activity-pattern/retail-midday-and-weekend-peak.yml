@@ -46,6 +46,18 @@ description: |
   [inference] The midday cells rest on 24 to 74 respondents, unweighted, and the 8 AM and 8 PM
   cells on 5 to 12, so the edges of the shape are thin. [inference] Whether a store or mall in
   the diary is the shopping centre this pattern arises at is [open].
+  At the driveway, ITE's hourly distribution for shopping centers over 150,000 sq ft, over 24
+  weekday General Urban/Suburban sites, holds near its peak from noon to 6 PM: 8.9% of the
+  day's trips at 12:00–1:00 PM, 7.9% at 2:00–4:00 PM and 8.5% at 5:00–6:00 PM. It is still
+  6.5% at 7:00–8:00 PM. Entering exceeds exiting from 6:00 AM to 1:00 PM. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 820.
+  Its points form a further set, in percent of 24-hour vehicle trips. [verified] The noon
+  peak agrees with the diary share purchasing. The driveway also shows a long afternoon
+  and evening plateau, which the diaries do not resolve. [inference] The street PM peak
+  window, 4–6 PM, carries 8.3–8.5% of the day against 1.5–2.3% in the AM window. That fits
+  the PM rate being about four times the AM rate, read above. [inference] ITE's Saturday
+  column runs at 9.6–9.9% from 1:00 to 5:00 PM, flatter and later than the weekday. It rests
+  on one site, so it is weak evidence for the heavier weekend. [verified] Same source;
+  the weight is [inference].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -94,5 +106,9 @@ links:
     relationship: observed-in
     claim_tag: verified
     source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of
