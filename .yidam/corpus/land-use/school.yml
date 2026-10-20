@@ -2,8 +2,14 @@ class: land-use
 label: School (primary and secondary)
 description: |
   A place of compulsory schooling. It is counted here in students enrolled, which is the
-  natural unit for its bell-timed pulses. [inference] No ITE code is given, because none was
-  read: the ITE school codes were not in the reproductions held. [open]
+  natural unit for its bell-timed pulses. [inference] It carries no ITE code because ITE has
+  no single code for it. ITE splits schooling by level and governance: elementary school is
+  520, middle school or junior high 522, and private and charter schools 530, 532, 536 and
+  538. [verified] Source: [ITE 520
+  pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), p. 325. The primary
+  part is the [elementary school](elementary-school.yml) node, with its rates per student.
+  [inference] ITE's high school code was not on the pages read, so no secondary node is
+  made. [open]
   It hosts education. Its activity is the sharpest in this corpus: on English weekdays 37% of
   education trips start in the 08:00 hour and 35% in the 15:00 hour. [verified] Source:
   [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md) NTS0502.
@@ -16,6 +22,8 @@ links:
     claim_tag: verified
     source: dft-nts-2025-trips-by-time-and-purpose
   - target: ../../catalog/dft-nts-2025-trips-by-time-and-purpose.md
+    relationship: cites
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
