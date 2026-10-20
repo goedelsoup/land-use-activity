@@ -70,6 +70,17 @@ used below was then read from the image, not the OCR. The Supplemental Technical
   report holds no test of whether infill offices generate fewer person trips than suburban
   ones.
 
+- **Supplemental Technical Report §7.1 and Appendices F–G, pp. 22–44 (read 2026-10-20).**
+  All of pp. 47–91 were fetched again as page images and OCR'd, and Appendix F was read from
+  the image. §7.1 says the team found "30 candidate sites", rejected five after November 2011
+  field visits ("three residential, one office, and one restaurant") and replaced them with
+  "one residential, two office, and two retail sites". Appendix F's table, footed Kimley-Horn
+  and dated 10/12/2011, lists 32 candidates in three priority groups and totals them as 22
+  residential, 1 retail, 7 office and 2 restaurant. It does not mark which were counted.
+  Appendix G numbers only sites 9, a Jamaican restaurant at 1333 Rhode Island Avenue NE, and
+  14, a BBQ restaurant in Fairfax, Virginia. No page of the supplement lists the 14 counted
+  sites or names a fourth residential one.
+
 **A misstatement in the report.** The summary (p. 2) and §5.4.3 (p. 34) say that for retail
 the method's estimates are "two-thirds to three-quarters of the ITE estimates". Table 5.4
 shows them 62–76% *below* ITE, which is one-quarter to one-third of it. The tables are
