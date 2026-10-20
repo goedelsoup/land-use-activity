@@ -1,0 +1,81 @@
+class: finding
+label: SF Planning 2019 — at 19 San Francisco apartment buildings counted at every door, peak-hour person trips were about 0.4 to 0.5 per dwelling unit, near ITE's own suburban rates
+description: |
+  At nineteen multifamily residential buildings across San Francisco, filmed at every door
+  and driveway for 24 hours on a Tuesday, Wednesday or Thursday in spring 2017, Fehr & Peers
+  found 0.5 person trips per dwelling unit in the a.m. peak hour and 0.4 in the p.m., with
+  25th and 75th percentiles of 0.4 and 0.7 a.m. and 0.4 and 0.6 p.m. [verified] Source: [SF
+  Planning 2019](../../catalog/sf-planning-2019-tia-travel-demand-memo.md), Attachment B,
+  Table 8.
+  Everyone crossing a door was counted, and those who were not making a trip were not
+  removed, which the report says could over-count slightly. Where a garage opens into the
+  building its vehicles were counted and multiplied by an occupancy. The a.m. peak hour is
+  the highest hour between 7 and 9, the p.m. the highest between 4 and 6. [verified]
+  The report's Figures 22 and 23 plot each site, read here from the vector markers. The
+  nineteen hold 2,440 units and made about 1,133 person trips in the a.m. peak hour and 1,096
+  in the p.m., 0.46 and 0.45 per unit, with sites from 0.22 to 1.25 in the a.m. and 0.24 to
+  1.34 in the p.m. Without Parkmerced, 458 units with many students, they give 0.52 and 0.49.
+  By the city's place types, the two sites in the low-auto Place Type 1 give 0.50 and 0.55,
+  the eleven in Place Type 2 give 0.55 and 0.51, and the six in the high-auto Place Type 3
+  give 0.35 and 0.34. [inference]
+  ITE's 11th-edition General Urban/Suburban person-trip rates for mid-rise multifamily are
+  0.48 a.m. and 0.53 p.m. not close to rail and 0.58 and 0.70 close to rail, and for high-rise
+  not close to rail 0.34 and 0.46; see [the ITE 221 person-trip
+  rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml). [verified] So San
+  Francisco's apartments made about as many person trips per unit as ITE's own suburban
+  mid-rise sites not close to rail, or slightly fewer. [inference] The twelve California
+  apartments of Caltrans 2013 came to 0.51 a.m. and 0.58 p.m.; see [the Caltrans apartment
+  finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
+  [inference] San Francisco's made a little over half the 0.88 a.m. and 0.79 p.m. of the
+  seven Residential Only buildings of DDOT 2014 in Washington, D.C.; see [the DDOT
+  finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [inference]
+  This bears on how D.C.'s figures were counted. Like DDOT, San Francisco counted everyone
+  through the doors and removed no one; unlike DDOT, it took its peak hours within ITE's
+  two-hour windows, not three. [verified] So counting everyone through the doors did not by
+  itself give D.C.'s rates here. [inference] The report's Figure 13 gives the nineteen
+  sites' summed person trips by 15 minutes, read from its vector lines. Its busiest a.m.
+  hour, 7:45 to 8:45, is the same whether sought between 7 and 9 or between 7 and 10. Its
+  busiest p.m. hour between 4 and 7 is 6 to 7, about an eighth above the busiest between 4
+  and 6. [inference] So in San Francisco a third hour would raise the p.m. figure by about an
+  eighth and the a.m. not at all, and would not close D.C.'s a.m. gap of nearly double if
+  D.C.'s buildings peak as these do. [inference] What remains between the two is the places,
+  the season, winter against spring, and whatever else differs in the counting; which of
+  these is [open].
+  The test is loose. The site values are read from plots, not tabulated, and Appendices D and
+  J, with each site's data, are not in the PDF. The buildings "tended to be newer
+  construction, market rate". Place types are set by each neighbourhood's auto mode share, not
+  by ITE's settings. [verified]
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 0.4
+  effect_unit: average person trips per dwelling unit in the weekday p.m. peak hour, the highest hour between 4 and 6 p.m., over 19 San Francisco multifamily residential sites, as Table 8 states it
+  conditions: |
+    San Francisco, spring 2017, a typical Tuesday, Wednesday or Thursday with schools in
+    session; nineteen multifamily residential buildings, of which the thirteen with a known
+    unit mix range from 24 to 320 dwelling units; 24-hour video counts in 15-minute
+    increments at every pedestrian door, and at driveways where a garage opens into the
+    building, its vehicles multiplied by an occupancy from the 2012 California Household
+    Travel Survey; no one counted removed as a non-trip. [verified]
+  standing: verified
+links:
+  - target: ../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: sf-planning-2019-tia-travel-demand-memo
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: sf-planning-2019-tia-travel-demand-memo
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: sf-planning-2019-tia-travel-demand-memo
+  - target: ../context/weekday.yml
+    relationship: observed-under
+    claim_tag: verified
+    source: sf-planning-2019-tia-travel-demand-memo
+  - target: ../../catalog/sf-planning-2019-tia-travel-demand-memo.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
