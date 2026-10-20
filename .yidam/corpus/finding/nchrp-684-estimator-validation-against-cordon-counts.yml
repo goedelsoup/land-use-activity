@@ -23,8 +23,21 @@ description: |
   method, 23% for ITE's existing method and 53% for raw rates. [verified] Only Appendix F
   says what its figures are computed over: the five developments with directional counts,
   each site's error averaged. The report marks none of the three sets as superseded.
-  [verified] This node holds Table F-3, because its basis is stated. [inference] What the
-  summary and p. 107 figures are computed over is [open]. Four of the seven developments also
+  [verified] This node holds Table F-3, because its basis is stated. [inference]
+  The summary's figures can be recovered from F-2. Take the new method with proximity at the
+  twelve PM counts of all seven developments, in and out at five and two-way at two. Each
+  ratio minus one gives a mean of +1.2%, a mean absolute value of 12.9% and a sample SD of
+  15.2%. [inference] This is arithmetic on F-2's rounded ratios. No other set tried gives all
+  three: AM, both peaks, PM entries only, five developments, survey or independent sites,
+  site means, or the error taken as 1 − count/estimate. [inference] So the summary's "about
+  1%", "13%" and "15%" are most likely the PM peak alone, at all seven sites, which the
+  summary's "peak-period cordon counts" does not say. [inference]
+  F-3 itself is not reproduced from F-2 on the basis its text states. Averaging each of the
+  five developments' absolute errors gives 53, 26 and 14.5 for raw ITE, ITE's method and the
+  new method, against F-3's 55, 28 and 17. The SD over the twenty counts is 39, 21 and 18,
+  against 68, 34 and 20. Weighting by the counted volumes does not close the gap either.
+  [inference] Which inputs F-3 was computed from is [open]. The p. 107 set (53, 23, 13)
+  matches no single basis tried, and what it is computed over is [open]. Four of the seven developments also
   supplied the survey data behind the capture rates. Only Boca Center, Mizner Center and
   Southern Village are independent of it. [verified]
   Raw ITE rates over-predicted these developments' street traffic, much as they do at the
