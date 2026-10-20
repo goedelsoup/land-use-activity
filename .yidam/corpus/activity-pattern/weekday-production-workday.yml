@@ -1,0 +1,71 @@
+class: activity-pattern
+label: Weekday workday of production workers — an early start, a lunch dip, out by 4 PM, a night tail
+description: |
+  The presence at their workplace, through a weekday, of employed people whose main job is a
+  production occupation, as a proxy for the people at an [industrial
+  park](../land-use/industrial-park.yml). [inference] An industrial park mixes manufacturing,
+  service and warehouse uses, and the occupation is the worker's, not the site's. How much of
+  a park's population works in production occupations is [open].
+  The shape is the corpus's own tabulation of the [ATUS 2025
+  microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md), in [the
+  calculator's report](../../computed/atus-2025-place-by-hour.yml). It gives the weighted
+  share of employed weekday respondents (TELFS 1 or 2, weekdays excluding holidays) with
+  TRMJOCC1 9, "Production occupations", whose diary spell at hh:00 is main-job work (TRCODE
+  050101) at TEWHERE 2, the respondent's workplace. [inference] Before splitting anything,
+  the calculator reproduces 2025 Table A-3 and Table 4. It also reproduces all 11
+  unsuppressed Table 7 cells catalogued in the [2025
+  results](../../catalog/bls-atus-2025-results.md), for the Production and the
+  Transportation and material moving rows, and so reads the occupation recode and the
+  main-job scope as BLS does. [inference] Over all days, 55.1% of employed production
+  workers did main-job work, and 94.7% of those did some at their workplace, for 7.89
+  hours. [verified] Source: [ATUS 2025](../../catalog/bls-atus-2025-results.md), Table 7.
+  Three features stand out:
+  - **An early start.** The share is 8.1% at 5 AM, 23.6% at 6 AM and 36.0% at 7 AM. Among
+    all employed it is 4.4%, 9.8% and 19.7%.
+  - **An early finish.** The share is 50.8% at 2 PM, 34.5% at 3 PM, 13.3% at 4 PM and 7.4%
+    at 5 PM. Among all employed it is 43.5%, 38.3%, 28.1% and 16.9%.
+  - **A night tail.** Between 8 PM and 4 AM it runs at 2–7%, against 2–5% among all
+    employed.
+  The peak is 52.1% at 11 AM, and the lunch dip falls to 26.3% at noon. [inference] This is
+  read off the report.
+  The sample is small. There are 83 weekday respondents in all, and between 2 and 48 in each
+  hourly cell. Night cells rest on 7 or fewer, so the tail's level is weak evidence, though
+  its presence at every night hour is less so. [inference]
+  ITE's industrial-park peak hours are counted on the adjacent street, in fixed windows:
+  one hour between 7 and 9 a.m. (81% entering) and one between 4 and 6 p.m. (78% exiting).
+  [verified] Source: [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md),
+  pp. 49–50. If production shifts govern a park's traffic, much of the arrival falls before
+  7 AM and much of the departure between 2 and 4 PM, both outside those windows. The
+  site's own peak hour would then come earlier than the street's, and ITE's 0.34 trip ends
+  per 1,000 sq ft in each peak would understate it. [inference] ITE's generator-peak pages
+  for LU 130 are not held, so this is [open].
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    11 AM, with a 2 PM shoulder; percent of employed production workers doing main-job work
+    at their workplace, weekdays excluding holidays, 2025. [inference]
+  standing: inference
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../activity-type/work.yml
+    relationship: involves
+    claim_tag: inference
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: inference
+  - target: ../activity-measure/share-of-population-engaged.yml
+    relationship: quantified-by
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2025-results.md
+    relationship: cites
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: bls-atus-2025-microdata-activity-respondent
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

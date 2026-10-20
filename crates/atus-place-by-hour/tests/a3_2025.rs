@@ -1,12 +1,13 @@
 //! The gate the own-tabulations decision sets: before any split is used, the tabulation
 //! reproduces the published 2025 Table A-3 cells at one decimal, and before any day-type
-//! split is used, the day-type definition reproduces the published 2025 Table 4.
+//! split is used, the day-type definition reproduces the published 2025 Table 4, and before
+//! any occupation split is used, the main-job scope reproduces the published 2025 Table 7.
 
 use std::path::Path;
 
 use atus_place_by_hour::{
-    category, check_a3_2025, check_table4_2025, diary_offset, parse, read_member, snapshot,
-    snapshot_on, Category, DayType,
+    category, check_a3_2025, check_table4_2025, check_table7_2025, diary_offset,
+    main_job_at_workplace, parse, read_member, snapshot, snapshot_on, Category, DayType,
 };
 
 fn fixtures() -> Vec<atus_place_by_hour::Respondent> {
@@ -77,4 +78,19 @@ fn day_types_partition_the_respondents() {
         .map(|d| snapshot_on(&r, 10, Some(d)).total_weight)
         .sum();
     assert!((parts - all.total_weight).abs() < 1e-6 * all.total_weight);
+}
+
+#[test]
+fn reproduces_every_catalogued_table7_2025_cell() {
+    assert_eq!(check_table7_2025(&fixtures()), vec![]);
+}
+
+#[test]
+fn occupation_universes_partition_the_employed() {
+    let respondents = fixtures();
+    let (_, _, all) = main_job_at_workplace(&respondents, 10, None);
+    let parts: u32 = (1..=10)
+        .map(|o| main_job_at_workplace(&respondents, 10, Some(o)).2)
+        .sum();
+    assert_eq!(parts, all);
 }

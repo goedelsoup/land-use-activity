@@ -1,0 +1,26 @@
+class: profile-point
+label: "Weekday workday of production workers: 10 PM, 2025, at the workplace"
+description: |
+  One point of the [weekday workday of production workers
+  pattern](../activity-pattern/weekday-production-workday.yml): 6.3 percent of employed persons whose main job is a
+  production occupation were doing main-job work at their workplace at 10 PM, United States,
+  2025, on weekdays excluding holidays. [inference] It is the corpus's own tabulation of the
+  [ATUS 2025 microdata](../../catalog/bls-atus-2025-microdata-activity-respondent.md)
+  (TRMJOCC1 9, TRCODE 050101, TEWHERE 2), made by the atus-place-by-hour calculator; the
+  figure is in [its report](../../computed/atus-2025-place-by-hour.yml). That calculator
+  reproduces 2025 Table A-3, Table 4 and the catalogued cells of Table 7 of the [2025
+  results](../../catalog/bls-atus-2025-results.md) before splitting. [inference] The cell
+  rests on 6 of 83 respondents, unweighted. [inference] Under 10 respondents, so the value is weak evidence. [inference]
+properties:
+  period: "10 PM"
+  value: 6.3
+  unit: "percent of employed persons in production occupations doing main-job work at their workplace"
+  segment: "United States, 2025, weekdays excluding holidays, employed persons whose main job is a production occupation; own tabulation of the ATUS microdata"
+  standing: inference
+links:
+  - target: ../activity-pattern/weekday-production-workday.yml
+    relationship: point-of
+  - target: ../../catalog/bls-atus-2025-microdata-activity-respondent.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of
