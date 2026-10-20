@@ -1,0 +1,64 @@
+class: trip-generation-rate
+label: ITE 140 manufacturing — 0.31 weekday PM peak-hour vehicle trip ends per employee
+description: |
+  The ITE 11th-edition average rate for manufacturing in the weekday peak hour of adjacent
+  street traffic, one hour between 4 and 6 p.m., is 0.31 vehicle trip ends per employee,
+  General Urban/Suburban. It comes from 37 studies averaging 334 employees, with rates from
+  0.06 to 1.18, a standard deviation of 0.17, and 37% of trips entering. The fitted curve is
+  T = 0.21(X) + 33.45, R² = 0.90. [verified] Source: [ITE 140
+  pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF p. 14.
+  The AM page, one hour between 7 and 9 a.m., gives 0.32 from 37 studies averaging 400
+  employees, with 73% entering. The weekday page gives 2.51 from 53 studies averaging 437
+  employees, half entering. [verified] Same source, PDF pp. 12–13.
+  At the average site the fitted curve and the average rate agree: 0.21 × 334 + 33.45 is about
+  104 trips, 0.31 per employee. The curve's intercept makes small sites generate more per
+  employee. At 60 employees it gives 46 trips, about 0.77 per employee, two and a half times
+  the average rate. [inference] The letter that reproduces the pages uses this curve for its
+  60-employee building, and that is where its 46 PM trips come from. [verified]
+  Palm Beach County's 2022 table gives LU 140 per 1,000 sq ft: 4.75 daily, 0.68 in the AM
+  peak hour with 76/24, and 0.74 in the PM peak hour with 31/69. [verified] Source: [Palm
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). Where its
+  rows have been checked against ITE pages (520, 710), they repeat ITE's General
+  Urban/Suburban averages to the digit. So 0.74 is probably ITE's average per 1,000 sq ft
+  GFA. [inference] No ITE page for that variable has been read, so its studies, range and
+  standard deviation are [open]. Its splits differ from the per-employee pages' 73/27 and
+  37/63, so the two variables probably rest on different sets of studies. [inference]
+  The street-peak hour misses the site's own peak. ITE's time-of-day sheet puts
+  manufacturing's busiest hour at 3:00–4:00 PM, with 14.9% of weekday trips, and most of them
+  exiting. See the [shift-change pattern](../activity-pattern/weekday-manufacturing-shift-change.yml).
+  [verified] On the per-employee pages the PM street-peak hour is about 12% of the weekday
+  rate (0.31 against 2.51). [inference] So the 3:00 PM hour carries about a fifth more trips
+  than the hour this rate describes. The comparison mixes three samples, 20, 37 and 53 sites,
+  so it is loose. [inference] The 63% exiting fits a shift that is already leaving. [inference]
+  The sites were surveyed from the 1980s to the 2010s in Alberta and twelve U.S. states.
+  [verified] Source: [ITE 140 description page](../../catalog/whitestown-2025-ite-11-description-pages.md),
+  p. 66. The pages do not say which sites are behind which rate, so the link to the United
+  States below is for most of them, not all. [inference]
+properties:
+  rate_value: 0.31
+  rate_unit: vehicle trip ends per employee
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 37
+  standing: verified
+links:
+  - target: ../land-use/manufacturing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2026-ite-11-lu140-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
