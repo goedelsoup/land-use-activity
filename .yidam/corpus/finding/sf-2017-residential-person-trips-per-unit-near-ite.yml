@@ -42,9 +42,13 @@ description: |
   eighth and the a.m. not at all. [inference] D.C.'s buildings peak at like times: all
   seven of their a.m. peak hours lie within 7 to 9, and six of their p.m. peak hours run past
   6; see [DDOT 2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), Table
-  B.1. [verified] So the third hour did not give D.C. its higher a.m. rate. [inference] What
-  remains between the two is the places, the season, winter against spring, and whatever
-  else differs in the counting; which of these is [open].
+  B.1. [verified] So the third hour did not give D.C. its higher a.m. rate. [inference] Nor
+  did the season. Twenty D.C. buildings with retail and residential-only parking, counted in
+  spring 2015, made at least about 0.61 a.m. person trips per unit at their residential
+  doors and garages, a third above San Francisco's; see [the DDOT 2015
+  finding](../finding/ddot-2015-dc-spring-residential-person-trips-above-sf.yml).
+  [inference] What remains between the two is the places and whatever else differs in the
+  counting; which of these is [open].
   The test is loose. The site values are read from plots, not tabulated, and Appendices D and
   J, with each site's data, are not in the PDF. The buildings "tended to be newer
   construction, market rate". Place types are set by each neighbourhood's auto mode share, not
