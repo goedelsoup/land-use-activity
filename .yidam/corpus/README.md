@@ -103,6 +103,7 @@ Sorted by: kind, then alphabetically.
 | [stevens-2017-meta-regression.yml](finding/stevens-2017-meta-regression.yml) | finding | Stevens 2017 — compact development reduces driving, but the effect is fairly small; land-use mix turns positive once bias is controlled | 8 | 5v / 2i / 1o | 4v / 0i / 1o | 51 |
 | [england.yml](jurisdiction/england.yml) | jurisdiction | England | 4 | 2v / 1i / 0o | 2v / 0i / 0o | 23 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
+| [convenience-store-gas-station.yml](land-use/convenience-store-gas-station.yml) | land-use | Convenience store/gas station (ITE 945) | 4 | 2v / 2i / 1o | 0v / 1i / 0o | 31 |
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
@@ -117,7 +118,7 @@ Sorted by: kind, then alphabetically.
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 6v / 2i / 0o | 2v / 0i / 0o | 45 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 19 | 4v / 3i / 0o | — | 60 |
+| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 20 | 4v / 3i / 0o | — | 62 |
 | [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 14v / 1i / 1o | 5v / 0i / 0o | 89 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 7 | 11v / 7i / 2o | 4v / 0i / 0o | 85 |
 | [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 14v / 12i / 2o | — | 80 |
@@ -250,6 +251,7 @@ Sorted by: kind, then alphabetically.
 | [ite-average-rate-method-r-520-weekday-am-peak.yml](parameter/ite-average-rate-method-r-520-weekday-am-peak.yml) | parameter | ITE average-rate method r_520_weekday_am_peak | 3 | 2v / 0i / 0o | — | 23 |
 | [ite-average-rate-method-r-710-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml) | parameter | ITE average-rate method r_710_weekday_pm_peak | 3 | 1v / 0i / 0o | — | 22 |
 | [ite-average-rate-method-r-820-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml) | parameter | ITE average-rate method r_820_weekday_pm_peak | 3 | 1v / 0i / 0o | — | 22 |
+| [ite-average-rate-method-r-945-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-945-weekday-pm-peak.yml) | parameter | ITE average-rate method r_945_weekday_pm_peak | 3 | 2v / 0i / 0o | — | 25 |
 | [nchrp-684-internal-capture-estimator-ite-suburban-non-auto-share.yml](parameter/nchrp-684-internal-capture-estimator-ite-suburban-non-auto-share.yml) | parameter | NCHRP 684 internal-capture estimator ite_suburban_non_auto_share | 3 | 2v / 0i / 0o | — | 22 |
 | [nchrp-684-internal-capture-estimator-prox-factor-floor.yml](parameter/nchrp-684-internal-capture-estimator-prox-factor-floor.yml) | parameter | NCHRP 684 internal-capture estimator prox_factor_floor | 3 | 2v / 0i / 0o | — | 23 |
 | [nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-far-intercept.yml](parameter/nchrp-684-internal-capture-estimator-prox-office-residential-to-retail-restaurant-far-intercept.yml) | parameter | NCHRP 684 internal-capture estimator prox_office_residential_to_retail_restaurant_far_intercept | 3 | 2v / 0i / 0o | — | 24 |
@@ -739,6 +741,7 @@ Sorted by: kind, then alphabetically.
 | [ite-710-weekday-pm-peak-person-trips.yml](trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml) | trip-generation-rate | ITE 710 general office — 1.50 weekday PM peak-hour person trip ends per 1,000 sq ft, General Urban/Suburban, 15 studies | 6 | 2v / 2i / 1o | 1v / 1i / 0o | 49 |
 | [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 8 | 2v / 1i / 0o | 1v / 1i / 0o | 42 |
 | [ite-820-weekday-pm-peak.yml](trip-generation-rate/ite-820-weekday-pm-peak.yml) | trip-generation-rate | ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA | 10 | 4v / 2i / 1o | 0v / 2i / 0o | 57 |
+| [ite-945-weekday-pm-peak.yml](trip-generation-rate/ite-945-weekday-pm-peak.yml) | trip-generation-rate | ITE 945 convenience store/gas station, 2–4k sq ft — 18.42 weekday PM peak-hour vehicle trip ends per fueling position, General Urban/Suburban | 7 | 5v / 6i / 2o | 1v / 1i / 0o | 57 |
 | [california-smart-growth-location.yml](urban-form/california-smart-growth-location.yml) | urban-form | California smart-growth location (Handy et al. 2013 study sites) | 6 | 4v / 2i / 1o | 3v / 1i / 0o | 49 |
 | [integrated-mixed-use-development.yml](urban-form/integrated-mixed-use-development.yml) | urban-form | Integrated mixed-use development (NCHRP 684 definition) | 5 | 5v / 1i / 0o | 3v / 0i / 0o | 43 |
 | [density-bonus-and-inclusionary-boundary.yml](zoning-designation/density-bonus-and-inclusionary-boundary.yml) | zoning-designation | ? Whether density bonuses and inclusionary requirements belong to what a zone permits or to the market's response | 3 | 0v / 4i / 1o | 0v / 0i / 2o | 26 |
