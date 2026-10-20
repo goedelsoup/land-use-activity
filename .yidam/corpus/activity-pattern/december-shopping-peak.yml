@@ -33,9 +33,22 @@ description: |
   purposes: per day it is 1.5% above the year's average, against 3.5 to 11% below in every
   pool, 1% below in 2023 and 3.5% below in 2024. [inference] Shopping trips fell 13% over
   the year from 2024 to 2025, from 167.3 to 145.6, but only 5% in December, from 15.09 to
-  14.40. [inference] The 2025 rise is sharper than 2015–19's. [inference] Whether that is because the
-  digital diary lost fewer trips in December or because December 2025 itself differed is
-  [open].
+  14.40. [inference] The 2025 rise is sharper than 2015–19's. [inference]
+  The same table splits every purpose by month, so the other purposes test whether December
+  2025 was unusual as a whole. [verified] Per day, December 2025's commuting is 14% below
+  the year's average, against 4% below in 2023, 4% above in 2024 and 3 to 16% below in the
+  pools. Education is 1% below, between 2023's 5% below and 2024's 10% above. [inference]
+  This is arithmetic on the table. DfT says the diary did not lose commuting or education
+  trips, and those two did not rise in December 2025. So no effect that raised every purpose
+  in December 2025, from the sample or from the diary, explains the shopping rise.
+  [inference] Of the purposes DfT says the diary under-records, December 2025 stands above
+  both 2023 and 2024 for shopping (the 16% above), visiting friends away from home (19%), sport or entertainment (4%) and holiday or day trips
+  (9% below, against 21% and 43% below). It does not for personal business (9%, against 15%
+  and −14%) or visiting friends at home (1%, against 19% and 7%). [inference] Single years
+  move far for these purposes: visiting friends away from home was 31% above in 2022 and 14%
+  below in 2024. [inference] So the rise belongs to shopping and some leisure purposes, the
+  kind the diary under-records. Whether the diary lost fewer of them in December, or people
+  made more of them in December 2025, is still [open].
   traffic-design holds a pre-Christmas footfall profile with a rise of about 40% on the
   street. This node holds shopping trips by residents, which rise by about 5–16% per day. Footfall counts
   passes, including browsing and leisure, at a few high streets, so the two need not agree.
