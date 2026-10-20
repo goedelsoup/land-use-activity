@@ -13,7 +13,15 @@ location:
     description: NAP record, where TRB's blurb page 165014 now redirects
   - kind: url
     value: https://snohomishcountywa.gov/DocumentCenter/View/51967/G-16-NCHRP-Report-684-2011-PDF
-    description: The copy read. Filed by Snohomish County, Washington as exhibit G-16 to a land-use case; its cover carries the county's exhibit stamp
+    description: The copy read. Filed by Snohomish County, Washington as exhibit G-16 to a land-use case; its cover carries the county's exhibit stamp; downloaded again and hashed on 2026-10-20
+artifacts:
+  - sha256: a1e002a8fdcf54b9c7b806624276aa9b43091b4c0d386b81ed6eb02a27b7e4c1
+    bytes: 9644620
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 2
+    vault: none
+    redistributable: false
 ---
 
 Brian S. Bochner, Kevin Hooper, Benjamin Sperry and Robert Dunphy,
@@ -70,6 +78,31 @@ cell for cell. The Excel estimator the report mentions was not obtained.
   five developments with directional counts in both peaks, each site's error averaged
   (pp. F-2, F-5). The summary and p. 107 state no basis, and the report marks none of the
   three sets as superseded (re-read 2026-10-19).
+
+**Table F-2, re-read 2026-10-20.** The copy was fetched again and hashed (PDF 1.6). F-2 gives,
+for each development, the estimate divided by the count, for vehicles in and out in the AM
+and PM peak hours, under four methods: the new method with and without the proximity
+adjustment, ITE's existing method, and raw ITE rates. The new method with proximity gives
+(AM in, AM out, PM in, PM out):
+
+| Development | AM in | AM out | PM in | PM out |
+|---|---|---|---|---|
+| Mockingbird Station | .95 | .84 | 1.15 | 1.17 |
+| Atlantic Station | .83 | .55 | .94 | 1.10 |
+| Legacy Town Center | 1.00 | 1.08 | .95 | .95 |
+| Boca Center | 1.08 | .86 | 1.22 | .87 |
+| Mizner Center | 1.09 | .68 | .76 | 1.18 |
+| Boca del Mar | | | .83 | |
+| Southern Village | | | 1.03 | |
+
+Boca del Mar's and Southern Village's counts are PM two-way totals, 2,187 and 1,336
+vehicles, and their single ratios are printed in the "In" column. Appendix F's text says
+"The average error shown is the simple sum of the percent deviations from the counts as
+derived in Table F-2", and the absolute average error is "averaged over the five
+developments". F-3 gives, for raw ITE, ITE's method, the new method with and without
+proximity: average error +55%, +26%, −4% and 7%; absolute average error 55, 28, 17 and 17;
+standard deviation 68, 34, 20 and 19. No licence was read, so `redistributable: false`. No
+vault is configured, so `vault: none`.
 - **Office capture rates.** The PM entering rates to office in Table 102 sum to 124%. The
   report addresses this (p. 102): they cannot all occur at once, and any total over 100% is
   scaled down.
