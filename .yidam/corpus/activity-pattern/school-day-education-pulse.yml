@@ -14,8 +14,27 @@ description: |
   This node holds the activity at the school that produces it. The two should correspond
   by gather and not be merged. Whether the start-time shares read here and there are one
   claim seen from two sides is [open] until the gather runs.
-  NTS reports whole years, so the share is diluted by holiday weekdays. The pulse on a
-  term-time day is sharper than these figures, and by how much is [open].
+  NTS reports whole years, which include holiday weekdays. That barely touches the shares
+  within education: August's education trips are about 3% of an average month's, so almost
+  all of them are made in term. [inference] Source: [the school-year
+  calendar](school-year-calendar.yml). It does dilute the peak among all trips. Schools in
+  England must hold at least 380 sessions a year, two a day, so at least 190 days. [verified]
+  Source: [the school-year regulations](../../catalog/uk-1999-education-school-day-and-school-year-regulations.md),
+  regulation 3. That is 0.73 of a year's 261 weekdays, and a little more if bank holidays
+  are left out. [inference] In 2025, education and escort education were 55.7% of weekday trips
+  starting at 08:00, 51.4% at 15:00 and 18.7% over the day. All purposes put 12.9% of weekday
+  trips at 08:00 and 12.0% at 15:00. [verified] Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-time-and-purpose.md),
+  NTS0502a and NTS0502b.
+  Suppose the school purposes travel only on term days, and every other purpose makes as many
+  trips on a holiday weekday as in term. Then a term-time weekday carries 14.6% of its
+  trips at 08:00 and 13.4% at 15:00, with 190 school days in 261 weekdays. That is about an
+  eighth above the year's figures. [inference] This is arithmetic on the tables under those
+  two assumptions. Leaving bank holidays out lowers it slightly, to about 14.4% at 08:00 if
+  there are eight. A school year longer than 190 days would lower it too. [inference] The
+  second assumption is the weaker: parents who take leave in school holidays commute less then, which
+  would make the term-time peak sharper still. [inference] So the 08:00 share on a term-time
+  day is probably at least 14%. Its size beyond that is [open], since NTS does not separate
+  term-time days.
   At the driveway of a US elementary school the pulse comes an hour earlier. ITE's hourly
   distribution, over 13 weekday General Urban/Suburban sites, puts 31.0% of the day's
   vehicle trips at 7:00–8:00 AM and 15.4% at 2:00–3:00 PM. The afternoon then tails off
@@ -47,6 +66,8 @@ properties:
     08:00–08:59, with a second pulse 15:00–15:59; weekdays, England 2025. [verified]
   standing: verified
 links:
+  - target: ../../catalog/uk-1999-education-school-day-and-school-year-regulations.md
+    relationship: cites
   - target: ../land-use/school.yml
     relationship: arises-at
     claim_tag: inference

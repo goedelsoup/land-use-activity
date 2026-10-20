@@ -15,8 +15,10 @@ description: |
   This pattern is the season behind the
   [school-day education pulse](school-day-education-pulse.yml). That pulse reads whole years,
   so it is diluted by holiday weekdays. This calendar shows that the dilution is real, but
-  not its size, since these tables do not separate term-time days. How sharp the pulse is on a
-  term-time day is still [open].
+  not its size, since these tables do not separate term-time days. The pulse node estimates
+  it from the 190-day school year: about an eighth above the year's share at 08:00 and
+  15:00. [inference] How sharp the pulse is on a term-time day, beyond that
+  estimate, is still [open].
 properties:
   temporal_resolution: season
   peak: |
