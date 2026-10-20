@@ -1,0 +1,31 @@
+class: land-use
+label: Convenience store/gas station (ITE 945)
+description: |
+  A convenience store with fuel pumps, counted by ITE in vehicle fueling positions, with
+  subcategories by the store's gross floor area. ITE files it under land use group
+  "(900-999) Services". The subcategory read here is "GFA (2-4k)", meaning, by its label,
+  stores of 2,000 to 4,000 sq ft. [verified] Source: [ITE 945
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23. What
+  other subcategories ITE gives, and how it defines a fueling position, are [open]: no ITE
+  description page for 945 has been read.
+  Palm Beach County does not repeat ITE here. Its "Gas Station w/Convenience Store" row uses
+  an FDOT equation in fueling positions and store size. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). So the county's
+  table is no check on ITE for this use. [inference]
+  The visits are brief stops for fuel and small purchases, so the use hosts shopping in the
+  narrow sense. [inference] The vehicle rates are in the [PM peak-hour
+  rate](../trip-generation-rate/ite-945-weekday-pm-peak.yml).
+properties:
+  use_category: services
+  intensity_unit: vehicle fueling positions
+  ite_code: "945"
+links:
+  - target: ../activity-type/shopping.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of

@@ -1,0 +1,57 @@
+class: trip-generation-rate
+label: ITE 945 convenience store/gas station, 2–4k sq ft — 18.42 weekday PM peak-hour vehicle trip ends per fueling position, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for a convenience store/gas station of 2,000 to 4,000 sq
+  ft, in the weekday peak hour of adjacent street traffic, one hour between 4 and 6 p.m., is
+  18.42 vehicle trip ends per vehicle fueling position, General Urban/Suburban. It comes from
+  93 studies averaging 8 fueling positions, with rates from 5.75 to 57.50 and a standard
+  deviation of 10.16. Half the trips enter and half exit. ITE gives no fitted curve.
+  [verified] Source: [ITE 945
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23.
+  The AM street-peak hour gives 16.06 from 78 studies, also half entering, with no curve. The
+  weekday gives 265.12, with a fitted curve T = 158.28(X) + 850.23, R² 0.52. [verified] Same
+  source. The weekday study count reads as 46 or 48, so it is [open]. No second source
+  repeats these figures: Palm Beach County uses its own equation for this use. [verified]
+  See the [land use](../land-use/convenience-store-gas-station.yml).
+  The spread is wide. The standard deviation is over half the average, and the highest rate
+  is ten times the lowest, against a third of the average for housing. [inference] With no
+  curve, the average rate is ITE's only estimator here. At 8 positions it gives 147 trip ends
+  in the hour. [verified] Because every visit both enters and exits within minutes, that is
+  about 74 vehicles calling. [inference]
+  The even split at both peaks differs from housing, whose direction turns over between the
+  peaks. A station is a stop on the way, not a trip's origin or destination. [inference] How
+  many of these trips are pass-by, already on the street, is [open]: no ITE pass-by figure
+  for 945 has been read. Palm Beach County applies 61% pass-by to its own gas-station row.
+  [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). A trip end counted
+  at the driveway is not a new trip on the network. [inference]
+  The PM hour is about 15% above the AM, and about 7% of the weekday rate. The weekday rests
+  on about half as many studies. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 18.42
+  rate_unit: vehicle trip ends per vehicle fueling position
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 93
+  standing: verified
+links:
+  - target: ../land-use/convenience-store-gas-station.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
