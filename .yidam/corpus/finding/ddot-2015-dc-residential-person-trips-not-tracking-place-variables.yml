@@ -1,0 +1,72 @@
+class: finding
+label: DDOT 2015 — at 20 Washington, D.C. residential buildings with retail taken out, residential person trips per unit did not rank with walk, transit or auto access, nearby population or household car ownership
+description: |
+  DDOT's Phase 2 report gives each site's multimodal accessibility scores, from NCHRP Report
+  770, for job and retail access by auto, transit and walk, its quarter-mile population, and
+  its census block group's shares of zero-car, one-car and fewer-than-two-car households.
+  Added to its regression of whole-site person trips on units and retail floor area, none of
+  the accessibility scores had a p-value below 0.200, and no environmental variable had a
+  strong relationship. Its first explanation is that "the magnitude of retail trip
+  generation tends to dominate". [verified] Source: [DDOT
+  2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), pp. 23–24, 44–45
+  and 73.
+  Twenty of its buildings have residential-only parking. With their retail doorway counts
+  taken out, their residential doors and garages made at least about 0.61 a.m. and 0.55
+  p.m. person trips per unit in the site's peak hour; see [the DDOT 2015 spring
+  finding](../finding/ddot-2015-dc-spring-residential-person-trips-above-sf.yml).
+  [inference] Ranked against each of the ten variables in turn, those per-unit rates give
+  Spearman correlations from −0.15 to 0.35 in the a.m. and from 0.02 to 0.33 in the p.m.
+  None reaches about 0.45, the two-sided 5% level for twenty sites. The largest are with
+  auto and walk access to retail, 0.35 and 0.34 in the a.m.; with the zero-car share it is
+  −0.15. [inference] Across the twenty the zero-car share runs from 20% to 75%, walk access
+  to jobs eightfold and the quarter-mile population sevenfold. Auto and transit access to
+  jobs vary by no more than a third. [verified]
+  So with the retail out, the residential rates still do not track these variables, and
+  retail swamping does not account for the report's null, at least here. [inference] The
+  report's second explanation, that "nearly all the sites are still representative of the
+  Washington, D.C. urban fabric at its finest", stands untested. [verified] Phase 1's seven
+  wholly residential buildings are too few to test. At seven sites the 5% level is about
+  0.79, and their largest correlation is −0.72, with the one-car share, which reads 0 at
+  one of the seven. [inference]
+  In San Francisco the six sites in the high-auto Place Type 3 made about 0.35 a.m. person
+  trips per unit and the eleven in Place Type 2 about 0.55; see [the San Francisco
+  finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml). [inference]
+  San Francisco's place types are set by neighbourhood auto mode share, not by car
+  ownership, and Place Type 3 includes Parkmerced, with many students. [verified] So within
+  D.C.'s range of these variables the residential rate does not vary with them, and they do
+  not explain why D.C.'s buildings made more a.m. trips per unit than San Francisco's.
+  Whether something that differs between the two cities does is [open].
+  The test is loose. The rates are lower bounds and each variable is tried alone.
+  [inference] Three of the twenty sites share their car-ownership shares and auto and
+  transit scores. [verified]
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 0.35
+  effect_unit: largest absolute Spearman rank correlation, a.m. or p.m., between per-unit residential peak-hour person trips and any of ten DDOT 2015 environmental variables, over 20 Washington, D.C. sites with residential-only parking
+  conditions: |
+    Washington, D.C., April 1 to June 19, 2015; twenty residential buildings of 80 to 469
+    units with ground-floor retail and residential-only parking; site door and garage
+    person counts in each site's peak hour less retail doorway counts; the six NCHRP 770
+    accessibility scores, quarter-mile population and EPA Smart Location Database car
+    ownership shares as Table B.2 gives them. [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../context/dense-multi-use-urban.yml
+    relationship: observed-under
+    claim_tag: inference
+  - target: ../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
