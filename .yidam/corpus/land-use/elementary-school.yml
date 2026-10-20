@@ -1,0 +1,26 @@
+class: land-use
+label: Elementary school (ITE 520)
+description: |
+  A public school serving kindergarten through the fifth or sixth grade, usually central to a
+  residential community, with buses commonly provided to students beyond a set distance. ITE
+  counts it in students. [verified] Source: [ITE 520
+  pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), p. 325.
+  ITE keeps middle schools (522), private schools (530, 532) and charter schools (536, 538) as
+  separate land uses, so 520 is the primary part of the broader [school](school.yml) node, not
+  all of it. [verified] It hosts education. [inference]
+  Its elementary students were dropped off and picked up more than high school students, and
+  some sites had higher than average rates "because many students did not utilize the
+  available school bus service". [verified] So how much of a site's school travel arrives by
+  car depends on bus provision and use, which the pages do not tabulate. [inference]
+properties:
+  use_category: institutional
+  intensity_unit: students
+  ite_code: "520"
+links:
+  - target: ../activity-type/education.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of
