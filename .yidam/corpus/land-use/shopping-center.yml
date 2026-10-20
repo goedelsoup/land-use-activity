@@ -14,9 +14,18 @@ description: |
   by a pass-by reduction factor of 0.71 for centres of 150,000–300,000 sq ft and 0.81 for
   300,000–900,000, citing ITE's 11th-edition pass-by percentages. [verified] Source:
   [Phoenix, Oregon](../../catalog/phoenix-oregon-2023-ite-11-pm-peak-net-new-trips.md).
-  That is 29% and 19% pass-by, so in that table the share falls as centres grow, and PBC's
-  single 24% lies between them. [inference] Whether the 24% is ITE's figure for a size band,
-  or PBC's own pooling, is [open].
+  That is 29% and 19% pass-by. [inference] ITE's own pass-by table gives the same two rates
+  for the weekday PM peak period, General Urban/Suburban: 29% for 8 sites of 150,000–300,000
+  sq ft GLA and 19% for 16 sites of 300,000–900,000. It gives no rate for 820 as a whole.
+  [verified] Source: [ITE pass-by tables](../../catalog/ite-2021-trip-generation-11-pass-by-tables.md). So in ITE's data the pass-by share
+  falls as centres grow, and Phoenix repeats ITE's bands. [inference]
+  PBC's single 24% is therefore not an ITE figure. It equals the plain mean of the two band
+  rates, (29 + 19) / 2, while the mean of the 24 sites' own shares is 22.0%. [inference] This
+  is arithmetic on the table. PBC does not say how it formed 24%, so that it averaged the
+  bands is likely but not stated. [inference]
+  The surveys behind both rates date from 1990 to 1994, 21 of the 24 sites from 1994.
+  [verified] Same source. So they describe a centre's PM peak before online shopping, and
+  whether its pass-by share still holds is [open].
 properties:
   use_category: retail
   intensity_unit: 1,000 sq ft gross leasable area
@@ -30,6 +39,8 @@ links:
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/phoenix-oregon-2023-ite-11-pm-peak-net-new-trips.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
