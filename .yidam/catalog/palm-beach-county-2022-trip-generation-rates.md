@@ -43,6 +43,14 @@ Read again 2026-10-20 for the industrial row, per 1,000 sq ft (daily; pass-by; A
 rate; PM in/out and rate):
 - **140, Manufacturing.** 4.75; 10%; 76/24, 0.68; 31/69, 0.74.
 
+Read again 2026-10-20 for the multifamily rows, per dwelling unit (daily; pass-by; AM in/out
+and rate; PM in/out and rate):
+- **220, "Multifamily Low-Rise Housing upto 3 story (Apartment/Condo/TH)".** 6.74; 0%; 24/76,
+  0.4; 63/37, 0.51.
+- **221, "Multifamily Mid-Rise Housing 4-10 story (Apartment/Condo/TH)".** 4.54; 0%; 23/77,
+  0.37; 61/39, 0.39.
+Neither row names a rail-transit subcategory.
+
 The table's columns are headed only "AM Peak Hour" and "PM Peak Hour", without saying whether
 they are the adjacent street's or the generator's.
 
