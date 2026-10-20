@@ -1,0 +1,67 @@
+class: finding
+label: Redmond 2023 and 2025 — at an elementary and a high school letting out at 3:20, the 3-to-4 p.m. hour carried 1.5 to 4 times the trips of the busiest hour between 4 and 6
+description: |
+  TENW counted two Lake Washington School District schools in Redmond, Washington, over two
+  weekdays each. Both end the school day at 3:20 p.m. [verified] At Rockwell Elementary, 436
+  students in May 2023, the afternoon peak hour, 3 to 4, carried 0.61 trips per student and
+  the PM peak hour 0.15. [verified] Source: [Rockwell
+  memo](../../catalog/tenw-2024-rockwell-elementary-phase-1-traffic-study.md), pp. 3 and 35.
+  At Redmond High School, 2,194 students in January 2025, the same hours carried 0.36 and
+  0.17. [verified] Source: [Redmond High School
+  memo](../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md), p. 3.
+  The afternoon figures include drop-off and pick-up off the site, on nearby streets, which
+  driveway counts miss. [verified] Counting the driveways alone, from the sheets' peak-hour
+  totals, the afternoon hour is 0.43 per student at the elementary school and 0.26 at the high
+  school, 2.8 and 1.5 times the later hour. [inference] With the off-site trips it is 4.1 and
+  2.1 times. [inference]
+  The elementary school's driveway ratio, 2.8, matches ITE 520's ratio of its PM generator
+  peak hour, 0.45, to its 4-to-6 street-peak hour, 0.16; see [the ITE 520
+  rate](../trip-generation-rate/ite-520-weekday-am-peak.yml). [inference] So at one school
+  the counts bear out the reading that most dismissal traffic falls before 4. [inference]
+  Its driveway-only rates sit close to ITE's afternoon figures, 0.43 against 0.45 and 0.15
+  against 0.16. In the morning they sit below them, 0.53 against 0.75. Whether ITE's counts
+  take in off-site drop-off, which would add 0.27 here, is [open].
+  Off the site, the elementary school had about a third of its AM and afternoon trips, and
+  the high school 8% of its AM and 28% of its afternoon. [inference] Pick-up spills off the
+  site more than drop-off at the high school, but not at the elementary school, and why is
+  [open].
+  Both memos say ITE's public-school rates "are typically lower than local vehicular trip
+  rates observed at LWSD schools", without figures. [verified] The high school's AM rate,
+  0.62, is above the 0.51 the memo quotes for ITE 525. [inference]
+  Two schools, two days each, in one district, in May and January: this is a check on a
+  reading, not a rate. [inference]
+properties:
+  measurement_method: driveway-count
+  effect_value: 2.8
+  effect_unit: ratio of driveway vehicle trips per student in the 3-to-4 p.m. hour to those in the busier of the 4-to-5 and 5-to-6 p.m. hours, Rockwell Elementary, two-day average
+  conditions: |
+    Rockwell Elementary School, K-5, 436 students, counted Tuesday and Thursday 23 and 25 May
+    2023; Redmond High School, 2,194 students, counted Tuesday and Thursday 28 and 30 January
+    2025. Both Lake Washington School District, Redmond, Washington; both end at 3:20 p.m.
+    Driveways plus off-site drop-off and pick-up locations in the AM and afternoon; PM counts at
+    the driveways only at the elementary school, and showing no off-site trips at the high
+    school. [verified]
+  standing: inference
+links:
+  - target: ../trip-generation-rate/ite-520-weekday-am-peak.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: tenw-2024-rockwell-elementary-phase-1-traffic-study
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: tenw-2024-rockwell-elementary-phase-1-traffic-study
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: tenw-2024-rockwell-elementary-phase-1-traffic-study
+  - target: ../context/weekday.yml
+    relationship: observed-under
+    claim_tag: inference
+    source: tenw-2024-rockwell-elementary-phase-1-traffic-study
+  - target: ../../catalog/tenw-2024-rockwell-elementary-phase-1-traffic-study.md
+    relationship: cites
+  - target: ../../catalog/tenw-2025-redmond-high-school-addition-phase-1-traffic-study.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
