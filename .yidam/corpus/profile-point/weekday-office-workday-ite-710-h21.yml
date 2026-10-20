@@ -1,0 +1,20 @@
+class: profile-point
+label: "General Office Building driveway trips, ITE 710, weekday: 9:00 - 10:00 PM"
+description: |
+  One point of the [weekday office workday pattern](../activity-pattern/weekday-office-workday.yml), in its ITE driveway set:
+  1.1 percent of 24-hour vehicle trips, entering and exiting together, fell in 9:00 - 10:00 PM at
+  a general office building (ITE land use 710) on a weekday, General Urban/Suburban, 11 data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 710, Total column.
+properties:
+  period: "9:00 - 10:00 PM"
+  value: 1.1
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 710 General Office Building, weekday, General Urban/Suburban, 11 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/weekday-office-workday.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

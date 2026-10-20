@@ -1,0 +1,20 @@
+class: profile-point
+label: "Single-Family Detached Housing driveway trips, ITE 210, weekday: 4:00 - 5:00 PM"
+description: |
+  One point of the [residential evening leisure pattern](../activity-pattern/residential-evening-leisure.yml), in its ITE driveway set:
+  8.9 percent of 24-hour vehicle trips, entering and exiting together, fell in 4:00 - 5:00 PM at
+  single-family detached housing (ITE land use 210) on a weekday, General Urban/Suburban, 7 data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 210, Total column.
+properties:
+  period: "4:00 - 5:00 PM"
+  value: 8.9
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 210 Single-Family Detached Housing, weekday, General Urban/Suburban, 7 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/residential-evening-leisure.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

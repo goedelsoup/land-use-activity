@@ -47,6 +47,16 @@ description: |
   all-days one, as read above: 39.0% at 10 AM against 29.6%. At 10 AM the workplace held about
   five times as large a share on a weekday as on a weekend day, which bears out the weekend
   near-absence in this node's label. [inference] This is arithmetic on the report.
+  At the driveway, ITE's hourly distribution for general office buildings, over 11 weekday
+  General Urban/Suburban sites, shows entering trips peaking at 8:00–9:00 AM (14.3% of
+  entering) and exiting at 5:00–6:00 PM (15.8% of exiting). The midday hour, 12:00–1:00 PM,
+  carries 10.2% of all trips, as much as either commuter hour. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU
+  710. Its points form a fifth set, in percent of 24-hour vehicle trips. [verified] The
+  noon dip in presence at the workplace and the noon peak at the driveway are one event
+  seen from two sides: people leaving for lunch and coming back. [inference] The busiest
+  windows, 7:30–8:30 AM and 4:30–5:30 PM, fall inside the adjacent-street peak windows,
+  unlike manufacturing's. [inference] See the [manufacturing shift
+  change](weekday-manufacturing-shift-change.yml).
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -80,5 +90,9 @@ links:
     relationship: observed-in
     claim_tag: inference
     source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

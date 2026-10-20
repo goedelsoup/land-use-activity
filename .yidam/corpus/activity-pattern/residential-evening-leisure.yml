@@ -40,6 +40,15 @@ description: |
   residential leisure is a plateau from mid-afternoon. [inference] The tabulation joins
   Saturday, Sunday and holidays, so whether the plateau differs between Saturday and Sunday is
   [open].
+  The driveway shows the household coming home. ITE's hourly distribution for single-family
+  detached housing, over 7 weekday General Urban/Suburban sites, has exits peaking at
+  7:00–8:00 AM (10.0% of exits) and entries at 4:00–5:00 PM (10.5% of entries) and
+  5:00–6:00 PM (10.0%). Entries exceed exits in every hour from 2:00 PM to midnight.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 210. Its points form a further set, in percent of 24-hour
+  vehicle trips. [verified] So the home fills from mid-afternoon, ahead of the 8 PM leisure
+  peak at home read above. [inference] ITE's Saturday (3 sites) and Sunday (2 sites)
+  columns peak at 3:00–4:00 PM (9.2%) and at 10:00–11:00 AM (11.5%). [verified] Same
+  source. Those are too few sites to test the weekend plateau. [inference]
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -75,5 +84,9 @@ links:
     relationship: observed-in
     claim_tag: verified
     source: bls-atus-a3-2007-2011-activities-by-time-of-day
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

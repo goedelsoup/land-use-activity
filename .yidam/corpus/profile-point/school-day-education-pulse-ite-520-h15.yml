@@ -1,0 +1,20 @@
+class: profile-point
+label: "Elementary School driveway trips, ITE 520, weekday: 3:00 - 4:00 PM"
+description: |
+  One point of the [school day education pulse pattern](../activity-pattern/school-day-education-pulse.yml), in its ITE driveway set:
+  10.3 percent of 24-hour vehicle trips, entering and exiting together, fell in 3:00 - 4:00 PM at
+  an elementary school (ITE land use 520) on a weekday, General Urban/Suburban, 13 data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 520, Total column.
+properties:
+  period: "3:00 - 4:00 PM"
+  value: 10.3
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 520 Elementary School, weekday, General Urban/Suburban, 13 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/school-day-education-pulse.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of
