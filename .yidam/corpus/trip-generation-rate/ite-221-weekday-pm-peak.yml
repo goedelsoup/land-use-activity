@@ -1,0 +1,58 @@
+class: trip-generation-rate
+label: ITE 221 mid-rise multifamily — 0.39 weekday PM peak-hour vehicle trip ends per dwelling unit, not close to rail, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for mid-rise multifamily housing not close to rail
+  transit, in the weekday peak hour of adjacent street traffic, one hour between 4 and 6 p.m.,
+  is 0.39 vehicle trip ends per dwelling unit, General Urban/Suburban. It comes from 31
+  studies, with rates from 0.19 to 0.57, a standard deviation of 0.08, and 61% of trips
+  entering. The fitted curve is T = 0.39(X) + 0.34, R² 0.91. [verified] Source: [ITE 221
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 22. The
+  average number of dwelling units reads as 169 or 199 in a low-resolution screenshot, so it
+  is [open].
+  The AM street-peak hour gives 0.37 from 30 studies, with 23% entering, and the weekday 4.54
+  from 11. [verified] Same source. Palm Beach County's 2022 table gives 221 as 4.54 daily,
+  0.37 with 23/77 and 0.39 with 61/39, the same figures and splits. [verified] Source: [Palm
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). The county
+  does not name a subcategory, so its row is very probably ITE's not-close-to-rail one.
+  [inference]
+  The curve's intercept is a third of a trip, so it is nearly proportional. The average rate
+  serves at any size. [inference] The standard deviation is a fifth of the average, much
+  tighter than 210's third. [inference]
+  Per unit, the PM hour is about 40% of a single-family detached home's 0.94, and the weekday
+  rate about half of its 9.43. See the [210 PM rate](ite-210-weekday-pm-peak.yml). [inference]
+  The direction turns over between the peaks as it does for 210: a quarter in at the AM peak,
+  three fifths in at the PM. [inference]
+  The PM hour is about 9% of the weekday rate, but the weekday rests on 11 studies against
+  31. [inference]
+  ITE's modal data plot for the same subcategory gives 0.53 person trip ends from 8 studies;
+  see the [person-trip rate](ite-221-weekday-pm-peak-person-trips.yml). The vehicle rate is
+  about three quarters of it. The two rest on different sites, so that is not an occupancy
+  or mode share. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 0.39
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 31
+  standing: verified
+links:
+  - target: ../land-use/multifamily-housing-mid-rise.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
