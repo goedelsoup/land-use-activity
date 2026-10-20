@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 54799133e91b75d11a122fb580dac5c32be45574
+input_commit: ca57842039ddce4a89b9e669c4f5b630ede0326c
 exported:
   models: 7
   parameter_sets: 17
@@ -10,7 +10,7 @@ exported:
   effects: 6
 omitted:
   models: 0
-  parameters: 44
+  parameters: 45
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -102,6 +102,8 @@ omitted_parameters:
     reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-520-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per student' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft GFA' has no engine unit"
   - node: parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml
