@@ -1,0 +1,40 @@
+class: trip-generation-rate
+label: ITE 130 industrial park — 0.34 weekday PM peak-hour vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average rate for an industrial park in the weekday peak hour of
+  adjacent street traffic, one hour between 4 and 6 p.m., is 0.34 vehicle trip ends per 1,000
+  sq ft gross floor area, General Urban/Suburban. It comes from 35 studies with an average
+  size of 899 (1,000 sq ft GFA), rates from 0.09 to 2.85 and a standard deviation of 0.36;
+  22% of the trips enter. No fitted curve is given. [verified] Source:
+  [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 50.
+  The AM page has the same average, 0.34, from 34 studies, with 81% entering; the weekday
+  rate is 3.37 from 27 studies. [verified] Same source, pp. 48–49.
+  The standard deviation is larger than the average, and the top of the range is eight times
+  it. So the average describes the 35 parks poorly, which fits ITE's own note that the mix of
+  manufacturing, service and warehouse uses varies widely. [inference]
+  The sites include Ontario as well as six U.S. states, so `measured-in` the United States
+  is an approximation. [inference]
+properties:
+  rate_value: 0.34
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 35
+  standing: verified
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ceqa-2022-ite-11-lu130-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

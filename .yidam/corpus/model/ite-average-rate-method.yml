@@ -34,7 +34,11 @@ links:
     relationship: applies
   - target: ../trip-generation-rate/ite-520-weekday-am-peak.yml
     relationship: applies
+  - target: ../trip-generation-rate/ite-130-weekday-pm-peak.yml
+    relationship: applies
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
