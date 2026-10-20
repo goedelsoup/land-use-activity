@@ -11,7 +11,20 @@ description: |
   writes it. [inference] Over the 78 sites the measure ranges from 9% to 67% (Table 5), and
   the paper says the model may not be valid outside that range. [verified] Table 9 writes the
   measure's unit as %, and the paper does not say whether a lot coverage of 28% enters as 28
-  or as 0.28. [open]
+  or as 0.28. [verified]
+  The paper's own figures settle it. Table 7 gives the adjustment's mean and SD for each of
+  the three land uses: −31.6 and 10.8 over 26 convenience markets, −6.4 and 2.3 over 13
+  drinking places, and 1.2 and 8.3 over 39 restaurants. [verified] Pooled over the 78 sites,
+  that is an SD of 17.2. Model H gives the same SD independently: rail access is binary and
+  present at 45% of sites, an SD of 0.50, and 3.99 × 0.50 / 0.116 = 17.2. [inference] This
+  assumes Table 9's standardized coefficient is β3 × SD(measure) / SD(adjustment), which the
+  paper does not state. Working back, Model E's −0.131 and −0.17 give lot coverage an SD of
+  about 13 (12.9 to 13.6 within the rounding of β3). On a measure from 9 to 67 that is
+  plausible. A share from 0.09 to 0.67 cannot have an SD of 13. The same arithmetic gives every other
+  measure an SD that fits its Table 5 range, such as 0.74 for the retail and service index
+  (1.0 to 4.2) and 0.14 for intersections per acre (0.01 to 0.56). [inference] So a lot coverage
+  of 28% enters as 28, and −0.17 is per percentage point. [inference] At the mean of 28 the
+  term is about −4.8 vehicles per 1,000 sq ft; entered as 0.28 it would be −0.05. [inference]
 properties:
   symbol: "beta_3_lot_coverage"
   parameter_set: "Model E"
