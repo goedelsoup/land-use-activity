@@ -1,0 +1,81 @@
+---
+name: "Porter, Hardy, Goldstein, Schiesel and Kaufmann (2015) — Trip Generation and Data Analysis Study"
+description: "Report for the District Department of Transportation, Phase 2 of its urban trip generation study, Cambridge Systematics with Renaissance Planning Group and Gorove/Slade, September 2015. Door and garage counts with intercept surveys at 61 Washington, D.C. sites, the 16 of Phase 1 and 45 counted in 2015, with each site's peak-hour start times and tabulated peak-hour person counts. Read from the ROSA P PDF."
+type: report
+obtained: true
+retrieved: 2026-10-19
+location:
+  - kind: url
+    value: https://rosap.ntl.bts.gov/view/dot/30950/dot_30950_DS1.pdf
+    description: the report PDF on ROSA P, 133 pages, downloaded and hashed on 2026-10-19
+  - kind: url
+    value: https://rosap.ntl.bts.gov/view/dot/30950
+    description: ROSA P record
+artifacts:
+  - sha256: c7c255c13bcec264a08cc323e9c25ec2061a7c08b5f36b71bfd080a5968e0514
+    bytes: 7207133
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
+    vault: none
+    redistributable: false
+---
+
+District Department of Transportation, *Trip Generation and Data Analysis Study*, September
+2015, prepared by Christopher Porter of Cambridge Systematics, with Dan Hardy and Jeremy
+Goldstein of Renaissance Planning Group and Rob Schiesel and Peter Kaufmann of Gorove/Slade
+Associates [p. iv]. It is Phase 2 of the study whose Phase 1 is [DDOT
+2014](ddot-2014-trip-generation-data-collection-urban-areas.md), and it pools the two.
+
+Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is five more.
+- **Sites** [p. 13 (18), Table 3.1]: 61 sites, the sixteen of Phase 1 and 45 counted in
+  2015. Phase 1 gives seven Residential Only and nine Residential Plus Retail; Phase 2
+  adds 39 Residential Plus Retail, three Office Plus Retail and three Hotel.
+- **Method** [p. 9 (14); pp. 22–23 (27–28)]: Phase 1's field guide was used, with
+  changed survey forms and new forms for garages and hotels. "While three hours of data
+  were collected in both the morning and evening peak periods", each site's peak hour is "the
+  highest-volume four consecutive 15-minute periods", with ins and outs added; it "will vary
+  by site". Phase 2 applies the peak hour's mode share, where Phase 1 applied the
+  three-hour share. The driver of a hired vehicle counts as two person trips.
+- **Data preparation** [pp. 19–21 (24–26)]: the sites are numbered "according to the date
+  of the first count", Phase 1 first. "In a few cases, details on Phase 1 sites differed
+  between the spreadsheet obtained from the contractor and the final report. The
+  spreadsheet was assumed to be more accurate."
+- **Table B.1, List of Sites** [pp. 71–72 (76–77)]: for each site, its neighbourhood, its
+  AM and PM Peak Hour Start, primary and secondary use, residential units, occupancy,
+  office and retail square feet and parking. Its neighbourhood names differ from Phase 1's.
+  For sites 1 to 16, a.m. then p.m. start, secondary use and units: 1, 8:00, 4:00, retail,
+  161; 2, 7:15, 6:00, none, 75; 3, 7:45, 5:30, none, 49; 4, 7:45, 5:45, none, 130; 5,
+  8:00, 6:00, retail, 297; 6, 8:15, 6:00, retail, 228; 7, 7:45, 5:45, retail, 229; 8,
+  8:00, 6:00, none, 266; 9, 8:00, 5:00, retail, 200; 10, 8:00, 6:00, none, 448; 11, 7:30,
+  5:00, none, 246; 12, 8:15, 6:00, retail, 440; 13, 8:45, 5:15, retail, 72; 14, 7:15, 6:00,
+  retail, 237; 15, 7:45, 6:00, retail, 212; 16, 8:00, 6:00, none, 432. Site 9's retail is
+  2,000 sq ft of ITE 931, quality restaurant, and site 12's is 52,000 sq ft, 50,000 of it
+  ITE 850, supermarket [p. 74 (79), Table B.3]. Of the 45 Phase 2 residential sites, the
+  a.m. starts run from 7:00 to 9:00 and the p.m. from 4:00 to 6:00.
+- **Table B.2, Site-Level Trip Generation** [p. 73 (78)]: each site's AM and PM peak-hour
+  person counts, with estimates by mode. Read from the PDF's characters by column. Sites 1
+  to 16, a.m. then p.m.: 1, 142, 229; 2, 42, 38; 3, 30, 17; 4, 95, 78; 5, 258, 242; 6,
+  331, 841; 7, 358, 591; 8, 201, 172; 9, 116, 133; 10, 258, 242; 11, 177, 118; 12, 1,000,
+  1,272; 13, 132, 310; 14, 144, 229; 15, 68, 135; 16, 404, 422. Sites 5 and 10 have the
+  same totals but different estimates by mode.
+- **Which Phase 1 site is which**: not stated. Matched in order to DDOT 2014's sites,
+  Petworth-1 to NoMa-12, then Petworth-14, Navy Yard-15, NoMa-16 and NoMa-13, the counts come
+  within six persons of those read from DDOT 2014's Figure 7 at eleven of the sixteen,
+  among them all seven Residential Only sites. The others differ by 13 at Petworth-1 in the
+  a.m., 19 at Columbia Heights-6 and 18 at NoMa-12 in the p.m., 18 and 14 at Navy Yard-9,
+  and about 60 in both at NoMa-16, site 15, whose units, 212, agree with DDOT 2014's. Matched so,
+  Table B.1's units agree with DDOT 2014's Appendix C except at Navy Yard-8, -9 and -10,
+  which have 266, 200 and 448 here against 200, 448 and 266 there, and NoMa-12, 440 here
+  against 292. Table B.1's uses agree with DDOT 2014's own Figure 7 grouping where its
+  Appendix C does not: Petworth-4 and Navy Yard-8 have no retail, Navy Yard-9 has a
+  restaurant and NoMa-12 a supermarket.
+- **Table 4.1, Trip Generation Rates for Surveyed Residential/Retail Sites by Mode** [p.
+  33 (38)]: regressed on dwelling units and retail KGSF, 1.087 person
+  trips per unit in the a.m. peak hour and 1.124 in the p.m.; "Preliminary findings; not
+  recommended for use in CTR process."
+- **Comparison with ITE** [pp. 46–47 (51–52), Table 4.6]: over the 55 residential sites,
+  vehicle trips were 39% of ITE's in the a.m. peak hour and 38% in the p.m., and person
+  trips 23% and 61% above ITE's vehicle trips. The report reads this as "supportive of the
+  hypothesis that travelers in urban environments make a greater number of person-trips",
+  which "cannot be fully confirmed".

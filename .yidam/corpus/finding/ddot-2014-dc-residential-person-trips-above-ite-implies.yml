@@ -24,33 +24,44 @@ description: |
   suburban mid-rise person-trip rate, and the excess lay in the conversion; see [the ITE 221
   person-trip rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml).
   [inference] In D.C. it does not. The report's Figure 7 gives each building's peak-hour
-  person counts as vector bars, read to about two persons, and Appendix C its units.
-  [verified] The seven buildings the figure groups as Residential Only, 1,398 units, come to
-  about 1,235 person trips in the a.m. peak hour and 1,105 in the p.m. That is 0.88 and 0.79
-  per dwelling unit, with sites from 0.60 to 1.04 in the a.m. and 0.42 to 0.90 in the p.m.
-  The five with no retail in Appendix C give 0.87 and 0.79. [inference] ITE's own General
+  person counts as vector bars, and Appendix C its units. [verified] DDOT's Phase 2 report
+  tabulates the same counts, and its units differ from Appendix C's at Navy Yard-8, -9 and
+  -10 and at NoMa-12; see [DDOT
+  2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), Tables B.1 and
+  B.2. Phase 2 took the contractor's spreadsheet over the report where the two differed, and
+  its uses agree with DDOT 2014's own grouping of the sites where Appendix C's do not.
+  [verified] Its units are taken here. [inference] The seven buildings the figure groups as
+  Residential Only, all wholly residential in Phase 2's table, hold 1,646 units and made
+  1,207 person trips in the a.m. peak hour and 1,087 in the p.m. That is 0.73 and 0.66 per
+  dwelling unit, with sites from 0.56 to 0.94 in the a.m. and 0.35 to 0.98 in the p.m. On
+  Appendix C's units, 1,398, they would be 0.86 and 0.78. [inference] ITE's own General
   Urban/Suburban person-trip rates are 0.34 a.m. and 0.46 p.m. for high-rise not close to rail
   and 0.58 and 0.70 for mid-rise close to rail. [verified] So these buildings made about one
-  and a half to two and a half times ITE's suburban person trips per unit in the a.m. peak and
-  somewhat more to about one and three-quarter times in the p.m. [inference] Unlike the
-  California apartments, here the excess is not only in the conversion. [inference]
+  and a quarter to two times ITE's suburban person trips per unit in the a.m. peak, and in
+  the p.m. from a little under to about one and a half times. [inference] Unlike the
+  California apartments, here the excess is not only in the conversion, at least in the a.m.
+  [inference]
   The two counts differ in ways that would raise D.C.'s. DDOT counted everyone through the
   doors and took the highest hour of a three-hour window; Caltrans removed people who did not
   use the building, and ITE's peak hours are within two-hour windows. [verified] How ITE's
-  sites counted person trips is not given. [verified] San Francisco's nineteen apartment
-  buildings, counted like D.C.'s at every door with no one removed but within ITE's two-hour
-  windows, made about 0.46 a.m. and 0.45 p.m. person trips per unit. There a third hour would
-  have raised the a.m. figure not at all and the p.m. by about an eighth; see [the San
-  Francisco finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml).
-  [inference] So on that evidence neither difference in counting accounts for D.C.'s a.m.
-  excess, if D.C.'s buildings peak as San Francisco's do. [inference] What remains is the
-  places, the season and whatever else differs in the counting; which of these is [open].
-  The report's grouping is also
-  inconsistent: it gives six or seven wholly residential sites, and files one with 28,000 sq
-  ft of retail as Residential Only. [verified]
+  sites counted person trips is not given. [verified] Phase 2's table gives each building's
+  peak-hour start. The seven Residential Only buildings' a.m. peak hours began between 7:15
+  and 8:00, within ITE's 7-to-9 window. Four of their p.m. peak hours began at 6:00 and two
+  at 5:30 and 5:45, past ITE's 4-to-6 window, and one at 5:00. [verified] So the third hour
+  did not raise D.C.'s a.m. figure, and raised the p.m. figure at six of the seven, by how
+  much is not given. [inference] San Francisco's nineteen apartment buildings, counted like
+  D.C.'s at every door with no one removed, made about 0.46 a.m. and 0.45 p.m. person trips
+  per unit; see [the San Francisco
+  finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml). [inference]
+  So neither counting difference accounts for D.C.'s a.m. rate, about 1.6 times San
+  Francisco's. [inference] What remains is the places, the season and whatever else differs
+  in the counting; which of these is [open]. DDOT 2014's own grouping is also inconsistent: it
+  gives six or seven wholly residential sites in different places, and its Appendix C gives
+  28,000 sq ft of retail to Petworth-4, which it files as Residential Only and Phase 2's
+  table gives none. [verified]
   The test is looser than Caltrans's. The occupancy is a national figure, not one surveyed at
-  the sites, and the site values are plotted, not tabulated. Nine of the buildings mix
-  retail, which ITE was applied to by assumed shares of floor area. [verified] The report
+  the sites. Nine of the buildings mix retail, which ITE was applied to by assumed shares of
+  floor area. [verified] The report
   reads the excess as urban residents making more, shorter trips, to shops and to each
   other's homes; that reading is the report's own and is not tested. [verified]
   For vehicle trips the result is the pathway's: ITE over-predicted them by about 196% in the
@@ -88,6 +99,8 @@ links:
     claim_tag: inference
     source: ddot-2014-trip-generation-data-collection-urban-areas
   - target: ../../catalog/ddot-2014-trip-generation-data-collection-urban-areas.md
+    relationship: cites
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

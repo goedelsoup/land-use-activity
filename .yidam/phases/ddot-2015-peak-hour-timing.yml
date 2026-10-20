@@ -1,0 +1,9 @@
+format_version: 1
+phase: ddot-2015-peak-hour-timing
+type: Investigation
+input:
+  commit: fc5610c58ca67d639ca6d9e4bc9e890cac5c8c78
+  manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
