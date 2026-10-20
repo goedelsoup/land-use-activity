@@ -103,9 +103,9 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
-| [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 4 | 2v / 2i / 1o | 0v / 1i / 0o | 29 |
+| [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 5 | 3v / 2i / 2o | 0v / 1i / 0o | 35 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 24 |
-| [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 5 | 3v / 3i / 0o | 1v / 0i / 0o | 33 |
+| [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
 | [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 4 | 2v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 6v / 2i / 0o | 2v / 0i / 0o | 45 |
@@ -619,7 +619,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-office-workday-h20.yml](profile-point/weekday-office-workday-h20.yml) | profile-point | Weekday workday at an office: 8 PM | 3 | 2v / 1i / 0o | — | 23 |
 | [ite-210-weekday-daily.yml](trip-generation-rate/ite-210-weekday-daily.yml) | trip-generation-rate | ITE 210 single-family detached — 9.43 weekday daily vehicle trip ends per dwelling unit | 6 | 2v / 1i / 0o | 1v / 1i / 0o | 33 |
 | [ite-221-weekday-pm-peak-person-trips.yml](trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml) | trip-generation-rate | ITE 221 mid-rise multifamily — 0.53 weekday PM peak-hour person trip ends per dwelling unit, not close to rail, General Urban/Suburban, 8 studies | 6 | 4v / 2i / 0o | 1v / 1i / 0o | 44 |
-| [ite-520-weekday-am-peak.yml](trip-generation-rate/ite-520-weekday-am-peak.yml) | trip-generation-rate | ITE 520 elementary school — 0.74 weekday AM peak-hour vehicle trip ends per student | 6 | 3v / 7i / 0o | 1v / 1i / 0o | 52 |
+| [ite-520-weekday-am-peak.yml](trip-generation-rate/ite-520-weekday-am-peak.yml) | trip-generation-rate | ITE 520 elementary school — 0.74 weekday AM peak-hour vehicle trip ends per student | 7 | 4v / 8i / 0o | 1v / 1i / 0o | 59 |
 | [ite-710-weekday-pm-peak-person-trips.yml](trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml) | trip-generation-rate | ITE 710 general office — 1.50 weekday PM peak-hour person trip ends per 1,000 sq ft, General Urban/Suburban, 15 studies | 6 | 2v / 2i / 1o | 1v / 1i / 0o | 49 |
 | [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 8 | 2v / 1i / 0o | 1v / 1i / 0o | 42 |
 | [ite-820-weekday-pm-peak.yml](trip-generation-rate/ite-820-weekday-pm-peak.yml) | trip-generation-rate | ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA | 5 | 1v / 1i / 1o | 0v / 1i / 0o | 30 |
