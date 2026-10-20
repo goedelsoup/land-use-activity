@@ -60,6 +60,14 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets.
   entering and exiting each building by door", in 15-minute intervals, aiming for "a full
   3-hour dataset in each peak to capture the highest 60-minute period". No one counted is
   removed for not using the building.
+- **Field guide, counting rules** [pp. 73–76 (80–83)]: "Survey personnel must be stationed
+  at every point of access and egress"; at busy doors one person counts and another surveys
+  the same door, at quiet doors one person does both. "To avoid potentially biasing judgment
+  calls in the field, the methodology assumes that every person should be counted whenever
+  s/he crosses any entrance threshold of the building": all individuals regardless of age,
+  entering and exiting counted separately, including people "taking a smoking break, walking
+  a dog, delivering a package, going for a jog". Interviewers "attempt to survey as many
+  people as possible", engaging the next person as soon as one interview ends.
 - **Appendix C, Site Details** [p. 82 (89)]: residential units, total and retail sq ft and
   parking for each site. Units: Petworth-1 161, Petworth-2 75, Petworth-3 49, Petworth-4 130,
   Columbia Heights-5 297, Columbia Heights-6 228, Columbia Heights-7 229, Navy Yard-8 200, Navy
