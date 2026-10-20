@@ -36,8 +36,13 @@ properties:
     counts: ten urban infill sites (four residential, three office, two retail, one
     restaurant) and four suburban control sites. [verified] Source: Supplemental Technical
     Report §7.1.2. So both counts are right: they count different sets. The tables omit the
-    controls and one residential infill site, and add the 7 Bay Area sites. [inference] Why
-    the fourth residential site is missing from Table 5.2 is [open].
+    controls and one residential infill site, and add the 7 Bay Area sites. [inference]
+    The supplement does not name the fourth residential site. Its candidate list (Appendix F)
+    does not mark which sites were counted, and Appendix G numbers only two restaurants.
+    [verified] Two of Table 5.2's residential sites, Columbia Uptown and The Beauregard, are
+    on that list. The Lencshire House is not, which fits the one residential site §7.1 says
+    was added after the field visits. [inference] Which site was the fourth, and why it is
+    missing from Table 5.2, is [open]. This report does not say.
   standing: verified
 links:
   - target: ../pathway/urban-context-reduces-vehicle-trip-generation.yml
