@@ -1,0 +1,56 @@
+class: finding
+label: ACS 2015 and 2017 — renter households in buildings of 20 or more units were no larger in Washington, D.C. than in San Francisco, about 1.56 and 1.60 persons, so household size does not explain D.C.'s higher a.m. person trips per unit
+description: |
+  The American Community Survey's Table B25124 counts renter households by size, 1 to 5 or
+  more persons, by the number of units in the building. [verified] Source: [ACS 2015 and
+  2017](../../catalog/census-acs-2015-2017-1yr-b25124-dc-sf.md). In buildings of 20 or more
+  units, the District of Columbia had 76,445 renter households in 2015, the year of DDOT's
+  Phase 2 counts, and San Francisco County 79,853 in 2017, the year of its counts. Six in ten
+  were of one person in both: 60.6% in D.C. and 58.3% in San Francisco. [verified] Counting
+  the 5-or-more households as five, the mean is 1.56 persons in D.C. and 1.60 in San
+  Francisco; in the same year, 2015, it is 1.56 in both. [inference] The cap moves neither by
+  more than a few hundredths, since 1.3% and 1.6% of the households are in it. [inference]
+  By building size, in 2015 D.C.'s households in 50 or more units averaged 1.53 and in 20–49
+  units 1.67; San Francisco's in 2017, 1.62 and 1.56. [inference]
+  D.C.'s twenty spring buildings made at least about 0.61 a.m. person trips per unit at
+  their residential doors, and San Francisco's nineteen about 0.46; see [the DDOT 2015 spring
+  finding](../finding/ddot-2015-dc-spring-residential-person-trips-above-sf.yml) and [the San
+  Francisco finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml).
+  [inference] If each city's buildings held households like its renters in large buildings,
+  D.C.'s households were about 2.5% smaller, and per resident D.C.'s a.m. rate would be
+  about 1.36 times San Francisco's, against 1.33 per unit. [inference] So household size
+  does not account for D.C.'s higher rate; if anything it goes the other way. [inference]
+  The test is loose. These are citywide figures, not the counted buildings. San Francisco's
+  "tended to be newer construction, market rate"; neither report gives its buildings'
+  occupants. [verified] The twenty D.C. buildings' occupancy, where given, runs from 90% to
+  100%, and both cities' rates are per unit; see [DDOT
+  2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), Table B.1.
+  [verified] San
+  Francisco's bedrooms per unit, which its report takes as a proxy for household size, are
+  known for thirteen of its sites; D.C.'s are not given. [verified] Whether the counted
+  buildings' households differ from their cities' is [open].
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 1.36
+  effect_unit: ratio of D.C.'s to San Francisco's a.m. peak-hour residential person trips per renter household member, taking each city's mean renter household size in buildings of 20 or more units from ACS 1-year Table B25124, D.C. 2015 and San Francisco 2017, with households of 5 or more counted as five
+  conditions: |
+    District of Columbia, ACS 2015 1-year, and San Francisco County, ACS 2017 1-year;
+    renter-occupied households in buildings of 20–49 and 50 or more units; set against
+    DDOT Phase 2's twenty spring 2015 residential buildings and San Francisco's nineteen
+    spring 2017 apartment buildings, counted at the doors. [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: census-acs-2015-2017-1yr-b25124-dc-sf
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: census-acs-2015-2017-1yr-b25124-dc-sf
+  - target: ../../catalog/census-acs-2015-2017-1yr-b25124-dc-sf.md
+    relationship: cites
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

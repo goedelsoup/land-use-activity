@@ -48,9 +48,13 @@ description: |
   finding](../finding/ddot-2015-dc-residential-person-trips-not-tracking-place-variables.yml).
   [inference] The two cities' counting rules agree. D.C. counted with surveyors at the
   doors, who interviewed most of those counted, and San Francisco filmed on days without
-  them; see [the counting-method finding](../finding/dc-sf-residential-door-counts-same-rules-surveyors-present-in-dc.yml). [inference] Whether something that
-  differs between the two cities accounts for it, or the surveyors at the doors do, is
-  [open].
+  them; see [the counting-method
+  finding](../finding/dc-sf-residential-door-counts-same-rules-surveyors-present-in-dc.yml).
+  [inference] Nor is it household size. Renter households in buildings of 20 or more units
+  averaged about 1.56 persons in D.C. and 1.60 in San Francisco; see [the household-size
+  finding](../finding/dc-sf-renter-household-size-does-not-explain-dc-excess.yml).
+  [inference] Whether something else that differs between the two cities accounts for it, or
+  the surveyors at the doors do, is [open].
   The test is loose. The twenty are a selection by parking type, not a sample. The site
   counts include visitors and anyone else through the residential doors. The day of the
   week is not given. [verified]
