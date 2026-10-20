@@ -1,0 +1,49 @@
+class: trip-generation-rate
+label: ITE 520 elementary school — 0.74 weekday AM peak-hour vehicle trip ends per student
+description: |
+  The ITE 11th-edition average rate for an elementary school in the weekday peak hour of
+  adjacent street traffic, one hour between 7 and 9 a.m., is 0.74 vehicle trip ends per
+  student. It comes from 44 General Urban/Suburban studies averaging 575 students, with rates
+  from 0.38 to 1.47, a standard deviation of 0.25, and 54% of trips entering. No fitted curve
+  is given. [verified] Source: [ITE 520
+  pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), PDF pp. 36 and 41.
+  The same pages give 0.75 for the AM peak hour of the generator, 0.16 for the street's peak
+  hour between 4 and 6 p.m., 0.45 for the PM peak hour of the generator, and 2.27 for the
+  weekday. [verified]
+  The morning school peak and the street's morning peak are the same hour: the two AM rates
+  differ by 0.01. In the afternoon they part. The street-peak rate is about a third of the
+  generator's, so most of the dismissal traffic falls before 4 p.m. [inference] That fits
+  the English pattern of education trips starting in the 08:00 and 15:00 hours; see [the
+  school-day pulse](../activity-pattern/school-day-education-pulse.yml). [inference]
+  The AM generator hour is about a third of the weekday rate, and the PM generator hour
+  about a fifth. [inference] Those shares mix samples, 46 and 54 studies against the daily
+  page's 16, so they are loose. [inference]
+  The land use's sites were surveyed from the 1980s to the 2010s in fifteen U.S. states and
+  British Columbia. [verified] The pages do not say which sites are behind which rate, so
+  the link to the United States below is for most of them, not all. [inference]
+  The trip ends count every vehicle at the site, staff and deliveries as well as students'
+  drop-offs, all divided by students. [inference]
+properties:
+  rate_value: 0.74
+  rate_unit: vehicle trip ends per student
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 44
+  standing: verified
+links:
+  - target: ../land-use/elementary-school.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: msad51-2025-ite-11-lu520-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
