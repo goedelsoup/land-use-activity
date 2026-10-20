@@ -1,11 +1,17 @@
 class: land-use
 label: Manufacturing (ITE 140)
 description: |
-  ITE's land use 140, a site where goods are made. General light industrial (110) is a
-  related use, and both are named as related to an [industrial
-  park](industrial-park.yml). [verified] Source: [ITE 130
-  pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 47. ITE's description
-  page for 140 is not held, so its definition is [open].
+  ITE's land use 140, "an area where the primary activity is the conversion of raw materials
+  or parts into finished products". ITE says the size and type of activity "may vary
+  substantially from one facility to another", and that a manufacturing facility "typically
+  has an office and may provide space for warehouse, research, and associated functions".
+  General light industrial (110) and [industrial park](industrial-park.yml) (130) are its
+  related uses. Its sites were surveyed from the 1980s to the 2010s. [verified] Source: [ITE
+  140 description page](../../catalog/whitestown-2025-ite-11-description-pages.md), p. 66. The 130 page names 110 and 140 as related in
+  turn. [verified] Source: [ITE 130
+  pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 47. So a 140 site's
+  trips include office, warehouse and research workers as well as production workers, in
+  shares the description does not give. [inference]
   ITE indexes its trips by 1,000 sq ft of gross floor area, by employees and by acres; its
   truck data plots use all three. [verified] Source: [ITE truck data
   plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), pp. 16–30.
@@ -27,6 +33,8 @@ links:
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
