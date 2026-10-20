@@ -10,7 +10,15 @@ location:
     description: NTS05 table index, which lists NTS0501, NTS0502 and NTS0504
   - kind: url
     value: https://assets.publishing.service.gov.uk/media/6a9ecdd5f36e1f225ecb7e91/nts0504.ods
-    description: NTS0504 ODS, parsed
+    description: NTS0504 ODS, parsed; downloaded again and hashed on 2026-10-20
+artifacts:
+  - sha256: 6e45c7e1d7520a6496b7636e545b30c4484da95887dbf34b08149b2a63f17ce4
+    bytes: 164736
+    media_type: application/vnd.oasis.opendocument.spreadsheet
+    retrieved: 2026-10-20
+    from: 1
+    vault: none
+    redistributable: false
 ---
 
 Department for Transport, *National Travel Survey: 2025*, England, table NTS0504. It is the
@@ -52,6 +60,29 @@ person per month, January to December:
   15.58, 14.81, 16.35; sum 184.4.
 - **Shopping, 2025**: 12.43, 10.99, 12.36, 11.58, 11.02, 11.82, 10.58, 13.73, 11.51, 13.59,
   11.56, 14.40; sum 145.6.
+
+**NTS0504d, December against the year, every year group, read 2026-10-20.** The file was
+fetched again and hashed. December's shopping trips per person and the year's total, with
+the unweighted sample for December in thousands of trips across all purposes:
+
+| Year | Shopping, December | Shopping, year | December sample |
+|---|---|---|---|
+| 2002 to 2006 | 19.39 | 217.8 | 120.3 |
+| 2004 to 2008 | 19.54 | 209.3 | 119.9 |
+| 2009 to 2013 | 16.55 | 192.8 | 110.3 |
+| 2015 to 2019 | 16.35 | 184.4 | 110.7 |
+| 2020 | 12.36 | 134.9 | 9.1 |
+| 2021 | 13.32 | 133.6 | 7.5 |
+| 2022 | 14.55 | 151.8 | 8.9 |
+| 2023 | 14.91 | 168.7 | 22.6 |
+| 2024 | 15.09 | 167.3 | 22.2 |
+| 2025 | 14.40 | 145.6 | 24.4 |
+
+All fourteen five-year pools, 2002 to 2006 through 2015 to 2019, were read. Their December
+shopping lies between 16.14 and 19.54. All purposes in December were 78.62 in 2015 to 2019
+and 72.46 in 2025. No confidence interval is given for these rows. No licence is stated in
+the file, and none was read for it, so `redistributable: false`. No vault is configured, so
+`vault: none`.
 
 **NTS0504b, 2025, trips per person per year by day of week:**
 - **Shopping.** 30.1 on Saturday, 22.0 on Friday, 17.6–20.0 Monday to Thursday and 19.0 on

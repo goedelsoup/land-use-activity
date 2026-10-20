@@ -21,9 +21,21 @@ description: |
   2015–19. The lowest daily rate is July's in 2025, about 14% below, and January's in
   2015–19, about 6% below. [inference] By note 8 a month here is the month in which the
   travel week ended, so its figure can hold days of the month before. [verified]
-  So the size of the December rise is unsettled. The 2025 single year has about 24,000
-  trips in its December sample, and no confidence interval was read. Whether the 2025 rise is
-  sharper than 2015–19's, or is sampling noise, is [open].
+  Every year group in the table, from 2002 to 2006 on, can be read the same way. [verified]
+  Source: [NTS 2025](../../catalog/dft-nts-2025-trips-by-day-and-month.md), December against
+  the year. Per day, December's shopping is 1 to 10% above the year's daily average in the
+  fourteen five-year pools, 4% in 2023, 6% in 2024 and 16% in 2025. [inference] This is
+  arithmetic on the table. Only 2021 is as high, at 17%: a pandemic year with a December
+  sample of 7,500 trips. [inference] The December samples were about 22,000 trips in both
+  2023 and 2024, against 24,000 in 2025. [verified] Two single years of nearly the same size
+  therefore show a rise like the pools', so a 16% rise from sampling alone is unlikely.
+  [inference] No confidence interval was read. December 2025 also stands out for all
+  purposes: per day it is 1.5% above the year's average, against 3.5 to 11% below in every
+  pool, 1% below in 2023 and 3.5% below in 2024. [inference] Shopping trips fell 13% over
+  the year from 2024 to 2025, from 167.3 to 145.6, but only 5% in December, from 15.09 to
+  14.40. [inference] The 2025 rise is sharper than 2015–19's. [inference] Whether that is because the
+  digital diary lost fewer trips in December or because December 2025 itself differed is
+  [open].
   traffic-design holds a pre-Christmas footfall profile with a rise of about 40% on the
   street. This node holds shopping trips by residents, which rise by about 5–16% per day. Footfall counts
   passes, including browsing and leisure, at a few high streets, so the two need not agree.
