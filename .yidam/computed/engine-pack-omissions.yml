@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 7982e86f73463a721d4af7a9ba0991e6238abb15
+input_commit: d451c45d214781b099a5f1461e3cda57ec06bd5f
 exported:
   models: 7
   parameter_sets: 17
@@ -10,7 +10,7 @@ exported:
   effects: 6
 omitted:
   models: 0
-  parameters: 47
+  parameters: 48
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -105,6 +105,8 @@ omitted_parameters:
   - node: parameter/ite-average-rate-method-r-140-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per employee' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
+    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-210-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-520-weekday-am-peak.yml
     reason: "unit 'vehicle trip ends per student' has no engine unit"
