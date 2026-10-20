@@ -54,8 +54,12 @@ description: |
   per unit; see [the San Francisco
   finding](../finding/sf-2017-residential-person-trips-per-unit-near-ite.yml). [inference]
   So neither counting difference accounts for D.C.'s a.m. rate, about 1.6 times San
-  Francisco's. [inference] What remains is the places, the season and whatever else differs
-  in the counting; which of these is [open]. DDOT 2014's own grouping is also inconsistent: it
+  Francisco's. [inference] Nor does the season. Twenty of Phase 2's buildings, with retail and
+  residential-only parking, counted in spring 2015 as San Francisco's were in spring, made
+  at least about 0.61 a.m. person trips per unit at their residential doors and garages; see [the DDOT 2015
+  finding](../finding/ddot-2015-dc-spring-residential-person-trips-above-sf.yml).
+  [inference] What remains is the places and whatever else differs in the counting; which of
+  these is [open]. DDOT 2014's own grouping is also inconsistent: it
   gives six or seven wholly residential sites in different places, and its Appendix C gives
   28,000 sq ft of retail to Petworth-4, which it files as Residential Only and Phase 2's
   table gives none. [verified]
