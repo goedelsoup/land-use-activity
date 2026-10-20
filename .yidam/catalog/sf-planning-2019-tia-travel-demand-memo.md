@@ -80,6 +80,15 @@ Attachment B's own page numbers are given with the PDF page in brackets, which i
   38.1, 41.1; 221, 2, 89.0, 84.6; 320, 1, 113.8, 138.3; 458, 3, 110.1, 132.1. They sum to
   2,440 units; at Table 8's 5.7 daily trips per unit that is about 13,900, against the 13,886
   observed.
+- **Figure 13, Person Trips by Time of Day, All Sites – Residential** [p. 46 (72)]: lines for
+  in, out and both directions at 15-minute steps over 24 hours. The values are not tabulated.
+  The lines are vector outlines, and the values here are read at each step from the middle of
+  the outline against the gridlines, 0 to 350 in steps of 50. The both-directions line sums to
+  about 13,889 over the day, against Table 8's 13,886, so it is the total over the nineteen
+  sites. Its highest four consecutive steps between 7 and 9 a.m. are 7:45 to 8:45, about 1,074
+  person trips, and that remains the highest between 7 and 10. Between 4 and 6 p.m. the
+  highest is 5 to 6, about 1,029; between 4 and 7 it is 6 to 7, about 1,158, an eighth more.
+  The highest step of the day is 6:45 to 7:00 p.m.
 - **Parkmerced** [p. 72 (98)]: the Place Type 3 residential surveys were at two towers in
   Parkmerced, which has "high rates of student occupancy".
 - **The site data are not in this PDF.** Attachment B refers to Appendix D, the list of sites
