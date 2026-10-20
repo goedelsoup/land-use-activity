@@ -32,6 +32,8 @@ links:
     relationship: applies
   - target: ../trip-generation-rate/ite-210-weekday-pm-peak.yml
     relationship: applies
+  - target: ../trip-generation-rate/ite-220-weekday-pm-peak.yml
+    relationship: applies
   - target: ../trip-generation-rate/ite-221-weekday-pm-peak.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
