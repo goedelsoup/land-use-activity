@@ -10,6 +10,11 @@ description: |
   The same pages give 0.75 for the AM peak hour of the generator, 0.16 for the street's peak
   hour between 4 and 6 p.m., 0.45 for the PM peak hour of the generator, and 2.27 for the
   weekday. [verified]
+  Palm Beach County's 2022 table gives LU 520 as 2.27 daily, 0.74 AM with 54/46 and 0.16 PM
+  with 46/54, the ITE pages' street-peak figures and splits to the digit. [verified] Source:
+  [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). So
+  the county's school columns are ITE's General Urban/Suburban adjacent-street peak hours,
+  for this row at least. [inference]
   The morning school peak and the street's morning peak are the same hour: the two AM rates
   differ by 0.01. In the afternoon they part. The street-peak rate is about a third of the
   generator's, so most of the dismissal traffic falls before 4 p.m. [inference] That fits
@@ -47,6 +52,8 @@ links:
     relationship: measured-in
     claim_tag: inference
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
