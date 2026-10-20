@@ -25,7 +25,7 @@ Sorted by: kind, then alphabetically.
 | [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 5 | 3v / 2i / 1o | 0v / 1i / 0o | 34 |
 | [vehicle-miles-traveled.yml](activity-measure/vehicle-miles-traveled.yml) | activity-measure | Vehicle miles traveled | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 21 |
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
-| [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days | 7 | 7v / 14i / 2o | 2v / 1i / 0o | 71 |
+| [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days | 7 | 8v / 18i / 2o | 2v / 1i / 0o | 84 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
 | [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 15 | 13v / 14i / 2o | 2v / 4i / 0o | 106 |
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 19 | 12v / 14i / 3o | 5v / 1i / 0o | 121 |
