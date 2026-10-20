@@ -1,6 +1,6 @@
 ---
 name: "Porter, Hardy, Goldstein, Schiesel and Kaufmann (2015) — Trip Generation and Data Analysis Study"
-description: "Report for the District Department of Transportation, Phase 2 of its urban trip generation study, Cambridge Systematics with Renaissance Planning Group and Gorove/Slade, September 2015. Door and garage counts with intercept surveys at 61 Washington, D.C. sites, the 16 of Phase 1 and 45 counted in 2015, with each site's peak-hour start times and tabulated peak-hour person counts. Read from the ROSA P PDF."
+description: "Report for the District Department of Transportation, Phase 2 of its urban trip generation study, Cambridge Systematics with Renaissance Planning Group and Gorove/Slade, September 2015. Door and garage counts with intercept surveys at 61 Washington, D.C. sites, the 16 of Phase 1 and 45 counted in 2015, with each site's peak-hour start times, parking type and tabulated peak-hour person counts, and the person counts at each of 152 retail doorways. Read from the ROSA P PDF."
 type: report
 obtained: true
 retrieved: 2026-10-19
@@ -41,6 +41,20 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   of the first count", Phase 1 first. "In a few cases, details on Phase 1 sites differed
   between the spreadsheet obtained from the contractor and the final report. The
   spreadsheet was assumed to be more accurate."
+- **Dates** [p. 15 (20)]: "Phase 2 data were collected between April 1 and June 19, 2015.
+  It was viewed as essential to complete data collection while District schools were still
+  in session". Counting hours were 7:00–10:00 a.m. and 4:00–7:00 p.m. in 15-minute
+  increments. The day of the week is not given.
+- **Garage counts** [p. 17 (22)]: vehicles in and out of each garage entrance, by occupants,
+  with no intercept surveys. Garages with separate retail and residential entrances were
+  preferred, but "a substantial percentage of sites featured mixed parking", and others
+  permitted paid public parking.
+- **Door counts by mode** [p. 23 (28)]: mode share "from the site peak hour for that door"
+  is applied "to the total counted persons during that period at that door".
+- **Segregating entrances** [p. 31 (36)], among further analyses: "The separation of
+  person-trip and vehicle-trip rates by observed entrance (segregating retail entrances
+  from residential/garage entrances) may be a way to develop a reasonable estimate of
+  retail-oriented trips as opposed to residential-oriented trips". The report does not do it.
 - **Table B.1, List of Sites** [pp. 71–72 (76–77)]: for each site, its neighbourhood, its
   AM and PM Peak Hour Start, primary and secondary use, residential units, occupancy,
   office and retail square feet and parking. Its neighbourhood names differ from Phase 1's.
@@ -52,7 +66,13 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   retail, 237; 15, 7:45, 6:00, retail, 212; 16, 8:00, 6:00, none, 432. Site 9's retail is
   2,000 sq ft of ITE 931, quality restaurant, and site 12's is 52,000 sq ft, 50,000 of it
   ITE 850, supermarket [p. 74 (79), Table B.3]. Of the 45 Phase 2 residential sites, the
-  a.m. starts run from 7:00 to 9:00 and the p.m. from 4:00 to 6:00.
+  a.m. starts run from 7:00 to 9:00 and the p.m. from 4:00 to 6:00. Its last columns give
+  parking spaces, a Parking Type and whether the site was a parking study site. Of the 37
+  Phase 2 Residential Plus Retail sites, twenty have the type Residential Parking Only:
+  21, 32, 35 to 45, 48 to 50 and 52 to 55. Their units, in that order, are 190, 231, 203,
+  225, 130, 440, 140, 92, 83, 160, 255, 144, 281, 88, 163, 80, 125, 84, 126 and 469, 3,709
+  in all, with occupancy, where given, from 90% to 100%. Other sites have Separate Retail
+  and Residential, Shared Retail and Residential, Public Parking, or no type.
 - **Table B.2, Site-Level Trip Generation** [p. 73 (78)]: each site's AM and PM peak-hour
   person counts, with estimates by mode. Read from the PDF's characters by column. Sites 1
   to 16, a.m. then p.m.: 1, 142, 229; 2, 42, 38; 3, 30, 17; 4, 95, 78; 5, 258, 242; 6,
@@ -74,8 +94,22 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   33 (38)]: regressed on dwelling units and retail KGSF, 1.087 person
   trips per unit in the a.m. peak hour and 1.124 in the p.m.; "Preliminary findings; not
   recommended for use in CTR process."
+- **Table B.3, Retail Summary** [pp. 74–76 (79–81)]: one row for each of the 152 retail
+  doorways, "multiple tenants accessed by shared doorways … considered as one record" [p.
+  20 (25)], with its tenant, ITE code and square feet, and its AM Peak Person Counts and PM
+  Peak Person Counts. A dash means none counted. Read from the PDF's characters by
+  column. Doorway 52.01's p.m. count reads "7-". Summed by site, the a.m. then p.m. retail
+  counts at the twenty Residential Parking Only sites are 1,522 and 2,429, or 2,436 if
+  52.01's reads 7.
+- **Appendix F, assumptions** [p. 125 (130)]: "Garages – in first assessment, no
+  segregation to residential or retail attempted"; garage segregation information was
+  "only available for 14 sites". Doorways serving both residential and retail were
+  treated like garages; "site/doorways D5/P6 only such case noted".
 - **Comparison with ITE** [pp. 46–47 (51–52), Table 4.6]: over the 55 residential sites,
   vehicle trips were 39% of ITE's in the a.m. peak hour and 38% in the p.m., and person
-  trips 23% and 61% above ITE's vehicle trips. The report reads this as "supportive of the
+  trips 23% and 61% above ITE's vehicle trips. Its rows give each site's AM and PM Peak
+  Person Counts and estimated drive counts [pp. 47–49 (52–54)]; for sites 1 to 16 the
+  person counts are Table B.2's. At the twenty Residential Parking Only sites they sum to
+  3,769 a.m. and 4,464 p.m. The report reads this as "supportive of the
   hypothesis that travelers in urban environments make a greater number of person-trips",
   which "cannot be fully confirmed".
