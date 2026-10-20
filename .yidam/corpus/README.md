@@ -27,9 +27,9 @@ Sorted by: kind, then alphabetically.
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days | 7 | 5v / 8i / 2o | 2v / 1i / 0o | 59 |
 | [demand-profile-correspondence.yml](activity-pattern/demand-profile-correspondence.yml) | activity-pattern | ? How activity patterns here correspond to traffic-design's demand profiles | 5 | 0v / 4i / 2o | 0v / 0i / 4o | 38 |
-| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 14 | 10v / 13i / 1o | 2v / 3i / 0o | 92 |
+| [residential-evening-leisure.yml](activity-pattern/residential-evening-leisure.yml) | activity-pattern | Evening leisure — half the population in leisure at 8 PM | 15 | 13v / 14i / 2o | 2v / 4i / 0o | 106 |
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 18 | 11v / 13i / 3o | 5v / 1i / 0o | 114 |
-| [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 9 | 6v / 3i / 2o | 3v / 1i / 0o | 61 |
+| [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 10 | 8v / 5i / 3o | 3v / 1i / 0o | 76 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 2i / 1o | 2v / 1i / 0o | 43 |
 | [weekday-manufacturing-shift-change.yml](activity-pattern/weekday-manufacturing-shift-change.yml) | activity-pattern | Weekday shift change at a manufacturing site — in at 6 AM, out at 3 PM, a night shift's trickle | 7 | 4v / 5i / 1o | 3v / 1i / 0o | 60 |
 | [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 14 | 9v / 13i / 1o | 0v / 4i / 0o | 98 |
@@ -105,10 +105,10 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
-| [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 5 | 3v / 2i / 2o | 0v / 1i / 0o | 35 |
+| [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
 | [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 35 |
 | [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 5 | 3v / 1i / 1o | 0v / 1i / 0o | 32 |
-| [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 24 |
+| [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 4 | 3v / 2i / 0o | 0v / 1i / 0o | 32 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
 | [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 5 | 3v / 3i / 1o | 0v / 1i / 0o | 35 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
@@ -571,6 +571,18 @@ Sorted by: kind, then alphabetically.
 | [residential-evening-leisure-ite-210-h17.yml](profile-point/residential-evening-leisure-ite-210-h17.yml) | profile-point | Single-Family Detached Housing driveway trips, ITE 210, weekday: 5:00 - 6:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [residential-evening-leisure-ite-210-h19.yml](profile-point/residential-evening-leisure-ite-210-h19.yml) | profile-point | Single-Family Detached Housing driveway trips, ITE 210, weekday: 7:00 - 8:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [residential-evening-leisure-ite-210-h21.yml](profile-point/residential-evening-leisure-ite-210-h21.yml) | profile-point | Single-Family Detached Housing driveway trips, ITE 210, weekday: 9:00 - 10:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h00.yml](profile-point/residential-evening-leisure-ite-221-h00.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 12:00 - 1:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h06.yml](profile-point/residential-evening-leisure-ite-221-h06.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 6:00 - 7:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h07.yml](profile-point/residential-evening-leisure-ite-221-h07.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 7:00 - 8:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h08.yml](profile-point/residential-evening-leisure-ite-221-h08.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 8:00 - 9:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h10.yml](profile-point/residential-evening-leisure-ite-221-h10.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 10:00 - 11:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h12.yml](profile-point/residential-evening-leisure-ite-221-h12.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 12:00 - 1:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h14.yml](profile-point/residential-evening-leisure-ite-221-h14.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 2:00 - 3:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h15.yml](profile-point/residential-evening-leisure-ite-221-h15.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 3:00 - 4:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h16.yml](profile-point/residential-evening-leisure-ite-221-h16.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 4:00 - 5:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h17.yml](profile-point/residential-evening-leisure-ite-221-h17.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 5:00 - 6:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h19.yml](profile-point/residential-evening-leisure-ite-221-h19.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 7:00 - 8:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [residential-evening-leisure-ite-221-h21.yml](profile-point/residential-evening-leisure-ite-221-h21.yml) | profile-point | Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 9:00 - 10:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [retail-midday-and-weekend-peak-2025-h08.yml](profile-point/retail-midday-and-weekend-peak-2025-h08.yml) | profile-point | Retail activity: 8 AM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
 | [retail-midday-and-weekend-peak-2025-h10.yml](profile-point/retail-midday-and-weekend-peak-2025-h10.yml) | profile-point | Retail activity: 10 AM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
 | [retail-midday-and-weekend-peak-2025-h12.yml](profile-point/retail-midday-and-weekend-peak-2025-h12.yml) | profile-point | Retail activity: 12 PM, 2025 | 3 | 3v / 1i / 0o | — | 27 |
@@ -622,6 +634,18 @@ Sorted by: kind, then alphabetically.
 | [school-day-education-pulse-ite-520-h17.yml](profile-point/school-day-education-pulse-ite-520-h17.yml) | profile-point | Elementary School driveway trips, ITE 520, weekday: 5:00 - 6:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [school-day-education-pulse-ite-520-h19.yml](profile-point/school-day-education-pulse-ite-520-h19.yml) | profile-point | Elementary School driveway trips, ITE 520, weekday: 7:00 - 8:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [school-day-education-pulse-ite-520-h21.yml](profile-point/school-day-education-pulse-ite-520-h21.yml) | profile-point | Elementary School driveway trips, ITE 520, weekday: 9:00 - 10:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h00.yml](profile-point/school-day-education-pulse-ite-525-h00.yml) | profile-point | High School driveway trips, ITE 525, weekday: 12:00 - 1:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h06.yml](profile-point/school-day-education-pulse-ite-525-h06.yml) | profile-point | High School driveway trips, ITE 525, weekday: 6:00 - 7:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h07.yml](profile-point/school-day-education-pulse-ite-525-h07.yml) | profile-point | High School driveway trips, ITE 525, weekday: 7:00 - 8:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h08.yml](profile-point/school-day-education-pulse-ite-525-h08.yml) | profile-point | High School driveway trips, ITE 525, weekday: 8:00 - 9:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h10.yml](profile-point/school-day-education-pulse-ite-525-h10.yml) | profile-point | High School driveway trips, ITE 525, weekday: 10:00 - 11:00 AM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h12.yml](profile-point/school-day-education-pulse-ite-525-h12.yml) | profile-point | High School driveway trips, ITE 525, weekday: 12:00 - 1:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h14.yml](profile-point/school-day-education-pulse-ite-525-h14.yml) | profile-point | High School driveway trips, ITE 525, weekday: 2:00 - 3:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h15.yml](profile-point/school-day-education-pulse-ite-525-h15.yml) | profile-point | High School driveway trips, ITE 525, weekday: 3:00 - 4:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h16.yml](profile-point/school-day-education-pulse-ite-525-h16.yml) | profile-point | High School driveway trips, ITE 525, weekday: 4:00 - 5:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h17.yml](profile-point/school-day-education-pulse-ite-525-h17.yml) | profile-point | High School driveway trips, ITE 525, weekday: 5:00 - 6:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h19.yml](profile-point/school-day-education-pulse-ite-525-h19.yml) | profile-point | High School driveway trips, ITE 525, weekday: 7:00 - 8:00 PM | 3 | 1v / 0i / 0o | — | 20 |
+| [school-day-education-pulse-ite-525-h21.yml](profile-point/school-day-education-pulse-ite-525-h21.yml) | profile-point | High School driveway trips, ITE 525, weekday: 9:00 - 10:00 PM | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-april.yml](profile-point/school-year-calendar-april.yml) | profile-point | School-year calendar: April | 3 | 1v / 0i / 0o | — | 19 |
 | [school-year-calendar-august.yml](profile-point/school-year-calendar-august.yml) | profile-point | School-year calendar: August | 3 | 1v / 0i / 0o | — | 20 |
 | [school-year-calendar-december.yml](profile-point/school-year-calendar-december.yml) | profile-point | School-year calendar: December | 3 | 1v / 0i / 0o | — | 20 |

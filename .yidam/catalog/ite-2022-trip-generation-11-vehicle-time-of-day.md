@@ -1,6 +1,6 @@
 ---
 name: "ITE (2022) — Trip Generation Manual 11th edition, vehicle time-of-day distribution appendix"
-description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 520, 710 and 820, General Urban/Suburban."
+description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 221, 520, 525, 710 and 820, General Urban/Suburban."
 type: dataset
 obtained: true
 retrieved: 2026-10-20
@@ -161,6 +161,59 @@ sheet. A cell holding the integer 0 rather than a computed fraction is read as 0
   Saturday's largest hours are 3:00 - 4:00 PM (9.2), 5:00 - 6:00 PM (8.4) and 10:00 -
   11:00 AM (8.2); Sunday's are
   10:00 - 11:00 AM (11.5), and 1:00 - 2:00 PM and 5:00 - 6:00 PM (9.8 each).
+
+Read again 2026-10-20 for two more land uses. Values are total / entering / exiting, percent
+of 24-hour vehicle trips, read the same way.
+- **LU 221 Multifamily Housing (Mid-Rise)**. Five columns, each with a subcategory and a
+  setting. "Not Close to Rail transit", General Urban/Suburban: weekday 6 data sites,
+  Saturday 1, Sunday 1. "Not Close to Rail transit", Dense Multi-Use Urban, weekday 1. "Close
+  to Rail transit", Dense Multi-Use Urban, weekday 1. Weekday, Not Close to Rail transit,
+  General Urban/Suburban:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.8 | 1.2 | 0.4 |
+  | 6:00 - 7:00 AM | 4.4 | 1.0 | 7.8 |
+  | 7:00 - 8:00 AM | 8.6 | 2.5 | 14.7 |
+  | 8:00 - 9:00 AM | 7.8 | 3.0 | 12.5 |
+  | 10:00 - 11:00 AM | 3.7 | 2.7 | 4.6 |
+  | 12:00 - 1:00 PM | 4.6 | 4.3 | 4.8 |
+  | 2:00 - 3:00 PM | 3.9 | 4.1 | 3.7 |
+  | 3:00 - 4:00 PM | 4.9 | 5.9 | 3.8 |
+  | 4:00 - 5:00 PM | 7.2 | 9.2 | 5.1 |
+  | 5:00 - 6:00 PM | 9.4 | 13.1 | 5.8 |
+  | 6:00 - 7:00 PM | 9.0 | 12.1 | 6.0 |
+  | 7:00 - 8:00 PM | 7.4 | 9.4 | 5.4 |
+  | 9:00 - 10:00 PM | 4.0 | 6.5 | 1.5 |
+
+  Entering exceeds exiting in every hour from 2:00 PM to 3:00 AM. The largest window total is
+  5:15 - 6:15 PM (9.4; 13.2 entering, 5.6 exiting); the largest morning window is 7:15 - 8:15
+  AM (9.2; 2.9, 15.6). Of the one-site Dense Multi-Use Urban columns, the one not close to rail
+  transit has its largest weekday hour at 7:00 - 8:00 AM (9.8), with 6:00 - 7:00 PM at 9.4;
+  the one close to it has 5:00 - 6:00 PM (7.7), with 8:00 - 9:00 AM at 7.5. The one-site
+  Saturday column's largest hour is 5:00 - 6:00 PM (7.7), and Sunday's are 3:00 - 4:00 PM
+  and 6:00 - 7:00 PM (7.8 each).
+- **LU 525 High School**, General Urban/Suburban, weekday, 2 data sites:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.1 | 0.1 | 0.0 |
+  | 5:00 - 6:00 AM | 0.5 | 0.6 | 0.4 |
+  | 6:00 - 7:00 AM | 7.5 | 10.4 | 4.6 |
+  | 7:00 - 8:00 AM | 22.4 | 31.3 | 13.3 |
+  | 8:00 - 9:00 AM | 6.5 | 8.9 | 4.0 |
+  | 10:00 - 11:00 AM | 3.5 | 3.5 | 3.5 |
+  | 12:00 - 1:00 PM | 4.0 | 3.4 | 4.7 |
+  | 2:00 - 3:00 PM | 4.9 | 5.9 | 3.9 |
+  | 3:00 - 4:00 PM | 18.4 | 9.0 | 27.9 |
+  | 4:00 - 5:00 PM | 7.5 | 6.3 | 8.7 |
+  | 5:00 - 6:00 PM | 10.4 | 8.2 | 12.7 |
+  | 6:00 - 7:00 PM | 3.5 | 2.3 | 4.8 |
+  | 7:00 - 8:00 PM | 0.9 | 0.3 | 1.6 |
+
+  Every hour from 8:00 PM to 5:00 AM is 0.1 or less. The largest window total is 7:00 - 8:00
+  AM (22.4); in the afternoon, 2:45 - 3:45 PM (18.4; 10.9 entering, 26.1 exiting) matches, to one decimal, the
+  3:00 - 4:00 PM clock hour.
 
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.

@@ -10,6 +10,12 @@ description: |
   names, not from an ITE concordance. [inference] See [the Caltrans apartment
   finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
   It is where the home activities of a day happen, as for detached housing. [inference]
+  ITE's hourly vehicle distribution for 221 adds a Dense Multi-Use Urban setting and a close
+  to rail transit subcategory, but at one site each. Its 6-site General Urban/Suburban weekday
+  column, not close to rail transit, has exits peaking at 7:00–8:00 AM and entries at
+  5:00–6:00 PM. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221.
+  Those hours form a set of points in the [evening leisure
+  pattern](../activity-pattern/residential-evening-leisure.yml). [verified]
 properties:
   use_category: residential
   intensity_unit: dwelling units
@@ -19,6 +25,8 @@ links:
     relationship: hosts
     claim_tag: inference
   - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

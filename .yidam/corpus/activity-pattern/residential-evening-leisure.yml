@@ -49,6 +49,17 @@ description: |
   peak at home read above. [inference] ITE's Saturday (3 sites) and Sunday (2 sites)
   columns peak at 3:00–4:00 PM (9.2%) and at 10:00–11:00 AM (11.5%). [verified] Same
   source. Those are too few sites to test the weekend plateau. [inference]
+  Mid-rise apartments refill later. ITE's distribution for 221, not close to rail transit,
+  over 6 weekday General Urban/Suburban sites, has exits peaking at 7:00–8:00 AM (14.7% of
+  exits) and entries at 5:00–6:00 PM (13.1% of entries) and 6:00–7:00 PM (12.1%). Entries
+  exceed exits in every hour from 2:00 PM to 3:00 AM. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221. Its points form a further set, in percent of 24-hour
+  vehicle trips. [verified] The apartment day is more peaked than the detached house's:
+  7:00–8:00 AM holds 8.6% of trips against 6.5%, and 5:00–6:00 PM 9.4% against 8.7%, while
+  10:00 AM, noon and 2:00 PM hold 3.7%, 4.6% and 3.9% against 4.9%, 5.7% and 6.6%. [verified]
+  Same source, LU 221 and 210. So the apartment empties more completely during the working
+  day and refills an hour later, nearer the 8 PM leisure peak at home. [inference] Whether
+  that comes from who lives there, how they commute or the six sites themselves is [open].
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -56,6 +67,9 @@ properties:
   standing: verified
 links:
   - target: ../land-use/single-family-detached-housing.yml
+    relationship: arises-at
+    claim_tag: inference
+  - target: ../land-use/multifamily-housing-mid-rise.yml
     relationship: arises-at
     claim_tag: inference
   - target: ../activity-type/leisure.yml

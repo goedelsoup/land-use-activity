@@ -28,6 +28,19 @@ description: |
   It sets driveway vehicle trip ends at one school level against education trip starts
   for all pupils, in a different country, so the hour's shift is not attributed to any one
   cause. [inference]
+  At a US high school the morning pulse falls in the same hour and the afternoon one an hour
+  later than at the elementary school. ITE's distribution for 525, over only 2 weekday
+  General Urban/Suburban sites, puts 22.4% of the day's vehicle trips at 7:00–8:00 AM and
+  18.4% at 3:00–4:00 PM, then 7.5% at 4:00–5:00 PM and a second rise to 10.4% at
+  5:00–6:00 PM. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 525.
+  Its points form another set, in the same unit. [verified] The 7:00 AM hour holds 31.3% of
+  the day's entries and 13.3% of its exits, against 35.7% and 26.3% at the elementary
+  school, so fewer high-school arrivals leave again within the hour, as they would if more
+  pupils drove themselves and parked. [inference] If entries and exits are equal over the
+  day, 70% of that hour's trips enter, near the 68/32 AM split [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md) gives for 525.
+  [inference] Whether the 5:00 PM rise is after-school activity is [open]. The sheet does not
+  describe its sites, and two sites cannot settle it.
 properties:
   temporal_resolution: hour-of-day
   peak: |
@@ -56,6 +69,8 @@ links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: quantified-by
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

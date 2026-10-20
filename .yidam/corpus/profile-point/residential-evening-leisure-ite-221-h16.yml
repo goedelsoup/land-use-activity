@@ -1,0 +1,20 @@
+class: profile-point
+label: "Multifamily Housing (Mid-Rise) driveway trips, ITE 221, weekday: 4:00 - 5:00 PM"
+description: |
+  One point of the [residential evening leisure pattern](../activity-pattern/residential-evening-leisure.yml), in its ITE 221 driveway set:
+  7.2 percent of 24-hour vehicle trips, entering and exiting together, fell in 4:00 - 5:00 PM at
+  mid-rise multifamily housing (ITE land use 221), weekday, Not Close to Rail transit, General Urban/Suburban, 6 data sites.
+  [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221, Total column.
+properties:
+  period: "4:00 - 5:00 PM"
+  value: 7.2
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 221 Multifamily Housing (Mid-Rise), weekday, Not Close to Rail transit, General Urban/Suburban, 6 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/residential-evening-leisure.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of
