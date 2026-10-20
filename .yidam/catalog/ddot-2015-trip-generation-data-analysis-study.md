@@ -118,6 +118,18 @@ Read 2026-10-19. Printed page numbers, with the PDF page in brackets, which is f
   segregation to residential or retail attempted"; garage segregation information was
   "only available for 14 sites". Doorways serving both residential and retail were
   treated like garages; "site/doorways D5/P6 only such case noted".
+  Among the conversions, "Recreational trips are assumed to be walk trips": they stay in
+  the counts.
+- **Phase 2 survey form** [p. 9 (14)]: columns added for "recreational trip" (trips with
+  the same origin and destination, "such as exercise, dog walking, or smoke breaks"),
+  "delivery" and "asked/declined to answer". No share of recreational trips is tabulated.
+- **Counts and surveys** [pp. 15–17 (20–22)]: surveyors "deployed to count and survey
+  persons going in and out of each building entrance, including doors to garages on-site",
+  with separate counters and surveyors at busy doors, all from public space. At a few doors
+  managers asked counters to stand further from the door; at two sites, after resident
+  complaints, counters moved across the street and switched to counts only. A field
+  supervisor was at every count. "Across all sites, a survey response was recorded for about
+  62 percent of people observed using doorways".
 - **Examination of Environmental Variables** [pp. 44–45 (49–50), Section 4.3.4]: "several
   tests failed to prove these hypotheses, as the environmental variables did not have a
   strong causative relationship as measured by t-statistics or p-values". Added to the

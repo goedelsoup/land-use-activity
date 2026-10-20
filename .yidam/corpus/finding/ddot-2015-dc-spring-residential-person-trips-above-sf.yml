@@ -46,8 +46,11 @@ description: |
   the twenty buildings' rates do not rank with their walk, transit or auto access, nearby
   population or car ownership; see [the place-variable
   finding](../finding/ddot-2015-dc-residential-person-trips-not-tracking-place-variables.yml).
-  [inference] Whether something that differs between the two cities accounts for it, or the
-  counting does, is [open].
+  [inference] The two cities' counting rules agree. D.C. counted with surveyors at the
+  doors, who interviewed most of those counted, and San Francisco filmed on days without
+  them; see [the counting-method finding](../finding/dc-sf-residential-door-counts-same-rules-surveyors-present-in-dc.yml). [inference] Whether something that
+  differs between the two cities accounts for it, or the surveyors at the doors do, is
+  [open].
   The test is loose. The twenty are a selection by parking type, not a sample. The site
   counts include visitors and anyone else through the residential doors. The day of the
   week is not given. [verified]

@@ -47,8 +47,11 @@ description: |
   spring 2015, made at least about 0.61 a.m. person trips per unit at their residential
   doors and garages, a third above San Francisco's; see [the DDOT 2015
   finding](../finding/ddot-2015-dc-spring-residential-person-trips-above-sf.yml).
-  [inference] What remains between the two is the places and whatever else differs in the
-  counting; which of these is [open].
+  [inference] What remains between the two is the places and how the counts were taken.
+  San Francisco filmed its doors on days without surveyors, so that they would not "block
+  the screenline or affect individual movement patterns", and D.C. counted with surveyors at
+  the doors; see [the counting-method finding](../finding/dc-sf-residential-door-counts-same-rules-surveyors-present-in-dc.yml). [verified] Which of these accounts for
+  the difference is [open].
   The test is loose. The site values are read from plots, not tabulated, and Appendices D and
   J, with each site's data, are not in the PDF. The buildings "tended to be newer
   construction, market rate". Place types are set by each neighbourhood's auto mode share, not

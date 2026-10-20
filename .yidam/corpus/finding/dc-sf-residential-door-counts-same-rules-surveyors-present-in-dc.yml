@@ -1,0 +1,65 @@
+class: finding
+label: DDOT 2015 and SF Planning 2019 — Washington, D.C. and San Francisco counted residential doors by the same rules, but D.C. counted with surveyors at the door who interviewed about 62% of those counted, and San Francisco filmed on days without them
+description: |
+  Both cities counted everyone who crossed a door, in and out, in 15-minute increments,
+  at every door of the building, and removed no one as a non-trip. D.C.'s field guide says
+  "every person should be counted whenever s/he crosses any entrance threshold of the
+  building", including people "taking a smoking break, walking a dog, delivering a package,
+  going for a jog". Phase 2 added a "recreational trip" column for these and kept them as
+  walk trips. [verified] Sources: [DDOT
+  2014](../../catalog/ddot-2014-trip-generation-data-collection-urban-areas.md), pp. 73–76;
+  [DDOT 2015](../../catalog/ddot-2015-trip-generation-data-analysis-study.md), pp. 9, 15–17
+  and 125. San Francisco counted "all individuals that crossed the doorway screenline" and
+  says its counts "may capture multiple 'non-trips'". [verified] Source: [SF Planning
+  2019](../../catalog/sf-planning-2019-tia-travel-demand-memo.md), Attachment B, pp. 10–11.
+  So the counting rules give no reason for D.C.'s higher a.m. person trips per unit.
+  [inference]
+  How the counts were taken differs. D.C.'s counters stood at each door with surveyors who
+  stopped people as they came and went. In Phase 2 a survey response was recorded for about
+  62% of the people observed at the doors. San Francisco's counts were filmed, and
+  "deliberately collected on days other than when surveys occurred", so that surveyors
+  would not "block the screenline or affect individual movement patterns". [verified] That
+  is San Francisco's own reason to think surveyors at the door could change the count. Which
+  way, and by how much, neither source says. [verified] Nor does either compare human and
+  video counts of the same door. [verified] Whether the presence of the surveyors, or human
+  counting, accounts for any of the third by which D.C.'s a.m. rate exceeds San Francisco's
+  is [open].
+  The sites differ too. San Francisco took "only single land uses with individual access
+  points", with no shared garages and no direct access between uses. [verified] All of
+  D.C.'s Phase 2 residential sites have retail. [verified] Retail in the building is not
+  needed for D.C.'s higher rate, though. Phase 1's seven wholly residential buildings made
+  about 0.73 a.m. person trips per unit; see [the DDOT 2014
+  finding](../finding/ddot-2014-dc-residential-person-trips-above-ite-implies.yml).
+  [inference] Where a garage opens into the building, D.C. recorded each vehicle's
+  observed occupants, and San Francisco multiplied its vehicles by a survey occupancy of
+  1.13 to 2.318. [verified] Neither source gives the garages' share of residential person
+  trips, so this cannot be sized either. [inference]
+  The comparison is of written methods. Neither report gives a site counted both ways.
+  [verified]
+properties:
+  measurement_method: pedestrian-counter
+  effect_value: 0.62
+  effect_unit: share of people observed at the doors of DDOT Phase 2's sites for whom a survey response was recorded during the counted periods, as the report states it; San Francisco's counts were taken on days with no surveyors
+  conditions: |
+    Washington, D.C., winter 2013–2014 and April 1 to June 19, 2015, counters and
+    surveyors at every door and garage, 7–10 a.m. and 4–7 p.m.; San Francisco, spring
+    2017, 24-hour video at every door and at driveways where a garage opens into the
+    building, intercept surveys on other days, 3–7 p.m. [verified]
+  standing: inference
+links:
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: ddot-2015-trip-generation-data-analysis-study
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: sf-planning-2019-tia-travel-demand-memo
+  - target: ../../catalog/ddot-2014-trip-generation-data-collection-urban-areas.md
+    relationship: cites
+  - target: ../../catalog/ddot-2015-trip-generation-data-analysis-study.md
+    relationship: cites
+  - target: ../../catalog/sf-planning-2019-tia-travel-demand-memo.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
