@@ -16,6 +16,7 @@ description: |
   5:00–6:00 PM. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221.
   Those hours form a set of points in the [evening leisure
   pattern](../activity-pattern/residential-evening-leisure.yml). [verified]
+  Its low-rise sibling is [ITE 220](multifamily-housing-low-rise.yml).
 properties:
   use_category: residential
   intensity_unit: dwelling units

@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE average-rate method r_220_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 220 low-rise multifamily housing not close to rail
+  transit, a parameter of the [ITE average-rate method](../model/ite-average-rate-method.yml):
+  0.51 vehicle trip ends per dwelling unit, in the peak hour of adjacent street traffic
+  between 4 and 6 p.m. [verified] Source: [ITE 220
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 21. The
+  fitted curve is T = 0.43(X) + 20.55, R² 0.84. [verified] See the
+  [rate](../trip-generation-rate/ite-220-weekday-pm-peak.yml).
+properties:
+  symbol: "r_220_weekday_pm_peak"
+  value: 0.51
+  unit: "vehicle trip ends per dwelling unit"
+  distribution: point
+  basis: derived
+  segment: "LU 220 Not Close to Rail Transit, General Urban/Suburban, weekday peak hour of adjacent street traffic 4–6 p.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

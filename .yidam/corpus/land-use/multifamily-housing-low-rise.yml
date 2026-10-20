@@ -1,0 +1,30 @@
+class: land-use
+label: Multifamily housing, low-rise (ITE 220)
+description: |
+  An apartment, condominium or townhouse building of low-rise height, counted in dwelling
+  units. ITE's 11th edition splits the code into sites close to and not close to rail
+  transit, as it does for mid-rise. [verified] Source: [ITE residential modal data
+  plots](../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md). Palm
+  Beach County labels 220 "up to 3 story" and 221 "4-10 story". [verified] Source: [Palm
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). That these are
+  ITE's own height bounds is [open]: no ITE description page for 220 or 221 has been read.
+  ITE's modal data plots give, not close to rail, 0.38 person trip ends per dwelling unit in
+  the AM street-peak hour from 6 studies and 0.54 in the PM from 8. [verified] Same modal
+  source. The vehicle rates are in the [PM peak-hour
+  rate](../trip-generation-rate/ite-220-weekday-pm-peak.yml).
+  It is where the home activities of a day happen, as for detached and mid-rise housing.
+  [inference] Its sibling is [mid-rise multifamily](multifamily-housing-mid-rise.yml).
+properties:
+  use_category: residential
+  intensity_unit: dwelling units
+  ite_code: "220"
+links:
+  - target: ../activity-type/leisure.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of
