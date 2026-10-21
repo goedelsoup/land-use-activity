@@ -1,0 +1,44 @@
+class: trip-generation-rate
+label: ITE 945 convenience store/gas station, 2–4k sq ft — 16.06 weekday AM peak-hour vehicle trip ends per fueling position, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for a convenience store/gas station of 2,000 to 4,000 sq ft, in the weekday peak hour of
+  adjacent street traffic, one hour between 7 and 9 a.m., is 16.06 vehicle trip ends per
+  vehicle fueling position, General Urban/Suburban. It comes from 78 studies averaging 8
+  fueling positions, with rates from 3.75 to 50.00 and a standard deviation of 8.79. Half
+  the trips enter and half exit. ITE gives no fitted curve. [verified] Source: [ITE 945
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23.
+  Palm Beach County gives no AM rate for its gas-station row, only the note "Use PM rates".
+  [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The standard deviation is over half the average, as in the PM hour. [inference] The PM
+  rate, 18.42, is about 15% higher, and both hours split evenly. See the [PM
+  rate](ite-945-weekday-pm-peak.yml). [inference] The AM hour is about 6% of the weekday
+  rate of 265.12; the weekday study count is 46 or 48. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 16.06
+  rate_unit: vehicle trip ends per vehicle fueling position
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 78
+  standing: verified
+links:
+  - target: ../land-use/convenience-store-gas-station.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

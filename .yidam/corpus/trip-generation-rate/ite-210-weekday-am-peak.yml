@@ -1,0 +1,47 @@
+class: trip-generation-rate
+label: ITE 210 single-family detached — 0.70 weekday AM peak-hour vehicle trip ends per dwelling unit, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for single-family detached housing in the weekday peak hour of adjacent street traffic,
+  one hour between 7 and 9 a.m., is 0.70 vehicle trip ends per dwelling unit, General
+  Urban/Suburban. It comes from 192 studies averaging 226 dwelling units, with rates from
+  0.27 to 2.27, a standard deviation of 0.24, and 25% of trips entering. The fitted curve is
+  Ln(T) = 0.91 Ln(X) + 0.12, R² 0.90. [verified] Source: [ITE 210
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 19.
+  Palm Beach County gives 210 as 0.7 in the AM peak hour, but with a 26/74 split against
+  ITE's 25/75. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). Its PM figures
+  match ITE's to the digit, so the county either rounded the AM split differently or adjusted
+  it. Which is [open].
+  At the average site the curve gives about 0.69 per unit, close to the average rate.
+  [inference] The PM street-peak rate, 0.94, is about a third higher, and the direction turns
+  over: a quarter in at the AM peak, five eighths in at the PM. See the [PM
+  rate](ite-210-weekday-pm-peak.yml). [inference] The AM hour is about 7% of the [weekday
+  rate](ite-210-weekday-daily.yml) of 9.43, from 192 studies against 174. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 0.70
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 192
+  standing: verified
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

@@ -1,0 +1,42 @@
+class: trip-generation-rate
+label: ITE 215 single-family attached — 0.48 weekday AM peak-hour vehicle trip ends per dwelling unit, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for single-family attached housing in the weekday peak hour of adjacent street traffic,
+  one hour between 7 and 9 a.m., is 0.48 vehicle trip ends per dwelling unit, General
+  Urban/Suburban. It comes from 46 studies averaging 135 dwelling units, with rates from 0.12
+  to 0.74, a standard deviation of 0.14, and 25% of trips entering. The fitted curve is T =
+  0.52(X) − 5.70, R² 0.92. [verified] Source: [ITE 215
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 20.
+  No second source for 215 has been read.
+  At the average site the curve gives about 0.48 per unit, the average rate. [inference] The
+  PM street-peak rate, 0.57, is about a fifth higher, and the direction turns over: a quarter
+  in at the AM peak, three fifths in at the PM. See the [PM rate](ite-215-weekday-pm-peak.yml).
+  [inference] The AM hour is about 7% of the weekday rate of 7.20, from 46 studies against
+  22. [inference] Per unit, the AM rates of the four housing codes fall in the same order as
+  the PM ones: detached 0.70, attached 0.48, low-rise 0.40, mid-rise 0.37. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 0.48
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 46
+  standing: verified
+links:
+  - target: ../land-use/single-family-attached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
