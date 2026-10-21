@@ -16,7 +16,10 @@ description: |
   5:00–6:00 PM. [verified] Source: [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221.
   Those hours form a set of points in the [evening leisure
   pattern](../activity-pattern/residential-evening-leisure.yml). [verified]
-  Its low-rise sibling is [ITE 220](multifamily-housing-low-rise.yml).
+  Its low-rise sibling is [ITE 220](multifamily-housing-low-rise.yml). ITE's 220 page bounds
+  low-rise at three floors and names 221 as a related use. [verified] Source: [ITE 220
+  description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, p. 252. So 221 very probably starts at four floors. [inference]
+  Its own upper bound is [open]; no 221 description page has been read.
 properties:
   use_category: residential
   intensity_unit: dwelling units
@@ -28,6 +31,8 @@ links:
   - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
     relationship: cites
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

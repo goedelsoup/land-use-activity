@@ -1,0 +1,9 @@
+format_version: 1
+phase: ite-220-description-page
+type: Investigation
+input:
+  commit: 84c2b8a7fbf7e9da9ae3b707e0ad28228bbda9c4
+  manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

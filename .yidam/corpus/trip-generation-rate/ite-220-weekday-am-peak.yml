@@ -18,8 +18,11 @@ description: |
   vehicle rate is the higher of the two. Person trip ends cannot be fewer than vehicle trip
   ends at the same sites, so the two must rest on different sites. Neither can be read as an
   occupancy. [inference]
-  The screenshots do not list the sites' locations, so the link to the United States below
-  is an approximation. [inference]
+  ITE's description page lists sites in 19 U.S. states, British Columbia and Ontario,
+  surveyed from the 1980s to the 2020s, and defines close to rail transit as a walk of ½ mile
+  or less from the site entrance to a station entrance. [verified] Source: [ITE 220
+  description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, pp. 252–253. It does not say which sites are behind which rate,
+  so the link to the United States below is for most of them, not all. [inference]
 properties:
   rate_value: 0.40
   rate_unit: vehicle trip ends per dwelling unit
@@ -43,6 +46,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
