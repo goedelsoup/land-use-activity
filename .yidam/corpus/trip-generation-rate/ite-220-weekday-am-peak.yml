@@ -1,0 +1,48 @@
+class: trip-generation-rate
+label: ITE 220 low-rise multifamily — 0.40 weekday AM peak-hour vehicle trip ends per dwelling unit, not close to rail, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for low-rise multifamily housing not close to rail transit, in the weekday peak hour of
+  adjacent street traffic, one hour between 7 and 9 a.m., is 0.40 vehicle trip ends per
+  dwelling unit, General Urban/Suburban. It comes from 49 studies averaging 249 dwelling
+  units, with rates from 0.13 to 0.73, a standard deviation of 0.12, and 24% of trips
+  entering. The fitted curve is T = 0.31(X) + 22.85, R² 0.79. [verified] Source: [ITE 220
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 21.
+  Palm Beach County gives 220 as 0.4 with 24/76, the same figure and split. [verified]
+  Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  At the average site the curve gives 0.40 per unit, the average rate. [inference] The PM
+  street-peak rate, 0.51, is about a quarter higher, and the direction turns over. See the [PM
+  rate](ite-220-weekday-pm-peak.yml). [inference] The AM hour is about 6% of the weekday rate
+  of 6.74, from 49 studies against 22. [inference]
+  ITE's modal data plot for the same subcategory gives 0.38 person trip ends in this hour,
+  from 6 studies; see the [land use](../land-use/multifamily-housing-low-rise.yml). The
+  vehicle rate is the higher of the two. Person trip ends cannot be fewer than vehicle trip
+  ends at the same sites, so the two must rest on different sites. Neither can be read as an
+  occupancy. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 0.40
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 49
+  standing: verified
+links:
+  - target: ../land-use/multifamily-housing-low-rise.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
