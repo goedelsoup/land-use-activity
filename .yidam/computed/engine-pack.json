@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "dbc29e1543f11b95d4e5a71f3fd6b2995ab49610",
+  "corpus_commit": "1e4c97d0fdba15042b1ff562d935a62253f27ae8",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -2573,6 +2573,24 @@
           ]
         },
         {
+          "id": "tustin-2023",
+          "label": "tustin-2023-ite-11-lu710-pages",
+          "parameters": [
+            {
+              "name": "r_710_weekday_daily",
+              "symbol": "r_710_weekday_daily",
+              "value": 10.84,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-710-weekday-daily.yml",
+                "span": "value: 10.84",
+                "tier_span": "1,000 sq ft gross floor area. [verified]"
+              }
+            }
+          ]
+        },
+        {
           "id": "san-mateo-2025",
           "label": "san-mateo-2025-trip-generation-memo",
           "parameters": [
@@ -2594,6 +2612,18 @@
           "id": "palm-beach-county-2022",
           "label": "palm-beach-county-2022-trip-generation-rates",
           "parameters": [
+            {
+              "name": "r_820_weekday_daily",
+              "symbol": "r_820_weekday_daily",
+              "value": 37.01,
+              "unit": "1/(1000 ft^2 GLA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-820-weekday-daily.yml",
+                "span": "value: 37.01",
+                "tier_span": "[verified]"
+              }
+            },
             {
               "name": "r_820_weekday_pm_peak",
               "symbol": "r_820_weekday_pm_peak",
