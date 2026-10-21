@@ -1,0 +1,42 @@
+class: trip-generation-rate
+label: ITE 130 industrial park — 0.34 weekday AM peak-hour vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average rate for an industrial park in the weekday peak hour of
+  adjacent street traffic, one hour between 7 and 9 a.m., is 0.34 vehicle trip ends per 1,000
+  sq ft gross floor area, General Urban/Suburban. It comes from 34 studies with an average
+  size of 956 (1,000 sq ft GFA), rates from 0.06 to 2.13 and a standard deviation of 0.33;
+  81% of the trips enter. No fitted curve is given. [verified] Source:
+  [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 49.
+  The AM and PM averages are both 0.34, and the splits mirror each other: 81% entering in the
+  morning, 78% exiting in the evening. That is the shape of a workplace, arrivals in the
+  morning and departures in the evening. [inference] See the [PM
+  rate](ite-130-weekday-pm-peak.yml). The two pages rest on 34 and 35 studies with average
+  sizes of 956 and 899, so they are not the same set of parks. [inference]
+  The standard deviation is about the size of the average, so the average describes the parks
+  poorly. [inference]
+  The sites include Ontario as well as six U.S. states, so `measured-in` the United States
+  is an approximation. [inference]
+properties:
+  rate_value: 0.34
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 34
+  standing: verified
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ceqa-2022-ite-11-lu130-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

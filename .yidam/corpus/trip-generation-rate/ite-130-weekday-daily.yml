@@ -1,0 +1,45 @@
+class: trip-generation-rate
+label: ITE 130 industrial park — 3.37 weekday vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average weekday rate for an industrial park is 3.37 vehicle trip ends
+  per 1,000 sq ft gross floor area, General Urban/Suburban. It comes from 27 studies with an
+  average size of 762 (1,000 sq ft GFA), rates from 1.41 to 14.98 and a standard deviation of
+  2.60; half the trips enter. The fitted curve is Ln(T) = 0.52 Ln(X) + 4.45, R² = 0.58.
+  [verified] Source: [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md),
+  p. 48.
+  The standard deviation is about three quarters of the average, and the curve's R² of 0.58
+  is the only fitted curve on the three pages; the two peak-hour pages give none. That fits ITE's note that the mix of
+  manufacturing, service and warehouse uses varies widely from park to park. [inference]
+  At the average size the curve gives about 2,700 trips, about 3.54 per 1,000 sq ft, against
+  2,568 by the average rate. A log curve need not pass through the sites' mean, so the two
+  are not expected to agree. [inference] The exponent below 1 makes the rate fall with size:
+  at 100 (1,000 sq ft) the curve gives about 940 trips, 9.4 per 1,000 sq ft. [inference]
+  The PM street-peak rate, 0.34, is about 10% of this weekday rate. The two pages rest on 35
+  and 27 studies, so the share is loose. [inference] See the [PM
+  rate](ite-130-weekday-pm-peak.yml).
+  The sites include Ontario as well as six U.S. states, so `measured-in` the United States
+  is an approximation. [inference]
+properties:
+  rate_value: 3.37
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 27
+  standing: verified
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ceqa-2022-ite-11-lu130-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
