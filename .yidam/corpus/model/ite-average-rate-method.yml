@@ -84,6 +84,12 @@ links:
     relationship: applies
   - target: ../trip-generation-rate/ite-140-weekday-pm-peak.yml
     relationship: applies
+  - target: ../trip-generation-rate/ite-140-weekday-daily-gfa.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-140-weekday-am-peak-gfa.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-140-weekday-pm-peak-gfa.yml
+    relationship: applies
   - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
     relationship: cites
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
@@ -91,6 +97,8 @@ links:
   - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
     relationship: cites
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

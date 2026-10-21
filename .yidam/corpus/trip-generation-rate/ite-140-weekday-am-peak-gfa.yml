@@ -1,0 +1,56 @@
+class: trip-generation-rate
+label: ITE 140 manufacturing — 0.68 weekday AM peak-hour vehicle trip ends per 1,000 sq ft GFA
+description: |
+  The ITE 11th-edition average rate for manufacturing in the weekday peak hour of adjacent
+  street traffic, one hour between 7 and 9 a.m., is 0.68 vehicle trip ends per 1,000 sq ft
+  GFA, General Urban/Suburban. It comes from 48 studies averaging 138 (1,000 sq ft GFA), with
+  rates from 0.01 to 11.93, a standard deviation of 1.03, and 76% of trips entering. The
+  fitted curve is T = 0.61(X) + 9.54, R² 0.62. [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), p. 68.
+  Palm Beach County's 2022 table gives 0.68 per 1,000 sq ft with 76/24, the same to the digit.
+  [verified] Source: [Palm Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  At the average site the curve and the average rate agree, about 0.68. [inference] The
+  standard deviation is larger than the average, so the sites differ widely. [inference]
+  The site's own morning peak is busier. The AM peak hour of the generator gives 0.80 from 62
+  studies averaging 178, with 73% entering. [verified] Same source, p. 70. That is about a
+  sixth more than the street-peak hour, from other sites, so it is loose. [inference]
+  ITE's time-of-day sheet puts manufacturing's busiest morning window at 6:30–7:30 AM, half
+  before the street-peak window; see the [shift-change
+  pattern](../activity-pattern/weekday-manufacturing-shift-change.yml). [verified] Source:
+  [ITE time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140.
+  The per-employee page for this hour gives 0.32 from 37 studies, with 73% entering. See the
+  [per-employee rate](ite-140-weekday-am-peak.yml). [verified] Same source, p. 77.
+  The land use's sites were surveyed in Alberta and twelve U.S. states. [verified] Source:
+  [ITE 140 description page](../../catalog/whitestown-2025-ite-11-description-pages.md), p. 66.
+  The pages do not say which sites are behind which rate, so the link to the United States
+  below is for most of them, not all. [inference]
+properties:
+  rate_value: 0.68
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 48
+  standing: verified
+links:
+  - target: ../land-use/manufacturing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: sugar-grove-2022-ite-11-lu140-pages
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

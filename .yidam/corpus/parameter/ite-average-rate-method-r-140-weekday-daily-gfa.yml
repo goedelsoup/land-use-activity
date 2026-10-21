@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE average-rate method r_140_weekday_daily_gfa"
+description: |
+  Average weekday rate for LU 140 manufacturing per 1,000 sq ft GFA, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 4.75 vehicle trip ends per 1,000
+  sq ft GFA. [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), p. 67. The fitted curve is
+  T = 3.77(X) + 201.98, R² 0.68. [verified] See the [rate](../trip-generation-rate/ite-140-weekday-daily-gfa.yml).
+  The per-employee rate for the same period is a separate parameter, since the page indexes
+  it by another variable. [inference]
+properties:
+  symbol: "r_140_weekday_daily_gfa"
+  value: 4.75
+  unit: "vehicle trip ends per 1,000 sq ft GFA"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, per 1,000 sq ft GFA, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
