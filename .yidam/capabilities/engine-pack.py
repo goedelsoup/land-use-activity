@@ -1,7 +1,7 @@
 """engine-pack: the corpus's models, parameters and conformance fixtures, as city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
-schema/engine-pack.schema.json (pack_format 1, as of city-engine 17a0e4d), and
+schema/engine-pack.schema.json (pack_format 1, as of city-engine 17c6271), and
 $YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
 out, with the reason. Standard library only; deterministic for a given input tree.
 
@@ -32,9 +32,10 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # Corpus unit → schema unit, by spelling. A unit not here has no SI conversion in the engine,
 # and its parameter is omitted rather than passed through. The map renames; it converts
 # nothing, and the span stays the node's own text. Of the schema's units (city-engine
-# 17a0e4d), these are the ones this corpus writes. What a count counts (line-stops, residents,
-# jobs) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft. area and its
-# per-measure slopes, minutes and the rest have none, and are left out.
+# 17c6271), these are the ones this corpus writes. What a count counts (line-stops, residents,
+# jobs, land uses) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft.
+# area, whose area Clifton et al. do not name with the rate, its per-measure slopes, and trip
+# ends per employee, student or fueling position have none, and are left out.
 UNITS = {
     "dimensionless": "1",
     "percent": "%",
@@ -49,6 +50,16 @@ UNITS = {
     "thousand residents": "thousands",
     "thousand jobs": "thousands",
     "ln ratio per unit SGF": "ln/index",  # SGF is the source's index; see `sgf` below
+    # city-engine 17c6271. GFA and GLA stay apart; the period stays in the parameter's name.
+    "vehicle trip ends per 1,000 sq ft gross floor area": "1/(1000 ft^2 GFA)",
+    "vehicle trip ends per 1,000 sq ft GFA": "1/(1000 ft^2 GFA)",
+    "vehicle trip ends per 1,000 sq ft GLA": "1/(1000 ft^2 GLA)",
+    "vehicle trip ends per dwelling unit": "1/dwelling",
+    "sq ft": "ft^2",
+    "acres": "acre",
+    "land uses": "count",
+    "minutes": "min",
+    "hours a day": "h/d",
 }
 
 # model_family → the levels the model serves. Every family here is a site- or zone-level
