@@ -6,8 +6,18 @@ description: |
   transit, as it does for mid-rise. [verified] Source: [ITE residential modal data
   plots](../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md). Palm
   Beach County labels 220 "up to 3 story" and 221 "4-10 story". [verified] Source: [Palm
-  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). That these are
-  ITE's own height bounds is [open]: no ITE description page for 220 or 221 has been read.
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). ITE's own
+  description bounds 220 at "two or three floors (levels)", in a building "with at least
+  three other dwelling units", and names walkup and mansion apartments, the fourplex and the
+  stacked townhouse, whose units "share both floors and walls". A site is close to rail
+  transit if the walk from its entrance to the nearest station entrance is ½ mile or less.
+  [verified] Source: [ITE 220 description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, pp. 252–253. So Palm Beach's "up to
+  3 story" matches ITE at the top. [inference] Where a single-storey building of four or more
+  units falls is not said. [open] ITE's 221 page has not been read, so its upper bound, 10 in
+  Palm Beach's label, is [open].
+  The page gives 2.72 residents per occupied dwelling unit, from three sites, and 96.2% of
+  units occupied, from two. [verified] Same source. Three sites against the 22 to 59 behind
+  the vehicle rates are too few to turn those rates into trips per resident. [inference]
   ITE's modal data plots give, not close to rail, 0.38 person trip ends per dwelling unit in
   the AM street-peak hour from 6 studies and 0.54 in the PM from 8. [verified] Same modal
   source. The vehicle rates are in the [PM peak-hour
@@ -25,6 +35,8 @@ links:
   - target: ../../catalog/ite-2021-trip-generation-11-residential-modal-data-plots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

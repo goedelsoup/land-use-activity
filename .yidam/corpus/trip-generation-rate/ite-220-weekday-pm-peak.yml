@@ -32,8 +32,11 @@ description: |
   see the [land use](../land-use/multifamily-housing-low-rise.yml). The vehicle rate is about
   94% of it, against about three quarters for mid-rise. The two rest on different sites, so
   that is neither an occupancy nor a mode share. [inference]
-  The screenshots do not list the sites' locations, so the link to the United States below
-  is an approximation. [inference]
+  ITE's description page lists sites in 19 U.S. states, British Columbia and Ontario,
+  surveyed from the 1980s to the 2020s, and defines close to rail transit as a walk of ½ mile
+  or less from the site entrance to a station entrance. [verified] Source: [ITE 220
+  description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, pp. 252–253. It does not say which sites are behind which rate,
+  so the link to the United States below is for most of them, not all. [inference]
 properties:
   rate_value: 0.51
   rate_unit: vehicle trip ends per dwelling unit
@@ -57,6 +60,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

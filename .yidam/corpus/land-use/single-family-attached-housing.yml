@@ -10,8 +10,12 @@ description: |
   side by side, and townhouses or rowhouses, three or more in a row, each unit with its own
   outside entrance. [verified] Source: [ITE 215 description](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 3, p. 237.
   So the line against 220 is the outside entrance to each unit, and against 210 the shared
-  wall. [inference] The page does not say where a stacked townhouse, one unit above another,
-  falls. [open] The vehicle rates are in the [PM peak-hour
+  wall. [inference] A stacked townhouse, whose units share floors as well as walls, is
+  low-rise multifamily, ITE 220. [verified] Source: [ITE 220 description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3,
+  p. 252. The two pages overlap: 220 also includes "townhouses" in a building with at least
+  three other units and two or three floors, and 215's database includes rows of three or
+  more townhouses. Which code a row of four two-storey townhouses takes is not said on
+  either page. [open] The vehicle rates are in the [PM peak-hour
   rate](../trip-generation-rate/ite-215-weekday-pm-peak.yml).
   It is where the home activities of a day happen, as for detached and multifamily housing.
   [inference] Its neighbours in the code list are [single-family
@@ -28,6 +32,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
