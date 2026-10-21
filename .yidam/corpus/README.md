@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [retail-midday-and-weekend-peak.yml](activity-pattern/retail-midday-and-weekend-peak.yml) | activity-pattern | Retail activity — a late-morning-to-midday weekday peak and a heavier weekend | 19 | 12v / 14i / 3o | 5v / 1i / 0o | 121 |
 | [school-day-education-pulse.yml](activity-pattern/school-day-education-pulse.yml) | activity-pattern | School-day education pulse — arrivals in the 08:00 hour, departures in the 15:00 hour | 11 | 10v / 10i / 3o | 3v / 1i / 0o | 97 |
 | [school-year-calendar.yml](activity-pattern/school-year-calendar.yml) | activity-pattern | School-year calendar — education trips stop in August and dip at Easter and in July | 6 | 3v / 3i / 1o | 2v / 1i / 0o | 45 |
-| [weekday-light-industrial-day-shift.yml](activity-pattern/weekday-light-industrial-day-shift.yml) | activity-pattern | Weekday day shift at a light industrial building — in by 8:30 AM, out by 5:30 PM, nothing at night | 7 | 4v / 4i / 1o | 3v / 1i / 0o | 55 |
+| [weekday-light-industrial-day-shift.yml](activity-pattern/weekday-light-industrial-day-shift.yml) | activity-pattern | Weekday day shift at a light industrial building — in by 8:30 AM, out by 5:30 PM, nothing at night | 7 | 4v / 5i / 1o | 3v / 1i / 0o | 58 |
 | [weekday-manufacturing-shift-change.yml](activity-pattern/weekday-manufacturing-shift-change.yml) | activity-pattern | Weekday shift change at a manufacturing site — in at 6 AM, out at 3 PM, a night shift's trickle | 7 | 4v / 5i / 1o | 3v / 1i / 0o | 60 |
 | [weekday-office-workday.yml](activity-pattern/weekday-office-workday.yml) | activity-pattern | Weekday workday at an office — a mid-morning peak, a lunch dip, and a weekend near-absence | 14 | 9v / 13i / 1o | 0v / 4i / 0o | 98 |
 | [weekday-production-workday.yml](activity-pattern/weekday-production-workday.yml) | activity-pattern | Weekday workday of production workers — an early start, a lunch dip, out by 4 PM, a night tail | 10 | 5v / 8i / 2o | 0v / 4i / 0o | 84 |
@@ -106,7 +106,7 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [convenience-store-gas-station.yml](land-use/convenience-store-gas-station.yml) | land-use | Convenience store/gas station (ITE 945) | 4 | 2v / 2i / 1o | 0v / 1i / 0o | 31 |
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
-| [general-light-industrial.yml](land-use/general-light-industrial.yml) | land-use | General light industrial (ITE 110) | 5 | 4v / 5i / 1o | 0v / 1i / 0o | 50 |
+| [general-light-industrial.yml](land-use/general-light-industrial.yml) | land-use | General light industrial (ITE 110) | 5 | 5v / 6i / 1o | 0v / 1i / 0o | 54 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 5 | 4v / 2i / 1o | 0v / 1i / 0o | 39 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
 | [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 5 | 4v / 4i / 0o | 0v / 1i / 0o | 44 |
@@ -120,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 8v / 3i / 0o | 2v / 0i / 0o | 54 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 36 | 4v / 3i / 0o | — | 94 |
+| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 37 | 4v / 3i / 0o | — | 96 |
 | [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 14v / 1i / 1o | 5v / 0i / 0o | 89 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 7 | 11v / 7i / 2o | 4v / 0i / 0o | 85 |
 | [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 14v / 12i / 2o | — | 80 |
@@ -243,6 +243,7 @@ Sorted by: kind, then alphabetically.
 | [handy-2013-smart-growth-adjustment-w-surface-parking-share.yml](parameter/handy-2013-smart-growth-adjustment-w-surface-parking-share.yml) | parameter | Handy 2013 smart-growth adjustment w_surface_parking_share | 4 | 2v / 0i / 0o | — | 26 |
 | [ite-average-rate-method-a-210-weekday.yml](parameter/ite-average-rate-method-a-210-weekday.yml) | parameter | ITE average-rate method a_210_weekday | 3 | 1v / 1i / 0o | — | 23 |
 | [ite-average-rate-method-b-210-weekday.yml](parameter/ite-average-rate-method-b-210-weekday.yml) | parameter | ITE average-rate method b_210_weekday | 3 | 2v / 0i / 0o | — | 22 |
+| [ite-average-rate-method-r-110-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-110-weekday-pm-peak.yml) | parameter | ITE average-rate method r_110_weekday_pm_peak | 3 | 2v / 1i / 0o | — | 25 |
 | [ite-average-rate-method-r-130-weekday-am-peak.yml](parameter/ite-average-rate-method-r-130-weekday-am-peak.yml) | parameter | ITE average-rate method r_130_weekday_am_peak | 3 | 2v / 0i / 0o | — | 22 |
 | [ite-average-rate-method-r-130-weekday-daily.yml](parameter/ite-average-rate-method-r-130-weekday-daily.yml) | parameter | ITE average-rate method r_130_weekday_daily | 3 | 2v / 0i / 0o | — | 22 |
 | [ite-average-rate-method-r-130-weekday-pm-peak.yml](parameter/ite-average-rate-method-r-130-weekday-pm-peak.yml) | parameter | ITE average-rate method r_130_weekday_pm_peak | 3 | 2v / 0i / 0o | — | 23 |
@@ -757,6 +758,7 @@ Sorted by: kind, then alphabetically.
 | [weekday-production-workday-2025-h16.yml](profile-point/weekday-production-workday-2025-h16.yml) | profile-point | Weekday workday of production workers: 4 PM, 2025, at the workplace | 3 | 0v / 3i / 0o | — | 26 |
 | [weekday-production-workday-2025-h17.yml](profile-point/weekday-production-workday-2025-h17.yml) | profile-point | Weekday workday of production workers: 5 PM, 2025, at the workplace | 3 | 0v / 4i / 0o | — | 26 |
 | [weekday-production-workday-2025-h22.yml](profile-point/weekday-production-workday-2025-h22.yml) | profile-point | Weekday workday of production workers: 10 PM, 2025, at the workplace | 3 | 0v / 4i / 0o | — | 26 |
+| [ite-110-weekday-pm-peak.yml](trip-generation-rate/ite-110-weekday-pm-peak.yml) | trip-generation-rate | ITE 110 general light industrial — 0.65 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GFA | 7 | 4v / 5i / 1o | 2v / 0i / 0o | 56 |
 | [ite-130-weekday-am-peak.yml](trip-generation-rate/ite-130-weekday-am-peak.yml) | trip-generation-rate | ITE 130 industrial park — 0.34 weekday AM peak-hour vehicle trip ends per 1,000 sq ft | 6 | 1v / 4i / 0o | 1v / 1i / 0o | 42 |
 | [ite-130-weekday-daily.yml](trip-generation-rate/ite-130-weekday-daily.yml) | trip-generation-rate | ITE 130 industrial park — 3.37 weekday vehicle trip ends per 1,000 sq ft | 6 | 1v / 5i / 0o | 1v / 1i / 0o | 45 |
 | [ite-130-weekday-pm-peak.yml](trip-generation-rate/ite-130-weekday-pm-peak.yml) | trip-generation-rate | ITE 130 industrial park — 0.34 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 6 | 2v / 2i / 0o | 1v / 1i / 0o | 40 |

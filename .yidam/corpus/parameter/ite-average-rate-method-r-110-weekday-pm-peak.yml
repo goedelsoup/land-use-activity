@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE average-rate method r_110_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 110 general light industrial, a parameter of the
+  [ITE average-rate method](../model/ite-average-rate-method.yml): 0.65 vehicle trip ends per
+  1,000 sq ft GFA, in the peak hour of adjacent street traffic between 4 and 6 p.m.
+  [verified] Source: [ITE 110 pages](../../catalog/williston-2025-ite-11-lu110-pages.md), p.
+  33. The page also gives a fitted curve, Ln(T) = 0.72 Ln(X) + 0.38, R² = 0.55. [verified]
+  At the 58 (1,000 sq ft) average it gives about 0.47, below the average rate; see the
+  [rate](../trip-generation-rate/ite-110-weekday-pm-peak.yml). [inference]
+properties:
+  symbol: "r_110_weekday_pm_peak"
+  value: 0.65
+  unit: "vehicle trip ends per 1,000 sq ft GFA"
+  distribution: point
+  basis: derived
+  segment: "LU 110, General Urban/Suburban, weekday peak hour of adjacent street traffic 4–6 p.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/williston-2025-ite-11-lu110-pages.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

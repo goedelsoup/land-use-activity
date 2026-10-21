@@ -1,0 +1,56 @@
+class: trip-generation-rate
+label: ITE 110 general light industrial — 0.65 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GFA
+description: |
+  The ITE 11th-edition average rate for general light industrial in the weekday peak hour of
+  adjacent street traffic, one hour between 4 and 6 p.m., is 0.65 vehicle trip ends per 1,000
+  sq ft gross floor area, General Urban/Suburban. It comes from 40 studies averaging 58
+  (1,000 sq ft GFA), with rates from 0.07 to 7.02, a standard deviation of 0.56, and 14% of
+  trips entering. The fitted curve is Ln(T) = 0.72 Ln(X) + 0.38, R² = 0.55. [verified]
+  Source: [ITE 110 pages](../../catalog/williston-2025-ite-11-lu110-pages.md), p. 33.
+  Palm Beach County's 2022 table gives 110 as 0.65 with 14/86 in the PM peak hour, the same
+  rate and split. It also gives 0.74 with 88/12 in the AM peak hour and 4.87 daily, per
+  1,000 sq ft. [verified] Source: [Palm
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). Where its
+  rows have been checked against ITE pages they repeat ITE's General Urban/Suburban averages,
+  so 0.74 and 4.87 are probably ITE's too. [inference] No ITE page for them has been read, so
+  their studies and ranges are [open].
+  The curve's slope is well below one, and it does not meet the average rate at the average
+  site: at 58 it gives about 27 trips, 0.47 per 1,000 sq ft. At 2.58 it gives about 2.9 trips,
+  against 1.7 by the rate. [inference] The fit is loose, R² 0.55, and the rates range a
+  hundredfold, so a small building's PM trips are poorly known from its area. [inference]
+  The 86% exiting fits ITE's hourly table. Its busiest 110 window, 4:30–5:30 PM, has 19.5% of
+  the day's exiting and 3.1% of its entering trips. Entering and exiting trip ends are equal
+  over a day, so 86% of that hour's trips leave. [inference] Source: [the 110 day
+  shift](../activity-pattern/weekday-light-industrial-day-shift.yml). By Palm Beach's daily
+  rate the PM hour holds about 13% of the day's trips, against the table's 11.3% for that
+  window. The figures come from different samples, so the gap is loose. [inference]
+  The sites were surveyed in eight U.S. states. [verified] Source: [ITE 110
+  pages](../../catalog/williston-2025-ite-11-lu110-pages.md), p. 30. The page does not say
+  which sites are behind which rate, but all eight are U.S. states. [verified]
+properties:
+  rate_value: 0.65
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 40
+  standing: verified
+links:
+  - target: ../land-use/general-light-industrial.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: williston-2025-ite-11-lu110-pages
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: williston-2025-ite-11-lu110-pages
+  - target: ../../catalog/williston-2025-ite-11-lu110-pages.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

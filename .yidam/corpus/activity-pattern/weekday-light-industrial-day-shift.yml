@@ -23,8 +23,11 @@ description: |
   two industrial codes ITE names as related have different working days. [inference]
   Both of 110's peak windows fall inside the adjacent-street peak windows, one hour between 7
   and 9 a.m. and one between 4 and 6 p.m. So a street-peak rate for 110 should be close to
-  the site's own peak, unlike 140's. [inference] No vehicle-trip rate for 110 has been read,
-  so this is [open] in numbers.
+  the site's own peak, unlike 140's. [inference] The PM street-peak rate is 0.65 per 1,000 sq
+  ft GFA with 86% exiting, the same split as the 4:30–5:30 PM window here. See the [PM
+  rate](../trip-generation-rate/ite-110-weekday-pm-peak.yml). [inference] No generator
+  peak-hour page was read, so how far the street peak falls short of the site's own is
+  [open] in numbers.
 properties:
   temporal_resolution: hour-of-day
   peak: |
