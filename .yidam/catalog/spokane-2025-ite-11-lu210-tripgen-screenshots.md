@@ -98,8 +98,8 @@ By arithmetic, every calculated total fits 114 dwelling units, which also fixes 
 signs.
 
 **LU 945, read 2026-10-20.** PDF page 23 holds three screenshots: land use 945
-Convenience Store/Gas Station, subcategory "GFA (2-4k)", General Urban/Suburban, vehicle,
-vehicle fueling positions. The query box reads 8. Read the same way:
+Convenience Store/Gas Station, land use group "(900-999) Services", subcategory "GFA
+(2-4k)", General Urban/Suburban, vehicle, vehicle fueling positions. The query box reads 8. Read the same way:
 - **AM street peak, one hour between 7 and 9 a.m.** 78 studies, 8 fueling positions on
   average. Average rate 16.06, range 3.75–50.00, standard deviation 8.79. Fitted curve "Not
   Given". Half entering. Calculated: 128 by the average rate.
