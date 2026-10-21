@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "9347c228dbd57a84afacc902a89c7b6dcda081da",
+  "corpus_commit": "74eee76a8ba9229c5b3a4767a7f904c59f0b3fb2",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -1198,6 +1198,48 @@
                 "node": "parameter/ite-average-rate-method-r-130-weekday-pm-peak.yml",
                 "span": "value: 0.34",
                 "tier_span": "p.m. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sugar-grove-2022",
+          "label": "sugar-grove-2022-ite-11-lu140-pages",
+          "parameters": [
+            {
+              "name": "r_140_weekday_am_peak_gfa",
+              "symbol": "r_140_weekday_am_peak_gfa",
+              "value": 0.68,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-140-weekday-am-peak-gfa.yml",
+                "span": "value: 0.68",
+                "tier_span": "sq ft GFA. [verified]"
+              }
+            },
+            {
+              "name": "r_140_weekday_daily_gfa",
+              "symbol": "r_140_weekday_daily_gfa",
+              "value": 4.75,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-140-weekday-daily-gfa.yml",
+                "span": "value: 4.75",
+                "tier_span": "sq ft GFA. [verified]"
+              }
+            },
+            {
+              "name": "r_140_weekday_pm_peak_gfa",
+              "symbol": "r_140_weekday_pm_peak_gfa",
+              "value": 0.74,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-140-weekday-pm-peak-gfa.yml",
+                "span": "value: 0.74",
+                "tier_span": "sq ft GFA. [verified]"
               }
             }
           ]
