@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e5d03148311c32875b6f79a9f7f4b91884c3ef03
+input_commit: 697c49398a67f45b9dd116f34a90f15842ce799f
 exported:
   models: 7
   parameter_sets: 17
@@ -10,7 +10,7 @@ exported:
   effects: 6
 omitted:
   models: 0
-  parameters: 63
+  parameters: 65
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -133,6 +133,10 @@ omitted_parameters:
   - node: parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-520-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per student' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-520-weekday-daily.yml
+    reason: "unit 'vehicle trip ends per student' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-520-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per student' has no engine unit"
   - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft GFA' has no engine unit"
