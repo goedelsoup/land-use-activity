@@ -1,0 +1,47 @@
+class: trip-generation-rate
+label: ITE 945 convenience store/gas station, 2–4k sq ft — 265.12 weekday vehicle trip ends per fueling position, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for a convenience store/gas station of 2,000 to 4,000 sq
+  ft, on a weekday, is 265.12 vehicle trip ends per vehicle fueling position, General
+  Urban/Suburban. The sites average 8 fueling positions, with a standard deviation of 142.37
+  and half the trips entering. The highest rate is 701.00. The fitted curve is T = 158.28(X)
+  + 850.23, R² 0.52. [verified] Source: [ITE 945
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23. The
+  number of studies reads as 46 or 48, and the lowest rate as 68.50 or 88.50, so both are
+  [open] and the sample size is left out below.
+  Palm Beach County computes this use's daily trips as 14.3 times its PM trips, from its own
+  equation, so its table is no check on ITE here. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The fit is weak. The intercept, 850 trips, is worth more than five fueling positions, so
+  the curve gives about 370 per position at 4 positions and 230 at 12. Most of a station's
+  daily traffic does not scale with its pumps. [inference] The standard deviation is over
+  half the average, and the highest rate is eight to ten times the lowest. [inference] The
+  [AM](ite-945-weekday-am-peak.yml) and [PM](ite-945-weekday-pm-peak.yml) street-peak hours
+  are about 6% and 7% of the weekday. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 265.12
+  rate_unit: vehicle trip ends per vehicle fueling position
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  standing: verified
+links:
+  - target: ../land-use/convenience-store-gas-station.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

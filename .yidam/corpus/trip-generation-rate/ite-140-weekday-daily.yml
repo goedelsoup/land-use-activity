@@ -1,0 +1,48 @@
+class: trip-generation-rate
+label: ITE 140 manufacturing — 2.51 weekday vehicle trip ends per employee, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for manufacturing on a weekday is 2.51 vehicle trip ends
+  per employee, General Urban/Suburban. It comes from 53 studies averaging 437 employees, with
+  rates from 1.15 to 8.05, a standard deviation of 0.96, and half the trips entering. The
+  fitted curve is Ln(T) = 0.89 Ln(X) + 1.68, R² 0.93. [verified] Source: [ITE 140
+  pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF p. 12.
+  Palm Beach County gives 140 as 4.75 per 1,000 sq ft, a different independent variable, so
+  it is no check on this rate. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The curve's slope is below one, so trips per employee fall as plants grow: about 3.4 at 60
+  employees and 2.5 at 1,000. At the average site it gives about 2.75, above the average rate,
+  because a curve fitted in logarithms does not pass through the sites' mean. [inference]
+  The standard deviation is nearly two fifths of the average. [inference] The [AM
+  rate](ite-140-weekday-am-peak.yml), 0.32, and the [PM rate](ite-140-weekday-pm-peak.yml),
+  0.31, are each about an eighth of the weekday, from 37 studies against 53. [inference]
+  The land use's sites were surveyed in Alberta and twelve U.S. states. [verified] Source:
+  [ITE 140 description page](../../catalog/whitestown-2025-ite-11-description-pages.md). So
+  the link to the United States below is for most of them, not all. [inference]
+properties:
+  rate_value: 2.51
+  rate_unit: vehicle trip ends per employee
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 53
+  standing: verified
+links:
+  - target: ../land-use/manufacturing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2026-ite-11-lu140-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
