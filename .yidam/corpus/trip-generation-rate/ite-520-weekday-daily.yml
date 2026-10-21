@@ -1,0 +1,47 @@
+class: trip-generation-rate
+label: ITE 520 elementary school — 2.27 weekday vehicle trip ends per student, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for an elementary school on a weekday is 2.27 vehicle trip
+  ends per student, General Urban/Suburban. It comes from 16 studies averaging 651 students,
+  with rates from 1.51 to 5.89, a standard deviation of 0.93, and half the trips entering. No
+  fitted curve is given. [verified] Source: [ITE 520
+  pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), PDF pp. 35 and 40.
+  Palm Beach County gives 520 as 2.27 daily. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The standard deviation is about two fifths of the average, and the highest rate is nearly
+  four times the lowest. ITE's description page says some sites ran above average because
+  many students did not use the school bus. [verified] Same ITE source.
+  A drop-off or pick-up makes two trip ends, one in and one out, so 2.27 is about one vehicle
+  visit per student per day, counting staff, buses and deliveries as well. [inference]
+  The [AM street-peak rate](ite-520-weekday-am-peak.yml), 0.74, is about a third of the
+  weekday, and the [PM street-peak rate](ite-520-weekday-pm-peak.yml), 0.16, about 7%. The
+  weekday rests on 16 studies against 44 and 47, so the shares are loose. [inference]
+  The land use's sites were surveyed in fifteen U.S. states and British Columbia. [verified]
+  The pages do not say which sites are behind which rate, so the link to the United States
+  below is for most of them, not all. [inference]
+properties:
+  rate_value: 2.27
+  rate_unit: vehicle trip ends per student
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 16
+  standing: verified
+links:
+  - target: ../land-use/elementary-school.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: msad51-2025-ite-11-lu520-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
