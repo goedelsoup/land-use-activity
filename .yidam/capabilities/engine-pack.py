@@ -142,7 +142,7 @@ NCHRP_TAG = "[inference] This is arithmetic on the verified factors."
 DC_OFFICE_NEAR_RAIL = [
     scenario_param("ite_land_use", 710, "1", "verified",
                    src(NCHRP_758, "The factors below are the report's PM-peak values for office (710) and retail (820), from",
-                       "single-family rate is not adjusted here. [verified]", "ITE general office.")),
+                       "(220) from one. [verified]", "ITE general office.")),
     scenario_param("near_rail", 1, "1", "inference",
                    src(NCHRP_758, "For office near rail in D.C., the low end gives", NCHRP_TAG,
                        "The rail context, so the _rail factors.")),
