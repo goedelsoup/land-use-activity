@@ -1,0 +1,23 @@
+class: parameter
+label: "ITE average-rate method r_520_weekday_daily"
+description: |
+  Average weekday rate for LU 520 elementary school, a parameter of the [ITE average-rate
+  method](../model/ite-average-rate-method.yml): 2.27 vehicle trip ends per student. [verified]
+  Source: [ITE 520 pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), PDF pp. 35 and 40. ITE gives no fitted curve, so the average
+  rate is the only estimator. [verified] See the
+  [rate](../trip-generation-rate/ite-520-weekday-daily.yml).
+properties:
+  symbol: "r_520_weekday_daily"
+  value: 2.27
+  unit: "vehicle trip ends per student"
+  distribution: point
+  basis: derived
+  segment: "LU 520, General Urban/Suburban, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

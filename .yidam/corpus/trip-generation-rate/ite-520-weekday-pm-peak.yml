@@ -1,0 +1,55 @@
+class: trip-generation-rate
+label: ITE 520 elementary school — 0.16 weekday PM peak-hour vehicle trip ends per student, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for an elementary school in the weekday peak hour of
+  adjacent street traffic, one hour between 4 and 6 p.m., is 0.16 vehicle trip ends per
+  student, General Urban/Suburban. It comes from 47 studies averaging 576 students, with rates
+  from 0.05 to 0.44, a standard deviation of 0.10, and 46% of trips entering. No fitted curve
+  is given. [verified] Source: [ITE 520
+  pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), PDF pp. 37 and 42.
+  Palm Beach County gives 520 as 0.16 in the PM peak hour with 46/54, the same figure and
+  split. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The same pages give the PM peak hour of the generator, the school's own busiest afternoon
+  hour, as 0.45 from 54 studies. [verified] The street-peak hour carries about a third of
+  that, so most dismissal traffic has gone by 4 p.m. [inference] See [the Redmond
+  finding](../finding/redmond-schools-afternoon-peak-before-four.yml), where one counted
+  school's driveways carried 2.8 times as many trips between 3 and 4 as in the busier street
+  hour. The generator hour has no node of its own here: the rate class has one
+  generator-peak-hour period for both the AM and PM generator hours. [inference]
+  The standard deviation is about three fifths of the average, the widest of the school's
+  rates, and the highest rate is nearly nine times the lowest. Schools that let out later
+  would fall inside the hour. [inference]
+  This hour is about 7% of the [weekday rate](ite-520-weekday-daily.yml) and about a fifth of
+  the [AM street-peak rate](ite-520-weekday-am-peak.yml). Unlike housing, the direction does
+  not turn over: the split is near even at both peaks, 54% entering in the AM and 46% in the
+  PM, because each drop-off or pick-up both enters and leaves within the hour. [inference]
+  The land use's sites were surveyed in fifteen U.S. states and British Columbia. [verified]
+  The pages do not say which sites are behind which rate, so the link to the United States
+  below is for most of them, not all. [inference]
+properties:
+  rate_value: 0.16
+  rate_unit: vehicle trip ends per student
+  period: weekday-pm-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 47
+  standing: verified
+links:
+  - target: ../land-use/elementary-school.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: msad51-2025-ite-11-lu520-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

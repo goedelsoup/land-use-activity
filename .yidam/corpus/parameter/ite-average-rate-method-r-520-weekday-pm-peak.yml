@@ -1,0 +1,23 @@
+class: parameter
+label: "ITE average-rate method r_520_weekday_pm_peak"
+description: |
+  Average weekday PM peak-hour rate for LU 520 elementary school, a parameter of the [ITE average-rate
+  method](../model/ite-average-rate-method.yml): 0.16 vehicle trip ends per student. [verified]
+  Source: [ITE 520 pages](../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md), PDF pp. 37 and 42. ITE gives no fitted curve, so the average
+  rate is the only estimator. [verified] See the
+  [rate](../trip-generation-rate/ite-520-weekday-pm-peak.yml).
+properties:
+  symbol: "r_520_weekday_pm_peak"
+  value: 0.16
+  unit: "vehicle trip ends per student"
+  distribution: point
+  basis: derived
+  segment: "LU 520, General Urban/Suburban, weekday peak hour of adjacent street traffic 4–6 p.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/msad51-2025-ite-11-lu520-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
