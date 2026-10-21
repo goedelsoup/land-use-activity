@@ -24,9 +24,10 @@ description: |
   in the evening. [inference] The curve's slope is just under one, so larger subdivisions
   generate slightly fewer PM trips per house than the average rate implies. [inference]
   The trip ends count vehicles at the subdivision's access points, not people. [inference]
-  The sites are from ITE's database, whose land-use pages in this corpus cover mostly U.S.
-  states. The screenshots do not list the sites' locations, so the link to the United States
-  below is an approximation. [inference]
+  The sites were surveyed from the 1980s to the 2010s in Ontario and 22 U.S. states.
+  [verified] Source: [ITE 210 description](../../catalog/whitestown-2025-ite-11-description-pages.md),
+  p. 218. The page does not say which sites are behind which rate, so the link to the United
+  States below is for most of them, not all. [inference]
 properties:
   rate_value: 0.94
   rate_unit: vehicle trip ends per dwelling unit
@@ -49,6 +50,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
