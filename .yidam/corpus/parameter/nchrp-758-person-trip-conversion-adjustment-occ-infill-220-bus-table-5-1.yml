@@ -1,0 +1,27 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion Occ_infill_220_bus (Table 5.1)"
+description: |
+  PM-peak vehicle occupancy at residential (220) infill sites near high-frequency bus, from
+  the MWCOG household travel survey, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml), in the Table 5.1 set:
+  1.32 persons per vehicle. The table prints 1.32, in its "Residential Case Study Sites (ITE
+  LUC 220)" rows. [verified] Source: [NCHRP
+  758](../../catalog/nchrp-758-2013-infill-trip-generation.md), Table 5.1, p. 32.
+properties:
+  symbol: "Occ_infill_220_bus"
+  parameter_set: "Table 5.1"
+  value: 1.32
+  unit: "persons per vehicle"
+  distribution: point
+  basis: derived
+  segment: "PM peak hour, near high-frequency bus, Table 5.1, MWCOG household travel survey, Washington D.C."
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+    relationship: estimated-by
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
