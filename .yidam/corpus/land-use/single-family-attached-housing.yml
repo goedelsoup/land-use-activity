@@ -4,9 +4,14 @@ description: |
   Single-family homes that share walls with their neighbours, counted in dwelling units. ITE's
   11th edition gives its vehicle statistics under "All Sites", with no rail-transit split,
   unlike the multifamily codes. [verified] Source: [ITE 215
-  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md). Which
-  buildings ITE counts as 215 rather than 210 or 220 is [open]: no ITE description page for
-  215 has been read. The vehicle rates are in the [PM peak-hour
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md). ITE counts
+  any single-family unit that shares a wall with an adjoining unit, "whether the walls are for
+  living space, a vehicle garage, or storage space". Its database holds duplexes, two units
+  side by side, and townhouses or rowhouses, three or more in a row, each unit with its own
+  outside entrance. [verified] Source: [ITE 215 description](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 3, p. 237.
+  So the line against 220 is the outside entrance to each unit, and against 210 the shared
+  wall. [inference] The page does not say where a stacked townhouse, one unit above another,
+  falls. [open] The vehicle rates are in the [PM peak-hour
   rate](../trip-generation-rate/ite-215-weekday-pm-peak.yml).
   It is where the home activities of a day happen, as for detached and multifamily housing.
   [inference] Its neighbours in the code list are [single-family
@@ -21,6 +26,8 @@ links:
     relationship: hosts
     claim_tag: inference
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

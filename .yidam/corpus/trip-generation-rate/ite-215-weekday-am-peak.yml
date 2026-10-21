@@ -4,18 +4,25 @@ description: |
   The ITE 11th-edition average rate for single-family attached housing in the weekday peak hour of adjacent street traffic,
   one hour between 7 and 9 a.m., is 0.48 vehicle trip ends per dwelling unit, General
   Urban/Suburban. It comes from 46 studies averaging 135 dwelling units, with rates from 0.12
-  to 0.74, a standard deviation of 0.14, and 25% of trips entering. The fitted curve is T =
+  to 0.74, a standard deviation of 0.14, and 25% of trips entering in the web app. The fitted curve is T =
   0.52(X) − 5.70, R² 0.92. [verified] Source: [ITE 215
   statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 20.
-  No second source for 215 has been read.
+  The printed page gives the same studies, average size, rate, range, standard deviation and
+  curve, but a directional split of 31% entering and 69% exiting. [verified] Source: [ITE 215
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 3, p. 239. The web app's own totals fit its 25%: 5 of 21 trips in. So
+  the two disagree in the source, not in the reading. [inference] Which split is ITE's
+  current one, and why they differ, is [open].
   At the average site the curve gives about 0.48 per unit, the average rate. [inference] The
-  PM street-peak rate, 0.57, is about a fifth higher, and the direction turns over: a quarter
-  in at the AM peak, three fifths in at the PM. See the [PM rate](ite-215-weekday-pm-peak.yml).
+  PM street-peak rate, 0.57, is about a fifth higher, and the direction turns over: about a
+  quarter to a third in at the AM peak, a little under or over three fifths in at the PM,
+  depending on the source. See the [PM rate](ite-215-weekday-pm-peak.yml).
   [inference] The AM hour is about 7% of the weekday rate of 7.20, from 46 studies against
   22. [inference] Per unit, the AM rates of the four housing codes fall in the same order as
   the PM ones: detached 0.70, attached 0.48, low-rise 0.40, mid-rise 0.37. [inference]
-  The screenshots do not list the sites' locations, so the link to the United States below
-  is an approximation. [inference]
+  The description page lists sites in thirteen U.S. states, British Columbia and Ontario,
+  surveyed from the 1980s to the 2010s. [verified] Source: [ITE 215
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 3, p. 237. It does not say which sites are behind which rate, so the
+  link to the United States below is for most of them, not all. [inference]
 properties:
   rate_value: 0.48
   rate_unit: vehicle trip ends per dwelling unit
@@ -37,6 +44,8 @@ links:
     relationship: measured-in
     claim_tag: inference
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
