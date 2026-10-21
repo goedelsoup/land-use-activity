@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "5e34b759e49c800c6ac6c6368620ee366772e6c3",
+  "corpus_commit": "9347c228dbd57a84afacc902a89c7b6dcda081da",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -1138,6 +1138,24 @@
                 "node": "parameter/ite-average-rate-method-r-210-weekday-daily.yml",
                 "span": "value: 9.43",
                 "tier_span": "dwelling unit. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "williston-2025",
+          "label": "williston-2025-ite-11-lu110-pages",
+          "parameters": [
+            {
+              "name": "r_110_weekday_pm_peak",
+              "symbol": "r_110_weekday_pm_peak",
+              "value": 0.65,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-110-weekday-pm-peak.yml",
+                "span": "value: 0.65",
+                "tier_span": "[verified]"
               }
             }
           ]
