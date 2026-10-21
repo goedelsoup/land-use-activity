@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 8d71f1c8470c2e2b7222c1455224b939aedc1dd34cfeb8c1d0462b64df2e8c16
+input_state: ddbdd1cee203a3641b4d36fb3fa92eaa7ece103bd472e968e88473a530bf1448
 input:
-  commit: 3b0df87c36c98a69da5846caa65742180952770d
+  commit: e5d03148311c32875b6f79a9f7f4b91884c3ef03
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -51,7 +51,7 @@ input:
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
     sha256: 8117f1859b598a0b9e94bb7c7734a98f87e2527e73fdba518b79576046d44518
   - path: .yidam/corpus/model/ite-average-rate-method.yml
-    sha256: 42f6844e3669946753edf4fbacb34dad1a8092c0f514909f952b5cad57463bf6
+    sha256: ae5db806702cf591f3d7f8ef26420076769cfced24cadb41341aef73baad1962
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
     sha256: 29d56e99be2afc09f887fb3c241ee236bf540ef71c727d54444cfece888b4795
   - path: .yidam/corpus/model/nchrp-758-person-trip-conversion-adjustment.yml
@@ -304,6 +304,8 @@ input:
     sha256: cc6a0944e68815e7beb064ce319d8d8dbd34944ba2f4cd006fff84aa648de548
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-140-weekday-am-peak.yml
     sha256: 68d09e5ef961b31b3acbd855231b864c4fce66c2459229de80d7cb6e0cf4777d
+  - path: .yidam/corpus/parameter/ite-average-rate-method-r-140-weekday-daily.yml
+    sha256: 32f4c9c871d5bb957e015c192bdf274f026088af2288e73063b28fb15a37b2eb
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-140-weekday-pm-peak.yml
     sha256: 7b3be932dcd40d388174bddf955f1cf5546d44d526d419440b79a74d6e5f6a3b
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-210-weekday-am-peak.yml
@@ -314,14 +316,20 @@ input:
     sha256: 04bed1413924675f7a0148f103f00606f1386c47963d91adc4e8104076541380
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-215-weekday-am-peak.yml
     sha256: a47f1526c335d3de3e2d55947e430630efd7035546e96f21aa1c2fb4a7973c7c
+  - path: .yidam/corpus/parameter/ite-average-rate-method-r-215-weekday-daily.yml
+    sha256: f0bee53d2d08401f46ed6d2ec8da339e64c2dfe67f8b9cc873f0bb94709842fa
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-215-weekday-pm-peak.yml
     sha256: c2c4406a33f25f3a69c6e389a351bc83292717761a1be5e90836cba9f5496d66
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-220-weekday-am-peak.yml
     sha256: 67a3ab17841ae9fa614478debd4f24c34664555358ea78d5e662b8212f7bcbe8
+  - path: .yidam/corpus/parameter/ite-average-rate-method-r-220-weekday-daily.yml
+    sha256: 2f746abca988650b8dd4bed0e4dee62d2d132fe224aaba0883162591289af7d6
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-220-weekday-pm-peak.yml
     sha256: 64ab11dd42705c400d98b1131ab38137260510542429fd1e32657e7e256083e4
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-221-weekday-am-peak.yml
     sha256: 2533aebe2de244b995ad44a5f49873d8befa9bc1ce40634cb2e181f5866dbba0
+  - path: .yidam/corpus/parameter/ite-average-rate-method-r-221-weekday-daily.yml
+    sha256: 8e0ecce0dbf7a0ea8dea523c0d2f62d8e55543ca50e27db48f6cb6c30f587a25
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml
     sha256: 9b5672007df07a0364309dc261ef8cf13d3d1fb5af4b94847252e881fd2678dc
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-520-weekday-am-peak.yml
@@ -332,6 +340,8 @@ input:
     sha256: aef2f052b1018d771dd6df46b63dac1678629772bb3a1bb44d24d504655a22c5
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-945-weekday-am-peak.yml
     sha256: 9e1184d92f62aa34d9af291a61e806f2f3d1b3cbbd733d1e531ae1fb8390e7aa
+  - path: .yidam/corpus/parameter/ite-average-rate-method-r-945-weekday-daily.yml
+    sha256: d32a467996348c8d9f0923f48ac26f457d5d4d52879bf6ca9ab0cc602719d936
   - path: .yidam/corpus/parameter/ite-average-rate-method-r-945-weekday-pm-peak.yml
     sha256: 4ecc4c715e644832b33cf1fba0b07b2d7ea30c8a94ae7b5df6f47613e6ee0283
   - path: .yidam/corpus/parameter/nchrp-684-internal-capture-estimator-ite-suburban-non-auto-share.yml
@@ -892,12 +902,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: 49a284763134193ff3299b0dabca56d53dcb5b8b4fcdeeb0db656e16fb458104
+  resolved_graph_sha256: 2c23aa8cac16458adc5c932e93eac0b7e6f98bdb171d9e12e28b56b7fec64d07
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 88a8162b071d513339dd83b1b01e4e5431a4fb99c48142fbfda23aa27bbba1ed
+  sha256: 7385eeb66b6bc08c32339c01148e5dd27ece474d6257cecc13669aa83d253490
 - path: .yidam/computed/engine-pack.json
-  sha256: e47f65306beb232130ecfca8087d50e2d90e220e71c2dc93a5485a08b6b91f11
+  sha256: cf650aa795ec22612f274fdc4190c153ce9b1cbf8213871b5ea1887f78508b22
