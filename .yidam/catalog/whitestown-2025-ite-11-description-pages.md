@@ -1,6 +1,6 @@
 ---
 name: "ITE Trip Generation Manual land use description pages — reproduced in a Whitestown, Indiana trip generation appendix"
-description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 140 Manufacturing, LU 220 Multifamily Housing (Low-Rise) and LU 820 Shopping Center (>150k)."
+description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 140 Manufacturing, LU 210 Single-Family Detached Housing, LU 220 Multifamily Housing (Low-Rise) and LU 820 Shopping Center (>150k)."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -78,9 +78,25 @@ page in brackets:
   "in the 1980s, the 1990s, the 2000s, the 2010s, and the 2020s" in British Columbia,
   Ontario and 19 U.S. states, Delaware, Florida, Indiana, Texas and Washington among them. It
   lists 40 source numbers.
-- **Also held, not drawn on here:** the description pages for 110, 210, 215, 532 and
-  710; EMCS's land-use density table [3], giving, for example, 6.3 thousand sq ft of 820 and
-  7.8 of 140 per acre; and its zone-by-zone trip summaries [17–18]. Those are the
+- **LU 210 Single-Family Detached Housing**, read 2026-10-21 [p. 218 (7)], footer "Trip
+  Generation Manual 11th Edition • Volume 3". "A single-family detached housing site
+  includes any single-family detached home on an individual lot. A typical site surveyed is
+  a suburban subdivision." Under "Specialized Land Use": "A patio home is a detached housing
+  unit that is located on a small lot with little (or no) front or back yard." "The three
+  patio home sites total 299 dwelling units with overall weighted average trip generation
+  rates of 5.35 vehicle trips per dwelling unit for weekday, 0.26 for the AM adjacent street
+  peak hour, and 0.47 for the PM adjacent street peak hour. These patio home rates based on a
+  small sample of sites are lower than those for single-family detached housing (Land Use
+  210), lower than those for single-family attached housing (Land Use 251), and higher than
+  those for senior adult housing -- single-family (Land Use 251)." The code 251 is printed
+  for both. Additional data: "For 30 of the study sites, data on the number of residents and
+  number of household vehicles are available. The overall averages for the 30 sites are 3.6
+  residents per dwelling unit and 1.5 vehicles per dwelling unit." The sites were surveyed
+  "in the 1980s, the 1990s, the 2000s, and the 2010s" in Ontario and 22 U.S. states, from
+  Arizona to West Virginia. It lists 52 source numbers.
+- **Also held, not drawn on here:** the description pages for 110, 215, 532 and 710;
+  EMCS's land-use density table [3], giving, for example, 6.3 thousand sq ft of 820 and 7.8
+  of 140 per acre; and its zone-by-zone trip summaries [17–18]. Those are the
   consultant's assumptions for one town, not ITE data.
 
 **Redistribution.** The ITE pages are copyright material reproduced in a public document. No
