@@ -1,6 +1,6 @@
 ---
 name: "ITE Trip Generation Manual land use description pages — reproduced in a Whitestown, Indiana trip generation appendix"
-description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 140 Manufacturing and LU 820 Shopping Center (>150k)."
+description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 140 Manufacturing, LU 220 Multifamily Housing (Low-Rise) and LU 820 Shopping Center (>150k)."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -56,7 +56,29 @@ page in brackets:
   source numbers are listed.
 - **Not held:** the rate pages and data plots for any land use. The appendix carries
   description pages only.
-- **Also held, not drawn on here:** the description pages for 110, 210, 215, 220, 532 and
+- **LU 220 Multifamily Housing (Low-Rise)**, read 2026-10-21 [pp. 252–253 (9–10)], footers
+  "Trip Generation Manual 11th Edition • Volume 3" and "General Urban/Suburban and Rural
+  (Land Uses 000–399)". "Low-rise multifamily housing includes apartments, townhouses, and
+  condominiums located within the same building with at least three other dwelling units and
+  that have two or three floors (levels). Various configurations fit this description,
+  including walkup apartment, mansion apartment, and stacked townhouse." The page then
+  describes four: the walkup apartment, the mansion apartment ("several apartments within
+  what appears to be a single-family dwelling unit"), the fourplex ("a single two-story
+  structure with two matching dwelling units on the ground and second floors"), and the
+  stacked townhouse: "unlike a townhouse dwelling unit that only shares walls with an
+  adjoining unit, the stacked townhouse units share both floors and walls. Access to the
+  individual units is typically internal to the structure and provided through a central
+  entry and stairway." Related uses are 221 mid-rise, 222 high-rise, 223 affordable housing
+  and 225 off-campus student apartment (low-rise). Subcategories: "(1) not close to rail
+  transit and (2) close to rail transit. A site is considered close to rail transit if the
+  walking distance between the residential site entrance and the closest rail transit
+  station entrance is ½ mile or less." Additional data: 2.72 residents per occupied dwelling
+  unit at the three sites with both counts (the sentence is printed twice), and 96.2 percent
+  of dwelling units occupied at the two sites with both counts. The sites were surveyed
+  "in the 1980s, the 1990s, the 2000s, the 2010s, and the 2020s" in British Columbia,
+  Ontario and 19 U.S. states, Delaware, Florida, Indiana, Texas and Washington among them. It
+  lists 40 source numbers.
+- **Also held, not drawn on here:** the description pages for 110, 210, 215, 532 and
   710; EMCS's land-use density table [3], giving, for example, 6.3 thousand sq ft of 820 and
   7.8 of 140 per acre; and its zone-by-zone trip summaries [17–18]. Those are the
   consultant's assumptions for one town, not ITE data.
