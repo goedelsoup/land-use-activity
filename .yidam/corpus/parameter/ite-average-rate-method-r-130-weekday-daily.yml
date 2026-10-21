@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method r_130_weekday_daily"
+description: |
+  Average weekday rate for LU 130 industrial park, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 3.37 vehicle trip ends per 1,000 sq ft gross floor area. [verified]
+  Source: [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 48. The fitted curve is Ln(T) = 0.52 Ln(X) + 4.45, R² 0.58. [verified] See the
+  [rate](../trip-generation-rate/ite-130-weekday-daily.yml).
+properties:
+  symbol: "r_130_weekday_daily"
+  value: 3.37
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 130, General Urban/Suburban, per 1,000 sq ft GFA, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

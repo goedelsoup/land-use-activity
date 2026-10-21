@@ -40,6 +40,8 @@ links:
     relationship: applies
   - target: ../trip-generation-rate/ite-945-weekday-pm-peak.yml
     relationship: applies
+  - target: ../trip-generation-rate/ite-710-weekday-am-peak.yml
+    relationship: applies
   - target: ../trip-generation-rate/ite-710-weekday-pm-peak.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
@@ -49,6 +51,10 @@ links:
   - target: ../trip-generation-rate/ite-520-weekday-pm-peak.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-520-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-130-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-130-weekday-am-peak.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-140-weekday-am-peak.yml
     relationship: applies

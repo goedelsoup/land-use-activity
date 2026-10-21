@@ -1,0 +1,49 @@
+class: trip-generation-rate
+label: ITE 710 general office — 1.52 weekday AM peak-hour vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average rate for a general office building in the weekday peak hour of
+  adjacent street traffic, one hour between 7 and 9 a.m., is 1.52 vehicle trip ends per 1,000
+  sq ft gross floor area, General Urban/Suburban. It comes from 221 studies with an average
+  size of 201 (1,000 sq ft GFA), rates from 0.32 to 4.93 and a standard deviation of 0.58;
+  88% of the trips enter. [verified] Source: [ITE 710
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 4, p. 709.
+  Palm Beach County's 2022 table gives the same 1.52 for offices of 10k–250k sq ft.
+  [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The fitted curve was not read. [open]
+  The PM page gives 1.44 from 232 studies with 17% entering. [verified] See the [PM
+  rate](ite-710-weekday-pm-peak.yml). The morning hour is the more one-sided of the two, 88%
+  entering against 83% exiting, which fits arrivals at an office being more concentrated
+  than departures. [inference]
+  The description page gives 1.3 persons per vehicle trip at 7–9 a.m. at the 23 General
+  Urban/Suburban sites with person-trip counts. [verified] Same source, Vol. 4, p. 708. So
+  this rate is roughly 2.0 person trip ends per 1,000 sq ft, but only if those 23 sites are
+  typical of the 221. [inference]
+  The sites were surveyed in 22 U.S. states and two Canadian provinces, so `measured-in` the
+  United States is for most of them, not all. [inference]
+properties:
+  rate_value: 1.52
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 221
+  standing: verified
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: montgomery-2024-ite-11-lu710-page-reproduction
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

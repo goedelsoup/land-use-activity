@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method r_130_weekday_am_peak"
+description: |
+  Average weekday AM peak-hour rate for LU 130 industrial park, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.34 vehicle trip ends per 1,000 sq ft gross floor area in the peak hour of adjacent street traffic between 7 and 9 a.m.. [verified]
+  Source: [ITE 130 pages](../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md), p. 49. No fitted curve is given. [verified] See the
+  [rate](../trip-generation-rate/ite-130-weekday-am-peak.yml).
+properties:
+  symbol: "r_130_weekday_am_peak"
+  value: 0.34
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 130, General Urban/Suburban, per 1,000 sq ft GFA, weekday peak hour of adjacent street traffic 7–9 a.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
