@@ -10,7 +10,10 @@ description: |
   rates from 0.26 to 6.20 and a standard deviation of 0.60; 17% of the trips enter. The AM
   page has 221 studies.
   [verified] Source: [ITE 710 pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md),
-  Vol. 4, pp. 709–710.
+  Vol. 4, pp. 710–711. The fitted curve is Ln(T) = 0.83 Ln(X) + 1.29, R² 0.77. [verified]
+  Source: [ITE 710 pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), Vol. 4, p. 711.
+  The weekday daily rate is 10.84, from 59 studies; see the [daily
+  rate](ite-710-weekday-daily.yml). [verified] Same source, p. 709.
   The AM peak rate is higher than the PM, which fits arrivals at an office being more
   concentrated than departures. [inference]
   The sites were surveyed from the 1980s to the 2020s in Alberta, Ontario and 22 U.S.
@@ -43,6 +46,8 @@ links:
   - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
