@@ -1,0 +1,83 @@
+class: model
+label: ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban)
+description: |
+  A land use's weekday vehicle trip ends are spread over the 24 clock hours by the share of
+  them that ITE counted at the driveways of that land use's sites in each hour. ITE gives the
+  shares, by land use and setting, as a percent of 24-hour vehicle trips, for the total and
+  for entering and exiting trips apart. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). The shares
+  held here are the weekday General Urban/Suburban totals for four housing uses, all 24 hours
+  each: [210](../trip-generation-rate/ite-210-weekday-daily.yml) and
+  [215](../trip-generation-rate/ite-215-weekday-daily.yml) from 7 data sites, and
+  [220](../trip-generation-rate/ite-220-weekday-daily.yml) and
+  [221](../trip-generation-rate/ite-221-weekday-daily.yml), both "Not Close to Rail Transit",
+  from 6. [verified] Same source. ITE has no sheet for Industrial Park (130), so this model
+  gives no shape for it; see the [industrial park](../land-use/industrial-park.yml). [verified]
+  Same source.
+  Unlike the [NTS start-time distribution](nts-2025-weekday-start-time-distribution.yml), these
+  are vehicle trip ends at a land use, counted where an ITE daily rate is counted, and from
+  US sites. So they need neither the purpose assumption nor the person-to-vehicle step that
+  the NTS shares need before they can spread an ITE rate. [inference] They rest on 6 or 7
+  sites each, against 11 to 192 behind the rates they would spread, and the sheets do not say
+  which sites were counted or when. [verified] Same source, and the rate nodes. So the
+  shape is that of a few sites. [inference]
+  Each share is a computed fraction the sheet displays to one decimal of a percent. Rounded
+  so, the 24 totals sum to 100.2 for 210 and 220, 99.9 for 215 and 100.0 for 221. [verified]
+  Same source. An engine that needs each day to sum to exactly 100 must rescale. [inference]
+  The two-decimal fractions are in the workbook, not in this corpus. [verified]
+  All four have their busiest hour in the afternoon, entering, and their morning hour
+  mostly exiting. The busiest clock hour is 4:00–5:00 PM for 210 (8.9%) and 5:00–6:00 PM for
+  215, 220 and 221 (9.4 to 9.5%). In the morning it is 7:00–8:00 AM for all four, at 6.5 to
+  8.6%, and 8:00–9:00 AM carries 5.8 to 7.8%. [verified] Same source.
+  Set against the NTS all-purpose start-time shares for England, 6.1% at 07:00 and 12.9% at
+  08:00, the four sheets put more in 7:00–8:00 AM and roughly half as much in 8:00–9:00 AM.
+  [inference] This is arithmetic on the two models' parameters. The NTS model already holds
+  that its shares would overstate the 08:00 hour of an ITE vehicle-trip rate. These sheets
+  are a measure of that hour from vehicle counts at US housing. [inference]
+  **Which clock hour a peak-hour rate belongs to.** ITE's AM and PM peak-hour rates are for
+  the peak hour of adjacent street traffic, "one hour between 7 and 9 a.m." and "one hour
+  between 4 and 6 p.m.", not a clock hour. [verified] Source: the rate nodes, e.g. the [LU
+  210 AM rate](../trip-generation-rate/ite-210-weekday-am-peak.yml). The sheets' busiest
+  hour-long window between 7 and 9 a.m. starts at 7:15 AM for 210, 215 and 221 and at 7:30
+  AM for 220. Between 4 and 6 p.m. it starts at 4:00 PM for 210, 5:00 PM for 215 and 221 and
+  4:45 PM for 220. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). So no
+  single clock hour is the street-peak hour. For an engine that runs in clock hours, the
+  nearest is the busier clock hour inside each window: 7:00–8:00 AM for all four, and
+  5:00–6:00 PM except for 210, where it is 4:00–5:00 PM. [inference] The street's peak hour
+  is the street's, and these sheets do not give it. Whether it falls in the site's busiest
+  window is [open].
+  On the daily rates, those clock hours give 0.88 (210), 1.19 (215), 1.10 (220) and 1.06
+  (221) times the AM peak-hour rate, and 0.89, 1.19, 1.26 and 1.09 times the PM. [inference]
+  This is arithmetic: the daily rate times the hour's share, over the peak-hour rate, with
+  the rates of the [ITE average-rate method](ite-average-rate-method.yml). The two rest on
+  different sites, so a ratio near 1 does not show that the hours match. [inference]
+properties:
+  model_family: time-of-day-distribution
+  formulation: |
+    VehicleTrips(u, h) = DailyVehicleTrips(u) × s(u, h) / 100 [inference]
+    s(u, h) is the percent of land use u's 24-hour weekday vehicle trips that ITE counted at
+    the driveways in clock hour h, General Urban/Suburban. [verified] DailyVehicleTrips(u) is
+    the ITE weekday rate times the site's size. T = r × X × s / 100 is what a share of
+    24-hour trips means. [inference]
+    The sheets give the share of entering and of exiting trips as well. Those are not held as
+    parameters here. [verified]
+links:
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: predicts
+  - target: ../trip-generation-rate/ite-210-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-215-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-220-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-221-weekday-daily.yml
+    relationship: applies
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

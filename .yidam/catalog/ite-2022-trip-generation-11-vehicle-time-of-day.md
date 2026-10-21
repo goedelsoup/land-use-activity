@@ -1,6 +1,6 @@
 ---
 name: "ITE (2022) — Trip Generation Manual 11th edition, vehicle time-of-day distribution appendix"
-description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 221, 520, 525, 710 and 820, General Urban/Suburban."
+description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 215, 220, 221, 520, 525, 710 and 820, General Urban/Suburban."
 type: dataset
 obtained: true
 retrieved: 2026-10-20
@@ -214,6 +214,79 @@ of 24-hour vehicle trips, read the same way.
   Every hour from 8:00 PM to 5:00 AM is 0.1 or less. The largest window total is 7:00 - 8:00
   AM (22.4); in the afternoon, 2:45 - 3:45 PM (18.4; 10.9 entering, 26.1 exiting) matches, to one decimal, the
   3:00 - 4:00 PM clock hour.
+
+Read again 2026-10-21 for every clock hour of the four housing uses, all weekday, General
+Urban/Suburban. Values are total / entering / exiting, percent of 24-hour vehicle trips, each
+cell's computed fraction rounded to one decimal as the sheet displays it. Rounded so, the
+24 totals sum to 100.2 for 210 and 220, 99.9 for 215 and 100.0 for 221.
+- **LU 210, the hours not listed above:** 1:00 - 2:00 AM 0.2 / 0.2 / 0.1; 2:00 - 3:00 AM 0.2 / 0.3 / 0.1; 3:00 - 4:00 AM 0.2 / 0.2 / 0.2; 4:00 - 5:00 AM 0.6 / 0.3 / 0.8; 5:00 - 6:00 AM 1.2 / 0.5 / 2.0; 9:00 - 10:00 AM 4.6 / 3.3 / 5.8; 11:00 - 12:00 PM 5.3 / 5.4 / 5.1; 1:00 - 2:00 PM 6.1 / 6.1 / 6.0; 6:00 - 7:00 PM 7.2 / 8.5 / 5.9; 8:00 - 9:00 PM 4.6 / 6.1 / 3.1; 10:00 - 11:00 PM 1.6 / 2.1 / 1.0; 11:00 - 12:00 AM 1.0 / 1.3 / 0.6.
+- **LU 221, Not Close to Rail transit, the hours not listed above:** 1:00 - 2:00 AM 0.4 / 0.6 / 0.3; 2:00 - 3:00 AM 0.2 / 0.3 / 0.1; 3:00 - 4:00 AM 0.2 / 0.2 / 0.2; 4:00 - 5:00 AM 0.3 / 0.1 / 0.5; 5:00 - 6:00 AM 1.2 / 0.4 / 2.0; 9:00 - 10:00 AM 4.5 / 2.2 / 6.9; 11:00 - 12:00 PM 3.7 / 3.4 / 4.0; 1:00 - 2:00 PM 4.4 / 4.4 / 4.4; 8:00 - 9:00 PM 5.4 / 7.7 / 3.1; 10:00 - 11:00 PM 2.6 / 3.7 / 1.6; 11:00 - 12:00 AM 1.4 / 2.1 / 0.8.
+- **LU 215 Single-Family Attached Housing**, weekday, 7 data sites. One column, no
+  subcategory:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.5 | 0.7 | 0.3 |
+  | 1:00 - 2:00 AM | 0.2 | 0.4 | 0.1 |
+  | 2:00 - 3:00 AM | 0.3 | 0.2 | 0.3 |
+  | 3:00 - 4:00 AM | 0.3 | 0.3 | 0.4 |
+  | 4:00 - 5:00 AM | 0.7 | 0.4 | 1.0 |
+  | 5:00 - 6:00 AM | 1.4 | 0.1 | 2.6 |
+  | 6:00 - 7:00 AM | 3.5 | 1.1 | 5.8 |
+  | 7:00 - 8:00 AM | 7.9 | 2.7 | 13.2 |
+  | 8:00 - 9:00 AM | 6.6 | 3.8 | 9.3 |
+  | 9:00 - 10:00 AM | 5.3 | 3.7 | 6.9 |
+  | 10:00 - 11:00 AM | 4.1 | 4.0 | 4.3 |
+  | 11:00 - 12:00 PM | 5.3 | 4.8 | 5.7 |
+  | 12:00 - 1:00 PM | 5.2 | 5.4 | 5.1 |
+  | 1:00 - 2:00 PM | 4.7 | 4.5 | 4.8 |
+  | 2:00 - 3:00 PM | 5.8 | 5.5 | 6.0 |
+  | 3:00 - 4:00 PM | 6.5 | 8.2 | 4.8 |
+  | 4:00 - 5:00 PM | 7.5 | 9.8 | 5.1 |
+  | 5:00 - 6:00 PM | 9.4 | 12.1 | 6.8 |
+  | 6:00 - 7:00 PM | 8.2 | 9.8 | 6.6 |
+  | 7:00 - 8:00 PM | 5.9 | 7.3 | 4.5 |
+  | 8:00 - 9:00 PM | 4.7 | 5.9 | 3.5 |
+  | 9:00 - 10:00 PM | 3.0 | 4.8 | 1.3 |
+  | 10:00 - 11:00 PM | 2.0 | 3.0 | 1.1 |
+  | 11:00 - 12:00 AM | 0.9 | 1.5 | 0.4 |
+
+  The largest window total is 5:15 - 6:15 PM (9.6; 11.8 entering, 7.4 exiting); the largest
+  morning window is 7:15 - 8:15 AM (8.2; 3.0, 13.4).
+- **LU 220 Multifamily Housing (Low-Rise)**. Two columns, both General Urban/Suburban,
+  weekday: "Not Close to Rail Transit", 6 data sites, and "Close to Rail Transit", 1 data
+  site. Not Close to Rail Transit:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.7 | 0.9 | 0.4 |
+  | 1:00 - 2:00 AM | 0.4 | 0.5 | 0.3 |
+  | 2:00 - 3:00 AM | 0.4 | 0.4 | 0.4 |
+  | 3:00 - 4:00 AM | 0.4 | 0.4 | 0.3 |
+  | 4:00 - 5:00 AM | 0.9 | 0.3 | 1.4 |
+  | 5:00 - 6:00 AM | 1.6 | 0.5 | 2.6 |
+  | 6:00 - 7:00 AM | 4.2 | 1.4 | 6.9 |
+  | 7:00 - 8:00 AM | 6.5 | 2.0 | 10.8 |
+  | 8:00 - 9:00 AM | 5.8 | 3.1 | 8.5 |
+  | 9:00 - 10:00 AM | 3.9 | 2.9 | 4.9 |
+  | 10:00 - 11:00 AM | 3.6 | 2.4 | 4.8 |
+  | 11:00 - 12:00 PM | 4.3 | 3.8 | 4.7 |
+  | 12:00 - 1:00 PM | 4.3 | 4.5 | 4.1 |
+  | 1:00 - 2:00 PM | 4.2 | 4.0 | 4.4 |
+  | 2:00 - 3:00 PM | 5.2 | 5.6 | 4.9 |
+  | 3:00 - 4:00 PM | 6.1 | 6.9 | 5.3 |
+  | 4:00 - 5:00 PM | 7.9 | 10.1 | 5.6 |
+  | 5:00 - 6:00 PM | 9.5 | 11.4 | 7.6 |
+  | 6:00 - 7:00 PM | 8.2 | 9.7 | 6.7 |
+  | 7:00 - 8:00 PM | 6.4 | 8.1 | 4.7 |
+  | 8:00 - 9:00 PM | 5.9 | 7.7 | 4.2 |
+  | 9:00 - 10:00 PM | 4.4 | 6.0 | 2.7 |
+  | 10:00 - 11:00 PM | 3.5 | 4.7 | 2.4 |
+  | 11:00 - 12:00 AM | 1.9 | 2.5 | 1.4 |
+
+  The largest window total is 4:45 - 5:45 PM (9.7; 12.0 entering, 7.4 exiting); the largest
+  morning window is 7:30 - 8:30 AM (6.7; 2.9, 10.4). The one-site Close to Rail Transit
+  column is not read here.
 
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.

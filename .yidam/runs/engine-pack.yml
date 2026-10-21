@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 36fa8971c54c005a4ca8eae60e344c6dfa38728e119b054864c3efea1cb82346
+input_state: f51678c4ad4e2bf8bef3c293bdb2b9c5a4efddb532ffaf03b76bfb9d62f48040
 input:
-  commit: 74eee76a8ba9229c5b3a4767a7f904c59f0b3fb2
+  commit: ff29b7d14b1b9d9f91e95289bbba17f35c0a76e8
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -50,6 +50,8 @@ input:
     sha256: 08a1063cb49e5c72ff3fbb9a7ead5ca66ead445ed6d231a99f476ca3bb3130cb
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
     sha256: 8117f1859b598a0b9e94bb7c7734a98f87e2527e73fdba518b79576046d44518
+  - path: .yidam/corpus/model/ite-2022-weekday-vehicle-time-of-day.yml
+    sha256: e714e310f0e1b11458cafb881e893dcb4556c0f3037f235a88b95ad5042b6398
   - path: .yidam/corpus/model/ite-average-rate-method.yml
     sha256: 50fdcfa06031542e77dce07a92ae615c84473d53c283754c6aefbb0307659fc6
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
@@ -296,6 +298,198 @@ input:
     sha256: 4913f18b58b9bb3e9b03568c2865f9098b56736fefd21b323655431b622edd06
   - path: .yidam/corpus/parameter/handy-2013-smart-growth-adjustment-w-surface-parking-share.yml
     sha256: 4c11335609d5c8372bbb4a3e1526f7b68be30030bff110055de447f4c771b4bd
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h00.yml
+    sha256: 60aa911bd99bb6a8e4a3cfdc849412808030720d56ebe12bf146694c409ea58a
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h01.yml
+    sha256: 37cdd8d6b6a22ae250f190b0d905fb2a011c6117a2ab8592f192954c3c873896
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h02.yml
+    sha256: 4fe36335488451af628fa75843082400b409b98274b60db836dd0d29b140a88e
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h03.yml
+    sha256: 5e7f84cbde0e4be2f6e768c62d5b17e3bf49af5285208573d73bd16a7d073384
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h04.yml
+    sha256: 0c3c1cb3bb1f3a8342b705053aefeab0d0804584e9b806ae9f060acb5ea01d70
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h05.yml
+    sha256: a194e4d29562e46e4c9328a42ce337eb2b78563546d212e7018928c9b490cd85
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h06.yml
+    sha256: 8459b3d8a2d7856d335854f0e317d361a97899297777de1152624dd7e2929ab1
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h07.yml
+    sha256: eec3248d8b78340ed5d4fc4dbb5ee8b7592486e7658151fc974f7215055ea9ab
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h08.yml
+    sha256: 45411dbb0fffcd42a90f6467861094c6529051bac9ce67a7a19e3cc1b3e24f47
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h09.yml
+    sha256: f82b0e7e9656faec738690a9062b256fed90f9e1f388e7f3f611355876d17663
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h10.yml
+    sha256: 07c60c6faabb9d5c1bf3d245ee0a7ad1c8aa2e53b75b29b6adbc735644f2f02c
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h11.yml
+    sha256: d0fa11e8b5b1eb8ce077a0aa98e0097dc94d2d59309c5c4ff89d5a4143e8f1d1
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h12.yml
+    sha256: b3f44c7eb785e756b15172376605bd7e863baba3b1890310cbcabf72ba3b3a23
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h13.yml
+    sha256: ca5f4c1e8b7a0d0267f81706648cd7630f76122ecabedd448486451e2fdba59e
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h14.yml
+    sha256: 9631eac01b44dad6a613b772780f7971369eb44966713204e5b05a6c7c2b1b8f
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h15.yml
+    sha256: 81dde01b4c27646aa8362384ece8b8457df2afa305ce5a04381a237291e635f4
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h16.yml
+    sha256: 906a5cae956d7625048d81b580d51ff56431095d32d6d46c1edac03200252725
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h17.yml
+    sha256: 1609520787c97e1acad4c4b4da555729b939261277bdec914bf1f88adfcab8ff
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h18.yml
+    sha256: 5522de5ce7804e4cc412be7110fea31c851e6e53846c824572170d664d74f368
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h19.yml
+    sha256: d5124705489d15c1eb917940517b7b20f289cfe9398b74f531968cfc9889da17
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h20.yml
+    sha256: 3f7e2c0eceed616b415f806cd6f176973d3489c403a3086173ad54a9ef570ab2
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h21.yml
+    sha256: 47af8b0e3ba54b68f973892f4e0e786a350b7463e8251374cec5758db1828afc
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h22.yml
+    sha256: f5ca29832d65b4ba0c103bbba264407deaabb6d304a5c32e6dfc08aca41a570a
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h23.yml
+    sha256: 0a72b59144b2dc768731d1ca590b8b4f8b25c51e0b05da2f2471f68257b6bcee
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h00.yml
+    sha256: 1898fb7f1d831e3d441526d37c50943b4246b1da9321afdcbef0dd9f5e6668e1
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h01.yml
+    sha256: be7648c8a83f5837fefb0e42aa1966bac977f4aefc2870071e7c2477deef3e87
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h02.yml
+    sha256: 32cbd95fdce74dd74a858a8d7cd60471428847b25ac23b67f80965aa2f810e6d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h03.yml
+    sha256: 23d905cc10a9e147675954bcda06d470a94c7528f1a4b137912c705b3f531e4b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h04.yml
+    sha256: c33fa315f47433cdcf0905f3210a60f6adfe646555bd1bdb08db768ba31c50d2
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h05.yml
+    sha256: 004af28209551474a481704071193c71362f7bd5f80f32f8fe31c58826ef7858
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h06.yml
+    sha256: 80ac575c82c31d58050418bd076691b80ac8e16c27fa28fa083b55f367ff6f6a
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h07.yml
+    sha256: 40aab5cf6c2b5af2bb7036d6b99370683fc10911137425cd6011c24c9423fd26
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h08.yml
+    sha256: 231eed52d0e89ae5cf79f2e9ede2780aca8302daeddb86f527678d899e108a0a
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h09.yml
+    sha256: d731128b9fd7371968e51546629495d0c10a56cec496658f8fd6e2087dff4634
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h10.yml
+    sha256: 4c81ccbd351e06fe4d32cbe0551e67fd73c027cf64cd7619465235918d91786b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h11.yml
+    sha256: c09d9d032ee285745cdef19ffe7126e787e960d641548b1f7899574d93299dff
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h12.yml
+    sha256: 20e13ee6800fbccbc68b6e0f369d690be7bf2ef42270d3967222f317629b68a6
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h13.yml
+    sha256: 16655b4120acdde3d6a1333614644304125c9e81ec8e7459752a3fe1d58d9e7d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h14.yml
+    sha256: 8e60bcee84f44e865c1e3ebcc6050b7db311cac8ac3a2c449523c4d0316ba1e1
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h15.yml
+    sha256: bd388ccb88e06d54980b36c6098968d3b841309e6692ccd15c1a14a1ac0d5154
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h16.yml
+    sha256: 187d06876c5a7bffd9cbaf66432ab6fb6b05922333b5e362d9f7d14844aa04d4
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h17.yml
+    sha256: b0bf5ccf9e8dd0d81089d0c04b6f26f70ee96d6e85cc1009e1378c5c9fc4e45c
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h18.yml
+    sha256: 42a0102fa49850a72e9789b2c740d6ddab55e1412f7774eaa4a7753289150949
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h19.yml
+    sha256: 45a32de9c863a6753fa2c06bfcb5d7cfb19d191be10fc35ef8fe0560373d88bd
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h20.yml
+    sha256: cd0e54457a0496a3823ee66a0189c6897448ec616575103506b00a2ed5201688
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h21.yml
+    sha256: 74b51e095332b6c276e35d848c663e2ec9be98657d05b5e168d3d9019f898d1e
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h22.yml
+    sha256: 3c6d08218729856b7fb7e54a8d4e5aa2c781de50f78f4a0c3e0cf9ae9c954306
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h23.yml
+    sha256: 85f931d24ef530ea5dcf8fe4fe49c0608a4d4e3825086e2b3a1373265738924f
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h00.yml
+    sha256: cd90c117daa02a8f0a50108953140a63ea6fa496d952c33950e951a2e3e2eade
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h01.yml
+    sha256: a88fda37858410035dec6772955fc899dac0c6a62c66cbaf668560ccec1ae56c
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h02.yml
+    sha256: 4ee412e4dda4a3857b3b379e107d92e9851a8467ebc10b456e18364807bd0f94
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h03.yml
+    sha256: b4b2172f04ae0fab00e9601a328844abbc1968a3bc50f175879374ea507a3ae7
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h04.yml
+    sha256: 99dba71f440c95b3e829341c24e3cf859fdc319f27affb1cea936b744f689fef
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h05.yml
+    sha256: 184db7d51f0086d069489eb54a3a2af7f66734cb011cfb3147d12b9b3b9edc41
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h06.yml
+    sha256: 88e20cbe39babf7695c1abef428858bcf917a3823c12b94e7efdd928437d65e5
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h07.yml
+    sha256: 93d76824bb8f64fc57ab64f4f33cdf06a01d72e6b9f3d0625e2d48aba3fdb607
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h08.yml
+    sha256: fd0a95dc2f342720fac8bb89e15229de9a7cf1c3c485537a94b2a4fbfee42675
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h09.yml
+    sha256: ae70066ec1aa930130f9235d3e6a76cda8ee1c8848895a275c1c2abfb278d55b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h10.yml
+    sha256: f56ad8ced36827441fe05eee46230a4fc6b175839b3fdb82ca54a5b578615180
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h11.yml
+    sha256: eaf34c835f38399fd4bc55f93dbc505746b0d0837b27e74c526a5af23ef60208
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h12.yml
+    sha256: eb2ecf6373b3ad184c9edf159e099fdbd2a8f9ee7982e9573efcc22132b0ce39
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h13.yml
+    sha256: 8709ca1a4a4ea50a026a524eca6173888051a1afd581211afa86f4d79e5ad4dd
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h14.yml
+    sha256: 2c4da90922c670d251e2f1cb33af3a22862c6eb243015a5cef151b0b517a5544
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h15.yml
+    sha256: 37756af646b325d645b910e05ce4b927210d584238207948c0c2ea56f1053048
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h16.yml
+    sha256: d4a3dfd9aa5d65308932276fa936aa24268a6f842c0c32bfa510f49f19d1825b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h17.yml
+    sha256: d74ee469268a81a450a5112a5e81d7b18b8058b632661eb8daccc8cff0d5da91
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h18.yml
+    sha256: 9e573114d878048b0069b438a5a25fc97b92662e8a94bc359382be99cdfbb296
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h19.yml
+    sha256: d4d1149d36ce8bf886a2d36987df79a4e343918f8a604de4d28ae35623a3ec26
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h20.yml
+    sha256: d0ee01cc91847ebd0ee21f30b9791d358286cb66f34393e74d8d3c57f32d7c81
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h21.yml
+    sha256: 4adcbbcb2d2382082f0b6d9fb715a8d543c561c8d65d1f6fb77e620dd030196d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h22.yml
+    sha256: 699d5dfc73cf23eba9427292d9b9430985988224a12f6e73098114a3f184f959
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h23.yml
+    sha256: 3c333da4e91d3c4a8af34ca52318a61fda28f5d58c7c024a0e33d44fcbdb2f5b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h00.yml
+    sha256: e1b9da0d8aa26f56f0998cf737f19e3d8890757afac603d24f2dc76712f27417
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h01.yml
+    sha256: cbfb47d316e6686a418b911ece7fb399912be40b90a12dfbb5ee0b122a54ae5b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h02.yml
+    sha256: 9ddee0816f09cb17b40476a41803539f2221d9a30cd76c7cb2a7dba40ce2c788
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h03.yml
+    sha256: 5e74ed43456d266970261665d27fde02e11ac7d149836a5437ee51f941174245
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h04.yml
+    sha256: b669aa8f60bcffd7b98d73328f0e2e725a4bd9e96c83aa2bc1f0e39dfb9f569b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h05.yml
+    sha256: 5a6893942f29b354e3e6757d15ca981ef3e82ed013a11076fcadd46ec6dcdee4
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h06.yml
+    sha256: ca781b3d3fb2541cfa1ed38ee53a28788341cd808fec642b7be44f09539f230d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h07.yml
+    sha256: d3a19b02fb32b9d9a9cd8124e964f46e07592571279eaea029e27975b5a5419c
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h08.yml
+    sha256: 8384be6eb21eba5a299ebcce5b5e72fc51baaf9d8444febcb85c925e8b2375a2
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h09.yml
+    sha256: d31fe19e9910f7f202889ed0cbcc53477dc5b3e0a61e877c055ccf7e24b4d8c4
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h10.yml
+    sha256: 7339ceb4066093b7b2dcc99fb5f77c808578f541bb96193c888d500824c19d2d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h11.yml
+    sha256: 002c5e02e3be54e0607d3256f2df11902649c1b8fa2c7969cb8be66fc14c7aff
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h12.yml
+    sha256: da1bb4ad2c0463af58884d7363294c4fef853a94acef142eccde6fc3b40b9378
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h13.yml
+    sha256: 65d09994c540a352970db48127ce3e03e858eb2c3e554c7faa7797410febae9d
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h14.yml
+    sha256: 7325a763106b93ae1b7b237f84cd9f9f9a3854c630c9ac841d446f6e06724227
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h15.yml
+    sha256: 4f9d478e7727620b33bad6f1090d5b49d3eced2195824ab1df61d372e060cca5
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h16.yml
+    sha256: 278689356940728d47b52deb6ad25c4e01e16c00b8d19b71341291a6caf8c457
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h17.yml
+    sha256: c9706c2b7fa2083039f0290b3c411d34bc52a2ffc5b3c7a991f89e8d20f19cc9
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h18.yml
+    sha256: eba4169c699565e01ec51e0971f9cb2b98f0a08c823795c976ca897097e3326b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h19.yml
+    sha256: 3a50339f45126dc68cd69746ff85da648b5ff461d4c0ab9896519716271d265b
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h20.yml
+    sha256: bc0e7d81b4187f6cd5518b0b18b8141e85adbb70124e4bf64c3229507bebb650
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h21.yml
+    sha256: 4110ff48aca200ff7b2cf2497e916e9e5ca1a01e04f05d259a2e2d6f0823cfd3
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h22.yml
+    sha256: 41095bc63502cb1c5dce87d54c0562d589ee01c53e23050d9da11054f384ef70
+  - path: .yidam/corpus/parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h23.yml
+    sha256: ca967106b10f0f26d480c34b2f300d86cc65581366c03b05c73b4833810ed3c3
   - path: .yidam/corpus/parameter/ite-average-rate-method-a-210-weekday.yml
     sha256: d421420193d7d0bc002f91a673a48aba5543084b0f750d0e5a911c80bfd03266
   - path: .yidam/corpus/parameter/ite-average-rate-method-b-210-weekday.yml
@@ -920,12 +1114,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: 6b15d409a2f195599376714c72057ef51aa84238be28c84c03f4177768fd7ed6
+  resolved_graph_sha256: 56efb7a030a7db5732eecb264bbcb5fa69c023d27c3c5da03afac193d9ba5ce2
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 26ee0a020d545624ef6f4df0b206b68f7d7dddb5db308d80cef301b2eba0c6b6
+  sha256: 9c5b3a9f4606e7ebb38d3a5b2a14cd0f7d66ce3f140a026f6af1a6f38288234b
 - path: .yidam/computed/engine-pack.json
-  sha256: 2333039553fe4ad718ccd04961700258d8a055874313adfbb17dea04e731c0a2
+  sha256: b30965c2f739d4a180b5176ae40cdc3e3860785595ba568a0fcc813686e6a838
