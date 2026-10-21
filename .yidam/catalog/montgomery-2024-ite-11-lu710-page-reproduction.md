@@ -1,6 +1,6 @@
 ---
 name: "ITE Trip Generation Manual 11th ed., LU 710 and LU 215 pages — reproduced in a Montgomery County traffic statement"
-description: "A reproduction of the ITE 11th edition pages for Land Use 710 General Office Building (Vol. 4, pp. 707–710), attached to a Lenhart Traffic Consulting traffic statement for 7501 Standish Place, Derwood, Maryland, April 2024, Exhibit 17 in a Montgomery County hearing. Gives person trips per vehicle trip by setting and the weekday peak-hour rates. It also reproduces the Land Use 215 Single-Family Attached Housing description page and its weekday AM and PM street-peak pages (Vol. 3, pp. 237, 239–240)."
+description: "A reproduction of the ITE 11th edition pages for Land Use 710 General Office Building (Vol. 4, pp. 707–711), attached to a Lenhart Traffic Consulting traffic statement for 7501 Standish Place, Derwood, Maryland, April 2024, Exhibit 17 in a Montgomery County hearing. Gives person trips per vehicle trip by setting and the weekday peak-hour rates. It also reproduces the Land Use 215 Single-Family Attached Housing description page and its weekday AM and PM street-peak pages (Vol. 3, pp. 237, 239–240)."
 type: report
 obtained: true
 retrieved: 2026-10-19
@@ -40,10 +40,10 @@ Read 2026-10-19. Printed ITE page numbers, with the exhibit's PDF page in bracke
   The land use's sites were surveyed from the 1980s to the 2020s in 22 U.S. states and two
   Canadian provinces. The page does not say which of them have person-trip data, when those
   were counted, or how.
-- **Weekday AM peak hour of adjacent street traffic** [Vol. 4, p. 709 (9)]: General
+- **Weekday AM peak hour of adjacent street traffic** [Vol. 4, p. 710 (9)]: General
   Urban/Suburban, 221 studies, average 1,000 sq ft GFA 201, 88% entering; average rate 1.52
   vehicle trip ends per 1,000 sq ft GFA, range 0.32–4.93, SD 0.58.
-- **Weekday PM peak hour of adjacent street traffic** [Vol. 4, p. 710 (10)]: General
+- **Weekday PM peak hour of adjacent street traffic** [Vol. 4, p. 711 (10)]: General
   Urban/Suburban, 232 studies, average 1,000 sq ft GFA 199, 17% entering; average rate 1.44,
   range 0.26–6.20, SD 0.60.
 - **LU 215, read 2026-10-21.** The exhibit reproduces three Volume 3 pages for Single-Family
@@ -69,3 +69,8 @@ Read 2026-10-19. Printed ITE page numbers, with the exhibit's PDF page in bracke
     (13)]: General Urban/Suburban, 51 studies, 136 dwelling units on average, "57% entering,
     43% exiting". Average rate 0.57, range 0.17–1.25, standard deviation 0.18. Fitted curve
     T = 0.60(X) - 3.93, R² 0.91.
+
+**Page numbers corrected 2026-10-21.** This entry first gave the AM and PM pages as pp. 709
+and 710. Their printed footers read 710 and 711, and the [Tustin
+reproduction](tustin-2023-ite-11-lu710-pages.md) puts the weekday page at p. 709. The
+exhibit does not reproduce p. 709.
