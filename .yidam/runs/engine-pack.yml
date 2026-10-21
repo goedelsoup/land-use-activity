@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 59bd19836ee9d6f1659886f78685acb616f0c2d541ad9543cabb30566e437d3e
+input_state: 10fd0f6c226a80148e0b41cfdaec7560da62e9cdf1c2cdf6ea2932749f7591e3
 input:
-  commit: 96077cdc8cd62817f0a560df4e2764266fe752da
+  commit: 5e34b759e49c800c6ac6c6368620ee366772e6c3
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -45,7 +45,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: a75deb12eaa268490aa3ced3d10e81e63635dd5d95fa990dcc6f7ed3507808f5
   - path: .yidam/corpus/model/clifton-2015-urban-context-adjustment.yml
-    sha256: 36c7abcc1b1f3a1d0d6128317e8cd50fa52f74a11f680b14dd428fea6c77560f
+    sha256: 65bea69220e64b82dde8f4329eb5fac866892660b92f1bb082d111676d53a0e3
   - path: .yidam/corpus/model/handy-2013-re-estimated-pm-adjustment.yml
     sha256: 08a1063cb49e5c72ff3fbb9a7ead5ca66ead445ed6d231a99f476ca3bb3130cb
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
@@ -918,6 +918,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 98093d3f3704605db2718f89282ce7e3d05d07b3f8b0c48cac33ea8cfbb1475f
+  sha256: 1b571a9ee58f857c46bc83b1ce9dd4b73258dc3b23790589bf81ed032d948e3d
 - path: .yidam/computed/engine-pack.json
-  sha256: 258c6fdc74dfb890dddc24cc5536944b2b0abaf5d6f846369084dbb96fcf9d25
+  sha256: dc3c2df11e8d7f54a871b8346a100b95f7aca42fb2bfb8323d5300c05bec9073
