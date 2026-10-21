@@ -97,5 +97,16 @@ Generation Handbook for urban context", *Journal of Transport and Land Use* 8(1)
   convenience markets (LU 851, N = 26), drinking places (LU 925, N = 13) and high-turnover
   restaurants (LU 932, N = 39). ITE's are 52.4, 11.3 and 11.2, so the differences are −31.6,
   −6.4 and 1.2.
+- **The area in the rates, read 2026-10-21.** Equation 1 (p. 13) gives the study's vehicle
+  trip rate, headed "Vehicle trips per 1000 sq. ft.", as observed persons in and out × the
+  surveyed auto share ÷ the surveyed vehicle occupancy × 1 / "1000 Sq. Ft. Area". Table 7
+  (p. 20) states the establishments' size as "Average gross floor area of establishment
+  (square footage)": means 2529, 3197 and 1747 for LU 851, 925 and 932. The rate rows in the
+  same table read "vehicles per 1000 sq. ft. area". §3.2 (p. 11): "Information on business
+  square footage was collected directly from business managers where possible, and using
+  regional building information data (RLIS) or estimating using the building footprint (for
+  single-story establishments) from Google Earth"; most establishments "were under
+  3,000-square-feet gross floor area". No vehicle rate in the paper is written per gross
+  floor area in so many words.
 - **Licence.** Creative Commons Attribution–NonCommercial 3.0, per the article's first page.
   The PDF is hashed but not committed or vaulted.
