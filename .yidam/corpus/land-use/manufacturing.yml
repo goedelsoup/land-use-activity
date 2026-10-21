@@ -24,6 +24,11 @@ description: |
   [inference] The shape is in the [weekday manufacturing shift-change
   pattern](../activity-pattern/weekday-manufacturing-shift-change.yml).
   Its weekday PM street-peak rate per employee is in the [ITE 140 rate](../trip-generation-rate/ite-140-weekday-pm-peak.yml).
+  Per 1,000 sq ft GFA, ITE gives 4.75 vehicle trip ends on a weekday, 0.68 in the AM street
+  peak and 0.74 in the PM. [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), pp. 67–69. See the [weekday](../trip-generation-rate/ite-140-weekday-daily-gfa.yml),
+  [AM](../trip-generation-rate/ite-140-weekday-am-peak-gfa.yml) and
+  [PM](../trip-generation-rate/ite-140-weekday-pm-peak-gfa.yml) rates. These match the intensity unit below. [inference]
 properties:
   use_category: industrial
   intensity_unit: 1,000 sq ft gross floor area
@@ -39,6 +44,8 @@ links:
   - target: ../../catalog/ceqa-2022-ite-11-lu130-page-reproduction.md
     relationship: cites
   - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

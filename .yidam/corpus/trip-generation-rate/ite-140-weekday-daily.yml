@@ -8,7 +8,10 @@ description: |
   pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF p. 12.
   Palm Beach County gives 140 as 4.75 per 1,000 sq ft, a different independent variable, so
   it is no check on this rate. [verified] Source: [Palm Beach
-  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). ITE's own page per
+  1,000 sq ft GFA gives the same 4.75, from 53 studies averaging 208. See the [per-GFA
+  rate](ite-140-weekday-daily-gfa.yml). [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), p. 67.
   The curve's slope is below one, so trips per employee fall as plants grow: about 3.4 at 60
   employees and 2.5 at 1,000. At the average site it gives about 2.75, above the average rate,
   because a curve fitted in logarithms does not pass through the sites' mean. [inference]
@@ -43,6 +46,8 @@ links:
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

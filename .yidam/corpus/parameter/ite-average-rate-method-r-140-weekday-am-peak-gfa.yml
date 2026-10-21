@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE average-rate method r_140_weekday_am_peak_gfa"
+description: |
+  Average weekday AM peak-hour rate for LU 140 manufacturing per 1,000 sq ft GFA, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.68 vehicle trip ends per 1,000
+  sq ft GFA. [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), p. 68. The fitted curve is
+  T = 0.61(X) + 9.54, R² 0.62. [verified] See the [rate](../trip-generation-rate/ite-140-weekday-am-peak-gfa.yml).
+  The per-employee rate for the same period is a separate parameter, since the page indexes
+  it by another variable. [inference]
+properties:
+  symbol: "r_140_weekday_am_peak_gfa"
+  value: 0.68
+  unit: "vehicle trip ends per 1,000 sq ft GFA"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, per 1,000 sq ft GFA, weekday peak hour of adjacent street traffic 7–9 a.m."
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
