@@ -1,0 +1,44 @@
+class: trip-generation-rate
+label: ITE 215 single-family attached — 7.20 weekday vehicle trip ends per dwelling unit, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for single-family attached housing on a weekday is 7.20
+  vehicle trip ends per dwelling unit, General Urban/Suburban. It comes from 22 studies, with
+  rates from 4.70 to 10.97, a standard deviation of 1.61, and half the trips entering. The
+  fitted curve is T = 7.62(X) − 50.48, R² 0.94. [verified] Source: [ITE 215
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 20.
+  The sites' average size reads as 120 or 130 dwelling units. [verified] A straight line
+  fitted by least squares passes through the sites' mean, so at the average size the curve
+  should return the average rate. It gives 7.20 per unit at 120 and 7.23 at 130, so the
+  average is very probably 120. [inference] No second source for 215 has been read.
+  The intercept is negative, so small sites generate fewer trips per unit: about 6.5 at 44
+  units. [inference] The standard deviation is about a fifth of the average. [inference]
+  Per unit, the weekday rate is about three quarters of a [single-family detached
+  home's](ite-210-weekday-daily.yml) 9.43, and above [low-rise](ite-220-weekday-daily.yml)
+  6.74 and [mid-rise](ite-221-weekday-daily.yml) 4.54: the same order as the peak hours.
+  [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 7.20
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 22
+  standing: verified
+links:
+  - target: ../land-use/single-family-attached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

@@ -1,0 +1,44 @@
+class: trip-generation-rate
+label: ITE 221 mid-rise multifamily — 4.54 weekday vehicle trip ends per dwelling unit, not close to rail, General Urban/Suburban
+description: |
+  The ITE 11th-edition average rate for mid-rise multifamily housing not close to rail
+  transit, on a weekday, is 4.54 vehicle trip ends per dwelling unit, General Urban/Suburban.
+  It comes from 11 studies averaging 201 dwelling units, with rates from 3.76 to 5.40, a
+  standard deviation of 0.51, and half the trips entering. The fitted curve is T = 4.77(X) −
+  46.46, R² 0.93. [verified] Source: [ITE 221
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 22.
+  Palm Beach County gives 221 as 4.54 daily. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  At the average site the curve returns the average rate. [inference] The standard deviation
+  is about a ninth of the average, the tightest of the housing codes here, but it rests on
+  only 11 studies, against 30 and 31 for the [AM](ite-221-weekday-am-peak.yml) and
+  [PM](ite-221-weekday-pm-peak.yml) hours. [inference] Per unit, the weekday rate is about
+  half of a [single-family detached home's](ite-210-weekday-daily.yml) 9.43. [inference]
+  The screenshots do not list the sites' locations, so the link to the United States below
+  is an approximation. [inference]
+properties:
+  rate_value: 4.54
+  rate_unit: vehicle trip ends per dwelling unit
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 11
+  standing: verified
+links:
+  - target: ../land-use/multifamily-housing-mid-rise.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: spokane-2025-ite-11-lu210-tripgen-screenshots
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

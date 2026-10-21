@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE average-rate method r_140_weekday_daily"
+description: |
+  Average weekday rate for LU 140 manufacturing, a parameter of the
+  [ITE average-rate method](../model/ite-average-rate-method.yml): 2.51
+  vehicle trip ends per employee. [verified] Source: [ITE 140
+  pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF p. 12. The fitted curve is
+  Ln(T) = 0.89 Ln(X) + 1.68, R² 0.93. [verified] See the
+  [rate](../trip-generation-rate/ite-140-weekday-daily.yml).
+properties:
+  symbol: "r_140_weekday_daily"
+  value: 2.51
+  unit: "vehicle trip ends per employee"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, per employee, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

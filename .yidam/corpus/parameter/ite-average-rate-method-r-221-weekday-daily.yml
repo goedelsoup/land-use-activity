@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE average-rate method r_221_weekday_daily"
+description: |
+  Average weekday rate for LU 221 mid-rise multifamily housing not close to rail transit, a parameter of the
+  [ITE average-rate method](../model/ite-average-rate-method.yml): 4.54
+  vehicle trip ends per dwelling unit. [verified] Source: [ITE 221
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 22. The fitted curve is
+  T = 4.77(X) − 46.46, R² 0.93. [verified] See the
+  [rate](../trip-generation-rate/ite-221-weekday-daily.yml).
+properties:
+  symbol: "r_221_weekday_daily"
+  value: 4.54
+  unit: "vehicle trip ends per dwelling unit"
+  distribution: point
+  basis: derived
+  segment: "LU 221 Not Close to Rail Transit, General Urban/Suburban, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
