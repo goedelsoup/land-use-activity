@@ -1,0 +1,51 @@
+class: trip-generation-rate
+label: ITE 710 general office — 10.84 weekday daily vehicle trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average rate for a general office building on a weekday is 10.84
+  vehicle trip ends per 1,000 sq ft gross floor area, General Urban/Suburban. It comes from
+  59 studies with an average size of 163 (1,000 sq ft GFA), rates from 3.27 to 27.56 and a
+  standard deviation of 4.76; the trips split 50% entering, 50% exiting. The fitted curve is
+  Ln(T) = 0.87 Ln(X) + 3.05, R² 0.78. [verified] Source: [ITE 710
+  pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), Vol. 4, p. 709.
+  Palm Beach County's 2022 table gives the same 10.84 for offices of 10k–250k sq ft, with the
+  1.52 and 1.44 of the street-peak pages. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The curve's slope is below one, so larger office buildings generate somewhat fewer daily
+  trips per 1,000 sq ft than the average rate implies. [inference]
+  The daily rate rests on 59 studies, against 221 and 232 behind the [AM](ite-710-weekday-am-peak.yml)
+  and [PM](ite-710-weekday-pm-peak.yml) street-peak rates. [verified] Same source,
+  pp. 710–711. So the AM rate is 14.0% of the daily one and the PM rate 13.3%, but the two
+  rest mostly on different sites, and these ratios are not a share of the same sites' day.
+  [inference]
+  The description page gives person trips per vehicle trip only for the peak hours, not for a
+  whole day. [verified] Same source, pp. 707–708. So this rate has no person-trip
+  counterpart on the page. [inference]
+  The sites were surveyed from the 1980s to the 2020s in Alberta, Ontario and 22 U.S.
+  states. [verified] Same source, p. 708. The page does not say which sites are behind which
+  rate, so the link to the United States below is for most of them, not all. [inference]
+properties:
+  rate_value: 10.84
+  rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  area_type: general-urban-suburban
+  sample_size: 59
+  standing: verified
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: tustin-2023-ite-11-lu710-pages
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
+    relationship: cites
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

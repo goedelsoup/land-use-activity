@@ -1,0 +1,23 @@
+class: parameter
+label: "ITE average-rate method r_710_weekday_daily"
+description: |
+  Average weekday daily rate for LU 710 general office building, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 10.84 vehicle trip ends per
+  1,000 sq ft gross floor area. [verified] Source: [ITE 710
+  pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), ITE 11th ed., Vol. 4, p. 709. See
+  the [rate](../trip-generation-rate/ite-710-weekday-daily.yml).
+properties:
+  symbol: "r_710_weekday_daily"
+  value: 10.84
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 710, General Urban/Suburban, per 1,000 sq ft GFA, weekday"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
