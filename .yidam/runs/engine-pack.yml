@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c91a4aa910836c0887f18f7b950dbe53666f07c9b48fa2a4c3bd361fb6214448
+input_state: 0d3afc8b62c0c20ab1690fd7ef00581c166da39671793978244c37226c51e979
 input:
-  commit: 0541c2b9f32f087c9942928555ee3974806b003a
+  commit: dbc29e1543f11b95d4e5a71f3fd6b2995ab49610
   manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 7eed11dbb8b89f4294fe02f09fac992f08e23b099e2352aec67b430dbde47847
+    sha256: 7131fb01b2a6e94a03ad84395e880ee4b56ffe5c702896a9bb60f4c62bbdb576
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -57,7 +57,7 @@ input:
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
     sha256: 29d56e99be2afc09f887fb3c241ee236bf540ef71c727d54444cfece888b4795
   - path: .yidam/corpus/model/nchrp-758-person-trip-conversion-adjustment.yml
-    sha256: 6c402733af3c34145c6c51be1d281cf5d2afedad3cd10aa5fb681722a90e7fc8
+    sha256: 9e064ad0081aedf54ec46c3039442f82bfe3b716f36aa0771da3da9236723b0f
   - path: .yidam/corpus/model/nts-2025-weekday-start-time-distribution.yml
     sha256: 0a9bbf87f6a7a5e5b5dd52e737b682a364a7ee9725fa16aa46879edece7dfcd4
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -794,6 +794,10 @@ input:
     sha256: 5eb3cb8c00ef08708b32392392ef03d3b2842cf251b167d6e8e1d96a41d8b5b6
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-occ-base.yml
     sha256: a8c38c3b713054f512c576817e629879e0faacdd2e9d2d560ec909a69ef8a1e1
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-220-bus-table-5-1.yml
+    sha256: 24a37976b0e411b80a4513609480699ca29b7cad0f37ca2d13d03c4487fe5cc7
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-220-rail-table-5-1.yml
+    sha256: 324f06332f50da4e50b59d4a59c34fcc92306509969f2f38125d090f394ec74b
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-4-3.yml
     sha256: c6fc5f18d0bb183f3bf3b1b905e8f61e79cb138deb9cfe6f77f2b71c0998a5b3
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-5-1.yml
@@ -814,6 +818,10 @@ input:
     sha256: 7b2f0d17be7cc0885ae712643c2eb042479da28465460d5a2dbb82ec78e2f1b3
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-transit-base.yml
     sha256: 60cd1f1f8f470caf3b4f38a02e6c82158117bf02ce1d71f33b1330d234f5e3c6
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-220-bus-table-5-1.yml
+    sha256: d7a0f15cb2a4cff733fbf07dcc4b5852e7d04f0f0e05504680eb762f0c2666f7
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-220-rail-table-5-1.yml
+    sha256: 79136bc83a5f57bc8008ad8271caa3165a0949377fd32022bbb5a084e8caa8da
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-4-3.yml
     sha256: 3b70417208755b68ed195b9e440b3ccc1d05a3f55062dc836ad80ebd94a0a568
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-5-1.yml
@@ -832,6 +840,10 @@ input:
     sha256: 0596f335198dadb4d429d1e3730eb5035bd35dd6c373dc1441c68b7e961bd78c
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml
     sha256: cf92ee6e2f0919b4e34392c2d3efe7911868cc9806098213c978011036a34b60
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-220-bus-table-5-1.yml
+    sha256: 687f1cf6d2925275a7c016f6176e720fc3c8276da1f623fcd1febe83e5fad3f5
+  - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-220-rail-table-5-1.yml
+    sha256: 3014dd1d00768c772e2c78dad4ab0cfe1f5490afcc0b751779ed1b796dd003c9
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-4-3.yml
     sha256: b6ebd6691ff5ff594128281935e9c5eb8843bb3ea47bc9bff72752ee27454874
   - path: .yidam/corpus/parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-5-1.yml
@@ -1114,12 +1126,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: 56efb7a030a7db5732eecb264bbcb5fa69c023d27c3c5da03afac193d9ba5ce2
+  resolved_graph_sha256: aedbcdb3bbf11f47663260449daffb3d4af75e3d9ad1aa967be8e07d9493e828
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c4c4b0cfde9b30ac266dee3a66b33e4e2d7dd3957a33e6836fc6d40419613112
+  sha256: b98798ed10311b26ae229ac12b9f703b68be521f2e11dcdc3bbde0f4b5df1f7e
 - path: .yidam/computed/engine-pack.json
-  sha256: b50093ebe369a42c3c84ae61445d841149ac1e3cbce56fc42ff52eff40581876
+  sha256: 33c6a7de55db8fb613b369882f950b8bb794d0e2760858ac1b2d6e3f6389b21e

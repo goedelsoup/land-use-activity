@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "0541c2b9f32f087c9942928555ee3974806b003a",
+  "corpus_commit": "dbc29e1543f11b95d4e5a71f3fd6b2995ab49610",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -4023,6 +4023,316 @@
       },
       "parameter_sets": [
         {
+          "id": "table-5-1",
+          "label": "Table 5.1 (nchrp-758-2013-infill-trip-generation)",
+          "parameters": [
+            {
+              "name": "occ_infill_220_bus_table_5_1",
+              "symbol": "Occ_infill_220_bus",
+              "value": 1.32,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-220-bus-table-5-1.yml",
+                "span": "value: 1.32",
+                "tier_span": "LUC 220)\" rows. [verified]"
+              }
+            },
+            {
+              "name": "occ_infill_220_rail_table_5_1",
+              "symbol": "Occ_infill_220_rail",
+              "value": 1.34,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-220-rail-table-5-1.yml",
+                "span": "value: 1.34",
+                "tier_span": "LUC 220)\" rows. [verified]"
+              }
+            },
+            {
+              "name": "occ_infill_710_bus_table_5_1",
+              "symbol": "Occ_infill_710_bus",
+              "value": 1.16,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-5-1.yml",
+                "span": "value: 1.16",
+                "tier_span": "1.16 persons per vehicle. [verified]"
+              }
+            },
+            {
+              "name": "occ_infill_710_rail_table_5_1",
+              "symbol": "Occ_infill_710_rail",
+              "value": 1.17,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-rail-table-5-1.yml",
+                "span": "value: 1.17",
+                "tier_span": "1.17 persons per vehicle. [verified]"
+              }
+            },
+            {
+              "name": "occ_infill_820_bus_table_5_1",
+              "symbol": "Occ_infill_820_bus",
+              "value": 1.36,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-bus-table-5-1.yml",
+                "span": "value: 1.36",
+                "tier_span": "1.36 persons per vehicle. [verified]"
+              }
+            },
+            {
+              "name": "occ_infill_820_rail_table_5_1",
+              "symbol": "Occ_infill_820_rail",
+              "value": 1.36,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-rail-table-5-1.yml",
+                "span": "value: 1.36",
+                "tier_span": "1.36 persons per vehicle. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_220_bus_table_5_1",
+              "symbol": "Transit_infill_220_bus",
+              "value": 0.24,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-220-bus-table-5-1.yml",
+                "span": "value: 0.24",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "transit_infill_220_rail_table_5_1",
+              "symbol": "Transit_infill_220_rail",
+              "value": 0.277,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-220-rail-table-5-1.yml",
+                "span": "value: 0.277",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "transit_infill_710_bus_table_5_1",
+              "symbol": "Transit_infill_710_bus",
+              "value": 0.31,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-5-1.yml",
+                "span": "value: 0.31",
+                "tier_span": "0.31. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_710_rail_table_5_1",
+              "symbol": "Transit_infill_710_rail",
+              "value": 0.356,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-rail-table-5-1.yml",
+                "span": "value: 0.356",
+                "tier_span": "0.356. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_bus_table_5_1",
+              "symbol": "Transit_infill_820_bus",
+              "value": 0.135,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-bus-table-5-1.yml",
+                "span": "value: 0.135",
+                "tier_span": "0.135. [verified]"
+              }
+            },
+            {
+              "name": "transit_infill_820_rail_table_5_1",
+              "symbol": "Transit_infill_820_rail",
+              "value": 0.165,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-rail-table-5-1.yml",
+                "span": "value: 0.165",
+                "tier_span": "0.165. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_220_bus_table_5_1",
+              "symbol": "WalkBike_infill_220_bus",
+              "value": 0.134,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-220-bus-table-5-1.yml",
+                "span": "value: 0.134",
+                "tier_span": "220)\" rows. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_220_rail_table_5_1",
+              "symbol": "WalkBike_infill_220_rail",
+              "value": 0.158,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-220-rail-table-5-1.yml",
+                "span": "value: 0.158",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_bus_table_5_1",
+              "symbol": "WalkBike_infill_710_bus",
+              "value": 0.104,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-5-1.yml",
+                "span": "value: 0.104",
+                "tier_span": "0.104. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_710_rail_table_5_1",
+              "symbol": "WalkBike_infill_710_rail",
+              "value": 0.125,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-rail-table-5-1.yml",
+                "span": "value: 0.125",
+                "tier_span": "0.125. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_bus_table_5_1",
+              "symbol": "WalkBike_infill_820_bus",
+              "value": 0.19,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-bus-table-5-1.yml",
+                "span": "value: 0.19",
+                "tier_span": "0.19. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_infill_820_rail_table_5_1",
+              "symbol": "WalkBike_infill_820_rail",
+              "value": 0.228,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-rail-table-5-1.yml",
+                "span": "value: 0.228",
+                "tier_span": "0.228. [verified]"
+              }
+            },
+            {
+              "name": "bus_max_distance",
+              "symbol": "bus_max_distance",
+              "value": 0.25,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
+                "span": "value: 0.25",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "bus_max_headway",
+              "symbol": "bus_max_headway",
+              "value": 15,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml",
+                "span": "value: 15",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 15 minutes. [verified]"
+              }
+            },
+            {
+              "name": "bus_min_service_hours",
+              "symbol": "bus_min_service_hours",
+              "value": 6,
+              "unit": "h/d",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml",
+                "span": "value: 6",
+                "tier_span": "day. [verified]"
+              }
+            },
+            {
+              "name": "occ_base",
+              "symbol": "Occ_base",
+              "distribution": {
+                "kind": "uniform",
+                "min": 1.02,
+                "max": 1.05
+              },
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-base.yml",
+                "span": "lower: 1.02\n  upper: 1.05",
+                "tier_span": "1.02–1.05 persons per vehicle. [verified]"
+              }
+            },
+            {
+              "name": "rail_max_distance",
+              "symbol": "rail_max_distance",
+              "value": 0.5,
+              "unit": "mi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-rail-max-distance.yml",
+                "span": "value: 0.5",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0.5 mile. [verified]"
+              }
+            },
+            {
+              "name": "transit_base",
+              "symbol": "Transit_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            },
+            {
+              "name": "walkbike_base",
+              "symbol": "WalkBike_base",
+              "value": 0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml",
+                "span": "value: 0",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
+              }
+            }
+          ]
+        },
+        {
           "id": "table-4-3",
           "label": "Table 4.3 (nchrp-758-2013-infill-trip-generation)",
           "parameters": [
@@ -4168,244 +4478,6 @@
                 "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-rail-table-4-3.yml",
                 "span": "value: 0.163",
                 "tier_span": "0.163. [verified]"
-              }
-            },
-            {
-              "name": "bus_max_distance",
-              "symbol": "bus_max_distance",
-              "value": 0.25,
-              "unit": "mi",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
-                "span": "value: 0.25",
-                "tier_span": "[verified]"
-              }
-            },
-            {
-              "name": "bus_max_headway",
-              "symbol": "bus_max_headway",
-              "value": 15,
-              "unit": "min",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml",
-                "span": "value: 15",
-                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 15 minutes. [verified]"
-              }
-            },
-            {
-              "name": "bus_min_service_hours",
-              "symbol": "bus_min_service_hours",
-              "value": 6,
-              "unit": "h/d",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml",
-                "span": "value: 6",
-                "tier_span": "day. [verified]"
-              }
-            },
-            {
-              "name": "occ_base",
-              "symbol": "Occ_base",
-              "distribution": {
-                "kind": "uniform",
-                "min": 1.02,
-                "max": 1.05
-              },
-              "unit": "persons/veh",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-base.yml",
-                "span": "lower: 1.02\n  upper: 1.05",
-                "tier_span": "1.02–1.05 persons per vehicle. [verified]"
-              }
-            },
-            {
-              "name": "rail_max_distance",
-              "symbol": "rail_max_distance",
-              "value": 0.5,
-              "unit": "mi",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-rail-max-distance.yml",
-                "span": "value: 0.5",
-                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0.5 mile. [verified]"
-              }
-            },
-            {
-              "name": "transit_base",
-              "symbol": "Transit_base",
-              "value": 0,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-base.yml",
-                "span": "value: 0",
-                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
-              }
-            },
-            {
-              "name": "walkbike_base",
-              "symbol": "WalkBike_base",
-              "value": 0,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-base.yml",
-                "span": "value: 0",
-                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 0. [verified]"
-              }
-            }
-          ]
-        },
-        {
-          "id": "table-5-1",
-          "label": "Table 5.1 (nchrp-758-2013-infill-trip-generation)",
-          "parameters": [
-            {
-              "name": "occ_infill_710_bus_table_5_1",
-              "symbol": "Occ_infill_710_bus",
-              "value": 1.16,
-              "unit": "persons/veh",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-bus-table-5-1.yml",
-                "span": "value: 1.16",
-                "tier_span": "1.16 persons per vehicle. [verified]"
-              }
-            },
-            {
-              "name": "occ_infill_710_rail_table_5_1",
-              "symbol": "Occ_infill_710_rail",
-              "value": 1.17,
-              "unit": "persons/veh",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-710-rail-table-5-1.yml",
-                "span": "value: 1.17",
-                "tier_span": "1.17 persons per vehicle. [verified]"
-              }
-            },
-            {
-              "name": "occ_infill_820_bus_table_5_1",
-              "symbol": "Occ_infill_820_bus",
-              "value": 1.36,
-              "unit": "persons/veh",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-bus-table-5-1.yml",
-                "span": "value: 1.36",
-                "tier_span": "1.36 persons per vehicle. [verified]"
-              }
-            },
-            {
-              "name": "occ_infill_820_rail_table_5_1",
-              "symbol": "Occ_infill_820_rail",
-              "value": 1.36,
-              "unit": "persons/veh",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-occ-infill-820-rail-table-5-1.yml",
-                "span": "value: 1.36",
-                "tier_span": "1.36 persons per vehicle. [verified]"
-              }
-            },
-            {
-              "name": "transit_infill_710_bus_table_5_1",
-              "symbol": "Transit_infill_710_bus",
-              "value": 0.31,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-bus-table-5-1.yml",
-                "span": "value: 0.31",
-                "tier_span": "0.31. [verified]"
-              }
-            },
-            {
-              "name": "transit_infill_710_rail_table_5_1",
-              "symbol": "Transit_infill_710_rail",
-              "value": 0.356,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-710-rail-table-5-1.yml",
-                "span": "value: 0.356",
-                "tier_span": "0.356. [verified]"
-              }
-            },
-            {
-              "name": "transit_infill_820_bus_table_5_1",
-              "symbol": "Transit_infill_820_bus",
-              "value": 0.135,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-bus-table-5-1.yml",
-                "span": "value: 0.135",
-                "tier_span": "0.135. [verified]"
-              }
-            },
-            {
-              "name": "transit_infill_820_rail_table_5_1",
-              "symbol": "Transit_infill_820_rail",
-              "value": 0.165,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-transit-infill-820-rail-table-5-1.yml",
-                "span": "value: 0.165",
-                "tier_span": "0.165. [verified]"
-              }
-            },
-            {
-              "name": "walkbike_infill_710_bus_table_5_1",
-              "symbol": "WalkBike_infill_710_bus",
-              "value": 0.104,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-bus-table-5-1.yml",
-                "span": "value: 0.104",
-                "tier_span": "0.104. [verified]"
-              }
-            },
-            {
-              "name": "walkbike_infill_710_rail_table_5_1",
-              "symbol": "WalkBike_infill_710_rail",
-              "value": 0.125,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-710-rail-table-5-1.yml",
-                "span": "value: 0.125",
-                "tier_span": "0.125. [verified]"
-              }
-            },
-            {
-              "name": "walkbike_infill_820_bus_table_5_1",
-              "symbol": "WalkBike_infill_820_bus",
-              "value": 0.19,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-bus-table-5-1.yml",
-                "span": "value: 0.19",
-                "tier_span": "0.19. [verified]"
-              }
-            },
-            {
-              "name": "walkbike_infill_820_rail_table_5_1",
-              "symbol": "WalkBike_infill_820_rail",
-              "value": 0.228,
-              "unit": "1",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-walkbike-infill-820-rail-table-5-1.yml",
-                "span": "value: 0.228",
-                "tier_span": "0.228. [verified]"
               }
             },
             {
@@ -6237,7 +6309,7 @@
           "source": {
             "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
             "span": "The factors below are the report's PM-peak values for office (710) and retail (820), from",
-            "tier_span": "single-family rate is not adjusted here. [verified]",
+            "tier_span": "(220) from one. [verified]",
             "note": "ITE general office."
           }
         },
@@ -6279,7 +6351,7 @@
           "source": {
             "node": "model/nchrp-758-person-trip-conversion-adjustment.yml",
             "span": "The factors below are the report's PM-peak values for office (710) and retail (820), from",
-            "tier_span": "single-family rate is not adjusted here. [verified]",
+            "tier_span": "(220) from one. [verified]",
             "note": "ITE general office."
           }
         },

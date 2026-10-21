@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 0541c2b9f32f087c9942928555ee3974806b003a
+input_commit: dbc29e1543f11b95d4e5a71f3fd6b2995ab49610
 exported:
   models: 8
   parameter_sets: 25
-  parameters: 482
+  parameters: 488
   scenarios: 5
   fixtures: 6
   effects: 6
@@ -25,7 +25,7 @@ models:
   - model: model/nchrp-684-internal-capture-estimator.yml
     sets: [nchrp-684-2011]
   - model: model/nchrp-758-person-trip-conversion-adjustment.yml
-    sets: [table-4-3, table-5-1]
+    sets: [table-5-1, table-4-3]
   - model: model/nts-2025-weekday-start-time-distribution.yml
     sets: [dft-nts-2025, fhwa-nhts-2022]
 omitted_models: []
