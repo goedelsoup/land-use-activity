@@ -24,7 +24,13 @@ description: |
   Both of manufacturing's peaks start before the adjacent-street peak windows, which are
   one hour between 7 and 9 a.m. and one between 4 and 6 p.m. Its 3:00–4:00 PM hour falls
   wholly outside them. A street-peak rate therefore misses manufacturing's own peak hour,
-  and the miss is largest in the afternoon. [inference]
+  and the miss is largest in the afternoon. [inference] ITE's generator peak-hour pages give
+  0.38 per employee in the morning and 0.40 in the afternoon, against street-peak rates of
+  0.32 and 0.31. Per 1,000 sq ft GFA they give 0.80 in both, against 0.68 and 0.74.
+  [verified] Source: [ITE 140 pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md),
+  pp. 68–71 and 77–80. So per employee the afternoon miss is the larger, nearly 30% against
+  about a fifth, but per area it is the smaller, 8% against about a sixth. [inference] Each
+  page rests on its own sample of sites, so which hour misses more is [open].
   Time-use diaries give the same timing for the people. On weekdays, employed people in
   production occupations reach their workplace before 7 AM and are mostly gone by 4 PM,
   with a night tail; see the [production workday
@@ -55,6 +61,8 @@ links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: quantified-by
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../activity-pattern.ont.yml
     relationship: instance-of

@@ -9,7 +9,12 @@ description: |
   pages](../../catalog/spokane-2026-ite-11-lu140-page-reproduction.md), PDF p. 13.
   Palm Beach County gives 140 as 0.68 per 1,000 sq ft with 76/24, a different independent
   variable, so it is no check on this rate. [verified] Source: [Palm Beach
-  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). ITE's own page per
+  1,000 sq ft GFA gives the same 0.68 and 76/24, from 48 studies. See the [per-GFA
+  rate](ite-140-weekday-am-peak-gfa.yml). [verified] Source: [ITE 140
+  pages](../../catalog/sugar-grove-2022-ite-11-lu140-pages.md), p. 68. The AM peak hour of the generator gives 0.38 per
+  employee from 54 studies, with 83% entering. [verified] Same source, p. 79. That is about a
+  fifth more than this rate, from other sites. [inference]
   At the average site the curve and the average rate agree, about 0.31 per employee. The
   intercept makes small sites generate more per employee, as in the PM hour. [inference]
   The AM and PM street-peak rates are nearly equal, 0.32 against 0.31, while the direction
@@ -44,6 +49,8 @@ links:
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
