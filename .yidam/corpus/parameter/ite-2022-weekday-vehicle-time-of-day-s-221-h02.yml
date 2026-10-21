@@ -1,0 +1,25 @@
+class: parameter
+label: "ITE weekday vehicle time-of-day s_221_h02"
+description: |
+  Share of the weekday vehicle trips at LU 221 Multifamily Housing (Mid-Rise), "Not Close to
+  Rail transit", counted at the site's driveways in 02:00–02:59, a parameter of the [ITE
+  weekday vehicle time-of-day
+  distribution](../model/ite-2022-weekday-vehicle-time-of-day.yml): 0.2 percent of 24-hour
+  vehicle trips, 0.3 of entering and 0.1 of exiting. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 221
+  sheet, "2:00 - 3:00 AM", General Urban/Suburban, 6 data sites.
+properties:
+  symbol: "s_221_h02"
+  value: 0.2
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 221, Not Close to Rail transit, General Urban/Suburban, weekday, 02:00–02:59, total of entering and exiting"
+  standing: verified
+links:
+  - target: ../model/ite-2022-weekday-vehicle-time-of-day.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
