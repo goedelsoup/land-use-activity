@@ -1,0 +1,9 @@
+format_version: 1
+phase: ite-130-710-remaining-rates
+type: Investigation
+input:
+  commit: 57296a5789ba84742f1d0bc8d355d8ddb0b0fa1b
+  manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
