@@ -1,6 +1,6 @@
 ---
-name: "ITE Trip Generation Manual 11th ed., LU 710 pages — reproduced in a Montgomery County traffic statement"
-description: "A reproduction of the ITE 11th edition pages for Land Use 710 General Office Building (Vol. 4, pp. 707–710), attached to a Lenhart Traffic Consulting traffic statement for 7501 Standish Place, Derwood, Maryland, April 2024, Exhibit 17 in a Montgomery County hearing. Gives person trips per vehicle trip by setting and the weekday peak-hour rates."
+name: "ITE Trip Generation Manual 11th ed., LU 710 and LU 215 pages — reproduced in a Montgomery County traffic statement"
+description: "A reproduction of the ITE 11th edition pages for Land Use 710 General Office Building (Vol. 4, pp. 707–710), attached to a Lenhart Traffic Consulting traffic statement for 7501 Standish Place, Derwood, Maryland, April 2024, Exhibit 17 in a Montgomery County hearing. Gives person trips per vehicle trip by setting and the weekday peak-hour rates. It also reproduces the Land Use 215 Single-Family Attached Housing description page and its weekday AM and PM street-peak pages (Vol. 3, pp. 237, 239–240)."
 type: report
 obtained: true
 retrieved: 2026-10-19
@@ -46,4 +46,26 @@ Read 2026-10-19. Printed ITE page numbers, with the exhibit's PDF page in bracke
 - **Weekday PM peak hour of adjacent street traffic** [Vol. 4, p. 710 (10)]: General
   Urban/Suburban, 232 studies, average 1,000 sq ft GFA 199, 17% entering; average rate 1.44,
   range 0.26–6.20, SD 0.60.
-- The exhibit also reproduces LU 215 pages [Vol. 3], not read here.
+- **LU 215, read 2026-10-21.** The exhibit reproduces three Volume 3 pages for Single-Family
+  Attached Housing, with a text layer, footer "General Urban/Suburban and Rural (Land Uses
+  000–399)" or "Trip Generation Manual 11th Edition • Volume 3". The weekday page, p. 238,
+  is not among them.
+  - **Description** [p. 237 (11)]. "Single-family attached housing includes any
+    single-family housing unit that shares a wall with an adjoining dwelling unit, whether
+    the walls are for living space, a vehicle garage, or storage space." The database
+    "includes duplexes (defined as a single structure with two distinct dwelling units,
+    typically joined side-by-side and each with at least one outside entrance) and
+    townhouses/rowhouses (defined as a single structure with three or more distinct
+    dwelling units, joined side-by-side in a row and each with an outside entrance)." The
+    sites "were surveyed in the 1980s, the 1990s, the 2000s, and the 2010s in British
+    Columbia (CAN), California, Georgia, Illinois, Maryland, Massachusetts, Minnesota, New
+    Jersey, Ontario (CAN), Oregon, Pennsylvania, South Dakota, Utah, Virginia, and
+    Wisconsin." It lists 27 source numbers.
+  - **Weekday, peak hour of adjacent street traffic, one hour between 7 and 9 a.m.** [p. 239
+    (12)]: "Vehicle Trip Ends vs: Dwelling Units", General Urban/Suburban, 46 studies, 135
+    dwelling units on average, "31% entering, 69% exiting". Average rate 0.48, range
+    0.12–0.74, standard deviation 0.14. Fitted curve T = 0.52(X) - 5.70, R² 0.92.
+  - **Weekday, peak hour of adjacent street traffic, one hour between 4 and 6 p.m.** [p. 240
+    (13)]: General Urban/Suburban, 51 studies, 136 dwelling units on average, "57% entering,
+    43% exiting". Average rate 0.57, range 0.17–1.25, standard deviation 0.18. Fitted curve
+    T = 0.60(X) - 3.93, R² 0.91.
