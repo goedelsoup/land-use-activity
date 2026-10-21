@@ -14,6 +14,15 @@ description: |
   convenience market and about +7 for a restaurant, against drinking places. [verified] So most
   of the adjustment is a correction to ITE's rate for each land use, and the urban-context part
   is the smaller term. [inference]
+  The paper writes its rates in "vehicles per 1000 sq. ft. area" without naming the area.
+  Equation 1 divides each establishment's trips by its "1000 Sq. Ft. Area", and Table 7 gives
+  the same establishments' size as "Average gross floor area of establishment (square
+  footage)". [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), pp. 13 and 20. So the
+  area is gross floor area. [inference] Some of it was estimated from a building's footprint,
+  for single-storey establishments, rather than measured. [verified] Same source, p. 11.
+  The unit below stays in the paper's words, since the paper never writes a rate per gross
+  floor area.
 properties:
   model_family: fitted-equation
   formulation: |
