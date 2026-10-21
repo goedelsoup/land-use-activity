@@ -24,8 +24,8 @@ description: |
   material testing, the assembly of data processing equipment. Its sites were surveyed in the
   1980s, 2000s and 2010s in eight U.S. states. [verified] Source: [ITE 110
   description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, p. 30. So the line against 130 is the number of facilities on the
-  site, one use against several. [inference] The page names no independent variable for 110,
-  so its unit is [open] and the corpus holds no 110 node.
+  site, one use against several. [inference] See [general light
+  industrial](general-light-industrial.yml).
 properties:
   use_category: industrial
   intensity_unit: 1,000 sq ft gross floor area
