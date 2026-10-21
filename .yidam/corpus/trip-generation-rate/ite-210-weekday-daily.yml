@@ -7,6 +7,10 @@ description: |
   [LU 210 page, as reproduced](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md).
   The fitted curve Ln(T) = 0.92 Ln(X) + 2.68 has a slope below one, so larger subdivisions
   generate slightly fewer trips per house than the average rate implies. [verified] [inference]
+  The sites were surveyed from the 1980s to the 2010s in Ontario and 22 U.S. states.
+  [verified] Source: [ITE 210 description](../../catalog/whitestown-2025-ite-11-description-pages.md),
+  p. 218. The page does not say which sites are behind which rate, so the link to the United
+  States below is for most of them, not all. [inference]
 properties:
   rate_value: 9.43
   rate_unit: vehicle trip ends per dwelling unit
@@ -28,6 +32,8 @@ links:
     relationship: measured-in
     claim_tag: inference
   - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

@@ -5,6 +5,23 @@ description: |
   most heavily sampled land use in the ITE manual: 174 studies in the General Urban/Suburban
   setting of the 11th edition. [verified] Source: [ITE 11th ed. LU 210 page, as
   reproduced](../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md).
+  ITE's site is "any single-family detached home on an individual lot", and "A typical site
+  surveyed is a suburban subdivision." For 30 sites the averages are 3.6 residents and 1.5
+  household vehicles per dwelling unit. The sites were surveyed from the 1980s to the 2010s
+  in Ontario and 22 U.S. states. [verified] Source: [ITE 210
+  description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, p. 218.
+  So the line against [215](single-family-attached-housing.yml) is the shared wall: a
+  detached home shares none. [inference]
+  The page sets apart the patio home, a detached unit "on a small lot with little (or no)
+  front or back yard". Three patio home sites, 299 units in all, average 5.35 vehicle trips
+  per unit on a weekday, 0.26 in the AM street-peak hour and 0.47 in the PM. ITE calls them a
+  small sample. [verified] Same source. That is about 57%, 37% and 50% of 210's averages, 9.43,
+  0.70 and 0.94. [inference] The page says these rates are lower than 210's, lower than
+  "single-family attached housing (Land Use 251)" and higher than "senior adult housing --
+  single-family (Land Use 251)". [verified] The first 251 is probably a misprint for 215:
+  ITE's single-family attached housing is 215, and 215's averages, 7.20, 0.48 and 0.57, are
+  above the patio homes' as the sentence says. [inference] Whether the patio home sites
+  are among the 174 behind 210's weekday rate is [open].
   It is where the home activities of a day happen, and where the evening leisure peak
   lands to the extent that it is spent at home. [inference] See
   [evening leisure at home](../activity-pattern/residential-evening-leisure.yml).
@@ -17,6 +34,8 @@ links:
     relationship: hosts
     claim_tag: inference
   - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
