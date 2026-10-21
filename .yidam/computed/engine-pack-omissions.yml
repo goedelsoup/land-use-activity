@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: ba8420a8dab335c9b3aa9a0b6d83c130c0deb33d
+input_commit: 3b0df87c36c98a69da5846caa65742180952770d
 exported:
   models: 7
   parameter_sets: 17
@@ -10,7 +10,7 @@ exported:
   effects: 6
 omitted:
   models: 0
-  parameters: 52
+  parameters: 58
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -102,15 +102,25 @@ omitted_parameters:
     reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
   - node: parameter/ite-average-rate-method-r-130-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft gross floor area' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-140-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per employee' has no engine unit"
   - node: parameter/ite-average-rate-method-r-140-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per employee' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-210-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-210-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-215-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-215-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-220-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-220-weekday-pm-peak.yml
+    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-221-weekday-am-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
@@ -120,6 +130,8 @@ omitted_parameters:
     reason: "unit 'vehicle trip ends per 1,000 sq ft GFA' has no engine unit"
   - node: parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per 1,000 sq ft GLA' has no engine unit"
+  - node: parameter/ite-average-rate-method-r-945-weekday-am-peak.yml
+    reason: "unit 'vehicle trip ends per vehicle fueling position' has no engine unit"
   - node: parameter/ite-average-rate-method-r-945-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per vehicle fueling position' has no engine unit"
   - node: parameter/nchrp-684-internal-capture-estimator-screen-max-site-area.yml
