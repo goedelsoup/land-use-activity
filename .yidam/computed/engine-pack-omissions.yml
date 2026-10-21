@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 74eee76a8ba9229c5b3a4767a7f904c59f0b3fb2
+input_commit: ff29b7d14b1b9d9f91e95289bbba17f35c0a76e8
 exported:
-  models: 7
-  parameter_sets: 24
-  parameters: 386
+  models: 8
+  parameter_sets: 25
+  parameters: 482
   scenarios: 5
   fixtures: 6
   effects: 6
@@ -18,6 +18,8 @@ models:
     sets: [caltrans-2013]
   - model: model/handy-2013-smart-growth-adjustment.yml
     sets: [caltrans-2013]
+  - model: model/ite-2022-weekday-vehicle-time-of-day.yml
+    sets: [ite-2022]
   - model: model/ite-average-rate-method.yml
     sets: [ceqa-2024, williston-2025, ceqa-2022, sugar-grove-2022, spokane-2025, montgomery-2024, san-mateo-2025, palm-beach-county-2022]
   - model: model/nchrp-684-internal-capture-estimator.yml

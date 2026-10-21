@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "74eee76a8ba9229c5b3a4767a7f904c59f0b3fb2",
+  "corpus_commit": "ff29b7d14b1b9d9f91e95289bbba17f35c0a76e8",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -1082,6 +1082,1178 @@
                 "node": "parameter/handy-2013-smart-growth-adjustment-w-surface-parking-share.yml",
                 "span": "value: -0.08",
                 "tier_span": "[verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/ite-2022-weekday-vehicle-time-of-day.yml",
+      "label": "ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban)",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/ite-2022-weekday-vehicle-time-of-day.yml",
+        "span": "VehicleTrips(u, h) = DailyVehicleTrips(u) × s(u, h) / 100 [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "ite-2022",
+          "label": "ite-2022-trip-generation-11-vehicle-time-of-day",
+          "parameters": [
+            {
+              "name": "s_210_h00",
+              "symbol": "s_210_h00",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h00.yml",
+                "span": "value: 0.3",
+                "tier_span": "vehicle trips, 0.5 of entering and 0.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h01",
+              "symbol": "s_210_h01",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h01.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.2 of entering and 0.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h02",
+              "symbol": "s_210_h02",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h02.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.3 of entering and 0.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h03",
+              "symbol": "s_210_h03",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h03.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.2 of entering and 0.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h04",
+              "symbol": "s_210_h04",
+              "value": 0.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h04.yml",
+                "span": "value: 0.6",
+                "tier_span": "vehicle trips, 0.3 of entering and 0.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h05",
+              "symbol": "s_210_h05",
+              "value": 1.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h05.yml",
+                "span": "value: 1.2",
+                "tier_span": "vehicle trips, 0.5 of entering and 2.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h06",
+              "symbol": "s_210_h06",
+              "value": 3.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h06.yml",
+                "span": "value: 3.7",
+                "tier_span": "vehicle trips, 1.6 of entering and 5.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h07",
+              "symbol": "s_210_h07",
+              "value": 6.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h07.yml",
+                "span": "value: 6.5",
+                "tier_span": "vehicle trips, 3.1 of entering and 10.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h08",
+              "symbol": "s_210_h08",
+              "value": 6.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h08.yml",
+                "span": "value: 6.2",
+                "tier_span": "vehicle trips, 3.8 of entering and 8.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h09",
+              "symbol": "s_210_h09",
+              "value": 4.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h09.yml",
+                "span": "value: 4.6",
+                "tier_span": "vehicle trips, 3.3 of entering and 5.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h10",
+              "symbol": "s_210_h10",
+              "value": 4.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h10.yml",
+                "span": "value: 4.9",
+                "tier_span": "vehicle trips, 4.2 of entering and 5.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h11",
+              "symbol": "s_210_h11",
+              "value": 5.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h11.yml",
+                "span": "value: 5.3",
+                "tier_span": "vehicle trips, 5.4 of entering and 5.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h12",
+              "symbol": "s_210_h12",
+              "value": 5.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h12.yml",
+                "span": "value: 5.7",
+                "tier_span": "vehicle trips, 5.7 of entering and 5.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h13",
+              "symbol": "s_210_h13",
+              "value": 6.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h13.yml",
+                "span": "value: 6.1",
+                "tier_span": "vehicle trips, 6.1 of entering and 6.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h14",
+              "symbol": "s_210_h14",
+              "value": 6.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h14.yml",
+                "span": "value: 6.6",
+                "tier_span": "vehicle trips, 7.1 of entering and 6.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h15",
+              "symbol": "s_210_h15",
+              "value": 7.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h15.yml",
+                "span": "value: 7.5",
+                "tier_span": "vehicle trips, 8.7 of entering and 6.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h16",
+              "symbol": "s_210_h16",
+              "value": 8.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h16.yml",
+                "span": "value: 8.9",
+                "tier_span": "vehicle trips, 10.5 of entering and 7.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h17",
+              "symbol": "s_210_h17",
+              "value": 8.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h17.yml",
+                "span": "value: 8.7",
+                "tier_span": "vehicle trips, 10.0 of entering and 7.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h18",
+              "symbol": "s_210_h18",
+              "value": 7.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h18.yml",
+                "span": "value: 7.2",
+                "tier_span": "vehicle trips, 8.5 of entering and 5.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h19",
+              "symbol": "s_210_h19",
+              "value": 5.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h19.yml",
+                "span": "value: 5.1",
+                "tier_span": "vehicle trips, 6.1 of entering and 4.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h20",
+              "symbol": "s_210_h20",
+              "value": 4.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h20.yml",
+                "span": "value: 4.6",
+                "tier_span": "vehicle trips, 6.1 of entering and 3.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h21",
+              "symbol": "s_210_h21",
+              "value": 3.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h21.yml",
+                "span": "value: 3.3",
+                "tier_span": "vehicle trips, 4.4 of entering and 2.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h22",
+              "symbol": "s_210_h22",
+              "value": 1.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h22.yml",
+                "span": "value: 1.6",
+                "tier_span": "vehicle trips, 2.1 of entering and 1.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_210_h23",
+              "symbol": "s_210_h23",
+              "value": 1.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-210-h23.yml",
+                "span": "value: 1.0",
+                "tier_span": "vehicle trips, 1.3 of entering and 0.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h00",
+              "symbol": "s_215_h00",
+              "value": 0.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h00.yml",
+                "span": "value: 0.5",
+                "tier_span": "vehicle trips, 0.7 of entering and 0.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h01",
+              "symbol": "s_215_h01",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h01.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.4 of entering and 0.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h02",
+              "symbol": "s_215_h02",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h02.yml",
+                "span": "value: 0.3",
+                "tier_span": "vehicle trips, 0.2 of entering and 0.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h03",
+              "symbol": "s_215_h03",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h03.yml",
+                "span": "value: 0.3",
+                "tier_span": "vehicle trips, 0.3 of entering and 0.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h04",
+              "symbol": "s_215_h04",
+              "value": 0.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h04.yml",
+                "span": "value: 0.7",
+                "tier_span": "vehicle trips, 0.4 of entering and 1.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h05",
+              "symbol": "s_215_h05",
+              "value": 1.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h05.yml",
+                "span": "value: 1.4",
+                "tier_span": "vehicle trips, 0.1 of entering and 2.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h06",
+              "symbol": "s_215_h06",
+              "value": 3.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h06.yml",
+                "span": "value: 3.5",
+                "tier_span": "vehicle trips, 1.1 of entering and 5.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h07",
+              "symbol": "s_215_h07",
+              "value": 7.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h07.yml",
+                "span": "value: 7.9",
+                "tier_span": "vehicle trips, 2.7 of entering and 13.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h08",
+              "symbol": "s_215_h08",
+              "value": 6.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h08.yml",
+                "span": "value: 6.6",
+                "tier_span": "vehicle trips, 3.8 of entering and 9.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h09",
+              "symbol": "s_215_h09",
+              "value": 5.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h09.yml",
+                "span": "value: 5.3",
+                "tier_span": "vehicle trips, 3.7 of entering and 6.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h10",
+              "symbol": "s_215_h10",
+              "value": 4.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h10.yml",
+                "span": "value: 4.1",
+                "tier_span": "vehicle trips, 4.0 of entering and 4.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h11",
+              "symbol": "s_215_h11",
+              "value": 5.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h11.yml",
+                "span": "value: 5.3",
+                "tier_span": "vehicle trips, 4.8 of entering and 5.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h12",
+              "symbol": "s_215_h12",
+              "value": 5.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h12.yml",
+                "span": "value: 5.2",
+                "tier_span": "vehicle trips, 5.4 of entering and 5.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h13",
+              "symbol": "s_215_h13",
+              "value": 4.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h13.yml",
+                "span": "value: 4.7",
+                "tier_span": "vehicle trips, 4.5 of entering and 4.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h14",
+              "symbol": "s_215_h14",
+              "value": 5.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h14.yml",
+                "span": "value: 5.8",
+                "tier_span": "vehicle trips, 5.5 of entering and 6.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h15",
+              "symbol": "s_215_h15",
+              "value": 6.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h15.yml",
+                "span": "value: 6.5",
+                "tier_span": "vehicle trips, 8.2 of entering and 4.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h16",
+              "symbol": "s_215_h16",
+              "value": 7.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h16.yml",
+                "span": "value: 7.5",
+                "tier_span": "vehicle trips, 9.8 of entering and 5.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h17",
+              "symbol": "s_215_h17",
+              "value": 9.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h17.yml",
+                "span": "value: 9.4",
+                "tier_span": "vehicle trips, 12.1 of entering and 6.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h18",
+              "symbol": "s_215_h18",
+              "value": 8.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h18.yml",
+                "span": "value: 8.2",
+                "tier_span": "vehicle trips, 9.8 of entering and 6.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h19",
+              "symbol": "s_215_h19",
+              "value": 5.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h19.yml",
+                "span": "value: 5.9",
+                "tier_span": "vehicle trips, 7.3 of entering and 4.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h20",
+              "symbol": "s_215_h20",
+              "value": 4.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h20.yml",
+                "span": "value: 4.7",
+                "tier_span": "vehicle trips, 5.9 of entering and 3.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h21",
+              "symbol": "s_215_h21",
+              "value": 3.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h21.yml",
+                "span": "value: 3.0",
+                "tier_span": "vehicle trips, 4.8 of entering and 1.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h22",
+              "symbol": "s_215_h22",
+              "value": 2.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h22.yml",
+                "span": "value: 2.0",
+                "tier_span": "vehicle trips, 3.0 of entering and 1.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_215_h23",
+              "symbol": "s_215_h23",
+              "value": 0.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-215-h23.yml",
+                "span": "value: 0.9",
+                "tier_span": "vehicle trips, 1.5 of entering and 0.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h00",
+              "symbol": "s_220_h00",
+              "value": 0.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h00.yml",
+                "span": "value: 0.7",
+                "tier_span": "vehicle trips, 0.9 of entering and 0.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h01",
+              "symbol": "s_220_h01",
+              "value": 0.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h01.yml",
+                "span": "value: 0.4",
+                "tier_span": "vehicle trips, 0.5 of entering and 0.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h02",
+              "symbol": "s_220_h02",
+              "value": 0.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h02.yml",
+                "span": "value: 0.4",
+                "tier_span": "vehicle trips, 0.4 of entering and 0.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h03",
+              "symbol": "s_220_h03",
+              "value": 0.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h03.yml",
+                "span": "value: 0.4",
+                "tier_span": "vehicle trips, 0.4 of entering and 0.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h04",
+              "symbol": "s_220_h04",
+              "value": 0.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h04.yml",
+                "span": "value: 0.9",
+                "tier_span": "vehicle trips, 0.3 of entering and 1.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h05",
+              "symbol": "s_220_h05",
+              "value": 1.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h05.yml",
+                "span": "value: 1.6",
+                "tier_span": "vehicle trips, 0.5 of entering and 2.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h06",
+              "symbol": "s_220_h06",
+              "value": 4.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h06.yml",
+                "span": "value: 4.2",
+                "tier_span": "vehicle trips, 1.4 of entering and 6.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h07",
+              "symbol": "s_220_h07",
+              "value": 6.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h07.yml",
+                "span": "value: 6.5",
+                "tier_span": "vehicle trips, 2.0 of entering and 10.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h08",
+              "symbol": "s_220_h08",
+              "value": 5.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h08.yml",
+                "span": "value: 5.8",
+                "tier_span": "vehicle trips, 3.1 of entering and 8.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h09",
+              "symbol": "s_220_h09",
+              "value": 3.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h09.yml",
+                "span": "value: 3.9",
+                "tier_span": "vehicle trips, 2.9 of entering and 4.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h10",
+              "symbol": "s_220_h10",
+              "value": 3.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h10.yml",
+                "span": "value: 3.6",
+                "tier_span": "vehicle trips, 2.4 of entering and 4.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h11",
+              "symbol": "s_220_h11",
+              "value": 4.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h11.yml",
+                "span": "value: 4.3",
+                "tier_span": "vehicle trips, 3.8 of entering and 4.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h12",
+              "symbol": "s_220_h12",
+              "value": 4.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h12.yml",
+                "span": "value: 4.3",
+                "tier_span": "vehicle trips, 4.5 of entering and 4.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h13",
+              "symbol": "s_220_h13",
+              "value": 4.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h13.yml",
+                "span": "value: 4.2",
+                "tier_span": "vehicle trips, 4.0 of entering and 4.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h14",
+              "symbol": "s_220_h14",
+              "value": 5.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h14.yml",
+                "span": "value: 5.2",
+                "tier_span": "vehicle trips, 5.6 of entering and 4.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h15",
+              "symbol": "s_220_h15",
+              "value": 6.1,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h15.yml",
+                "span": "value: 6.1",
+                "tier_span": "vehicle trips, 6.9 of entering and 5.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h16",
+              "symbol": "s_220_h16",
+              "value": 7.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h16.yml",
+                "span": "value: 7.9",
+                "tier_span": "vehicle trips, 10.1 of entering and 5.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h17",
+              "symbol": "s_220_h17",
+              "value": 9.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h17.yml",
+                "span": "value: 9.5",
+                "tier_span": "vehicle trips, 11.4 of entering and 7.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h18",
+              "symbol": "s_220_h18",
+              "value": 8.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h18.yml",
+                "span": "value: 8.2",
+                "tier_span": "vehicle trips, 9.7 of entering and 6.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h19",
+              "symbol": "s_220_h19",
+              "value": 6.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h19.yml",
+                "span": "value: 6.4",
+                "tier_span": "vehicle trips, 8.1 of entering and 4.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h20",
+              "symbol": "s_220_h20",
+              "value": 5.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h20.yml",
+                "span": "value: 5.9",
+                "tier_span": "vehicle trips, 7.7 of entering and 4.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h21",
+              "symbol": "s_220_h21",
+              "value": 4.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h21.yml",
+                "span": "value: 4.4",
+                "tier_span": "vehicle trips, 6.0 of entering and 2.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h22",
+              "symbol": "s_220_h22",
+              "value": 3.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h22.yml",
+                "span": "value: 3.5",
+                "tier_span": "vehicle trips, 4.7 of entering and 2.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_220_h23",
+              "symbol": "s_220_h23",
+              "value": 1.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-220-h23.yml",
+                "span": "value: 1.9",
+                "tier_span": "vehicle trips, 2.5 of entering and 1.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h00",
+              "symbol": "s_221_h00",
+              "value": 0.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h00.yml",
+                "span": "value: 0.8",
+                "tier_span": "vehicle trips, 1.2 of entering and 0.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h01",
+              "symbol": "s_221_h01",
+              "value": 0.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h01.yml",
+                "span": "value: 0.4",
+                "tier_span": "vehicle trips, 0.6 of entering and 0.3 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h02",
+              "symbol": "s_221_h02",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h02.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.3 of entering and 0.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h03",
+              "symbol": "s_221_h03",
+              "value": 0.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h03.yml",
+                "span": "value: 0.2",
+                "tier_span": "vehicle trips, 0.2 of entering and 0.2 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h04",
+              "symbol": "s_221_h04",
+              "value": 0.3,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h04.yml",
+                "span": "value: 0.3",
+                "tier_span": "vehicle trips, 0.1 of entering and 0.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h05",
+              "symbol": "s_221_h05",
+              "value": 1.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h05.yml",
+                "span": "value: 1.2",
+                "tier_span": "vehicle trips, 0.4 of entering and 2.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h06",
+              "symbol": "s_221_h06",
+              "value": 4.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h06.yml",
+                "span": "value: 4.4",
+                "tier_span": "vehicle trips, 1.0 of entering and 7.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h07",
+              "symbol": "s_221_h07",
+              "value": 8.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h07.yml",
+                "span": "value: 8.6",
+                "tier_span": "vehicle trips, 2.5 of entering and 14.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h08",
+              "symbol": "s_221_h08",
+              "value": 7.8,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h08.yml",
+                "span": "value: 7.8",
+                "tier_span": "vehicle trips, 3.0 of entering and 12.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h09",
+              "symbol": "s_221_h09",
+              "value": 4.5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h09.yml",
+                "span": "value: 4.5",
+                "tier_span": "vehicle trips, 2.2 of entering and 6.9 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h10",
+              "symbol": "s_221_h10",
+              "value": 3.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h10.yml",
+                "span": "value: 3.7",
+                "tier_span": "vehicle trips, 2.7 of entering and 4.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h11",
+              "symbol": "s_221_h11",
+              "value": 3.7,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h11.yml",
+                "span": "value: 3.7",
+                "tier_span": "vehicle trips, 3.4 of entering and 4.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h12",
+              "symbol": "s_221_h12",
+              "value": 4.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h12.yml",
+                "span": "value: 4.6",
+                "tier_span": "vehicle trips, 4.3 of entering and 4.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h13",
+              "symbol": "s_221_h13",
+              "value": 4.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h13.yml",
+                "span": "value: 4.4",
+                "tier_span": "vehicle trips, 4.4 of entering and 4.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h14",
+              "symbol": "s_221_h14",
+              "value": 3.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h14.yml",
+                "span": "value: 3.9",
+                "tier_span": "vehicle trips, 4.1 of entering and 3.7 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h15",
+              "symbol": "s_221_h15",
+              "value": 4.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h15.yml",
+                "span": "value: 4.9",
+                "tier_span": "vehicle trips, 5.9 of entering and 3.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h16",
+              "symbol": "s_221_h16",
+              "value": 7.2,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h16.yml",
+                "span": "value: 7.2",
+                "tier_span": "vehicle trips, 9.2 of entering and 5.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h17",
+              "symbol": "s_221_h17",
+              "value": 9.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h17.yml",
+                "span": "value: 9.4",
+                "tier_span": "vehicle trips, 13.1 of entering and 5.8 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h18",
+              "symbol": "s_221_h18",
+              "value": 9.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h18.yml",
+                "span": "value: 9.0",
+                "tier_span": "vehicle trips, 12.1 of entering and 6.0 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h19",
+              "symbol": "s_221_h19",
+              "value": 7.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h19.yml",
+                "span": "value: 7.4",
+                "tier_span": "vehicle trips, 9.4 of entering and 5.4 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h20",
+              "symbol": "s_221_h20",
+              "value": 5.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h20.yml",
+                "span": "value: 5.4",
+                "tier_span": "vehicle trips, 7.7 of entering and 3.1 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h21",
+              "symbol": "s_221_h21",
+              "value": 4.0,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h21.yml",
+                "span": "value: 4.0",
+                "tier_span": "vehicle trips, 6.5 of entering and 1.5 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h22",
+              "symbol": "s_221_h22",
+              "value": 2.6,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h22.yml",
+                "span": "value: 2.6",
+                "tier_span": "vehicle trips, 3.7 of entering and 1.6 of exiting. [verified]"
+              }
+            },
+            {
+              "name": "s_221_h23",
+              "symbol": "s_221_h23",
+              "value": 1.4,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-2022-weekday-vehicle-time-of-day-s-221-h23.yml",
+                "span": "value: 1.4",
+                "tier_span": "vehicle trips, 2.1 of entering and 0.8 of exiting. [verified]"
               }
             }
           ]
