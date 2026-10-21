@@ -11,6 +11,87 @@ location:
   - kind: url
     value: https://nap.nationalacademies.org/read/22458/chapter/1
     description: NAP OpenBook reader. No PDF is offered (pdf_avail false); pages are served as images at /books/22458/gif/<page>.gif
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/22.gif
+    description: report p. 22 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/23.gif
+    description: report p. 23 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/28.gif
+    description: report p. 28 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/29.gif
+    description: report p. 29 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/30.gif
+    description: report p. 30 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/31.gif
+    description: report p. 31 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/32.gif
+    description: report p. 32 as a page image, downloaded and hashed on 2026-10-21
+  - kind: url
+    value: https://nap.nationalacademies.org/books/22458/gif/37.gif
+    description: report p. 37 as a page image, downloaded and hashed on 2026-10-21
+artifacts:
+  - sha256: bed19a60570a7efe6be5cf230839d0787913d754b124a2b97616ba93143005ae
+    bytes: 249403
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 2
+    vault: none
+    redistributable: false
+  - sha256: 482db323cc5bcdb59142309061f2aab682f8140e2a8bcff514dfd33b0791a599
+    bytes: 273629
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 3
+    vault: none
+    redistributable: false
+  - sha256: f15e47f98f565a8bb44e98e42b3aa04a7800e37e383d468b63526f8b0cc92ce4
+    bytes: 176429
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 4
+    vault: none
+    redistributable: false
+  - sha256: 2f3d378daf7ce617e1ef2a588f91d193c28844df8a7dd9233118a5775b7aedf7
+    bytes: 177335
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 5
+    vault: none
+    redistributable: false
+  - sha256: 14e5bae0246a686c994e11b24886358981d721d9db8502192be1a1c76361acb7
+    bytes: 217688
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 6
+    vault: none
+    redistributable: false
+  - sha256: 7be29bc4b0e96185491d422a81199762efb04046090bbd05f77da12d77d3f2ac
+    bytes: 304702
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 7
+    vault: none
+    redistributable: false
+  - sha256: 7d1e9522f4ab4afae8c752f6f4c90729521cd822af748fdcd157d2237ba8545c
+    bytes: 247890
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 8
+    vault: none
+    redistributable: false
+  - sha256: 939fd0c339412d9ef84b74360f791398b43c1a294b7b438743efb0371ee867d1
+    bytes: 201155
+    media_type: image/gif
+    retrieved: 2026-10-21
+    from: 9
+    vault: none
+    redistributable: false
 ---
 
 James M. Daisa, Michael Schmitt, Peter Reinhofer, Kevin Hooper, Brian Bochner and Luke Schwartz,
@@ -85,3 +166,33 @@ used below was then read from the image, not the OCR. The Supplemental Technical
 the method's estimates are "two-thirds to three-quarters of the ITE estimates". Table 5.4
 shows them 62–76% *below* ITE, which is one-quarter to one-third of it. The tables are
 cited here, not that sentence.
+
+**Read again 2026-10-21, for the land uses and hours the factors cover.** Report pp. 22–23,
+28–32 and 37 were downloaded as page images and hashed (above), and read from the image.
+- **Table 4.3, p. 29**, gives transit, walk/bicycle and vehicle occupancy for four codes:
+  Multifamily Residential (ITE LUC 223), General Office (710), Retail/Shopping Center (820) and
+  Quality (Sit-Down) Restaurant (932). Each has four columns: a.m. and p.m., within walking
+  distance of a high-frequency bus stop and of a rail station. It has no column for a day.
+  The text beside it says "The values in Table 4.3 are the p.m. peak hour adjustment
+  factors", though the table prints a.m. columns as well.
+- **Table 5.1, p. 32**, has the same layout, from the "2004 MWCOG HTS" (its footnote). Its
+  residential rows are "Residential Case Study Sites (ITE LUC 220)". The others are 710, 820
+  and Restaurant (ITE LUC 932). For 220 it gives:
+
+  | LUC 220 | Bus a.m. | Bus p.m. | Rail a.m. | Rail p.m. |
+  |---|---|---|---|---|
+  | Transit | 27.3% | 24.0% | 32.5% | 27.7% |
+  | Walk/bicycle | 11.3% | 13.4% | 12.9% | 15.8% |
+  | Vehicle occupancy | 1.27 | 1.32 | 1.30 | 1.34 |
+
+  So the report's residential factors are for 223 in the Bay Area table and for 220 in the
+  D.C. table, not for both codes in either.
+- **The hours, pp. 23, 28–30 and 37.** The extraction begins "with a linked-trip database of
+  all daily travel" and keeps "records in which at least one trip end begins or ends during a
+  defined peak hour of adjacent street traffic (a.m. and p.m.) from the daily set of trip
+  records" (pp. 28–29). The minimum data-collection variant counts "Vehicles entering/exiting
+  site during the a.m. or p.m. peak period of adjacent street traffic" (p. 23). Validation
+  needs vehicle trips "during a 2- or 3-hour period typically encompassing the peak hour"
+  (p. 30). The first reason given in the conclusion is "ability to estimate peak hour,
+  directional-dependent variables" (p. 37). None of the pages read gives a factor for the
+  whole day, or says the peak-hour factors hold for one.

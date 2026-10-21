@@ -22,7 +22,7 @@ description: |
   At twelve apartment sites of the same study, ITE 222 and 223, the same step fell short of
   the actual person trips, about 0.8 of them summed; see
   [the Caltrans apartment finding](../finding/caltrans-2013-urban-apartments-more-person-trips-than-ite-implies.yml).
-  [inference] The report's residential factors are for 220 and 223, so for 223 the method
+  [inference] The report's residential factors are for 220 (D.C.) and 223 (Bay Area), so for 223 the method
   would understate person trips at such sites before any mode shift. [inference] At sixteen
   Washington, D.C. residential buildings, counted person trips averaged about 1.5 times ITE's
   vehicle trips, more than the national 1.13 persons per vehicle implies; see
@@ -32,8 +32,25 @@ description: |
   of rail, or ¼ mile of a bus route with headways of 15 minutes or less for at least 6 hours
   a day. [verified]
   The factors below are the report's PM-peak values for office (710) and retail (820), from
-  two surveys. Its residential factors are for codes 220 and 223, not 210, so the
-  single-family rate is not adjusted here. [verified]
+  two surveys, and for low-rise multifamily (220) from one. [verified] Its residential factors
+  are for 223 in the Bay Area table (Table 4.3) and for 220 in the D.C. table (Table 5.1), so
+  220 has the Table 5.1 set only. [verified] Source: [NCHRP
+  758](../../catalog/nchrp-758-2013-infill-trip-generation.md), Tables 4.3 and 5.1, pp. 29 and
+  32. No factor is given for 210, 215 or 221, so those rates are not adjusted here, and this
+  corpus holds no 223 rate for the Table 4.3 residential factors to adjust. [verified] At the
+  three D.C. residential sites the method's peak-hour predictions ran from "a factor of two to
+  as high as nearly three and a half times the actual trips". [verified] Same source, p. 32,
+  and the [validation
+  finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml). The ITE 220
+  rates held are for sites not close to rail transit, which is the kind of baseline the method
+  starts from. [inference]
+  **Which hours.** Both tables give factors only for the a.m. and p.m. peak hours of adjacent
+  street traffic. They are drawn from the survey trips that begin or end in that hour, and no
+  factor is given for the whole day. [verified] Source: [NCHRP
+  758](../../catalog/nchrp-758-2013-infill-trip-generation.md), pp. 23, 28–29, 32 and 37. The
+  a.m. columns are not held here. [verified] So none of these factors is for a day's trips,
+  and applying them to one assumes that the site's mode shares and occupancy outside the peak
+  hour match those inside it, which the report does not test. [inference]
   With no baseline data, the report would have the analyst assume zero non-auto trips and an
   occupancy of 1.02–1.05. [verified] It names no value within the range. [verified]
   For office near rail in D.C., the low end gives 1.02 × (1 − 0.356 − 0.125) / 1.17 ≈ 0.45
@@ -59,7 +76,8 @@ properties:
     PersonVehicleTrips_infill = PersonTrips_base × (1 − Transit_infill − WalkBike_infill)   (Eq. 2)
     VehTrips_infill = PersonVehicleTrips_infill / Occ_infill   (Eq. 3)
     Shares are of person trips at the site, by ITE code, peak hour and transit service.
-    [verified]
+    [verified] The peak hour is the a.m. or p.m. peak hour of adjacent street traffic; the
+    report gives no factor for a whole day. [verified]
 links:
 - target: ../activity-measure/vehicle-trip-ends.yml
   relationship: predicts
@@ -72,6 +90,10 @@ links:
   claim_tag: verified
   source: nchrp-758-2013-infill-trip-generation
 - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+  relationship: adjusts
+  claim_tag: verified
+  source: nchrp-758-2013-infill-trip-generation
+- target: ../trip-generation-rate/ite-220-weekday-pm-peak.yml
   relationship: adjusts
   claim_tag: verified
   source: nchrp-758-2013-infill-trip-generation

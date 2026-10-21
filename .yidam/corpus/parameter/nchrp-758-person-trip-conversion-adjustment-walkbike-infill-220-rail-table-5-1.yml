@@ -1,0 +1,27 @@
+class: parameter
+label: "NCHRP 758 person-trip conversion WalkBike_infill_220_rail (Table 5.1)"
+description: |
+  PM-peak walk and bike share of person trips at residential (220) infill sites near rail,
+  from the MWCOG household travel survey, a parameter of the [NCHRP 758 person-trip
+  conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml), in the Table 5.1 set:
+  0.158. The table prints 15.8%, in its "Residential Case Study Sites (ITE LUC 220)" rows.
+  [verified] Source: [NCHRP 758](../../catalog/nchrp-758-2013-infill-trip-generation.md),
+  Table 5.1, p. 32.
+properties:
+  symbol: "WalkBike_infill_220_rail"
+  parameter_set: "Table 5.1"
+  value: 0.158
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  segment: "PM peak hour, near rail, Table 5.1, MWCOG household travel survey, Washington D.C."
+  standing: verified
+links:
+  - target: ../model/nchrp-758-person-trip-conversion-adjustment.yml
+    relationship: parameter-of
+  - target: ../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml
+    relationship: estimated-by
+  - target: ../../catalog/nchrp-758-2013-infill-trip-generation.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
