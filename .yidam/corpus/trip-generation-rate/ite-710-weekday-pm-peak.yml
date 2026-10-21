@@ -13,6 +13,10 @@ description: |
   Vol. 4, pp. 709–710.
   The AM peak rate is higher than the PM, which fits arrivals at an office being more
   concentrated than departures. [inference]
+  The sites were surveyed from the 1980s to the 2020s in Alberta, Ontario and 22 U.S.
+  states. [verified] Source: [ITE 710 description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 4, p. 708. The page does not
+  say which sites are behind which rate, so the link to the United States below is for most
+  of them, not all. [inference]
 properties:
   rate_value: 1.44
   rate_unit: vehicle trip ends per 1,000 sq ft gross floor area
@@ -37,6 +41,8 @@ links:
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

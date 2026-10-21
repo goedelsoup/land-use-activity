@@ -105,10 +105,10 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 5 | 2v / 2i / 0o | 2v / 0i / 0o | 28 |
 | [convenience-store-gas-station.yml](land-use/convenience-store-gas-station.yml) | land-use | Convenience store/gas station (ITE 945) | 4 | 2v / 2i / 1o | 0v / 1i / 0o | 31 |
 | [elementary-school.yml](land-use/elementary-school.yml) | land-use | Elementary school (ITE 520) | 3 | 3v / 2i / 0o | 0v / 1i / 0o | 26 |
-| [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 4 | 2v / 1i / 0o | 0v / 1i / 0o | 24 |
+| [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 5 | 4v / 2i / 1o | 0v / 1i / 0o | 39 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
-| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 4 | 3v / 3i / 0o | 0v / 1i / 0o | 35 |
-| [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 6 | 4v / 2i / 0o | 0v / 1i / 0o | 41 |
+| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 5 | 4v / 4i / 1o | 0v / 1i / 0o | 44 |
+| [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 6 | 5v / 3i / 0o | 0v / 1i / 0o | 44 |
 | [multifamily-housing-low-rise.yml](land-use/multifamily-housing-low-rise.yml) | land-use | Multifamily housing, low-rise (ITE 220) | 5 | 5v / 3i / 2o | 0v / 1i / 0o | 42 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
 | [school.yml](land-use/school.yml) | land-use | School (primary and secondary) | 6 | 5v / 6i / 0o | 1v / 0i / 0o | 45 |
@@ -769,7 +769,7 @@ Sorted by: kind, then alphabetically.
 | [ite-520-weekday-pm-peak.yml](trip-generation-rate/ite-520-weekday-pm-peak.yml) | trip-generation-rate | ITE 520 elementary school — 0.16 weekday PM peak-hour vehicle trip ends per student, General Urban/Suburban | 7 | 4v / 5i / 0o | 1v / 1i / 0o | 55 |
 | [ite-710-weekday-am-peak.yml](trip-generation-rate/ite-710-weekday-am-peak.yml) | trip-generation-rate | ITE 710 general office — 1.52 weekday AM peak-hour vehicle trip ends per 1,000 sq ft | 7 | 4v / 3i / 1o | 1v / 1i / 0o | 49 |
 | [ite-710-weekday-pm-peak-person-trips.yml](trip-generation-rate/ite-710-weekday-pm-peak-person-trips.yml) | trip-generation-rate | ITE 710 general office — 1.50 weekday PM peak-hour person trip ends per 1,000 sq ft, General Urban/Suburban, 15 studies | 6 | 2v / 2i / 1o | 1v / 1i / 0o | 49 |
-| [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 8 | 2v / 1i / 0o | 1v / 1i / 0o | 42 |
+| [ite-710-weekday-pm-peak.yml](trip-generation-rate/ite-710-weekday-pm-peak.yml) | trip-generation-rate | ITE 710 general office — 1.44 weekday PM peak-hour vehicle trip ends per 1,000 sq ft | 9 | 3v / 2i / 0o | 1v / 1i / 0o | 48 |
 | [ite-820-weekday-pm-peak.yml](trip-generation-rate/ite-820-weekday-pm-peak.yml) | trip-generation-rate | ITE 820 shopping center (>150k sq ft) — 3.40 weekday PM peak-hour vehicle trip ends per 1,000 sq ft GLA | 10 | 4v / 2i / 1o | 0v / 2i / 0o | 57 |
 | [ite-945-weekday-am-peak.yml](trip-generation-rate/ite-945-weekday-am-peak.yml) | trip-generation-rate | ITE 945 convenience store/gas station, 2–4k sq ft — 16.06 weekday AM peak-hour vehicle trip ends per fueling position, General Urban/Suburban | 7 | 2v / 4i / 0o | 1v / 1i / 0o | 44 |
 | [ite-945-weekday-daily.yml](trip-generation-rate/ite-945-weekday-daily.yml) | trip-generation-rate | ITE 945 convenience store/gas station, 2–4k sq ft — 265.12 weekday vehicle trip ends per fueling position, General Urban/Suburban | 7 | 2v / 4i / 1o | 1v / 1i / 0o | 47 |

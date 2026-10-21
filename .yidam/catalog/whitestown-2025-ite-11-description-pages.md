@@ -1,6 +1,6 @@
 ---
 name: "ITE Trip Generation Manual land use description pages — reproduced in a Whitestown, Indiana trip generation appendix"
-description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 140 Manufacturing, LU 210 Single-Family Detached Housing, LU 220 Multifamily Housing (Low-Rise) and LU 820 Shopping Center (>150k)."
+description: "Appendix F, 'Trip Generation', posted by the Town of Whitestown, Indiana: an EMCS, Inc. land-use density table and trip generation summaries for the town's future land uses, with the ITE description pages for the eight land uses they draw on. Read here for the 11th-edition pages for LU 110 General Light Industrial, LU 140 Manufacturing, LU 210 Single-Family Detached Housing, LU 220 Multifamily Housing (Low-Rise), LU 710 General Office Building and LU 820 Shopping Center (>150k)."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -94,8 +94,35 @@ page in brackets:
   residents per dwelling unit and 1.5 vehicles per dwelling unit." The sites were surveyed
   "in the 1980s, the 1990s, the 2000s, and the 2010s" in Ontario and 22 U.S. states, from
   Arizona to West Virginia. It lists 52 source numbers.
-- **Also held, not drawn on here:** the description pages for 110, 215, 532 and 710;
-  EMCS's land-use density table [3], giving, for example, 6.3 thousand sq ft of 820 and 7.8
+- **LU 110 General Light Industrial**, read 2026-10-21 [p. 30 (5)], footer "Trip Generation
+  Manual 11th Edition • Volume 3". "A light industrial facility is a free-standing facility
+  devoted to a single use. The facility has an emphasis on activities other than
+  manufacturing and typically has minimal office space. Typical light industrial activities
+  include printing, material testing, and assembly of data processing equipment. Industrial
+  park (Land Use 130) and manufacturing (Land Use 140) are related uses." "The sites were
+  surveyed in the 1980s, the 2000s, and the 2010s in Colorado, Connecticut, Indiana, New
+  Jersey, New York, Oregon, Pennsylvania, and Texas." It lists 15 source numbers. The page
+  names no independent variable.
+- **LU 710 General Office Building**, read 2026-10-21 [pp. 707–708 (12–13)], footers
+  "General Urban/Suburban and Rural (Land Uses 400–799)" and "Trip Generation Manual 11th
+  Edition • Volume 4". Its text layer matches the [Montgomery
+  exhibit's](montgomery-2024-ite-11-lu710-page-reproduction.md) copy of the same two pages
+  word for word. "A general office building is a location where affairs of businesses,
+  commercial or industrial organizations, or professional persons or firms are conducted. An
+  office building houses multiple tenants that can include, as examples, professional
+  services, insurance companies, investment brokers, a banking institution, a restaurant, or
+  other service retailers. A general office building with a gross floor area of 10,000
+  square feet or less is classified as a small office building (Land Use 712)." The related
+  uses are 714, 715, 720, 750, 760 and 770. Buildings "in close physical proximity (within a
+  close walk)" that "function as a unit" may be taken together; isolated or unrelated
+  buildings are calculated separately. "For study sites with reported gross floor area and
+  employees, an average employee density of 3.3 employees per 1,000 square feet GFA (or
+  roughly 300 square feet per employee) has been consistent through the 1980s, 1990s, and
+  2000s. No sites counted in the 2010s reported both GFA and employees." The sites were
+  surveyed from the 1980s to the 2020s in Alberta, Ontario and 22 U.S. states, from
+  California to Washington; "Ontario (CAN)Pennsylvania" is printed without a space. It lists
+  54 source numbers.
+- **Also held, not drawn on here:** the description page for 532; EMCS's land-use density table [3], giving, for example, 6.3 thousand sq ft of 820 and 7.8
   of 140 per acre; and its zone-by-zone trip summaries [17–18]. Those are the
   consultant's assumptions for one town, not ITE data.
 
