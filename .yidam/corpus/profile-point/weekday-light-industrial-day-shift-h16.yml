@@ -1,0 +1,21 @@
+class: profile-point
+label: "Weekday day shift at a light industrial building: 4:00 - 5:00 PM"
+description: |
+  One point of the [weekday light industrial day
+  shift](../activity-pattern/weekday-light-industrial-day-shift.yml): 7.5 percent of 24-hour vehicle trips, entering and
+  exiting together, fell in 4:00 - 5:00 PM at ITE land use 110 General Light Industrial sites on a
+  weekday, General Urban/Suburban, 27 data sites. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 110, Total column.
+properties:
+  period: "4:00 - 5:00 PM"
+  value: 7.5
+  unit: "percent of 24-hour vehicle trips"
+  segment: "ITE Trip Generation Manual 11th edition, LU 110 General Light Industrial, weekday, General Urban/Suburban, 27 data sites; entering and exiting together"
+  standing: verified
+links:
+  - target: ../activity-pattern/weekday-light-industrial-day-shift.yml
+    relationship: point-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../profile-point.ont.yml
+    relationship: instance-of

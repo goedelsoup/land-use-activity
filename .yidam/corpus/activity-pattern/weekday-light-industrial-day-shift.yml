@@ -1,0 +1,55 @@
+class: activity-pattern
+label: Weekday day shift at a light industrial building — in by 8:30 AM, out by 5:30 PM, nothing at night
+description: |
+  The hourly vehicle trips at the driveways of a [general light
+  industrial](../land-use/general-light-industrial.yml) building on a weekday, as ITE
+  distributes them over 27 General Urban/Suburban data sites. [verified] Source: [ITE
+  time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md),
+  LU 110. As a percent of 24-hour vehicle trips:
+  - **Morning.** Entering trips start at 5:00–6:00 AM, at 5.4%, and peak at 7:00–8:00 AM, at
+    18.0%, then 10.8% at 8:00–9:00. The busiest morning window is 7:30–8:30 AM, at 11.1% of
+    all trips, 18.8% entering.
+  - **Midday.** 12:00–1:00 PM carries 9.9%, nearly balanced, 9.0% entering and 10.8%
+    exiting.
+  - **Afternoon.** Exiting trips peak at 5:00–6:00 PM, at 16.7%. The busiest window of the
+    day is 4:30–5:30 PM, at 11.3% of all trips, 19.5% exiting. 6:00–7:00 PM carries 1.2%.
+  - **Night.** Every hour from 7:00 PM to 4:00 AM shows 0.0%.
+  [verified] Same source.
+  The pattern reads as one day shift, from about 7:30 AM to about 5 PM, with no night work.
+  [inference] The sheet gives no shift times. The midday hour is almost as busy as the
+  morning one, so many workers or visitors leave and come back at lunch. [inference]
+  [Manufacturing](weekday-manufacturing-shift-change.yml) starts an hour earlier, leaves at
+  3:00–4:00 PM and keeps a trickle through the night. [verified] Same source, LU 140. So the
+  two industrial codes ITE names as related have different working days. [inference]
+  Both of 110's peak windows fall inside the adjacent-street peak windows, one hour between 7
+  and 9 a.m. and one between 4 and 6 p.m. So a street-peak rate for 110 should be close to
+  the site's own peak, unlike 140's. [inference] No vehicle-trip rate for 110 has been read,
+  so this is [open] in numbers.
+properties:
+  temporal_resolution: hour-of-day
+  peak: |
+    4:30–5:30 PM, 11.3% of 24-hour vehicle trips, 19.5% of exiting; the morning peak is
+    7:30–8:30 AM, 11.1%, 18.8% of entering. [verified]
+  standing: verified
+links:
+  - target: ../land-use/general-light-industrial.yml
+    relationship: arises-at
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../activity-type/work.yml
+    relationship: involves
+    claim_tag: inference
+  - target: ../context/weekday.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../context/general-urban-suburban.yml
+    relationship: holds-under
+    claim_tag: verified
+    source: ite-2022-trip-generation-11-vehicle-time-of-day
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: quantified-by
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../activity-pattern.ont.yml
+    relationship: instance-of

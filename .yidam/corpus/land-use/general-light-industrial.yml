@@ -1,0 +1,50 @@
+class: land-use
+label: General light industrial (ITE 110)
+description: |
+  ITE's land use 110, "a free-standing facility devoted to a single use", with "an emphasis on
+  activities other than manufacturing" and "typically" minimal office space. Its examples are
+  printing, material testing and the assembly of data processing equipment. Industrial park
+  (130) and manufacturing (140) are its related uses. The sites were surveyed in the 1980s,
+  2000s and 2010s in eight U.S. states. [verified] Source: [ITE 110
+  description](../../catalog/whitestown-2025-ite-11-description-pages.md), Vol. 3, p. 30.
+  So it sits between the two: one use on its site, unlike an [industrial
+  park](industrial-park.yml), and not mainly production, unlike
+  [manufacturing](manufacturing.yml). [inference]
+  The description page names no independent variable. ITE's truck data plots for 110 index
+  truck trip ends both by 1,000 sq ft GFA and by employees. On a weekday, 26 studies average
+  21 (1,000 sq ft GFA) and 0.25 truck trip ends per 1,000 sq ft. Another 26 studies average 19
+  employees and 0.29 truck trip ends per employee. No curve is fitted. [verified] Source:
+  [ITE truck data plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md),
+  pp. 1 and 6. The intensity unit below is GFA, the variable those pages give first. Employees
+  is ITE's other variable, and which one ITE's vehicle-trip pages favour for 110 is [open],
+  since none was read.
+  The truck sample is of small buildings. At its averages a site makes about 5 truck trip ends
+  a weekday, and holds about 0.9 employees per 1,000 sq ft. That is a quarter of the 3.3 ITE
+  gives for a general office building. The two averages need not come from the same sites,
+  so the density is loose. [inference]
+  In both street-peak hours the truck rate is 0.01 per 1,000 sq ft, with a 60/40 split in the
+  morning. [verified] Same source, pp. 2–3. That is about 4% of the weekday's. [inference] All vehicles, from 27
+  sites, put 10.1% of the weekday's trips at 7:00–8:00 AM and 9.0% at 5:00–6:00 PM, with none
+  from 7:00 PM to 4:00 AM. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 110.
+  So a peak hour carries a smaller share of the day's trucks than of its vehicles, about 4%
+  against 9–10%. The truck rates are rounded to two decimals and come from other sites, so
+  this is loose. [inference]
+  It hosts work on a single day shift; the shape is in the [weekday light industrial day
+  shift](../activity-pattern/weekday-light-industrial-day-shift.yml). [inference]
+properties:
+  use_category: industrial
+  intensity_unit: 1,000 sq ft gross floor area
+  ite_code: "110"
+links:
+  - target: ../activity-type/work.yml
+    relationship: hosts
+    claim_tag: inference
+  - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../land-use.ont.yml
+    relationship: instance-of
