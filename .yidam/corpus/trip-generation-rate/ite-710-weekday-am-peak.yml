@@ -6,11 +6,15 @@ description: |
   sq ft gross floor area, General Urban/Suburban. It comes from 221 studies with an average
   size of 201 (1,000 sq ft GFA), rates from 0.32 to 4.93 and a standard deviation of 0.58;
   88% of the trips enter. [verified] Source: [ITE 710
-  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 4, p. 709.
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 4, p. 710.
   Palm Beach County's 2022 table gives the same 1.52 for offices of 10k–250k sq ft.
   [verified] Source: [Palm Beach
   County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
-  The fitted curve was not read. [open]
+  The fitted curve is Ln(T) = 0.86 Ln(X) + 1.16, R² 0.78. [verified] Source: [ITE 710
+  pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), Vol. 4, p. 710, the same page in a
+  second reproduction, with the same statistics. Its slope is below one, so larger office
+  buildings generate somewhat fewer morning trips per 1,000 sq ft than the average rate
+  implies. [inference]
   The PM page gives 1.44 from 232 studies with 17% entering. [verified] See the [PM
   rate](ite-710-weekday-pm-peak.yml). The morning hour is the more one-sided of the two, 88%
   entering against 83% exiting, which fits arrivals at an office being more concentrated
@@ -44,6 +48,8 @@ links:
   - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

@@ -21,6 +21,12 @@ description: |
   in the 2010s reported both. The sites were surveyed from the 1980s to the 2020s in Alberta,
   Ontario and 22 U.S. states. [verified] Same source, pp. 707–708. Whether office space per
   worker has changed since the 2000s is [open] on this page, which has no data for the 2010s.
+  ITE's weekday rate is 10.84 vehicle trip ends per 1,000 sq ft GFA, from 59 General
+  Urban/Suburban studies. [verified] Source: [ITE 710
+  pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), Vol. 4, p. 709. At 3.3 employees
+  per 1,000 sq ft that is about 3.3 vehicle trip ends per employee a weekday. The density and
+  the rate need not come from the same sites, so this is loose. [inference] See the [daily
+  rate](../trip-generation-rate/ite-710-weekday-daily.yml).
 properties:
   use_category: office
   intensity_unit: 1,000 sq ft gross floor area
@@ -34,6 +40,8 @@ links:
   - target: ../../catalog/caltrans-2013-california-smart-growth-trip-generation-rates.md
     relationship: cites
   - target: ../../catalog/whitestown-2025-ite-11-description-pages.md
+    relationship: cites
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of

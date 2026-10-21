@@ -1,0 +1,43 @@
+class: trip-generation-rate
+label: ITE 820 shopping center (>150k sq ft) — 37.01 weekday daily vehicle trip ends per 1,000 sq ft GLA
+description: |
+  Palm Beach County's adaptation of the ITE 11th edition gives 37.01 vehicle trip ends per
+  1,000 sq ft gross leasable area on a weekday for shopping centres over 150,000 sq ft, with
+  0.84 in the AM peak hour and 3.40 in the PM. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md).
+  The table's 710 office row repeats ITE's General Urban/Suburban pages to the digit, the
+  weekday 10.84 as well as the two peak-hour rates. [verified] Source: [ITE 710
+  pages](../../catalog/tustin-2023-ite-11-lu710-pages.md), Vol. 4, pp. 709–711. So 37.01 is
+  very probably ITE's own General Urban/Suburban weekday average for 820, as the [PM
+  rate](ite-820-weekday-pm-peak.yml) argues for 3.40. [inference]
+  No ITE 820 rate page has been read. The number of studies, the average size, the range,
+  the standard deviation, the directional split and the fitted curve are [open].
+  The PM peak rate is 9.2% of the daily one and the AM 2.3%. [inference] This is arithmetic on
+  the county's rates. ITE's peak and daily rates may rest on different sites, as 710's do, so
+  these are not a share of the same sites' day. [inference]
+  Against the [710 office](ite-710-weekday-daily.yml), a shopping centre generates 3.4 times
+  the daily trips per 1,000 sq ft, but GLA and GFA are different
+  measures of floor area. [inference]
+properties:
+  rate_value: 37.01
+  rate_unit: vehicle trip ends per 1,000 sq ft gross leasable area
+  period: weekday-daily
+  trip_definition: vehicle-trip-end
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

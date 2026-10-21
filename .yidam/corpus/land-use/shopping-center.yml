@@ -35,6 +35,11 @@ description: |
   The surveys behind both rates date from 1990 to 1994, 21 of the 24 sites from 1994.
   [verified] Same source. So they describe a centre's PM peak before online shopping, and
   whether its pass-by share still holds is [open].
+  Palm Beach County gives 37.01 vehicle trip ends per 1,000 sq ft GLA a weekday, very
+  probably ITE's General Urban/Suburban average; see the [daily
+  rate](../trip-generation-rate/ite-820-weekday-daily.yml). [inference] The county's table
+  gives one pass-by share for the row, and the ITE pass-by rates read here are for the PM
+  peak period, so what share of a day's trips are pass-by is [open].
 properties:
   use_category: retail
   intensity_unit: 1,000 sq ft gross leasable area
