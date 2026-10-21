@@ -23,6 +23,10 @@ context: |
   city-engine 17a0e4d added ln/index, a log ratio per unit of an index, and runs the
   smart-growth-site and infill-site scenario kinds. Each scenario parameter carries a value, a
   unit, a tier and a verbatim span, as a model parameter does.
+  city-engine 17c6271 added 1/(1000 ft^2 GFA) and 1/(1000 ft^2 GLA), a count per 1,000 sq
+  ft of gross floor or gross leasable area, kept apart; 1/dwelling, a count per dwelling
+  unit; ft^2; acre; min; and h/d, hours a day. It still has no compound unit, and no unit per
+  employee, per student or per vehicle fueling position.
   The engine has no site, zone or trip table. This corpus's models act on a site of a given
   land use and intensity, or on a mixed-use development's pairs of uses, or on a site's
   built-environment measures. So the scenarios the fixtures need use concepts the engine
@@ -48,8 +52,14 @@ decision: |
     with a value), and its value's span passes the span rule. The maps are by spelling:
     "dimensionless" → "1", "percent" → "%", "ft" → "ft", "mi" and "mile" → "mi", "per ft" →
     "1/ft", "persons per vehicle" → "persons/veh", "ln ratio" → "ln", "index" → "index",
-    "line-stops" → "count", "thousand residents" and "thousand jobs" → "thousands", and "ln
-    ratio per unit SGF" → "ln/index", the SGF being the source's index. No
+    "line-stops" → "count", "thousand residents" and "thousand jobs" → "thousands", "ln
+    ratio per unit SGF" → "ln/index", the SGF being the source's index, and from 17c6271
+    "vehicle trip ends per 1,000 sq ft gross floor area" and "… per 1,000 sq ft GFA" →
+    "1/(1000 ft^2 GFA)", "vehicle trip ends per 1,000 sq ft GLA" → "1/(1000 ft^2 GLA)",
+    "vehicle trip ends per dwelling unit" → "1/dwelling", "sq ft" → "ft^2", "acres" →
+    "acre", "land uses" → "count", "minutes" → "min" and "hours a day" → "h/d". The period
+    of an ITE rate, weekday daily or a peak hour, is not in its unit; it stays in the
+    parameter's name, as the node gives it. No
     unit is converted and none is added; the span is the node's own text, and the name keeps
     what is counted.
   - A node's observed-range goes out as observed-range. No node holds one. A uniform stays
@@ -148,6 +158,27 @@ decision: |
   - vehicles per 1000 sq. ft. area: 27, and its nine per-measure variants, 1 each;
   - one each for acres, hours a day, land uses, minutes, sq ft, and vehicle trip ends per
     dwelling unit, per 1,000 sq ft GFA and per 1,000 sq ft GLA: 8.
+  At input commit 96077cd, against city-engine 17c6271, the pack exports 7 models, 22
+  parameter sets and 377 parameter nodes. That is 382 entries, since five NCHRP 758
+  parameters with no set join both of its tables:
+  - clifton-2015-urban-context-adjustment: model-a to model-i (1 each);
+  - handy-2013-smart-growth-adjustment: caltrans-2013 (38);
+  - handy-2013-re-estimated-pm-adjustment: caltrans-2013 (34);
+  - ite-average-rate-method: ceqa-2024 (3), ceqa-2022 (3), spokane-2025 (11),
+    montgomery-2024 (1), san-mateo-2025 (1) and palm-beach-county-2022 (1);
+  - nchrp-684-internal-capture-estimator: nchrp-684-2011 (115);
+  - nchrp-758-person-trip-conversion-adjustment: table-4-3 (19) and table-5-1 (19);
+  - nts-2025-weekday-start-time-distribution: dft-nts-2025 (123) and fhwa-nhts-2022 (5).
+  It omits no model, and 45 parameter nodes, each on a unit the schema lacks:
+  - vehicles per 1000 sq. ft. area: 27, and its nine per-measure variants, 1 each;
+  - vehicle trip ends per employee (ITE 140), per student (ITE 520) and per vehicle
+    fueling position (ITE 945): 3 each.
+  Clifton et al.'s rates stay out although 17c6271 has a GFA unit. The node's unit is the
+  paper's own words, "vehicles per 1000 sq. ft. area", which do not name the area. That the
+  area is gross floor area rests on Table 7's size row and is held [inference] in the model
+  node, so a GFA unit on a [verified] coefficient would state more than the node does.
+  Whether the pack may map a unit on that inference is for the maintainer and city-engine;
+  it is not decided here.
   Curated part, written in the script, each entry quoting the node it rests on:
   - Six fixtures, all of kind derivation, each a figure the model node derives from its own
     coefficients. The measure is ratio_to_ite_vehicle_trips, PM peak. None states a
@@ -229,7 +260,16 @@ rationale: |
     formulation is now tagged, and the model and its two fitted-curve coefficients come in;
     its three average rates, in vehicle trip ends per dwelling unit, per 1,000 sq ft GFA and
     per 1,000 sq ft GLA, are left out on unit, so the pack has the curve but not the rates;
+  - the ITE average rates came in at 96077cd, but by the set rule each rate's set is the
+    first catalog it cites, which is the document that reproduces ITE's page, not ITE. So
+    the ITE model has six sets that are one source read through six documents, and one rate
+    table split across them: LU 710's AM rate is in montgomery-2024 and its PM rate in
+    san-mateo-2025, and LU 210's weekday rate in ceqa-2024 and its peak hours in
+    spokane-2025. The schema reads a GFA or GLA rate "for the period its set names", and
+    these sets name no period. Whether the rates should carry a parameter_set naming ITE's
+    11th edition, the edition each of the six documents names, is [open];
   - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
     slopes, or the corpus should state equivalents, is for city-engine's schema and is not
-    decided here. It took percent, feet and miles at 097b804, log ratios, persons per
+    decided here. The nine slopes need a compound unit, a rate per unit of the measure,
+    which 17c6271 does not have. It took percent, feet and miles at 097b804, log ratios, persons per
     vehicle, counts, thousands, indices and per foot at 1dcd837, and ln/index at 17a0e4d.

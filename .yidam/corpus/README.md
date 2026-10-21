@@ -115,7 +115,7 @@ Sorted by: kind, then alphabetically.
 | [shopping-center.yml](land-use/shopping-center.yml) | land-use | Shopping center over 150,000 sq ft (ITE 820) | 8 | 6v / 7i / 1o | 0v / 2i / 0o | 60 |
 | [single-family-attached-housing.yml](land-use/single-family-attached-housing.yml) | land-use | Single-family attached housing (ITE 215) | 4 | 2v / 2i / 1o | 0v / 1i / 0o | 33 |
 | [single-family-detached-housing.yml](land-use/single-family-detached-housing.yml) | land-use | Single-family detached housing (ITE 210) | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
-| [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 6v / 2i / 0o | 2v / 0i / 0o | 45 |
+| [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 8v / 3i / 0o | 2v / 0i / 0o | 54 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
 | [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 36 | 4v / 3i / 0o | — | 94 |

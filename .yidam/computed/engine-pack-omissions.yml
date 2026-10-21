@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e7dc954747de0ff4e905d7a8c1b8274b0ff913c8
+input_commit: 96077cdc8cd62817f0a560df4e2764266fe752da
 exported:
   models: 7
-  parameter_sets: 17
-  parameters: 357
+  parameter_sets: 22
+  parameters: 382
   scenarios: 5
   fixtures: 6
   effects: 6
 omitted:
   models: 0
-  parameters: 68
+  parameters: 45
 models:
   - model: model/clifton-2015-urban-context-adjustment.yml
     sets: [model-b, model-f, model-d, model-c, model-i, model-e, model-h, model-g, model-a]
@@ -19,7 +19,7 @@ models:
   - model: model/handy-2013-smart-growth-adjustment.yml
     sets: [caltrans-2013]
   - model: model/ite-average-rate-method.yml
-    sets: [ceqa-2024]
+    sets: [ceqa-2024, ceqa-2022, spokane-2025, montgomery-2024, san-mateo-2025, palm-beach-county-2022]
   - model: model/nchrp-684-internal-capture-estimator.yml
     sets: [nchrp-684-2011]
   - model: model/nchrp-758-person-trip-conversion-adjustment.yml
@@ -100,67 +100,21 @@ omitted_parameters:
     reason: "unit 'vehicles per 1000 sq. ft. area' has no engine unit"
   - node: parameter/clifton-2015-urban-context-adjustment-model-i-beta-3-intersection-density.yml
     reason: "unit 'vehicles per 1000 sq. ft. area per unit of intersection density (number per 4047 square meters (1 acre))' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-130-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft gross floor area' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-130-weekday-daily.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft gross floor area' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-130-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft gross floor area' has no engine unit"
   - node: parameter/ite-average-rate-method-r-140-weekday-am-peak.yml
     reason: "unit 'vehicle trip ends per employee' has no engine unit"
   - node: parameter/ite-average-rate-method-r-140-weekday-daily.yml
     reason: "unit 'vehicle trip ends per employee' has no engine unit"
   - node: parameter/ite-average-rate-method-r-140-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per employee' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-210-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-210-weekday-daily.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-210-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-215-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-215-weekday-daily.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-215-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-220-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-220-weekday-daily.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-220-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-221-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-221-weekday-daily.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per dwelling unit' has no engine unit"
   - node: parameter/ite-average-rate-method-r-520-weekday-am-peak.yml
     reason: "unit 'vehicle trip ends per student' has no engine unit"
   - node: parameter/ite-average-rate-method-r-520-weekday-daily.yml
     reason: "unit 'vehicle trip ends per student' has no engine unit"
   - node: parameter/ite-average-rate-method-r-520-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per student' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-710-weekday-am-peak.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft gross floor area' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft GFA' has no engine unit"
-  - node: parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml
-    reason: "unit 'vehicle trip ends per 1,000 sq ft GLA' has no engine unit"
   - node: parameter/ite-average-rate-method-r-945-weekday-am-peak.yml
     reason: "unit 'vehicle trip ends per vehicle fueling position' has no engine unit"
   - node: parameter/ite-average-rate-method-r-945-weekday-daily.yml
     reason: "unit 'vehicle trip ends per vehicle fueling position' has no engine unit"
   - node: parameter/ite-average-rate-method-r-945-weekday-pm-peak.yml
     reason: "unit 'vehicle trip ends per vehicle fueling position' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-screen-max-site-area.yml
-    reason: "unit 'acres' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-screen-min-floor-area.yml
-    reason: "unit 'sq ft' has no engine unit"
-  - node: parameter/nchrp-684-internal-capture-estimator-screen-min-uses.yml
-    reason: "unit 'land uses' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml
-    reason: "unit 'minutes' has no engine unit"
-  - node: parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml
-    reason: "unit 'hours a day' has no engine unit"
