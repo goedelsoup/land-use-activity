@@ -15,9 +15,13 @@ description: |
   21 (1,000 sq ft GFA) and 0.25 truck trip ends per 1,000 sq ft. Another 26 studies average 19
   employees and 0.29 truck trip ends per employee. No curve is fitted. [verified] Source:
   [ITE truck data plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md),
-  pp. 1 and 6. The intensity unit below is GFA, the variable those pages give first. Employees
-  is ITE's other variable, and which one ITE's vehicle-trip pages favour for 110 is [open],
-  since none was read.
+  pp. 1 and 6. ITE's vehicle-trip page for the PM street-peak hour is also per 1,000 sq ft
+  GFA: 0.65 vehicle trip ends from 40 studies averaging 58. [verified] Source: [ITE 110
+  pages](../../catalog/williston-2025-ite-11-lu110-pages.md), p. 33. So the intensity unit
+  below is GFA. Whether ITE also gives 110's vehicle trips per employee is [open], since no
+  such page was read. See the [PM rate](../trip-generation-rate/ite-110-weekday-pm-peak.yml).
+  The vehicle sample's sites average almost three times the truck sample's area, 58 against
+  21 (1,000 sq ft). [inference]
   The truck sample is of small buildings. At its averages a site makes about 5 truck trip ends
   a weekday, and holds about 0.9 employees per 1,000 sq ft. That is a quarter of the 3.3 ITE
   gives for a general office building. The two averages need not come from the same sites,
