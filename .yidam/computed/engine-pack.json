@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "e7dc954747de0ff4e905d7a8c1b8274b0ff913c8",
+  "corpus_commit": "96077cdc8cd62817f0a560df4e2764266fe752da",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -1126,6 +1126,252 @@
                 "node": "parameter/ite-average-rate-method-b-210-weekday.yml",
                 "span": "value: 2.68",
                 "tier_span": "the [ITE average-rate method](../model/ite-average-rate-method.yml): 2.68. [verified]"
+              }
+            },
+            {
+              "name": "r_210_weekday_daily",
+              "symbol": "r_210_weekday_daily",
+              "value": 9.43,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-210-weekday-daily.yml",
+                "span": "value: 9.43",
+                "tier_span": "dwelling unit. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ceqa-2022",
+          "label": "ceqa-2022-ite-11-lu130-page-reproduction",
+          "parameters": [
+            {
+              "name": "r_130_weekday_am_peak",
+              "symbol": "r_130_weekday_am_peak",
+              "value": 0.34,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-130-weekday-am-peak.yml",
+                "span": "value: 0.34",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.34 vehicle trip ends per 1,000 sq ft gross floor area in the peak hour of adjacent street traffic between 7 and 9 a.m.. [verified]"
+              }
+            },
+            {
+              "name": "r_130_weekday_daily",
+              "symbol": "r_130_weekday_daily",
+              "value": 3.37,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-130-weekday-daily.yml",
+                "span": "value: 3.37",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 3.37 vehicle trip ends per 1,000 sq ft gross floor area. [verified]"
+              }
+            },
+            {
+              "name": "r_130_weekday_pm_peak",
+              "symbol": "r_130_weekday_pm_peak",
+              "value": 0.34,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-130-weekday-pm-peak.yml",
+                "span": "value: 0.34",
+                "tier_span": "p.m. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "spokane-2025",
+          "label": "spokane-2025-ite-11-lu210-tripgen-screenshots",
+          "parameters": [
+            {
+              "name": "r_210_weekday_am_peak",
+              "symbol": "r_210_weekday_am_peak",
+              "value": 0.7,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-210-weekday-am-peak.yml",
+                "span": "value: 0.70",
+                "tier_span": "peak hour of adjacent street traffic between 7 and 9 a.m. [verified]"
+              }
+            },
+            {
+              "name": "r_210_weekday_pm_peak",
+              "symbol": "r_210_weekday_pm_peak",
+              "value": 0.94,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-210-weekday-pm-peak.yml",
+                "span": "value: 0.94",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "r_215_weekday_am_peak",
+              "symbol": "r_215_weekday_am_peak",
+              "value": 0.48,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-215-weekday-am-peak.yml",
+                "span": "value: 0.48",
+                "tier_span": "peak hour of adjacent street traffic between 7 and 9 a.m. [verified]"
+              }
+            },
+            {
+              "name": "r_215_weekday_daily",
+              "symbol": "r_215_weekday_daily",
+              "value": 7.2,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-215-weekday-daily.yml",
+                "span": "value: 7.20",
+                "tier_span": "vehicle trip ends per dwelling unit. [verified]"
+              }
+            },
+            {
+              "name": "r_215_weekday_pm_peak",
+              "symbol": "r_215_weekday_pm_peak",
+              "value": 0.57,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-215-weekday-pm-peak.yml",
+                "span": "value: 0.57",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "r_220_weekday_am_peak",
+              "symbol": "r_220_weekday_am_peak",
+              "value": 0.4,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-220-weekday-am-peak.yml",
+                "span": "value: 0.40",
+                "tier_span": "peak hour of adjacent street traffic between 7 and 9 a.m. [verified]"
+              }
+            },
+            {
+              "name": "r_220_weekday_daily",
+              "symbol": "r_220_weekday_daily",
+              "value": 6.74,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-220-weekday-daily.yml",
+                "span": "value: 6.74",
+                "tier_span": "vehicle trip ends per dwelling unit. [verified]"
+              }
+            },
+            {
+              "name": "r_220_weekday_pm_peak",
+              "symbol": "r_220_weekday_pm_peak",
+              "value": 0.51,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-220-weekday-pm-peak.yml",
+                "span": "value: 0.51",
+                "tier_span": "between 4 and 6 p.m. [verified]"
+              }
+            },
+            {
+              "name": "r_221_weekday_am_peak",
+              "symbol": "r_221_weekday_am_peak",
+              "value": 0.37,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-221-weekday-am-peak.yml",
+                "span": "value: 0.37",
+                "tier_span": "peak hour of adjacent street traffic between 7 and 9 a.m. [verified]"
+              }
+            },
+            {
+              "name": "r_221_weekday_daily",
+              "symbol": "r_221_weekday_daily",
+              "value": 4.54,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-221-weekday-daily.yml",
+                "span": "value: 4.54",
+                "tier_span": "vehicle trip ends per dwelling unit. [verified]"
+              }
+            },
+            {
+              "name": "r_221_weekday_pm_peak",
+              "symbol": "r_221_weekday_pm_peak",
+              "value": 0.39,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-221-weekday-pm-peak.yml",
+                "span": "value: 0.39",
+                "tier_span": "between 4 and 6 p.m. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "montgomery-2024",
+          "label": "montgomery-2024-ite-11-lu710-page-reproduction",
+          "parameters": [
+            {
+              "name": "r_710_weekday_am_peak",
+              "symbol": "r_710_weekday_am_peak",
+              "value": 1.52,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-710-weekday-am-peak.yml",
+                "span": "value: 1.52",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 1.52 vehicle trip ends per 1,000 sq ft gross floor area in the peak hour of adjacent street traffic between 7 and 9 a.m.. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "san-mateo-2025",
+          "label": "san-mateo-2025-trip-generation-memo",
+          "parameters": [
+            {
+              "name": "r_710_weekday_pm_peak",
+              "symbol": "r_710_weekday_pm_peak",
+              "value": 1.44,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-710-weekday-pm-peak.yml",
+                "span": "value: 1.44",
+                "tier_span": "sq ft GFA. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "palm-beach-county-2022",
+          "label": "palm-beach-county-2022-trip-generation-rates",
+          "parameters": [
+            {
+              "name": "r_820_weekday_pm_peak",
+              "symbol": "r_820_weekday_pm_peak",
+              "value": 3.4,
+              "unit": "1/(1000 ft^2 GLA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml",
+                "span": "value: 3.4",
+                "tier_span": "ft GLA. [verified]"
               }
             }
           ]
@@ -2491,6 +2737,42 @@
                 "span": "value: 0.29",
                 "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 0.29. [verified]"
               }
+            },
+            {
+              "name": "screen_max_site_area",
+              "symbol": "screen_max_site_area",
+              "value": 300,
+              "unit": "acre",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-screen-max-site-area.yml",
+                "span": "value: 300",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 300 acres. [verified]"
+              }
+            },
+            {
+              "name": "screen_min_floor_area",
+              "symbol": "screen_min_floor_area",
+              "value": 100000,
+              "unit": "ft^2",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-screen-min-floor-area.yml",
+                "span": "value: 100000",
+                "tier_span": "estimator](../model/nchrp-684-internal-capture-estimator.yml): 100000 sq ft. [verified]"
+              }
+            },
+            {
+              "name": "screen_min_uses",
+              "symbol": "screen_min_uses",
+              "value": 3,
+              "unit": "count",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-684-internal-capture-estimator-screen-min-uses.yml",
+                "span": "value: 3",
+                "tier_span": "uses. [verified]"
+              }
             }
           ]
         }
@@ -2666,6 +2948,30 @@
                 "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
                 "span": "value: 0.25",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "bus_max_headway",
+              "symbol": "bus_max_headway",
+              "value": 15,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml",
+                "span": "value: 15",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 15 minutes. [verified]"
+              }
+            },
+            {
+              "name": "bus_min_service_hours",
+              "symbol": "bus_min_service_hours",
+              "value": 6,
+              "unit": "h/d",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml",
+                "span": "value: 6",
+                "tier_span": "day. [verified]"
               }
             },
             {
@@ -2880,6 +3186,30 @@
                 "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-distance.yml",
                 "span": "value: 0.25",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "bus_max_headway",
+              "symbol": "bus_max_headway",
+              "value": 15,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-max-headway.yml",
+                "span": "value: 15",
+                "tier_span": "conversion](../model/nchrp-758-person-trip-conversion-adjustment.yml): 15 minutes. [verified]"
+              }
+            },
+            {
+              "name": "bus_min_service_hours",
+              "symbol": "bus_min_service_hours",
+              "value": 6,
+              "unit": "h/d",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-758-person-trip-conversion-adjustment-bus-min-service-hours.yml",
+                "span": "value: 6",
+                "tier_span": "day. [verified]"
               }
             },
             {
