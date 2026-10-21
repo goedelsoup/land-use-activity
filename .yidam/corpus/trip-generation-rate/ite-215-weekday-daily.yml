@@ -9,15 +9,19 @@ description: |
   The sites' average size reads as 120 or 130 dwelling units. [verified] A straight line
   fitted by least squares passes through the sites' mean, so at the average size the curve
   should return the average rate. It gives 7.20 per unit at 120 and 7.23 at 130, so the
-  average is very probably 120. [inference] No second source for 215 has been read.
+  average is very probably 120. [inference] The printed weekday page, Vol. 3 p. 238, would
+  settle it, but the exhibit that reproduces pp. 237 and 239–240 skips it. [verified] Source:
+  [ITE 215 pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md).
   The intercept is negative, so small sites generate fewer trips per unit: about 6.5 at 44
   units. [inference] The standard deviation is about a fifth of the average. [inference]
   Per unit, the weekday rate is about three quarters of a [single-family detached
   home's](ite-210-weekday-daily.yml) 9.43, and above [low-rise](ite-220-weekday-daily.yml)
   6.74 and [mid-rise](ite-221-weekday-daily.yml) 4.54: the same order as the peak hours.
   [inference]
-  The screenshots do not list the sites' locations, so the link to the United States below
-  is an approximation. [inference]
+  The description page lists sites in thirteen U.S. states, British Columbia and Ontario,
+  surveyed from the 1980s to the 2010s. [verified] Source: [ITE 215
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 3, p. 237. It does not say which sites are behind which rate, so the
+  link to the United States below is for most of them, not all. [inference]
 properties:
   rate_value: 7.20
   rate_unit: vehicle trip ends per dwelling unit
@@ -39,6 +43,8 @@ links:
     relationship: measured-in
     claim_tag: inference
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
