@@ -27,6 +27,7 @@ stated.
 
 Rows read:
 - **210, single-family detached.** PM peak 0.94 per dwelling unit (63/37 split), AM 0.70.
+  Read again 2026-10-20: the AM split is 26/74 and the daily rate is printed as "10".
 - **710, general office (10k–250k sq ft).** Daily 10.84, AM 1.52, PM 1.44 per 1,000 sq ft.
 - **820, shopping center (>150k sq ft).** Daily 37.01, AM 0.84, PM 3.40 per 1,000 sq ft GLA;
   24% pass-by.
