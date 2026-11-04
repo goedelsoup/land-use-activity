@@ -62,6 +62,12 @@ decision: |
     parameter's name, as the node gives it. No
     unit is converted and none is added; the span is the node's own text, and the name keeps
     what is counted.
+    From phase truck-trip-ends the same three engine units take the truck spellings, "truck
+    trip ends per 1,000 sq ft gross floor area" and "… per 1,000 sq ft GFA" → "1/(1000 ft^2
+    GFA)", "truck trip ends per 1,000 sq ft GLA" → "1/(1000 ft^2 GLA)" and "truck trip ends
+    per dwelling unit" → "1/dwelling". A truck rate's name begins t_ where a vehicle rate's
+    begins r_, so the name, not the unit, says that trucks are counted. A truck share is
+    "dimensionless", s_ in its name, at standing inference.
   - A node's observed-range goes out as observed-range. No node holds one. A uniform stays
     uniform, and a swept range stays a valid_range.
   - source_terms is left out. The corpus has no emission or forcing term; its models give
