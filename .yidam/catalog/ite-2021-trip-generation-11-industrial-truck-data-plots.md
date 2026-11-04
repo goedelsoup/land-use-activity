@@ -41,7 +41,16 @@ Urban/Suburban and truck trip ends only.
 
 - **LU 130 Industrial Park** [pp. 11–15]: truck trip ends vs 1000 Sq. Ft. GFA, 3 studies,
   average 260. Weekday 0.57 per 1,000 sq ft. AM peak hour of generator 0.03, 67% entering;
-  PM peak hour of generator 0.05, 38% entering.
+  PM peak hour of generator 0.05, 38% entering. Read again 2026-11-04 from a copy whose hash
+  matches the artifact, every page "Fitted Curve Equation: Not Given":
+
+  | Period | Studies, average size, rate, range, SD, in/out |
+  |---|---|
+  | Weekday [p. 11] | 3, 260, 0.57, 0.35–0.83, 0.20, 50/50 |
+  | Street peak, 7–9 a.m. [p. 12] | 3, 260, 0.04, 0.03–0.06, 0.02, 45/55 |
+  | Street peak, 4–6 p.m. [p. 13] | 3, 260, 0.04, 0.01–0.07, 0.03, 38/62 |
+  | AM peak hour of generator [p. 14] | 3, 260, 0.03, 0.02–0.05, 0.01, 67/33 |
+  | PM peak hour of generator [p. 15] | 3, 260, 0.05, 0.04–0.07, 0.01, 38/62 |
 - **LU 140 Manufacturing** [pp. 16–30]: truck trip ends vs 1000 Sq. Ft. GFA (pp. 16–20,
   18–19 studies, average 101), vs Employees (pp. 21–25, 17–18 studies, average 107), and vs
   Acres (pp. 26–30, 16–17 studies, average 17). Weekday 0.45 per 1,000 sq ft GFA (range
