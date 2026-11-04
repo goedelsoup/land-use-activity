@@ -1,0 +1,36 @@
+class: trip-generation-rate
+label: ITE 210 single-family detached — 0.03 weekday PM peak-hour truck trip ends per dwelling unit, one study
+description: |
+  ITE's only truck page for single-family detached housing gives 0.03 truck trip ends per
+  dwelling unit in the adjacent street's peak hour between 4 and 6 p.m., General
+  Urban/Suburban, from 1 study of 148 dwelling units, half entering, marked "Caution – Small
+  Sample Size". There is no weekday truck page for 210. [verified] Source: [ITE truck
+  plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), 200s p. 1.
+  Against the [vehicle rate](ite-210-weekday-pm-peak.yml), 0.94, about 3%. [inference] One
+  subdivision's evening hour says little about housing in general, and nothing about the
+  weekday, when refuse and delivery trucks may come at other hours. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.03
+  rate_unit: truck trip ends per dwelling unit
+  period: weekday-pm-peak-hour
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 1
+  standing: verified
+links:
+  - target: ../land-use/single-family-detached-housing.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-truck-data-plots
+  - target: ite-210-weekday-pm-peak.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

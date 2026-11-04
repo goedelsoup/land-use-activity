@@ -1,0 +1,34 @@
+class: trip-generation-rate
+label: ITE 110 general light industrial — 0.01 weekday PM peak-hour truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition truck rate for general light industrial in the adjacent street's peak
+  hour between 4 and 6 p.m. is 0.01 truck trip ends per 1,000 sq ft GFA, General
+  Urban/Suburban, from 25 studies averaging 21, rates 0.00 to 0.15, half entering. [verified]
+  Source: [ITE 100s truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 3.
+  Against the [vehicle rate](ite-110-weekday-pm-peak.yml), 0.65 from 40 studies, about 1.5%.
+  At two decimals the rate could be 0.005 to 0.015, so the share is 1% to 2%. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.01
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-pm-peak-hour
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 25
+  standing: verified
+links:
+  - target: ../land-use/general-light-industrial.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-industrial-truck-data-plots
+  - target: ite-110-weekday-pm-peak.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

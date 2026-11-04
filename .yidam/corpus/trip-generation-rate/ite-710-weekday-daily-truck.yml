@@ -1,0 +1,37 @@
+class: trip-generation-rate
+label: ITE 710 general office building — 0.10 weekday truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average weekday truck rate for a general office building is 0.10 truck
+  trip ends per 1,000 sq ft GFA, General Urban/Suburban, from 7 studies averaging 76 (1,000 sq
+  ft GFA), rates 0.00 to 0.36, standard deviation 0.10, half entering. The fitted curve is
+  T = 0.05(X) + 3.67, R² 0.60. [verified] Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md),
+  700s p. 1.
+  Against the [vehicle rate](ite-710-weekday-daily.yml), 10.84 from 59 studies, about 0.9%.
+  [inference] At the average size the curve gives about 7.5 trucks a day, half of them its
+  intercept of 3.67, so an office's trucks grow more slowly than its floor area: doubling it
+  adds about half again, not twice. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.1
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 7
+  standing: verified
+links:
+  - target: ../land-use/general-office-building.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-truck-data-plots
+  - target: ite-710-weekday-daily.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

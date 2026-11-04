@@ -1,0 +1,39 @@
+class: trip-generation-rate
+label: ITE 130 industrial park — 0.57 weekday truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average weekday truck rate for an industrial park is 0.57 truck trip
+  ends per 1,000 sq ft gross floor area, General Urban/Suburban, from 3 studies averaging 260
+  (1,000 sq ft GFA), rates 0.35 to 0.83, standard deviation 0.20, half entering. No fitted
+  curve is given. [verified] Source: [ITE 100s truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 11.
+  Against the [vehicle rate](ite-130-weekday-daily.yml), 3.37, that is a truck share of about
+  17%. [inference] The two rest on different sites: 3 truck studies averaging 260, and 27
+  vehicle studies averaging 762, whose rates run from 1.41 to 14.98. The truck sites' own
+  vehicle rates are not on the page, so the share is a ratio of averages and not a share
+  measured at any park. [inference] The three truck rates run 0.35 to 0.83; over 3.37 they
+  give 10% to 25%, and ITE notes that a park's mix of manufacturing, service and warehouse
+  varies widely, so 17% is a loose middle rather than a typical park. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.57
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 3
+  standing: verified
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-industrial-truck-data-plots
+  - target: ite-130-weekday-daily.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

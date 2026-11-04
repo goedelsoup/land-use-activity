@@ -1,0 +1,55 @@
+class: activity-measure
+label: Truck trip ends
+description: |
+  The number of truck trips that begin or end at a site in a period, counted at its
+  driveways: the vehicle trip ends of the vehicles the counter recorded as trucks. ITE's
+  form asks for "All" and "Trucks" side by side at the same driveways, and defines them as
+  "All = All Vehicles Counted, Including Trucks; Trucks = Heavy Duty Trucks and Buses".
+  [verified] Source: [ITE data form](../../catalog/ite-2023-trip-generation-data-form.md),
+  p. 2. So a site's truck trip ends are a subset of its [vehicle trip
+  ends](vehicle-trip-ends.yml), and the share is a count over a like count. [inference]
+  Which vehicles are "heavy duty" is not stated: the form names no axle count, tyre count,
+  weight or FHWA class, and none of the truck plots read defines a truck. [verified] Same
+  source, and [ITE truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md).
+  Whether ITE's trucks match FHWA classes 4–13, 5–13 or some other line, and whether
+  submitters from the 1980s on counted to one definition, is [open]. Practice reads the line
+  differently. A Lake Elsinore study split ITE's 110 trucks into 2-, 3- and 4+-axle classes
+  by SCAQMD's warehouse mix, 16.7%, 20.7% and 62.6%, which counts two-axle trucks.
+  [verified] Source: [Urban Crossroads](../../catalog/urban-crossroads-2021-lake-elsinore-lu110-vehicle-mix.md),
+  p. 1. That split is a regional default borrowed from warehouses, not a measurement of 110
+  sites. [inference]
+  ITE's 11th edition has truck plots for 7 of the 11 land uses this corpus rates: 110, 130,
+  140, 210, 710, 820 and 945. It has none for 215, 220, 221 or 520. [verified] Source: [ITE
+  truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), the list. For
+  945 the plots are per employee, per 1,000 sq ft in subcategories by fueling positions, and
+  per fueling position for peak hours only, so none matches this corpus's 945 weekday rate,
+  per fueling position in the 2–4k sq ft subcategory. [verified] Same source, 900s pp.
+  61–80. The weekday rates that do match a vehicle rate here give truck shares from about 17%
+  at an [industrial park](../trip-generation-rate/ite-130-weekday-daily-truck.yml) to under
+  1% at an [office](../trip-generation-rate/ite-710-weekday-daily-truck.yml) and a [shopping
+  center](../trip-generation-rate/ite-820-weekday-daily-truck.yml). [inference]
+  ITE says the edition carries "modal and truck percentages for all land uses" among the web
+  app's appendices. [verified] Source: [ITE Journal](../../catalog/ite-journal-2021-10-trip-generation-11th-updates.md),
+  p. 22. That table is not on the public appendices page and is not held, so every share in
+  this corpus is a ratio of two published averages, not ITE's percentage. [inference]
+  A truck trip end belongs to the site that generates it, as a vehicle trip end does, so
+  this corpus is where it is held. The trucks on a given road are a different quantity: they
+  add the trips passing through to those ending nearby, and that mix on a link is
+  travel-demand's to assign and traffic-design's to use. [inference]
+properties:
+  measure_family: trip-generation
+  unit: truck trip ends per unit of land-use intensity per period
+links:
+  - target: vehicle-trip-ends.yml
+    relationship: related-to
+    claim_tag: verified
+  - target: ../../catalog/ite-2023-trip-generation-data-form.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../../catalog/urban-crossroads-2021-lake-elsinore-lu110-vehicle-mix.md
+    relationship: cites
+  - target: ../../catalog/ite-journal-2021-10-trip-generation-11th-updates.md
+    relationship: cites
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

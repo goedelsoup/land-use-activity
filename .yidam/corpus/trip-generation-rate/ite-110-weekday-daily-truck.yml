@@ -1,0 +1,37 @@
+class: trip-generation-rate
+label: ITE 110 general light industrial — 0.25 weekday truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average weekday truck rate for general light industrial is 0.25 truck
+  trip ends per 1,000 sq ft GFA, General Urban/Suburban, from 26 studies averaging 21 (1,000
+  sq ft GFA), rates 0.00 to 3.51, standard deviation 0.36, half entering. [verified] Source:
+  [ITE 100s truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 1.
+  This corpus holds no 110 weekday vehicle rate. A Lake Elsinore study gives ITE's as 4.870
+  vehicles per thousand sq ft, of which 0.251 are trucks, and says its vehicle mix was
+  "obtained from the ITE Trip Generation Manual (2021)". [verified] Source: [Urban
+  Crossroads](../../catalog/urban-crossroads-2021-lake-elsinore-lu110-vehicle-mix.md), pp.
+  1–2. Its trucks match this plot's 0.25, so the study's share is this ratio, about 5%.
+  [inference] The 4.870 is read through a consultant and not from an ITE page. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.25
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 26
+  standing: verified
+links:
+  - target: ../land-use/general-light-industrial.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-industrial-truck-data-plots
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../../catalog/urban-crossroads-2021-lake-elsinore-lu110-vehicle-mix.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

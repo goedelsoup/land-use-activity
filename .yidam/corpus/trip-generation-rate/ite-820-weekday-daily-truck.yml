@@ -1,0 +1,36 @@
+class: trip-generation-rate
+label: ITE 820 shopping center — 0.09 weekday truck trip ends per 1,000 sq ft GLA
+description: |
+  The ITE 11th-edition average weekday truck rate for a shopping center over 150,000 sq ft is
+  0.09 truck trip ends per 1,000 sq ft gross leasable area, General Urban/Suburban, from 4
+  studies averaging 538 (1,000 sq ft GLA), rates 0.05 to 0.15, standard deviation 0.04, half
+  entering. No fitted curve is given. [verified] Source: [ITE truck
+  plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), 800s p. 31.
+  Against the [vehicle rate](ite-820-weekday-daily.yml), 37.01 by way of Palm Beach County,
+  about 0.24%. [inference] Both rates are per GLA; the vehicle rate's study count is not
+  stated where it was read, so how far apart the two samples are is not known. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.09
+  rate_unit: truck trip ends per 1,000 sq ft gross leasable area
+  period: weekday-daily
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 4
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-truck-data-plots
+  - target: ite-820-weekday-daily.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

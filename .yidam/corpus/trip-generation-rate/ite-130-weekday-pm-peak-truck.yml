@@ -1,0 +1,35 @@
+class: trip-generation-rate
+label: ITE 130 industrial park — 0.04 weekday PM peak-hour truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition truck rate for an industrial park in the adjacent street's peak hour
+  between 4 and 6 p.m. is 0.04 truck trip ends per 1,000 sq ft GFA, General Urban/Suburban,
+  from 3 studies averaging 260, rates 0.01 to 0.07, 38% entering. [verified] Source: [ITE
+  100s truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 13.
+  Against the [vehicle rate](ite-130-weekday-pm-peak.yml), 0.34, about 12%. [inference]
+  Each street-peak hour holds about 7% of the weekday's truck trip ends, against about 10% of
+  its vehicle trip ends, so trucks at a park are less peaked than the cars. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.04
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-pm-peak-hour
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 3
+  standing: verified
+links:
+  - target: ../land-use/industrial-park.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-industrial-truck-data-plots
+  - target: ite-130-weekday-pm-peak.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
