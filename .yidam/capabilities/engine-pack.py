@@ -55,6 +55,11 @@ UNITS = {
     "vehicle trip ends per 1,000 sq ft GFA": "1/(1000 ft^2 GFA)",
     "vehicle trip ends per 1,000 sq ft GLA": "1/(1000 ft^2 GLA)",
     "vehicle trip ends per dwelling unit": "1/dwelling",
+    # phase truck-trip-ends: the same units; t_ in the name says trucks are counted.
+    "truck trip ends per 1,000 sq ft gross floor area": "1/(1000 ft^2 GFA)",
+    "truck trip ends per 1,000 sq ft GFA": "1/(1000 ft^2 GFA)",
+    "truck trip ends per 1,000 sq ft GLA": "1/(1000 ft^2 GLA)",
+    "truck trip ends per dwelling unit": "1/dwelling",
     "sq ft": "ft^2",
     "acres": "acre",
     "land uses": "count",
