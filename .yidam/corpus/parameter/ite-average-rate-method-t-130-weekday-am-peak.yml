@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_130_weekday_am_peak"
+description: |
+  Average weekday AM street-peak hour, 7–9 a.m. truck rate for LU 130 industrial park, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.04 truck trip ends per 1,000 sq ft gross floor area, from 3 studies. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 12. See the
+  [rate](../trip-generation-rate/ite-130-weekday-am-peak-truck.yml).
+properties:
+  symbol: "t_130_weekday_am_peak"
+  value: 0.04
+  unit: "truck trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 130, General Urban/Suburban, per 1,000 sq ft GFA, weekday AM street-peak hour, 7–9 a.m., trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

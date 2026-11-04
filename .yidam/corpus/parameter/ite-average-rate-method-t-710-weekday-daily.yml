@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_710_weekday_daily"
+description: |
+  Average weekday truck rate for LU 710 general office building, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.10 truck trip ends per 1,000 sq ft gross floor area, from 7 studies. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), 700s p. 1. See the
+  [rate](../trip-generation-rate/ite-710-weekday-daily-truck.yml).
+properties:
+  symbol: "t_710_weekday_daily"
+  value: 0.1
+  unit: "truck trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 710, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

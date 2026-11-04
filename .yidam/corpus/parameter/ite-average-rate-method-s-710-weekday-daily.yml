@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method s_710_weekday_daily"
+description: |
+  The truck share of LU 710 general office building's weekday vehicle trip ends, a derived parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): the truck rate
+  [t_710_weekday_daily](ite-average-rate-method-t-710-weekday-daily.yml), 0.10, over the vehicle rate
+  [r_710_weekday_daily](ite-average-rate-method-r-710-weekday-daily.yml), 10.84, rounded to two
+  significant figures. The two rest on 7 and 59 studies, not the same sites, so this is a
+  ratio of averages and not a share measured at any site. [inference] See the [truck
+  rate](../trip-generation-rate/ite-710-weekday-daily-truck.yml).
+properties:
+  symbol: "s_710_weekday_daily"
+  value: 0.0092
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  segment: "LU 710, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks over all vehicles"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../trip-generation-rate/ite-710-weekday-daily-truck.yml
+    relationship: related-to
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

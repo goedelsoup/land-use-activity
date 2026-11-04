@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method s_110_weekday_pm_peak"
+description: |
+  The truck share of LU 110 general light industrial's weekday PM street-peak hour, 4–6 p.m. vehicle trip ends, a derived parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): the truck rate
+  [t_110_weekday_pm_peak](ite-average-rate-method-t-110-weekday-pm-peak.yml), 0.01, over the vehicle rate
+  [r_110_weekday_pm_peak](ite-average-rate-method-r-110-weekday-pm-peak.yml), 0.65, rounded to two
+  significant figures. The two rest on 25 and 40 studies, not the same sites, so this is a
+  ratio of averages and not a share measured at any site. [inference] See the [truck
+  rate](../trip-generation-rate/ite-110-weekday-pm-peak-truck.yml).
+properties:
+  symbol: "s_110_weekday_pm_peak"
+  value: 0.015
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  segment: "LU 110, General Urban/Suburban, per 1,000 sq ft GFA, weekday PM street-peak hour, 4–6 p.m., trucks over all vehicles"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../trip-generation-rate/ite-110-weekday-pm-peak-truck.yml
+    relationship: related-to
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

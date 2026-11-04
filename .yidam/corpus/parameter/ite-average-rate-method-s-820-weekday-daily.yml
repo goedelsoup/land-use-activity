@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method s_820_weekday_daily"
+description: |
+  The truck share of LU 820 shopping center's weekday vehicle trip ends, a derived parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): the truck rate
+  [t_820_weekday_daily](ite-average-rate-method-t-820-weekday-daily.yml), 0.09, over the vehicle rate
+  [r_820_weekday_daily](ite-average-rate-method-r-820-weekday-daily.yml), 37.01, rounded to two
+  significant figures. The two rest on 4 and an unstated number of studies, not the same sites, so this is a
+  ratio of averages and not a share measured at any site. [inference] See the [truck
+  rate](../trip-generation-rate/ite-820-weekday-daily-truck.yml).
+properties:
+  symbol: "s_820_weekday_daily"
+  value: 0.0024
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  segment: "LU 820, General Urban/Suburban, per 1,000 sq ft GLA, weekday, trucks over all vehicles"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../trip-generation-rate/ite-820-weekday-daily-truck.yml
+    relationship: related-to
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

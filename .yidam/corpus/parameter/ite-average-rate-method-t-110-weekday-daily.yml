@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_110_weekday_daily"
+description: |
+  Average weekday truck rate for LU 110 general light industrial, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.25 truck trip ends per 1,000 sq ft gross floor area, from 26 studies. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 1. See the
+  [rate](../trip-generation-rate/ite-110-weekday-daily-truck.yml).
+properties:
+  symbol: "t_110_weekday_daily"
+  value: 0.25
+  unit: "truck trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 110, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
