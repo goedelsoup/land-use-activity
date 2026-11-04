@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_140_weekday_daily_gfa"
+description: |
+  Average weekday truck rate for LU 140 manufacturing, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.45 truck trip ends per 1,000 sq ft gross floor area, from 19 studies. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 16. See the
+  [rate](../trip-generation-rate/ite-140-weekday-daily-gfa-truck.yml).
+properties:
+  symbol: "t_140_weekday_daily_gfa"
+  value: 0.45
+  unit: "truck trip ends per 1,000 sq ft gross floor area"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

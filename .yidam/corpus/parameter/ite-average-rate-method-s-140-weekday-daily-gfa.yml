@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method s_140_weekday_daily_gfa"
+description: |
+  The truck share of LU 140 manufacturing's weekday vehicle trip ends, a derived parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): the truck rate
+  [t_140_weekday_daily_gfa](ite-average-rate-method-t-140-weekday-daily-gfa.yml), 0.45, over the vehicle rate
+  [r_140_weekday_daily_gfa](ite-average-rate-method-r-140-weekday-daily-gfa.yml), 4.75, rounded to two
+  significant figures. The two rest on 19 and 53 studies, not the same sites, so this is a
+  ratio of averages and not a share measured at any site. [inference] See the [truck
+  rate](../trip-generation-rate/ite-140-weekday-daily-gfa-truck.yml).
+properties:
+  symbol: "s_140_weekday_daily_gfa"
+  value: 0.095
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks over all vehicles"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../trip-generation-rate/ite-140-weekday-daily-gfa-truck.yml
+    relationship: related-to
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

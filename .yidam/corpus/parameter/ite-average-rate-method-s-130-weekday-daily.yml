@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method s_130_weekday_daily"
+description: |
+  The truck share of LU 130 industrial park's weekday vehicle trip ends, a derived parameter of
+  the [ITE average-rate method](../model/ite-average-rate-method.yml): the truck rate
+  [t_130_weekday_daily](ite-average-rate-method-t-130-weekday-daily.yml), 0.57, over the vehicle rate
+  [r_130_weekday_daily](ite-average-rate-method-r-130-weekday-daily.yml), 3.37, rounded to two
+  significant figures. The two rest on 3 and 27 studies, not the same sites, so this is a
+  ratio of averages and not a share measured at any site. [inference] See the [truck
+  rate](../trip-generation-rate/ite-130-weekday-daily-truck.yml).
+properties:
+  symbol: "s_130_weekday_daily"
+  value: 0.17
+  unit: dimensionless
+  distribution: point
+  basis: derived
+  segment: "LU 130, General Urban/Suburban, per 1,000 sq ft GFA, weekday, trucks over all vehicles"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../trip-generation-rate/ite-130-weekday-daily-truck.yml
+    relationship: related-to
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

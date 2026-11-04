@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_820_weekday_daily"
+description: |
+  Average weekday truck rate for LU 820 shopping center, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.09 truck trip ends per 1,000 sq ft GLA, from 4 studies. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), 800s p. 31. See the
+  [rate](../trip-generation-rate/ite-820-weekday-daily-truck.yml).
+properties:
+  symbol: "t_820_weekday_daily"
+  value: 0.09
+  unit: "truck trip ends per 1,000 sq ft GLA"
+  distribution: point
+  basis: derived
+  segment: "LU 820, General Urban/Suburban, per 1,000 sq ft GLA, weekday, trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

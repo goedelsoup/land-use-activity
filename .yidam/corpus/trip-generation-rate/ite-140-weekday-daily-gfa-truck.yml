@@ -1,0 +1,37 @@
+class: trip-generation-rate
+label: ITE 140 manufacturing — 0.45 weekday truck trip ends per 1,000 sq ft
+description: |
+  The ITE 11th-edition average weekday truck rate for manufacturing is 0.45 truck trip ends
+  per 1,000 sq ft GFA, General Urban/Suburban, from 19 studies averaging 101 (1,000 sq ft
+  GFA), rates 0.00 to 5.50, standard deviation 0.34, half entering. [verified] Source: [ITE
+  100s truck plots](../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md), p. 16. The page also gives 0.34 per employee and
+  2.80 per acre. [verified] Same source.
+  Against the [vehicle rate](ite-140-weekday-daily-gfa.yml), 4.75 from 53 studies, about
+  9.5%. [inference] A highest rate of 5.50 with a standard deviation of 0.34 cannot both hold
+  if the rates are spread evenly, so one site is far out and the rest close together; the
+  page gives no more. [inference]
+  ITE's sites cover the United States and Canada; the plots do not list them. [inference]
+properties:
+  rate_value: 0.45
+  rate_unit: truck trip ends per 1,000 sq ft gross floor area
+  period: weekday-daily
+  trip_definition: truck-trip-end
+  area_type: general-urban-suburban
+  sample_size: 19
+  standing: verified
+links:
+  - target: ../land-use/manufacturing.yml
+    relationship: rate-of
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: verified
+    source: ite-2021-trip-generation-11-industrial-truck-data-plots
+  - target: ite-140-weekday-daily-gfa.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of

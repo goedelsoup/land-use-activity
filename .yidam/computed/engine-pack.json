@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "1e4c97d0fdba15042b1ff562d935a62253f27ae8",
+  "corpus_commit": "5098ad42f687a84a4b6e7b57dde81b7025021b23",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -2634,6 +2634,216 @@
                 "node": "parameter/ite-average-rate-method-r-820-weekday-pm-peak.yml",
                 "span": "value: 3.4",
                 "tier_span": "ft GLA. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ite-2021",
+          "label": "ite-2021-trip-generation-11-industrial-truck-data-plots",
+          "parameters": [
+            {
+              "name": "s_110_weekday_pm_peak",
+              "symbol": "s_110_weekday_pm_peak",
+              "value": 0.015,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-110-weekday-pm-peak.yml",
+                "span": "value: 0.015",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_130_weekday_am_peak",
+              "symbol": "s_130_weekday_am_peak",
+              "value": 0.12,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-130-weekday-am-peak.yml",
+                "span": "value: 0.12",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_130_weekday_daily",
+              "symbol": "s_130_weekday_daily",
+              "value": 0.17,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-130-weekday-daily.yml",
+                "span": "value: 0.17",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_130_weekday_pm_peak",
+              "symbol": "s_130_weekday_pm_peak",
+              "value": 0.12,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-130-weekday-pm-peak.yml",
+                "span": "value: 0.12",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_140_weekday_daily_gfa",
+              "symbol": "s_140_weekday_daily_gfa",
+              "value": 0.095,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-140-weekday-daily-gfa.yml",
+                "span": "value: 0.095",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_210_weekday_pm_peak",
+              "symbol": "s_210_weekday_pm_peak",
+              "value": 0.032,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-210-weekday-pm-peak.yml",
+                "span": "value: 0.032",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_710_weekday_daily",
+              "symbol": "s_710_weekday_daily",
+              "value": 0.0092,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-710-weekday-daily.yml",
+                "span": "value: 0.0092",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "s_820_weekday_daily",
+              "symbol": "s_820_weekday_daily",
+              "value": 0.0024,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ite-average-rate-method-s-820-weekday-daily.yml",
+                "span": "value: 0.0024",
+                "tier_span": "ratio of averages and not a share measured at any site. [inference]"
+              }
+            },
+            {
+              "name": "t_110_weekday_daily",
+              "symbol": "t_110_weekday_daily",
+              "value": 0.25,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-110-weekday-daily.yml",
+                "span": "value: 0.25",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.25 truck trip ends per 1,000 sq ft gross floor area, from 26 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_110_weekday_pm_peak",
+              "symbol": "t_110_weekday_pm_peak",
+              "value": 0.01,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-110-weekday-pm-peak.yml",
+                "span": "value: 0.01",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.01 truck trip ends per 1,000 sq ft gross floor area, from 25 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_130_weekday_am_peak",
+              "symbol": "t_130_weekday_am_peak",
+              "value": 0.04,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-130-weekday-am-peak.yml",
+                "span": "value: 0.04",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.04 truck trip ends per 1,000 sq ft gross floor area, from 3 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_130_weekday_daily",
+              "symbol": "t_130_weekday_daily",
+              "value": 0.57,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-130-weekday-daily.yml",
+                "span": "value: 0.57",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.57 truck trip ends per 1,000 sq ft gross floor area, from 3 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_130_weekday_pm_peak",
+              "symbol": "t_130_weekday_pm_peak",
+              "value": 0.04,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-130-weekday-pm-peak.yml",
+                "span": "value: 0.04",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.04 truck trip ends per 1,000 sq ft gross floor area, from 3 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_140_weekday_daily_gfa",
+              "symbol": "t_140_weekday_daily_gfa",
+              "value": 0.45,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-140-weekday-daily-gfa.yml",
+                "span": "value: 0.45",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.45 truck trip ends per 1,000 sq ft gross floor area, from 19 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_210_weekday_pm_peak",
+              "symbol": "t_210_weekday_pm_peak",
+              "value": 0.03,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-210-weekday-pm-peak.yml",
+                "span": "value: 0.03",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.03 truck trip ends per dwelling unit, from 1 study. [verified]"
+              }
+            },
+            {
+              "name": "t_710_weekday_daily",
+              "symbol": "t_710_weekday_daily",
+              "value": 0.1,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-710-weekday-daily.yml",
+                "span": "value: 0.1",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.10 truck trip ends per 1,000 sq ft gross floor area, from 7 studies. [verified]"
+              }
+            },
+            {
+              "name": "t_820_weekday_daily",
+              "symbol": "t_820_weekday_daily",
+              "value": 0.09,
+              "unit": "1/(1000 ft^2 GLA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ite-average-rate-method-t-820-weekday-daily.yml",
+                "span": "value: 0.09",
+                "tier_span": "average-rate method](../model/ite-average-rate-method.yml): 0.09 truck trip ends per 1,000 sq ft GLA, from 4 studies. [verified]"
               }
             }
           ]

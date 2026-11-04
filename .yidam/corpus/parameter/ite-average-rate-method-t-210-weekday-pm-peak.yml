@@ -1,0 +1,22 @@
+class: parameter
+label: "ITE average-rate method t_210_weekday_pm_peak"
+description: |
+  Average weekday PM street-peak hour, 4–6 p.m. truck rate for LU 210 single-family detached housing, a parameter of the [ITE
+  average-rate method](../model/ite-average-rate-method.yml): 0.03 truck trip ends per dwelling unit, from 1 study. [verified]
+  Source: [ITE truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), 200s p. 1. See the
+  [rate](../trip-generation-rate/ite-210-weekday-pm-peak-truck.yml).
+properties:
+  symbol: "t_210_weekday_pm_peak"
+  value: 0.03
+  unit: "truck trip ends per dwelling unit"
+  distribution: point
+  basis: derived
+  segment: "LU 210, General Urban/Suburban, per dwelling unit, weekday PM street-peak hour, 4–6 p.m., trucks"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

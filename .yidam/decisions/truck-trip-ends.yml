@@ -1,0 +1,38 @@
+id: truck-trip-ends
+summary: trip-generation-rate's trip_definition admits truck-trip-end, so ITE's truck rates are held beside its vehicle rates for the same land use, period and unit
+context: |
+  city-engine asked whether a source gives truck rates or a truck share of a land use's
+  vehicle trips. ITE's 11th edition publishes truck data plots for 7 of the 11 land uses
+  this corpus rates: 110, 130, 140, 210, 710, 820 and 945, all General Urban/Suburban.
+  Sources: [100s](../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md) and
+  [200s to 900s](../catalog/ite-2021-trip-generation-11-truck-data-plots.md).
+  trip_definition was closed to vehicle-trip-end and person-trip-end, so no truck rate could
+  be written as a trip-generation-rate. ITE's
+  [data form](../catalog/ite-2023-trip-generation-data-form.md) counts "All" and "Trucks" at
+  the same driveways, "All = All Vehicles Counted, Including Trucks; Trucks = Heavy Duty
+  Trucks and Buses", so a truck trip end is a vehicle trip end of a narrower kind, counted
+  in the same way.
+  Two other shapes were considered. A separate truck-rate class would repeat every property
+  of this one. A truck share held on the vehicle rate would be a property of a ratio ITE
+  does not publish in the plots read: the truck plots and the vehicle plots for a land use
+  rest on different studies (for 130, 3 and 27).
+decision: |
+  trip_definition gains a third value, truck-trip-end: a trip end by a vehicle the counter
+  recorded as a truck, as ITE's form has it heavy duty trucks and buses. A truck rate is a
+  trip-generation-rate with that value, expressed-as the activity measure truck trip ends,
+  and carries its own sample_size, which is the truck plot's.
+  The truck share is not a property. Where the corpus states one it is the truck rate over
+  the vehicle rate for the same land use, period, setting and unit, in the truck rate's
+  prose, tagged [inference] and naming both study counts. It enters the pack as a derived
+  parameter of the ITE average-rate method at standing inference.
+  Nothing here says what vehicles ITE's "heavy duty" covers. That is [open] on the truck
+  trip ends measure.
+rationale: |
+  A truck rate differs from a vehicle rate only in what is counted, and trip_definition is
+  the property that says what is counted. Widening the closed set is the smallest change
+  that lets the graph answer "which land uses carry a truck rate" with a query rather than
+  a text search. The share stays derived and tagged because the source never pairs the two
+  counts at a site in what was read; ITE's web-app appendix of "truck percentages" may,
+  and is not held.
+  Proposed by the agent in phase truck-trip-ends. goedelsoup, the single elector, ratifies
+  it by merging the phase, or declines it by not merging.

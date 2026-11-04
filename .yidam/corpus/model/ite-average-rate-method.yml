@@ -19,8 +19,14 @@ properties:
     it reads Ln(T) = 0.92 Ln(X) + 2.68. [verified]
     Not every fitted curve takes that form. For LU 140's PM street-peak hour per employee
     the curve is linear with an intercept, T = 0.21(X) + 33.45. [verified]
+    The same product gives truck trip ends from a truck rate, T_t = r_t × X, where ITE
+    publishes one; those rates come from separate truck plots on fewer sites. [verified]
+    The truck share of a period's vehicle trip ends is then s = r_t / r, a ratio of two
+    averages over different studies rather than a share measured at a site. [inference]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: predicts
+  - target: ../activity-measure/truck-trip-ends.yml
     relationship: predicts
   - target: ../../catalog/ceqa-2024-ite-11-lu210-page-reproduction.md
     relationship: cites
@@ -105,6 +111,28 @@ links:
   - target: ../../catalog/sugar-grove-2022-ite-11-lu140-pages.md
     relationship: cites
   - target: ../../catalog/tustin-2023-ite-11-lu710-pages.md
+    relationship: cites
+  - target: ../trip-generation-rate/ite-130-weekday-daily-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-130-weekday-am-peak-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-130-weekday-pm-peak-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-110-weekday-daily-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-110-weekday-pm-peak-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-140-weekday-daily-gfa-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-710-weekday-daily-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-820-weekday-daily-truck.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-210-weekday-pm-peak-truck.yml
+    relationship: applies
+  - target: ../../catalog/ite-2021-trip-generation-11-industrial-truck-data-plots.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-truck-data-plots.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

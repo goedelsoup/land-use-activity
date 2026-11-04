@@ -25,8 +25,10 @@ properties:
   - name: trip_definition
     type: string
     required: true
-    values: [vehicle-trip-end, person-trip-end]
-    description: What is counted as a trip.
+    values: [vehicle-trip-end, person-trip-end, truck-trip-end]
+    description: |
+      What is counted as a trip. A truck trip end is a vehicle trip end by a vehicle the count
+      recorded as a truck; see the truck-trip-ends decision.
   - name: area_type
     type: string
     required: false
