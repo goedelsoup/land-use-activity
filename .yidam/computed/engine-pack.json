@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "5098ad42f687a84a4b6e7b57dde81b7025021b23",
+  "corpus_commit": "d1f781c450bb02ce3777a6370b135ab19809cad0",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -6387,7 +6387,46 @@
       "source": {
         "node": "pathway/density-reduces-vmt.yml",
         "span": "The sign is agreed.",
-        "tier_span": "weighted average across 9 studies is −0.04. [verified]"
+        "tier_span": "weighted average across 9 studies is −0.04. [verified]",
+        "note": "The magnitude is in density-decreases-vmt-ewing-cervero-2010 and -stevens-2017, which disagree."
+      }
+    },
+    {
+      "id": "density-decreases-vmt-ewing-cervero-2010",
+      "cause": "built-environment-dimension/density.yml",
+      "mechanism": "pathway/density-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.04,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to household/population density; weighted average of 9 studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 3)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/density-reduces-vmt.yml",
+        "span": "weighted average across 9 studies is −0.04. [verified]",
+        "note": "The simple average, against which the meta-regression's −0.22 is about five times larger. The corpus holds neither as governing; see density-decreases-vmt-stevens-2017."
+      }
+    },
+    {
+      "id": "density-decreases-vmt-stevens-2017",
+      "cause": "built-environment-dimension/density.yml",
+      "mechanism": "pathway/density-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.22,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to household/population density; meta-regression controlling for self-selection and publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/density-reduces-vmt.yml",
+        "span": "self-selection and publication bias, gives −0.22. [verified]",
+        "note": "Read through Ewing and Cervero's reprint, not Stevens's own tables. The corpus holds neither this nor the 2010 average as governing; see density-decreases-vmt-ewing-cervero-2010."
       }
     },
     {
@@ -6396,11 +6435,18 @@
       "mechanism": "pathway/destination-accessibility-reduces-vmt.yml",
       "measure": "activity-measure/vehicle-miles-traveled.yml",
       "sign": "decrease",
+      "magnitude": {
+        "value": -0.2,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to job accessibility by auto; the weighted average of 5 studies (Ewing and Cervero 2010, Table 3) and the meta-regression controlling for self-selection and publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D) agree"
+      },
       "tier": "verified",
       "source": {
         "node": "pathway/destination-accessibility-reduces-vmt.yml",
-        "span": "This is the strongest and least disputed of the D effects.",
-        "tier_span": "and −0.22 for distance to downtown across 3. [verified]"
+        "span": "Stevens's corrected meta-regression gives −0.20",
+        "tier_span": "for job access by auto, the same figure. [verified]",
+        "note": "Job accessibility by auto, not distance to downtown. For distance to downtown the two disagree, −0.22 and −0.63, and the second rests on 3 studies; neither is exported."
       }
     },
     {

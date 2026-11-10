@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c9c92263ff6dadcaf3cb28e752bd2aecb650fa7119471832c56a1b7df9638fb0
+input_state: c78b87647e6b32da62b2086cf5eddfdb3b6ec6ce9cc77fb7e0189bd8903329eb
 input:
-  commit: 5098ad42f687a84a4b6e7b57dde81b7025021b23
-  manifest_sha256: 2fdda1ff799ab1f4426758a5041ed7b9b2f5ece3ac9c098c04f005c51db45f87
+  commit: d1f781c450bb02ce3777a6370b135ab19809cad0
+  manifest_sha256: f60f4991bece446507b773dcef5073a237d724e82b3629f33cb03274dc7b06be
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -25,9 +25,13 @@ input:
   - .yidam/corpus/built-environment-dimension/distance-to-transit.yml
   - .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
+  - .yidam/corpus/effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml
+  - .yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml
+  - .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml
+  - .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 7432cb7d22af2c091cabfb49aeecf20ee9728e9b4f5303a63b4d924ab7a66b9b
+    sha256: 8d4d16c950bd3a5475959964bdbbda0cc567db070d2bbdf0b1524edf1a6b8a99
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -40,6 +44,14 @@ input:
     sha256: bb67c99399425420dbbf35a45e8d7a376c57f06f562459e0ce57dda6fcf5a7ce
   - path: .yidam/corpus/built-environment-dimension/diversity.yml
     sha256: a7f6399868a51d9eae390fa289a390657d41932f2b1d593dc6de74b8b8b52927
+  - path: .yidam/corpus/effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml
+    sha256: f163019411017462f7808a040476d51c605980b3ce987ecf527042a8de8a37bc
+  - path: .yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml
+    sha256: ab2f0659606ea0593ccbfa471ddeb75ac359a1c8a4683b2e0f4ee69c924eb1b3
+  - path: .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml
+    sha256: 16a1189a8da0e8490c99408bb1927efd87f16317d9d7a4817832d1fb907fba17
+  - path: .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml
+    sha256: 6f4bb9bf77a600f25fe07bf54d1d8a3448b27cdbb95c88edc26e4b1d4fe2550b
   - path: .yidam/corpus/model/ACTIONS.md
     sha256: 23b5285da890dddfb8ed947630c616910a334cfb514a0b8c47aa45c5f3697a30
   - path: .yidam/corpus/model/README.md
@@ -1164,12 +1176,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: ed334b36e392196f6bd841461e0fa4c59fd2c1198ce696feaa0f3b8a3f596212
+  resolved_graph_sha256: 7200d744afbbc1c4f7b1e988640a3644be7578c8dcbf1651d8c738baa1993013
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: e9b6a83aed842729519d04acab8d1e3bb19065bea51aa85ab32b45d48875c213
+  sha256: 749eb20f8ae6e237975bb159a01e7589ed0109ce08bbb2d41ca7b3c1137e9ba4
 - path: .yidam/computed/engine-pack.json
-  sha256: e2d69b318d90ff7ce627e9563e8c67846b8171781df46a5e773a0ede5e96aa5e
+  sha256: 64eedd1430df22e11d7441c1dd36db2c915377aadf222ed965ce009cc77ae07e
