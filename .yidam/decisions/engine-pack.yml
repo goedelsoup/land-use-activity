@@ -230,6 +230,31 @@ decision: |
     - mixed-uses-decrease-external-trip-ends: decrease;
     - activity-density-decreases-site-trip-ends: decrease;
     - transit-service-decreases-site-trip-ends: decrease.
+    From city-engine's request for the VMT elasticities (its
+    docs/open-questions/land-use-activity-vmt-elasticities.md, against pack 5098ad4), an
+    elasticity of VMT goes out as a magnitude: unit "1", relative true, and a basis naming
+    the measure it is taken against and the estimate it is. The value is the effect-estimate
+    node's magnitude and the tier its standing, and the run stops if either differs. A
+    magnitude is exported only where it is not a choice between the corpus's estimates:
+    - destination-accessibility-decreases-vmt: −0.20 against job accessibility by auto, on
+      which Ewing and Cervero's 2010 weighted average of 5 studies and Stevens's 2017
+      meta-regression agree. Its span moves to the sentence that says they agree. Distance
+      to downtown is not exported. There the two give −0.22 and −0.63, and the pathway holds
+      −0.63 the least well supported of the large figures [inference];
+    - density: the 2010 weighted average, −0.04 over 9 studies with 1 controlling for
+      self-selection, and the 2017 meta-regression, −0.22 controlling for self-selection and
+      publication bias, differ about fivefold. The pathway calls the second "the corrected
+      estimate" but does not say that it governs, and the finding holds open whether
+      Stevens's own tables match the reprint. So each goes out as an effect of its own,
+      density-decreases-vmt-ewing-cervero-2010 and density-decreases-vmt-stevens-2017, each
+      naming the other in its note. density-decreases-vmt keeps the agreed sign and no
+      magnitude, and its id, which city-engine's density-vkt-probe reads;
+    - land-use-mix-vmt-sign-disputed stays as it is: sign mixed, no magnitude, the estimates
+      in its note.
+    The two site trip end effects stay without a magnitude. Their estimates are log ratios
+    and per-measure slopes of site trip ends, not elasticities of VMT.
+    The magnitude is the corpus's, about a household's VMT against its own surroundings.
+    Which density effect the engine shows, and beside what, is the engine's to decide.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source
