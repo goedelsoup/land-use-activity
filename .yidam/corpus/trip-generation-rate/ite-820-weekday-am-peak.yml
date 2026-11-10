@@ -1,0 +1,48 @@
+class: trip-generation-rate
+label: ITE 820 shopping center (>150k sq ft) — 0.84 weekday AM peak-hour vehicle trip ends per 1,000 sq ft GLA
+description: |
+  Palm Beach County's adaptation of the ITE 11th edition gives 0.84 vehicle trip ends per
+  1,000 sq ft gross leasable area in the AM peak hour for shopping centres over 150,000 sq ft,
+  with 62% of trips entering and 38% exiting. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md), row "Shop Center
+  (>150ksf)". The table heads its column "AM Peak Hour" and does not say whose peak.
+  [verified] Same source.
+  Of eleven county splits the corpus can check against ITE's own pages, ten repeat ITE's to
+  the digit: 110 PM, 140 AM and PM, 210 PM, 220 and 221 AM and PM, and 520 AM and PM. The
+  eleventh, 210 AM, is 26/74 against ITE's 25/75. [verified] Sources: the rate nodes, e.g.
+  the [140 AM rate](ite-140-weekday-am-peak-gfa.yml) and the [210 AM
+  rate](ite-210-weekday-am-peak.yml).
+  Its rates, where checked, repeat ITE's General Urban/Suburban averages for the peak hour of
+  adjacent street traffic; see the [PM rate](ite-820-weekday-pm-peak.yml). So 0.84 and
+  62/38 are very probably ITE's own average and split for the hour between 7 and 9 a.m.
+  [inference] No ITE 820 page has been read. The number of studies, the range and the
+  standard deviation are [open].
+  The AM rate is about a quarter of the PM rate, 3.40, and about 2.3% of the weekday 37.01.
+  [inference] Arithmetic on the county's row. ITE's clock-hour shares for 820 put 1.5% of
+  the weekday's vehicle trips in 7:00–8:00 AM and 2.3% in 8:00–9:00 AM, so 0.84 sits at the
+  later hour. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). The two
+  rest on different sites, so the match is loose. [inference]
+properties:
+  rate_value: 0.84
+  rate_unit: vehicle trip ends per 1,000 sq ft gross leasable area
+  period: weekday-am-peak-hour
+  trip_definition: vehicle-trip-end
+  standing: verified
+links:
+  - target: ../land-use/shopping-center.yml
+    relationship: rate-of
+  - target: ../activity-measure/vehicle-trip-ends.yml
+    relationship: expressed-as
+  - target: ../context/general-urban-suburban.yml
+    relationship: measured-under
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../trip-generation-rate.ont.yml
+    relationship: instance-of
