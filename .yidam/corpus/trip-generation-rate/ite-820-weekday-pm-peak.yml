@@ -21,8 +21,16 @@ description: |
   [ITE 710 pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md).
   So 3.40 is very probably ITE's own General Urban/Suburban average for the PM peak hour of
   adjacent street traffic, and not a county reading of the plots. [inference]
-  No ITE 820 page has been read. The number of studies, the range, the standard deviation
-  and the directional split are [open].
+  The county gives the PM split as 48% entering and 52% exiting. [verified] Source: [Palm
+  Beach County](../../catalog/palm-beach-county-2022-trip-generation-rates.md), read again
+  2026-11-10. Ten of the eleven county splits that can be checked against ITE's pages repeat
+  ITE's to the digit; see the [AM rate](ite-820-weekday-am-peak.yml). So 48/52 is very
+  probably ITE's split. [inference] ITE's clock-hour shares for 820 enter and exit almost
+  evenly from 4:00 to 6:00 PM: 8.3 and 8.3, then 8.4 and 8.5. [verified] Source: [ITE
+  time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md).
+  That fits a split near half. [inference]
+  No ITE 820 page has been read. The number of studies, the range and the standard deviation
+  are [open].
   The PM peak is four times the AM peak, which fits retail activity building through the day
   instead of starting with the working day. [inference] See the
   [retail pattern](../activity-pattern/retail-midday-and-weekend-peak.yml).
@@ -53,5 +61,9 @@ links:
     relationship: cites
   - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ite-820-weekday-am-peak.yml
+    relationship: related-to
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of
