@@ -1,7 +1,7 @@
-# What may run in this repository. Every entry but atus-place-by-hour and engine-pack is
-# declared and not built: none of the others has a `run`, so `yidam run` refuses each by
-# name until one is written. Approved at bootstrap in .yidam/decisions/proposals.yml. The
-# `scholarly` and `archive` source packs need no entry.
+# What may run in this repository. Every entry but atus-place-by-hour, atus-travel-episodes
+# and engine-pack is declared and not built: none of the others has a `run`, so `yidam run`
+# refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
 
@@ -63,6 +63,19 @@ kind   = "calculator"
 run    = ["sh", "crates/atus-place-by-hour/run.sh"]
 reads  = ["crates/Cargo.toml", "crates/Cargo.lock", "crates/*/Cargo.toml", "crates/*/src/**",
           "crates/atus-place-by-hour/fixtures/**", "crates/atus-place-by-hour/run.sh"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# ATUS 2017 and 2022 Activity and Respondent microdata → TUFINLWGT-weighted travel episodes
+# per person-day, with work and purchasing parts, and the 2022/2017 ratios, after
+# reproducing each year's published Table 1 cells for purchasing and working
+# (decisions/own-tabulations.yml). Built. It reads the same workspace files as
+# atus-place-by-hour, whose bridge and zip reader it uses, and no README, for the same reason.
+[capability.atus-travel-episodes]
+kind   = "calculator"
+run    = ["sh", "crates/atus-travel-episodes/run.sh"]
+reads  = ["crates/Cargo.toml", "crates/Cargo.lock", "crates/*/Cargo.toml", "crates/*/src/**",
+          "crates/atus-travel-episodes/fixtures/**", "crates/atus-travel-episodes/run.sh"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
 

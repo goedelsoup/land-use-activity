@@ -1,0 +1,9 @@
+[package]
+name = "atus-travel-episodes"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Calculator: ATUS travel episodes per person-day, 2017 and 2022, from the public microdata"
+
+[dependencies]
+atus-place-by-hour = { path = "../atus-place-by-hour" }
