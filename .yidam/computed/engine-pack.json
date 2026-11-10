@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "f5c6bbbef9f8b80d078c0819cc260d7385d359e0",
+  "corpus_commit": "5ed7e3a58511d729aa9a2d52287476a576b56369",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -3567,25 +3567,25 @@
           "label": "sugar-grove-2022-ite-11-lu140-pages",
           "parameters": [
             {
-              "name": "e_140_weekday_am_peak",
-              "symbol": "e_140_weekday_am_peak",
+              "name": "e_140_weekday_am_peak_gfa",
+              "symbol": "e_140_weekday_am_peak_gfa",
               "value": 76,
               "unit": "%",
               "tier": "verified",
               "source": {
-                "node": "parameter/ite-average-rate-method-e-140-weekday-am-peak.yml",
+                "node": "parameter/ite-average-rate-method-e-140-weekday-am-peak-gfa.yml",
                 "span": "value: 76",
                 "tier_span": "[verified]"
               }
             },
             {
-              "name": "e_140_weekday_pm_peak",
-              "symbol": "e_140_weekday_pm_peak",
+              "name": "e_140_weekday_pm_peak_gfa",
+              "symbol": "e_140_weekday_pm_peak_gfa",
               "value": 31,
               "unit": "%",
               "tier": "verified",
               "source": {
-                "node": "parameter/ite-average-rate-method-e-140-weekday-pm-peak.yml",
+                "node": "parameter/ite-average-rate-method-e-140-weekday-pm-peak-gfa.yml",
                 "span": "value: 31",
                 "tier_span": "[verified]"
               }
