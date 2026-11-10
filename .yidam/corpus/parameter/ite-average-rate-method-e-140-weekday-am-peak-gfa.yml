@@ -1,5 +1,5 @@
 class: parameter
-label: "ITE average-rate method e_140_weekday_am_peak"
+label: "ITE average-rate method e_140_weekday_am_peak_gfa"
 description: |
   Percent of the vehicle trip ends of LU 140 manufacturing that enter the site in the weekday
   peak hour of adjacent street traffic, one hour between 7 and 9 a.m., a parameter of the [ITE
@@ -9,7 +9,7 @@ description: |
   [rate](../trip-generation-rate/ite-140-weekday-am-peak-gfa.yml). Entering trips are T × e /
   100 and exiting T × (100 − e) / 100, where T is the period's trip ends. [inference]
 properties:
-  symbol: "e_140_weekday_am_peak"
+  symbol: "e_140_weekday_am_peak_gfa"
   value: 76
   unit: "percent"
   distribution: point
@@ -25,3 +25,4 @@ links:
     relationship: related-to
   - target: ../parameter.ont.yml
     relationship: instance-of
+moved-from: ../parameter/ite-average-rate-method-e-140-weekday-am-peak.yml

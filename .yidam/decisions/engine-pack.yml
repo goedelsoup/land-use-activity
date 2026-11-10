@@ -263,8 +263,9 @@ decision: |
       would state of Palm Beach's 820 figures what the corpus holds only at inference. This
       settles the [open] under Gaps noted. NCHRP 684 names no set either: ITE's rates or
       local ones the reviewing agency accepts (p. 97);
-    - the peak-hour entering shares go out as e_<lu>_weekday_<am|pm>_peak in percent, 17 of
-      them, by the same spelling rule as every percent, with no change to the script. 215 has
+    - the peak-hour entering shares go out as e_<lu>_weekday_<am|pm>_peak, with _gfa for
+      140 as its rates have, in percent: 17 of them, by the same spelling rule as every
+      percent, with no change to the script. 215 has
       none, because its two ITE sources disagree. 820's AM rate goes out as
       r_820_weekday_am_peak;
     - the ITE time-of-day set carries 110, 140, 710 and 820 beside the four housing uses.
