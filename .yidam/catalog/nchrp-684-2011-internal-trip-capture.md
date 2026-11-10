@@ -106,3 +106,37 @@ vault is configured, so `vault: none`.
 - **Office capture rates.** The PM entering rates to office in Table 102 sum to 124%. The
   report addresses this (p. 102): they cannot all occur at once, and any total over 100% is
   scaled down.
+
+**Steps 3, 4B and the capture total, re-read 2026-11-10** from the copy hashed above.
+- **Rates, p. 97.** "The nationally accepted method of estimating site trip generation is to
+  use ITE Trip Generation report (2) trip generation rates, equations, and data … However,
+  local agencies may have special local rates they prefer to use. Locally determined rates
+  accepted by the reviewing agency can also be used. The choice of trip generation
+  rates/equations should be discussed with the review agency prior to preparing the
+  estimates." The report names no edition or set.
+- **Vehicle or person trips, p. 97.** "The recommended approach is to work in person trips
+  rather than in vehicle trips, but the analyst can begin from vehicle trips and use mode
+  split and vehicle occupancy to generate person trips. If the analyst wishes to work in
+  assumed ITE conditions (no adjustments for mode split or vehicle occupancy), then it is
+  workable to perform all calculations in this step (skipping Steps 3B and 3C) and all
+  subsequent steps in vehicle trips. In this case, input mode split as 100% vehicle
+  occupancy is 1.00".
+- **Occupancy, pp. 97–98.** It "should be based on local data if possible": a survey of a
+  similar mixed-use site, surveys of nearby similar land uses, or MPO data. "Do not use daily
+  vehicle-occupancy rates." The report gives no default value.
+- **Mode share of ITE data, p. 102.** "Limited observations within the ITE dataset point
+  toward about 2% of the trips arriving by walking, bicycling, or transit. This would be a
+  reasonable assumption to apply to ITE data."
+- **Proximity, pp. 98–99.** The factors apply in the PM peak hour only: to residential at the
+  trip origin end, and from office or residential to retail or restaurant at both ends.
+  Table 107 gives, for distance d in feet: to residential, 1.23 − 0.0003 × d over 770–3,760
+  ft; office or residential to retail or restaurant, 1.06 − 0.0003 × d over 190–1,524 ft
+  and 1.52 − 0.0006 × d over 1,525–2,360 ft. Its footnotes: 1.00 below the lower limit and
+  0.10 above the upper.
+- **A total over 100%, pp. 102–103.** After the three reasons the "illogical" sums will not
+  occur: "In the unlikely occurrence that the sum of internal trips should total over 100%
+  of the total trip generation for a land use, it is recommended that the total internal
+  trips be reduced to 100%, and the interchanges from the affected land use to other
+  interacting land uses be proportionally reduced. This would not yield a total internal
+  capture of 100 percent; rather, it would be one interchange and one direction that would
+  be estimated to be 100%." The passage speaks of internal trips, not rates.
