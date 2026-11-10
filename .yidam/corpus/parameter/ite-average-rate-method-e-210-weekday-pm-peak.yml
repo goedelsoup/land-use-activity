@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method e_210_weekday_pm_peak"
+description: |
+  Percent of the vehicle trip ends of LU 210 single-family detached housing that enter the
+  site in the weekday peak hour of adjacent street traffic, one hour between 4 and 6 p.m., a
+  parameter of the [ITE average-rate method](../model/ite-average-rate-method.yml): 63
+  percent; the other 37 exit. [verified] Source: [ITE 210
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 19. See
+  the [rate](../trip-generation-rate/ite-210-weekday-pm-peak.yml). Entering trips are T × e /
+  100 and exiting T × (100 − e) / 100, where T is the period's trip ends. [inference]
+properties:
+  symbol: "e_210_weekday_pm_peak"
+  value: 63
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 210 (General Urban/Suburban), weekday peak hour of adjacent street traffic 4–6 p.m., share entering"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
+    relationship: cites
+  - target: ../trip-generation-rate/ite-210-weekday-pm-peak.yml
+    relationship: related-to
+  - target: ../parameter.ont.yml
+    relationship: instance-of

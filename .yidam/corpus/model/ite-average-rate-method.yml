@@ -23,6 +23,13 @@ properties:
     publishes one; those rates come from separate truck plots on fewer sites. [verified]
     The truck share of a period's vehicle trip ends is then s = r_t / r, a ratio of two
     averages over different studies rather than a share measured at a site. [inference]
+    Each peak-hour page gives the percent of trip ends entering the site, e. [verified]
+    Entering trips are T × e / 100 and exiting T × (100 − e) / 100. [inference] A share of
+    trip ends is what the page's split means. The e parameters hold every street-peak split
+    the corpus has read, except 215's: its printed page and ITE's web app disagree (31% and
+    25% entering in the AM, 57% and 59% in the PM), and which is current is [open]. 820's
+    are the county's, held as ITE's at [inference]. A daily rate is half entering and half
+    exiting by construction, so it has no e. [inference]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts
