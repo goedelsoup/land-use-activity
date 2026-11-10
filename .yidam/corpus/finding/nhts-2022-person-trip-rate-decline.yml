@@ -12,11 +12,18 @@ description: |
   0.079920 for work, 0.094826 overall. So the 2.28 is already adjusted. [verified] Source: Appendix A, Table A-4. The
   report asks that trends "be interpreted cautiously", as a recovery from the pandemic and
   not a steady state. [verified] How the remaining fall divides between behaviour and the
-  method change is [open].
+  method change was [open]. The [ATUS](atus-2017-2022-travel-episodes-fell-a-fifth.yml),
+  which interviewed by telephone in both years, shows travel episodes falling to 0.80 of
+  2017, against 0.68 here. So about three fifths of the fall is common to both surveys and a
+  factor of about 0.85 is not, most of it at shopping (0.62 here, 0.86 in ATUS). [inference]
+  That factor is a residual, not a measure of the method change: it also takes in the
+  surveys' differences of universe and trip definition, which could push it either way.
+  [inference]
   NHTS travel days span all seven days of the week, so the rate is an all-day average.
   [inference]
   For this corpus the point is that rates collected before 2020 may over-predict trips now,
-  most of all at retail land uses. [inference] No source here tests that against site
+  most of all at retail land uses, by about a fifth on the ATUS evidence rather than the
+  third this survey shows. [inference] No source here tests that against site
   counts. [open]
   The decline is stated in person trips per person per day, so the finding quantifies person trips. [verified]
 properties:
@@ -38,5 +45,8 @@ links:
     relationship: quantifies
     claim_tag: verified
     source: fhwa-nhts-2022-summary-of-travel-trends
+  - target: atus-2017-2022-travel-episodes-fell-a-fifth.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../finding.ont.yml
     relationship: instance-of
