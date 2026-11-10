@@ -1,0 +1,82 @@
+# Written by crates/atus-travel-episodes. A report, not a signal table.
+source: .yidam/catalog/bls-atus-2017-2022-microdata-activity-respondent.md
+inputs: [atusact_2017.zip, atusresp_2017.zip, atusact-2022.zip, atusresp-2022.zip]
+method: |
+  Respondents: every record on each year's Respondent file, persons 15+, weighted by
+  TUFINLWGT (User's Guide, chapter 7, p. 39: the weight for 2006-2019 and for 2021 and
+  later). A measure is the weighted mean over respondents of a per-diary-day count.
+  Travel episodes: Activity-file records whose TRCODE begins 18. Each carries one
+  purpose, mostly that of the activity after it (Exhibit 5.1), so a chained trip is one
+  episode per stop. Work travel is 1805. Purchasing travel is travel in the Appendix H
+  purchasing category (1807, 1808, 1809, 181001, 181099). Travel minutes are TUACTDUR24.
+  Day types are Table 4's: weekday is TUDIARYDAY 2-6 with TRHOLIDAY 0; the rest are
+  Saturday, Sunday and holiday. se is Kish's approximation from the final weights alone;
+  the replicate weights are not read. The bridge and weights are tested by reproducing
+  each year's Table 1 Total cells for purchasing and for working, travel included.
+check:
+  against: [.yidam/catalog/bls-atus-2017-results.md, .yidam/catalog/bls-atus-2022-results.md]
+  cells: 12
+  reproduced: 12
+years:
+  2017:
+    respondents: 10223
+    all_days:
+      travel_episodes: 3.744
+      work_travel_episodes: 0.726
+      purchasing_travel_episodes: 1.029
+      travel_minutes: 71.502
+      share_with_no_travel: 0.153
+    weekday:
+      travel_episodes: 3.879
+      work_travel_episodes: 0.928
+      purchasing_travel_episodes: 1.009
+      travel_minutes: 73.003
+      share_with_no_travel: 0.132
+    weekend_and_holiday:
+      travel_episodes: 3.431
+      work_travel_episodes: 0.256
+      purchasing_travel_episodes: 1.077
+      travel_minutes: 68.009
+      share_with_no_travel: 0.201
+    travel_episodes_se_all_days: 0.0395
+  2022:
+    respondents: 8136
+    all_days:
+      travel_episodes: 2.983
+      work_travel_episodes: 0.567
+      purchasing_travel_episodes: 0.888
+      travel_minutes: 60.321
+      share_with_no_travel: 0.229
+    weekday:
+      travel_episodes: 3.102
+      work_travel_episodes: 0.724
+      purchasing_travel_episodes: 0.851
+      travel_minutes: 60.175
+      share_with_no_travel: 0.213
+    weekend_and_holiday:
+      travel_episodes: 2.703
+      work_travel_episodes: 0.200
+      purchasing_travel_episodes: 0.974
+      travel_minutes: 60.664
+      share_with_no_travel: 0.267
+    travel_episodes_se_all_days: 0.0389
+ratio_2022_over_2017:
+  all_days:
+    travel_episodes: 0.797
+    work_travel_episodes: 0.782
+    purchasing_travel_episodes: 0.862
+    travel_minutes: 0.844
+    share_with_no_travel: 1.500
+  weekday:
+    travel_episodes: 0.800
+    work_travel_episodes: 0.780
+    purchasing_travel_episodes: 0.843
+    travel_minutes: 0.824
+    share_with_no_travel: 1.614
+  weekend_and_holiday:
+    travel_episodes: 0.788
+    work_travel_episodes: 0.779
+    purchasing_travel_episodes: 0.905
+    travel_minutes: 0.892
+    share_with_no_travel: 1.328
+  travel_episodes_se_all_days: 0.0134
