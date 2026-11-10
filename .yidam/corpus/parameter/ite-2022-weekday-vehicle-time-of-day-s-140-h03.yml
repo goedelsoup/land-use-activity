@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE weekday vehicle time-of-day s_140_h03"
+description: |
+  Share of the weekday vehicle trips at LU 140 Manufacturing counted at the site's driveways
+  in 03:00–03:59, a parameter of the [ITE weekday vehicle time-of-day
+  distribution](../model/ite-2022-weekday-vehicle-time-of-day.yml): 0.5 percent of 24-hour
+  vehicle trips, 0.4 of entering and 0.7 of exiting. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 140
+  sheet, "3:00 - 4:00 AM", General Urban/Suburban, 20 data sites.
+properties:
+  symbol: "s_140_h03"
+  value: 0.5
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 140, General Urban/Suburban, weekday, 03:00–03:59, total of entering and exiting"
+  standing: verified
+links:
+  - target: ../model/ite-2022-weekday-vehicle-time-of-day.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

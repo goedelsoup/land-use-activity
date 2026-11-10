@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE weekday vehicle time-of-day s_710_h21"
+description: |
+  Share of the weekday vehicle trips at LU 710 General Office Building counted at the site's
+  driveways in 21:00–21:59, a parameter of the [ITE weekday vehicle time-of-day
+  distribution](../model/ite-2022-weekday-vehicle-time-of-day.yml): 1.1 percent of 24-hour
+  vehicle trips, 0.5 of entering and 1.6 of exiting. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 710
+  sheet, "9:00 - 10:00 PM", General Urban/Suburban, 11 data sites.
+properties:
+  symbol: "s_710_h21"
+  value: 1.1
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 710, General Urban/Suburban, weekday, 21:00–21:59, total of entering and exiting"
+  standing: verified
+links:
+  - target: ../model/ite-2022-weekday-vehicle-time-of-day.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
