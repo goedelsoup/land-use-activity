@@ -204,18 +204,56 @@ FIXTURES = [
 PORTLAND = "Portland, transit corridors, high-frequency bus routes and activity density all lowered"
 PORTLAND_TAG = "vehicle trip rates, and ITE over-predicted at convenience markets by 195%. [verified]"
 
-# No magnitude: the estimates are elasticities and log ratios, which have no unit in the schema.
+# An elasticity goes out as a magnitude in unit "1", relative, its basis naming the measure it is
+# taken against. A magnitude is given only where the corpus's estimates of it agree, or as one
+# effect per estimate where they do not, the corpus holding neither as governing. The site trip
+# end effects are log ratios and per-measure slopes, and carry none. Each magnitude is checked
+# against the effect-estimate node it restates (ESTIMATES, below).
+DENSITY_VMT = "pathway/density-reduces-vmt.yml"
+ACCESS_VMT = "pathway/destination-accessibility-reduces-vmt.yml"
+DENSITY_UNIT = "elasticity of household or individual VMT with respect to household/population density"
+SIGN_ONLY = "The magnitude is in density-decreases-vmt-ewing-cervero-2010 and -stevens-2017, which disagree."
+
+
+def elasticity(value, basis):
+    return {"value": value, "unit": "1", "relative": True, "basis": basis}
+
+
 EFFECTS = [
     {"id": "density-decreases-vmt", "cause": DENSITY, "mechanism": "pathway/density-reduces-vmt.yml",
      "measure": VMT, "sign": "decrease", "tier": "verified",
      "source": src("pathway/density-reduces-vmt.yml", "The sign is agreed.",
-                   "weighted average across 9 studies is −0.04. [verified]")},
-    {"id": "destination-accessibility-decreases-vmt", "cause": ACCESS,
-     "mechanism": "pathway/destination-accessibility-reduces-vmt.yml", "measure": VMT, "sign": "decrease",
+                   "weighted average across 9 studies is −0.04. [verified]", SIGN_ONLY)},
+    {"id": "density-decreases-vmt-ewing-cervero-2010", "cause": DENSITY, "mechanism": DENSITY_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.04, f"{DENSITY_UNIT}; weighted average of 9 studies, 1 controlling for "
+                                    "self-selection (Ewing and Cervero 2010, Table 3)"),
      "tier": "verified",
-     "source": src("pathway/destination-accessibility-reduces-vmt.yml",
-                   "This is the strongest and least disputed of the D effects.",
-                   "and −0.22 for distance to downtown across 3. [verified]")},
+     "source": src(DENSITY_VMT, "weighted average across 9 studies is −0.04. [verified]",
+                   note="The simple average, against which the meta-regression's −0.22 is about five times "
+                        "larger. The corpus holds neither as governing; see density-decreases-vmt-stevens-2017.")},
+    {"id": "density-decreases-vmt-stevens-2017", "cause": DENSITY, "mechanism": DENSITY_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.22, f"{DENSITY_UNIT}; meta-regression controlling for self-selection and "
+                                    "publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, "
+                                    "Table 1, column D)"),
+     "tier": "verified",
+     "source": src(DENSITY_VMT, "self-selection and publication bias, gives −0.22. [verified]",
+                   note="Read through Ewing and Cervero's reprint, not Stevens's own tables. The corpus holds "
+                        "neither this nor the 2010 average as governing; see "
+                        "density-decreases-vmt-ewing-cervero-2010.")},
+    {"id": "destination-accessibility-decreases-vmt", "cause": ACCESS,
+     "mechanism": ACCESS_VMT, "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.20, "elasticity of household or individual VMT with respect to job accessibility "
+                                    "by auto; the weighted average of 5 studies (Ewing and Cervero 2010, Table 3) "
+                                    "and the meta-regression controlling for self-selection and publication bias "
+                                    "(Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D) "
+                                    "agree"),
+     "tier": "verified",
+     "source": src(ACCESS_VMT, "Stevens's corrected meta-regression gives −0.20",
+                   "for job access by auto, the same figure. [verified]",
+                   "Job accessibility by auto, not distance to downtown. For distance to downtown the two "
+                   "disagree, −0.22 and −0.63, and the second rests on 3 studies; neither is exported.")},
     {"id": "land-use-mix-vmt-sign-disputed", "cause": DIVERSITY, "mechanism": "pathway/land-use-mix-reduces-vmt.yml",
      "measure": VMT, "sign": "mixed", "tier": "verified",
      "source": src("pathway/land-use-mix-reduces-vmt.yml",
@@ -239,6 +277,18 @@ EFFECTS = [
                    "Transit corridors and high-frequency bus routes are the transit measures; the pathway files "
                    "them under distance to transit.")},
 ]
+
+# The effect-estimate nodes each magnitude restates. The value must be the node's magnitude and
+# the tier its standing, or the run stops.
+ESTIMATES = {
+    "density-decreases-vmt-ewing-cervero-2010":
+        ["effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml"],
+    "density-decreases-vmt-stevens-2017":
+        ["effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml"],
+    "destination-accessibility-decreases-vmt":
+        ["effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml",
+         "effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml"],
+}
 
 # ── the graph ─────────────────────────────────────────────────────────────────
 
@@ -567,6 +617,16 @@ def check(pack, graph):
         named |= {e["cause"], e["mechanism"], e["measure"], e["source"]["node"]}
     for f in pack["fixtures"]:
         named |= {f["finding"], f["model"]}
+    for e in pack["effects"]:
+        estimates = ESTIMATES.get(e["id"], [])
+        if ("magnitude" in e) != bool(estimates):
+            problems.append(f"effect {e['id']}: a magnitude must name the effect estimates it restates")
+        for n in estimates:
+            props = graph.get(n, {}).get("props", {})
+            if props.get("magnitude") != e.get("magnitude", {}).get("value"):
+                problems.append(f"effect {e['id']}: magnitude is not {n}'s {props.get('magnitude')}")
+            if props.get("standing") != e["tier"]:
+                problems.append(f"effect {e['id']}: tier is not {n}'s standing {props.get('standing')}")
     problems += [f"{n}: not a node in the input tree" for n in sorted(named) if n not in graph]
     sets = {m["node"]: {s["id"] for s in m["parameter_sets"]} for m in pack["models"]}
     scenarios = {s["id"] for s in pack["scenarios"]}

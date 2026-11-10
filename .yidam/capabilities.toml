@@ -84,6 +84,10 @@ reads  = [".yidam/capabilities/engine-pack.py", ".yidam/corpus/parameter/**", ".
           ".yidam/corpus/built-environment-dimension/diversity.yml",
           ".yidam/corpus/built-environment-dimension/distance-to-transit.yml",
           ".yidam/corpus/activity-measure/vehicle-miles-traveled.yml",
-          ".yidam/corpus/activity-measure/vehicle-trip-ends.yml"]
+          ".yidam/corpus/activity-measure/vehicle-trip-ends.yml",
+          ".yidam/corpus/effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml",
+          ".yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml",
+          ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml",
+          ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml"]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
