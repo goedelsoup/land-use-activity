@@ -6,14 +6,19 @@ description: |
   shares, by land use and setting, as a percent of 24-hour vehicle trips, for the total and
   for entering and exiting trips apart. [verified] Source: [ITE time-of-day
   distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). The shares
-  held here are the weekday General Urban/Suburban totals for four housing uses, all 24 hours
-  each: [210](../trip-generation-rate/ite-210-weekday-daily.yml) and
+  held here are the weekday General Urban/Suburban totals for eight uses, all 24 hours each.
+  Four are housing: [210](../trip-generation-rate/ite-210-weekday-daily.yml) and
   [215](../trip-generation-rate/ite-215-weekday-daily.yml) from 7 data sites, and
   [220](../trip-generation-rate/ite-220-weekday-daily.yml) and
   [221](../trip-generation-rate/ite-221-weekday-daily.yml), both "Not Close to Rail Transit",
-  from 6. [verified] Same source. ITE has no sheet for Industrial Park (130), so this model
-  gives no shape for it; see the [industrial park](../land-use/industrial-park.yml). [verified]
-  Same source.
+  from 6. Four are not: 110 General Light Industrial from 27,
+  [140](../trip-generation-rate/ite-140-weekday-daily-gfa.yml) Manufacturing from 20,
+  [710](../trip-generation-rate/ite-710-weekday-daily.yml) General Office Building from 11,
+  and [820](../trip-generation-rate/ite-820-weekday-daily.yml) Shopping Center (>150k) from
+  24, its sheet starred as revised in May 2022. [verified] Same source. The corpus holds no
+  weekday rate node for 110, only the PM rate; Palm Beach County's 4.87 is in that node's
+  prose. [verified] ITE has no sheet for Industrial Park (130), so this model gives no shape
+  for it; see the [industrial park](../land-use/industrial-park.yml). [verified] Same source.
   Unlike the [NTS start-time distribution](nts-2025-weekday-start-time-distribution.yml), these
   are vehicle trip ends at a land use, counted where an ITE daily rate is counted, and from
   US sites. So they need neither the purpose assumption nor the person-to-vehicle step that
@@ -22,7 +27,8 @@ description: |
   which sites were counted or when. [verified] Same source, and the rate nodes. So the
   shape is that of a few sites. [inference]
   Each share is a computed fraction the sheet displays to one decimal of a percent. Rounded
-  so, the 24 totals sum to 100.2 for 210 and 220, 99.9 for 215 and 100.0 for 221. [verified]
+  so, the 24 totals sum to 100.2 for 210 and 220, 99.9 for 215, 100.0 for 221, 99.7 for 110,
+  99.8 for 140 and 710, and 100.1 for 820. [verified]
   Same source. An engine that needs each day to sum to exactly 100 must rescale. [inference]
   The two-decimal fractions are in the workbook, not in this corpus. [verified]
   All four have their busiest hour in the afternoon, entering, and their morning hour
@@ -52,6 +58,30 @@ description: |
   This is arithmetic: the daily rate times the hour's share, over the peak-hour rate, with
   the rates of the [ITE average-rate method](ite-average-rate-method.yml). The two rest on
   different sites, so a ratio near 1 does not show that the hours match. [inference]
+  **The four uses that are not housing.** Their busiest clock hours are 7:00–8:00 AM for 110
+  (10.1%), 3:00–4:00 PM for 140 (14.9%), 4:00–5:00 PM for 710 (10.3%, with 12:00–1:00 PM at
+  10.2%) and 12:00–1:00 PM for 820 (8.9%). [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). 140's
+  two largest hours, 6:00–7:00 AM and 3:00–4:00 PM, lie outside both street-peak windows,
+  which fits a shift change rather than an office day. [inference] From 7:00 PM to 4:00 AM
+  110 shows 0.0 in every hour, while 140 shows 0.5 to 2.3 in each. [verified]
+  Same source. Taking the busier clock hour in each window as before (7:00–8:00 AM for 110
+  and 140, 8:00–9:00 AM for 710 and 820; 5:00–6:00 PM for 110 and 820, 4:00–5:00 PM for 140
+  and 710), the daily rates give 0.66 (110), 0.59 (140), 0.63 (710) and 1.01 (820) times the
+  AM peak-hour rate, and 0.67, 0.47, 0.78 and 0.93 times the PM. [inference] This is the same
+  arithmetic, with 110's daily rate from Palm Beach County. For the three workplaces the
+  daily rate spread by these sites' shares falls well short of ITE's peak-hour rates, from
+  other and many more sites: 11 sites for 710 against 221 and 232. So these sheets understate
+  a workplace's street-peak hour against ITE's own rate, by a fifth to a half. [inference]
+  **No shape for 130.** ITE gives an industrial park 3.37 a weekday and 0.34 in each street
+  peak, so each peak hour is about 10.1% of the day, against 13.3% (PM) for 110 and 14.3% and
+  15.6% for 140. [inference] Arithmetic on the rate nodes. Its splits, 81% entering in the AM
+  and 22% in the PM, lie between 110's (88 and 14) and 140's (76 and 31). [verified] Source:
+  the rate nodes. On 130's daily rate, 110's clock-hour shares give 1.00 and 0.89 times its AM
+  and PM rates, and 140's give 0.84 and 0.73. [inference] So 110's shape reproduces 130's
+  peak hours more nearly than 140's does. But the corpus holds no source that names a shape
+  for 130, and a park's mix decides it. Which use's shape, if any, stands in for 130 is the
+  engine's choice and is [open] here.
 properties:
   model_family: time-of-day-distribution
   formulation: |
@@ -72,6 +102,12 @@ links:
   - target: ../trip-generation-rate/ite-220-weekday-daily.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-221-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-140-weekday-daily-gfa.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-710-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-820-weekday-daily.yml
     relationship: applies
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites

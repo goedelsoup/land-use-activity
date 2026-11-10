@@ -1,0 +1,27 @@
+class: parameter
+label: "ITE average-rate method e_710_weekday_am_peak"
+description: |
+  Percent of the vehicle trip ends of LU 710 general office building that enter the site in
+  the weekday peak hour of adjacent street traffic, one hour between 7 and 9 a.m., a parameter
+  of the [ITE average-rate method](../model/ite-average-rate-method.yml): 88 percent; the
+  other 12 exit. [verified] Source: [ITE 710
+  pages](../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md), Vol. 4, p. 710. See
+  the [rate](../trip-generation-rate/ite-710-weekday-am-peak.yml). Entering trips are T × e /
+  100 and exiting T × (100 − e) / 100, where T is the period's trip ends. [inference]
+properties:
+  symbol: "e_710_weekday_am_peak"
+  value: 88
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 710 (General Urban/Suburban), weekday peak hour of adjacent street traffic 7–9 a.m., share entering"
+  standing: verified
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/montgomery-2024-ite-11-lu710-page-reproduction.md
+    relationship: cites
+  - target: ../trip-generation-rate/ite-710-weekday-am-peak.yml
+    relationship: related-to
+  - target: ../parameter.ont.yml
+    relationship: instance-of

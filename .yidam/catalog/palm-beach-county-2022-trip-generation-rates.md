@@ -31,6 +31,9 @@ Rows read:
 - **710, general office (10k–250k sq ft).** Daily 10.84, AM 1.52, PM 1.44 per 1,000 sq ft.
 - **820, shopping center (>150k sq ft).** Daily 37.01, AM 0.84, PM 3.40 per 1,000 sq ft GLA;
   24% pass-by.
+  Read again 2026-11-10 for the splits. The row is printed "Shop Center (>150ksf)", unit
+  "1000 S.F.": daily 37.01; pass-by 24%; AM in/out 62/38, rate 0.84; PM in/out 48/52, rate
+  "3.4".
 
 Read again 2026-10-20 for the institutional rows, rates per student (daily; AM peak hour with
 in/out split; PM peak hour with in/out split), pass-by 0%:

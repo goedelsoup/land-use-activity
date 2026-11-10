@@ -255,6 +255,31 @@ decision: |
     and per-measure slopes of site trip ends, not elasticities of VMT.
     The magnitude is the corpus's, about a household's VMT against its own surroundings.
     Which density effect the engine shows, and beside what, is the engine's to decide.
+  - From city-engine's list of the defaults it still runs on (its prompt "what the engine
+    still runs on its own defaults", against pack d1f781c):
+    - the ITE rate sets stay the documents that reproduce ITE's pages. No parameter name
+      appears in two of them, so they are one table split by where it was read, and none is
+      preferred; the engine takes them together. A parameter_set naming ITE's 11th edition
+      would state of Palm Beach's 820 figures what the corpus holds only at inference. This
+      settles the [open] under Gaps noted. NCHRP 684 names no set either: ITE's rates or
+      local ones the reviewing agency accepts (p. 97);
+    - the peak-hour entering shares go out as e_<lu>_weekday_<am|pm>_peak, with _gfa for
+      140 as its rates have, in percent: 17 of them, by the same spelling rule as every
+      percent, with no change to the script. 215 has
+      none, because its two ITE sources disagree. 820's AM rate goes out as
+      r_820_weekday_am_peak;
+    - the ITE time-of-day set carries 110, 140, 710 and 820 beside the four housing uses.
+      130 has no shape, and the corpus names no use to borrow one from;
+    - the NCHRP 684 model now states, from the report, that the 100% cap acts on balanced
+      internal trips and scales the use's outgoing interchanges; that Table 107's two lines
+      are the report's equations; and that "assumed ITE conditions" run in vehicle trips at
+      occupancy 1.00. These are prose and go out in the formulation, not as parameters;
+    - unchanged: NCHRP 758's occupancy stays a uniform 1.02–1.05, since the source names no
+      point in it; Clifton et al.'s area unit stays out, for the reason given under Gaps
+      noted; and no truck share for housing goes out, since no source the corpus holds
+      gives one for 215, 220 or 221.
+    Which time-of-day model a generic city runs, and what stands in for 130, are the
+    engine's choices. The corpus says what each model is a measure of.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source
@@ -298,7 +323,8 @@ rationale: |
     san-mateo-2025, and LU 210's weekday rate in ceqa-2024 and its peak hours in
     spokane-2025. The schema reads a GFA or GLA rate "for the period its set names", and
     these sets name no period. Whether the rates should carry a parameter_set naming ITE's
-    11th edition, the edition each of the six documents names, is [open];
+    11th edition, the edition each of the six documents names, was [open]. It is settled
+    in the decision: the sets stay the documents, and none is preferred;
   - whether city-engine should take vehicles per 1000 sq. ft. area and its per-measure
     slopes, or the corpus should state equivalents, is for city-engine's schema and is not
     decided here. The nine slopes need a compound unit, a rate per unit of the measure,

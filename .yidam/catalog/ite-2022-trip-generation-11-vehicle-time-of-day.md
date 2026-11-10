@@ -288,5 +288,13 @@ cell's computed fraction rounded to one decimal as the sheet displays it. Rounde
   morning window is 7:30 - 8:30 AM (6.7; 2.9, 10.4). The one-site Close to Rail Transit
   column is not read here.
 
+Read again 2026-11-10 for every clock hour of 110, 140, 710 and 820, all weekday, General
+Urban/Suburban, read the same way. Rounded so, the 24 totals sum to 99.7 for 110, 99.8 for
+140 and 710, and 100.1 for 820. Every hour listed above for these four matches.
+- **LU 110, the hours not listed above:** 12:00 - 1:00 AM 0.0 / 0.0 / 0.0; 1:00 - 2:00 AM 0.0 / 0.0 / 0.1; 2:00 - 3:00 AM 0.0 / 0.0 / 0.1; 3:00 - 4:00 AM 0.0 / 0.1 / 0.0; 9:00 - 10:00 AM 7.3 / 7.3 / 7.3; 10:00 - 11:00 AM 7.7 / 7.7 / 7.8; 11:00 - 12:00 PM 7.5 / 6.5 / 8.5; 1:00 - 2:00 PM 7.9 / 8.5 / 7.3; 2:00 - 3:00 PM 8.1 / 7.3 / 8.9; 7:00 - 8:00 PM 0.0 / 0.0 / 0.1; 8:00 PM to 12:00 AM 0.0 / 0.0 / 0.0 each hour.
+- **LU 140, the hours not listed above:** 1:00 - 2:00 AM 0.9 / 0.3 / 1.4; 2:00 - 3:00 AM 0.7 / 0.3 / 1.0; 3:00 - 4:00 AM 0.5 / 0.4 / 0.7; 9:00 - 10:00 AM 3.4 / 3.9 / 3.0; 11:00 - 12:00 PM 5.6 / 6.3 / 4.9; 1:00 - 2:00 PM 6.7 / 6.7 / 6.7; 7:00 - 8:00 PM 1.3 / 1.1 / 1.5; 8:00 - 9:00 PM 1.2 / 1.0 / 1.5; 9:00 - 10:00 PM 1.6 / 1.2 / 2.1; 10:00 - 11:00 PM 2.0 / 1.7 / 2.4.
+- **LU 710, the hours not listed above:** 1:00 - 2:00 AM 0.0 / 0.0 / 0.1; 2:00 - 3:00 AM 0.0 / 0.0 / 0.0; 3:00 - 4:00 AM 0.1 / 0.0 / 0.1; 4:00 - 5:00 AM 0.2 / 0.2 / 0.2; 5:00 - 6:00 AM 0.3 / 0.4 / 0.1; 9:00 - 10:00 AM 5.3 / 6.3 / 4.4; 1:00 - 2:00 PM 7.8 / 9.0 / 6.6; 6:00 - 7:00 PM 2.1 / 1.7 / 2.6; 8:00 - 9:00 PM 1.0 / 0.7 / 1.3; 10:00 - 11:00 PM 1.2 / 0.3 / 2.1; 11:00 - 12:00 AM 0.3 / 0.4 / 0.2.
+- **LU 820, weekday, the hours not listed above:** 1:00 - 2:00 AM 0.1 / 0.1 / 0.1; 2:00 - 3:00 AM 0.1 / 0.1 / 0.1; 3:00 - 4:00 AM 0.1 / 0.1 / 0.1; 4:00 - 5:00 AM 0.1 / 0.1 / 0.1; 5:00 - 6:00 AM 0.4 / 0.4 / 0.5; 9:00 - 10:00 AM 3.9 / 4.8 / 3.0; 11:00 - 12:00 PM 7.5 / 8.2 / 7.0; 1:00 - 2:00 PM 8.5 / 8.4 / 8.6; 6:00 - 7:00 PM 7.4 / 7.4 / 7.5; 8:00 - 9:00 PM 5.1 / 4.1 / 6.1; 10:00 - 11:00 PM 3.6 / 3.2 / 4.0; 11:00 - 12:00 AM 1.8 / 1.6 / 2.1.
+
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.

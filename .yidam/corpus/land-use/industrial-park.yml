@@ -19,6 +19,15 @@ description: |
   distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md), LU 110
   and 140. A park's own peak hour therefore depends on its mix, and may fall before the
   street's. [inference] See [manufacturing](manufacturing.yml).
+  Its peaks are flatter against its day than either related use's. Each street-peak hour is
+  about 10.1% of 130's weekday rate, against 13.3% in the PM for 110 and 14.3% and 15.6% for
+  140; its splits, 81% and 22% entering, lie between 110's 88% and 14% and 140's 76% and
+  31%. [inference] Arithmetic on the rate nodes. Spread by 110's clock-hour shares, 130's
+  daily rate gives 1.00 and 0.89 times its AM and PM rates, and by 140's, 0.84 and 0.73.
+  [inference] See the [ITE time-of-day
+  model](../model/ite-2022-weekday-vehicle-time-of-day.yml). So 110's shape comes nearer
+  130's own peak hours. But no source the corpus holds names a shape for a park, so which,
+  if either, stands in for 130 is [open].
   ITE's 110 is "a free-standing facility devoted to a single use", with "an emphasis on
   activities other than manufacturing" and "typically" minimal office space: printing,
   material testing, the assembly of data processing equipment. Its sites were surveyed in the
@@ -31,6 +40,8 @@ properties:
   intensity_unit: 1,000 sq ft gross floor area
   ite_code: "130"
 links:
+  - target: ../model/ite-2022-weekday-vehicle-time-of-day.yml
+    relationship: related-to
   - target: ../activity-type/work.yml
     relationship: hosts
     claim_tag: inference

@@ -1,0 +1,29 @@
+class: parameter
+label: "ITE average-rate method e_820_weekday_pm_peak"
+description: |
+  Percent of the vehicle trip ends of LU 820 shopping center (>150k sq ft) that enter the site
+  in the weekday peak hour of adjacent street traffic, one hour between 4 and 6 p.m., a
+  parameter of the [ITE average-rate method](../model/ite-average-rate-method.yml): 48
+  percent; the other 52 exit. The county prints it so. [verified] Source: [Palm Beach
+  County](../../catalog/palm-beach-county-2022-trip-generation-rates.md), LU 820 row, read
+  2026-11-10. That it is ITE's own split is [inference]: ten of the eleven county splits that
+  can be checked against ITE's pages repeat ITE's to the digit. See the
+  [rate](../trip-generation-rate/ite-820-weekday-pm-peak.yml). Entering trips are T × e / 100
+  and exiting T × (100 − e) / 100, where T is the period's trip ends. [inference]
+properties:
+  symbol: "e_820_weekday_pm_peak"
+  value: 48
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 820 (Palm Beach County adaptation, very probably ITE's General Urban/Suburban), weekday peak hour of adjacent street traffic 4–6 p.m., share entering"
+  standing: inference
+links:
+  - target: ../model/ite-average-rate-method.yml
+    relationship: parameter-of
+  - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../trip-generation-rate/ite-820-weekday-pm-peak.yml
+    relationship: related-to
+  - target: ../parameter.ont.yml
+    relationship: instance-of

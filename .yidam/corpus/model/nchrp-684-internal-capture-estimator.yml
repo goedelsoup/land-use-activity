@@ -15,8 +15,42 @@ description: |
   down: a pair's internal trips are the smaller of what one use can send and what the
   other can receive. [verified]
   Rates for some pairs rest on one site, and no pair on more than six. [verified] The PM
-  rates to office in Table 102 sum to 124%. The report notes that they cannot all apply
-  at once, and caps any use's total at 100%. [verified]
+  rates to office in Table 102 sum to 124%. The report gives three reasons such sums will
+  not occur: they need unlikely balances of uses, proximity lowers them, and each pair's
+  maximum needs a different ratio of floor space (p. 102). [verified] For the "unlikely
+  occurrence" that they do, it caps internal trips, not rates. Where "the sum of internal
+  trips" for a use exceeds its total trip generation, the total internal trips are "reduced
+  to 100%, and the interchanges from the affected land use to other interacting land uses be
+  proportionally reduced" (pp. 102–103). [verified] So the cap acts on the balanced trips of
+  step 4, after the min, and scales the affected use's interchanges by one factor. [inference]
+  The report does not say whether the trips taken from those interchanges are taken from the
+  partner uses' totals as well. That is [open].
+  **Which rates go in.** The report says to use ITE's rates, equations and data as the ITE
+  *Trip Generation Handbook* describes, or local rates the reviewing agency accepts, and that
+  "The choice of trip generation rates/equations should be discussed with the review
+  agency" (p. 97). [verified] It names no edition and no table. Space in a shopping center
+  not otherwise defined is classed as LU 820 (p. 97). [verified] So the report prefers no
+  set, and neither does this corpus. [inference]
+  **Vehicle trips or person trips.** The report recommends person trips. But "If the analyst
+  wishes to work in assumed ITE conditions (no adjustments for mode split or vehicle
+  occupancy)", every step may be done in vehicle trips, with mode split 100% vehicle and
+  occupancy 1.00 (p. 97). [verified] Where occupancy is used it "should be based on local
+  data if possible": a survey of a similar site, of nearby similar uses, or MPO data, for the
+  analysis period: "Do not use daily vehicle-occupancy rates" (pp. 97–98). [verified] The
+  report gives no default occupancy. [verified] Its only default is for the mode split of ITE
+  data: about 2% of trips "arriving by walking, bicycling, or transit" (p. 102). [verified]
+  So the report's own default basis is vehicle trips. [inference]
+  **The proximity factors' form.** Table 107 gives them as equations in walking distance d,
+  in feet. They apply in the PM peak hour only. [verified] The factor is
+  1.23 − 0.0003·d from 770 to 3,760 ft for trips to residential, at the origin end only.
+  [verified] From office or residential to retail or restaurant it is 1.06 − 0.0003·d from
+  190 to 1,524 ft, and 1.52 − 0.0006·d from 1,525 to 2,360 ft, at both ends. [verified]
+  Below each range the factor is 1.00 and above it 0.10 (Table 107, notes 1 and 2).
+  [verified] The far line was not fitted; it joins the near line's end to a midpoint
+  (p. 89). [verified] So the two-segment form is the report's, not a reading of its chart.
+  [inference] The two lines cross near 1,533 ft. The lower of the two therefore departs from
+  the table's split at 1,524/1,525 ft only between those distances, by at most about 0.003.
+  [inference] This is arithmetic on Table 107.
   The method applies to a single integrated development of three or more of the six uses,
   with at least 100,000 sq ft of floor space, up to about 300 acres, outside a CBD, and only
   for weekday AM and PM peaks. [verified] It counts no capture for any other use. [verified]
@@ -46,14 +80,23 @@ properties:
     1. Screen: one integrated MXD, 3+ of office/retail/restaurant/residential/cinema/hotel,
        ≥100,000 sq ft, ≤ about 300 acres, not in or next to a CBD, weekday AM or PM peak.
     2. For each use, estimate single-use ITE vehicle trips entering and exiting, and convert
-       them to person trips with vehicle occupancy.
+       them to person trips with vehicle occupancy. In "assumed ITE conditions" occupancy is
+       1.00 and the mode split 100% vehicle, and every step is in vehicle trips (p. 97).
     3. For each ordered pair (i → j): exit_ij = PersonTripsOut_i × r_exit(i→j) × f(d_ij), and
        enter_ij = PersonTripsIn_j × r_enter(j←i) × f(d_ij), where f is the PM proximity
-       factor (1 if the pair has none, and in the AM).
+       factor (1 if the pair has none, and in the AM). In the PM, f for trips to residential
+       applies at the origin end only.
+       f(d) = 1.00 below the pair's lower limit, a + b·d within its range, and 0.10 above its
+       upper limit. Office or residential to retail or restaurant has two ranges, each with
+       its own line (Table 107).
     4. Balanced internal trips: I_ij = min(exit_ij, enter_ij).
+    4a. If Σ_j I_ij over a use's interchanges exceeds that use's total trips, reduce the total
+       to 100% and reduce those interchanges in proportion (pp. 102–103).
     5. External person trips for each use = total − Σ internal trips. Split them by mode:
        vehicle trips = (external − transit − non-motorized) / occupancy.
     [verified]
+    Step 4a's I_ij × (Total_i / Σ_j I_ij) is how this corpus writes "proportionally
+    reduced". [inference]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts
