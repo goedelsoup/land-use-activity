@@ -1,0 +1,73 @@
+class: finding
+label: ATUS 2017 to 2022 — US travel episodes per person 15+ per day fell by a fifth, from 3.74 to 2.98, in a survey whose method did not change
+description: |
+  Tabulated from the ATUS public microdata with the calculator
+  [atus-travel-episodes](../../../crates/atus-travel-episodes/README.md), the weighted mean
+  number of travel episodes in a person's diary day was 3.74 in 2017 and 2.98 in 2022, a
+  ratio of 0.797. [inference] Source: [ATUS 2017 and 2022
+  microdata](../../catalog/bls-atus-2017-2022-microdata-activity-respondent.md). Kish's
+  approximation from the final weights puts the ratio's standard error near 0.013, so the
+  fall is far outside sampling error. [inference] The same tabulation reproduces all 12
+  catalogued Table 1 cells for purchasing and working, which include related travel, in the
+  [2017](../../catalog/bls-atus-2017-results.md) and
+  [2022](../../catalog/bls-atus-2022-results.md) releases. [verified]
+  Work travel fell from 0.73 to 0.57 episodes (ratio 0.78), and travel to purchase goods and
+  services from 1.03 to 0.89 (0.86). Travel time fell less, from 71.5 to 60.3 minutes (0.84),
+  and the share of people with no travel at all rose from 15.3% to 22.9%. [inference] The
+  fall is much the same on weekdays (0.80) as at weekends and holidays (0.79). [inference]
+  ATUS collected every diary by computer-assisted telephone interview, in both years and
+  every year. [verified] Source: [User's Guide](../../catalog/bls-atus-users-guide-2026.md)
+  §4.2, p. 15. So unlike the [NHTS 2022 fall](nhts-2022-person-trip-rate-decline.yml), this
+  one comes with no change of mode or of travel log. [inference] Its response rate did fall,
+  from 45.6% to 35.8% (Table 3.3), and whether the people lost were more or less mobile is
+  [open].
+  NHTS fell to 0.68 of its 2017 rate, a fall of 32%. ATUS's fall of 20% is about three
+  fifths of that, and it leaves a factor of about 0.85 (0.68 / 0.80) that ATUS does not
+  show. [inference] That residual is
+  consistent with the NHTS method change undercounting trips, but it also takes in every
+  difference between the surveys. [inference] Those include:
+  - ATUS covers persons 15 and older (p. 11). Whether NHTS's 2.28 counts younger persons is
+    not recorded in this corpus. [open]
+  - A travel episode is not defined as an NHTS trip. ATUS gives each episode one purpose,
+    mostly that of the next activity, so a chain is one episode per stop (Exhibit 5.1,
+    pp. 24–25). [verified] How closely that matches NHTS's trip definition is [open].
+  The gap is widest at shopping. NHTS shopping and errand trips fell to 0.62 of 2017, against
+  0.86 for ATUS purchasing travel. Work trips fell to 0.71 in NHTS, against 0.78 for ATUS
+  work travel. [inference] NHTS's own missing-log factor is also largest for shopping, which
+  fits short shopping stops being the trips most often forgotten without a log. [inference]
+  The categories are not the same, as ATUS purchasing includes services and NHTS shopping
+  and errands may differ at the edges. [open]
+  For this corpus: rates collected before 2020 may over-predict trips now, as the NHTS
+  finding says, but by about a fifth on this evidence rather than a third. [inference]
+properties:
+  measurement_method: time-use-diary
+  effect_value: 0.797
+  effect_unit: ratio of 2022 to 2017 weighted mean travel episodes per person 15+ per diary day, all days
+  conditions: |
+    American Time Use Survey public Activity and Respondent files, 2017 (10,223 respondents)
+    and 2022 (8,136), persons 15+, weighted by TUFINLWGT, all days of the week. Travel
+    episodes are Activity-file records with TRCODE beginning 18. A tabulation by this
+    corpus, not a BLS figure, under the own-tabulations decision. [inference]
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: bls-atus-2017-2022-microdata-activity-respondent
+  - target: ../activity-measure/person-trips.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: bls-atus-users-guide-2026
+  - target: nhts-2022-person-trip-rate-decline.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/bls-atus-2017-2022-microdata-activity-respondent.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2017-results.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-2022-results.md
+    relationship: cites
+  - target: ../../catalog/bls-atus-users-guide-2026.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

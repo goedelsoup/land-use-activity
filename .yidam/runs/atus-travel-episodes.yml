@@ -1,0 +1,63 @@
+format_version: 2
+step: atus-travel-episodes
+kind: calculator
+verb: compute
+run:
+- sh
+- crates/atus-travel-episodes/run.sh
+input_state: e21abceb2ee5fe6b683eac52798ea0b2579f47a0ed9a6b114bb2da411bfb7cef
+input:
+  commit: ddb5419dd5e5cbf95b4b1775f6dbd28a8cf0c941
+  manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  reads:
+  - crates/Cargo.toml
+  - crates/Cargo.lock
+  - crates/*/Cargo.toml
+  - crates/*/src/**
+  - crates/atus-travel-episodes/fixtures/**
+  - crates/atus-travel-episodes/run.sh
+  files:
+  - path: crates/Cargo.lock
+    sha256: 8b39644fd27eb42c20bea63440b6ff7221fe3be4f89e1d765e7b6985a2f1d3d6
+  - path: crates/Cargo.toml
+    sha256: f1f1ccce93906197efb55008d20207c61a8caa69724ecca1aeeca05b0e733215
+  - path: crates/atus-place-by-hour/Cargo.toml
+    sha256: d197ed94911436f696f8343c13d9061821461cf0d12021e47abe6601ff9b54de
+  - path: crates/atus-place-by-hour/src/lib.rs
+    sha256: 2c7f51dc49ec4dfc3d9959efe1dce2bba65e29b6fee8e9b1d9c533b6c27c33b2
+  - path: crates/atus-place-by-hour/src/main.rs
+    sha256: 38834e4f78e98a67773365f39142a1a03699bac2f4fe28b6dc705774c4ee64b8
+  - path: crates/atus-travel-episodes/Cargo.toml
+    sha256: d24b0f59b5909a0748786785c546861c3c09652cc45fb8cd8484ecaeb88eb212
+  - path: crates/atus-travel-episodes/fixtures/atusact-2022.zip
+    sha256: c65dc462f1fe9132c4b07624e5e175e8bf09efec1419c9797d5c3f33856e68b1
+  - path: crates/atus-travel-episodes/fixtures/atusact_2017.zip
+    sha256: b44a5c12680d44eccd4b74bbd2ea879bca47bd2eb04a1d67caab93c46fa97767
+  - path: crates/atus-travel-episodes/fixtures/atusresp-2022.zip
+    sha256: 51fa57495816725cd27dfd35d79987b3c454fcb1938aefda25f0ec63b98789f4
+  - path: crates/atus-travel-episodes/fixtures/atusresp_2017.zip
+    sha256: 6b435434a890d1508cb1ff2460d22513eaffdbe496c530af87be3e33149e428c
+  - path: crates/atus-travel-episodes/run.sh
+    sha256: fbe7e9c46d37d24cdf9ba62b624ad9234e7db3f6edaed5f108bc258cbd001d25
+  - path: crates/atus-travel-episodes/src/lib.rs
+    sha256: eda4ac79383b9b7a9088380b2449891db166c7860c682e046637599a07ad3a18
+  - path: crates/atus-travel-episodes/src/main.rs
+    sha256: 9a3873997ca42a8e12ceafd58f9ec60caad9a5390afcddd3edea25245f813988
+  - path: crates/atus/Cargo.toml
+    sha256: fdf7bf1ed9bffa371b66dd57651d516d62052b6e807ddc3fa3544c7772d28478
+  - path: crates/atus/src/lib.rs
+    sha256: bea3b1eed71ec0aec075f3a015133b4f3857fdd896cfeb0a5be7d719340c23af
+  - path: crates/nhts/Cargo.toml
+    sha256: 730511f623b279dcc8320d05ea120decd2e535ea64b3ffdb51a93e49478ab051
+  - path: crates/nhts/src/lib.rs
+    sha256: 22a5bbdaec9f4b9d4c2cf3361c6db36546432b2f3fa64d0dd7e6da0c9ba4aa77
+  - path: crates/nts-england/Cargo.toml
+    sha256: 397eb691c601d488c2a6768a714cd52365433575638af5cefba50a1d4c716ce8
+  - path: crates/nts-england/src/lib.rs
+    sha256: 43fc93553f6ce0588e1c5b448f9d1ed9646a97f68984e3890f3bdfdf1e4aac88
+writes:
+- .yidam/computed/**
+outputs:
+- path: .yidam/computed/atus-travel-episodes-2017-2022.yml
+  sha256: 8602a865a043e4dd074cc6d09ade1dc29be9912202fad8266c5aebd4a7fc4148
