@@ -23,8 +23,20 @@ description: |
   to 100%, and the interchanges from the affected land use to other interacting land uses be
   proportionally reduced" (pp. 102–103). [verified] So the cap acts on the balanced trips of
   step 4, after the min, and scales the affected use's interchanges by one factor. [inference]
-  The report does not say whether the trips taken from those interchanges are taken from the
-  partner uses' totals as well. That is [open].
+  The cap passage itself does not say whether the trips taken from those interchanges come
+  off the partner uses' internal trips as well. [verified] The report adds that the result
+  is not a site capture of 100% but "one interchange and one direction" at 100% (p. 103).
+  [verified] Its balancing and totals settle the rest. The report's Step 5 holds one balanced figure per
+  ordered pair, because "The total trips sent internally ... from one use to another must
+  equal the number being received at the other end of the trip. Both numbers must be the
+  same." Its Step 6 sums a use's column of that one table for its internal entering trips and its
+  row for its exiting ones, and takes external trips as total less internal (pp. 99–100).
+  [verified] Source: [NCHRP 684](../../catalog/nchrp-684-2011-internal-trip-capture.md),
+  Steps 5 and 6 re-read. So a capped interchange I_ij is the same trips at j's end: j's
+  internal entering trips fall by what i's exiting ones lose, and j's external trips rise by
+  as much. [inference] The partner's total trip generation does not change, since it is the
+  single-use ITE estimate of step 2. [inference] The report gives no worked case of the cap,
+  so this is how its tables compose, not a step it prints. [verified]
   **Which rates go in.** The report says to use ITE's rates, equations and data as the ITE
   *Trip Generation Handbook* describes, or local rates the reviewing agency accepts, and that
   "The choice of trip generation rates/equations should be discussed with the review
@@ -96,7 +108,9 @@ properties:
        vehicle trips = (external − transit − non-motorized) / occupancy.
     [verified]
     Step 4a's I_ij × (Total_i / Σ_j I_ij) is how this corpus writes "proportionally
-    reduced". [inference]
+    reduced". [inference] The cap acts for one use in one direction, exiting over row i or
+    entering over column j, and the reduced I_ij is the one value step 5 here subtracts at both ends.
+    [inference]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts

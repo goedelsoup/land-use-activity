@@ -280,6 +280,30 @@ decision: |
       gives one for 215, 220 or 221.
     Which time-of-day model a generic city runs, and what stands in for 130, are the
     engine's choices. The corpus says what each model is a measure of.
+  - From city-engine's refreshed list (the same prompt, against pack 5ed7e3a at city-engine
+    b1993c83), what changed in the corpus and what the pack does with it:
+    - 130's shape: the industrial park node now shows that no blend of 110's and 140's
+      shapes fits. The weight that matches 130's splits misses its peak hours, and 130's
+      daily rate lies below both uses'. No blend weight goes out, because the corpus names
+      none;
+    - the rate sets: the ITE average-rate model now says in its own prose that its rates are
+      one edition read through several documents and that none is preferred, and that rates
+      counted before 2020 may over-predict now, most at retail. The formulation the pack
+      carries is unchanged, and no rate is rescaled for the fall in travel;
+    - occupancy: the NCHRP 758 model now says that ITE's 1.3 to 1.4 replaces the whole
+      baseline factor at an office, not the occupancy. The baseline stays a uniform 1.02 to
+      1.05;
+    - the NCHRP 684 cap: the model now holds, from the report's Steps 5 and 6, that a capped
+      interchange comes off the partner's internal trips as well and leaves each use's total
+      unchanged. That is prose in the model, and nothing in the pack changes;
+    - housing trucks: the QRFM finding gives 0.137 heavy commercial vehicle destinations per
+      household a day, about 0.27 trip ends. It is a finding at standing inference, not a
+      parameter of the ITE method, and it is not a truck rate counted at ITE's driveways. A
+      share made from it would divide a regional zone rate by ITE's averages, which is a step
+      the truck-trip-ends decision keeps for like counts. So no housing truck share goes out.
+      Whether the pack should carry the QRFM rate as a parameter of a model of its own is for
+      the maintainer;
+    - Clifton's area unit and a generic city's time-of-day model stay as decided above.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source

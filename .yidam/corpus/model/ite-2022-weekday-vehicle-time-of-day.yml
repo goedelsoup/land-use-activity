@@ -81,7 +81,10 @@ description: |
   and PM rates, and 140's give 0.84 and 0.73. [inference] So 110's shape reproduces 130's
   peak hours more nearly than 140's does. But the corpus holds no source that names a shape
   for 130, and a park's mix decides it. Which use's shape, if any, stands in for 130 is the
-  engine's choice and is [open] here.
+  engine's choice and is [open] here. No blend of the two answers it either: weighted to
+  match 130's splits, about 0.4 to 0.5 on 110, the blend gives 0.91 and 0.75 of 130's peak
+  rates, and 130's daily rate is below both uses', so a park is not 110 and 140 alone; see
+  the [industrial park](../land-use/industrial-park.yml). [inference]
 properties:
   model_family: time-of-day-distribution
   formulation: |

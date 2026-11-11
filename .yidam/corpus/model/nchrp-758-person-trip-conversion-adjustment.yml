@@ -66,6 +66,16 @@ description: |
   0.62 of the ITE estimate, not 0.45 to 0.47, so the default makes the infill reduction
   larger for office. [inference] Whether those 23 sites stand for the 232 behind the rate is
   [open].
+  So ITE's figure can stand in for the whole factor, not for the occupancy. With the
+  default's zero baseline non-auto shares, Occ_base is the factor, and 1.3 to 1.4 can be
+  entered there for an office; but it then carries ITE's walk, bike and transit trips as if
+  they were car passengers, and ITE measures it at sites with both counts for 710 alone.
+  [inference] For 221 the corpus can only divide ITE's p.m. person-trip rate by its vehicle
+  rate, 0.53 / 0.39 ≈ 1.36, two averages over 8 and 31 studies; see [the 221 person-trip
+  rate](../trip-generation-rate/ite-221-weekday-pm-peak-person-trips.yml). [inference] For
+  220 and 820 it holds nothing of the kind, so the report's 1.02 to 1.05 is the only baseline
+  it has. [verified] Neither the report nor the corpus names a point, or prefers ITE's
+  figures to the report's range. [inference]
   The report's own tests found the method inconclusive; see
   [the validation finding](../finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml).
   [verified]

@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 19aea1c6f9334f6ee863064bb459ecdf4b378455bb2b30b2048e2a29b3f7054c
+input_state: bf0d5acb1b1909f0aed509de3f62b3b1825dfb5af6daabc5a8e98a89524b7532
 input:
-  commit: 5ed7e3a58511d729aa9a2d52287476a576b56369
-  manifest_sha256: f60f4991bece446507b773dcef5073a237d724e82b3629f33cb03274dc7b06be
+  commit: 1405f1b047cc14ed40625f8c12262a525f1d9996
+  manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -63,13 +63,13 @@ input:
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
     sha256: 8117f1859b598a0b9e94bb7c7734a98f87e2527e73fdba518b79576046d44518
   - path: .yidam/corpus/model/ite-2022-weekday-vehicle-time-of-day.yml
-    sha256: 8417fcd8b3f7e0bad5611ca341d8002863bf38a644cc76cd69181bc7786a4038
+    sha256: 9d92d936525cd1c428b23738676fa7d59c4f22c339a66d409172bc28b913b301
   - path: .yidam/corpus/model/ite-average-rate-method.yml
-    sha256: c90c28aaffae022118593c2589b79c8ae5f9b5bd5b844db1e4ac2cdd49edc194
+    sha256: e401a71a31c4d0fbb5b4394091390d0d197725e714310ff28b963a6112e294a4
   - path: .yidam/corpus/model/nchrp-684-internal-capture-estimator.yml
-    sha256: 35f3cd029de0f0da90f25c2b4b80de870a2a65fa8788bc7e89a0402684b84ca8
+    sha256: 764033e0f86cc9dcef241a9b41384120a40d1533127f89375703daf280b00d3d
   - path: .yidam/corpus/model/nchrp-758-person-trip-conversion-adjustment.yml
-    sha256: 9e064ad0081aedf54ec46c3039442f82bfe3b716f36aa0771da3da9236723b0f
+    sha256: 8393087011edea821c936ff47be11bee7640f362f52d889eb914f1672256e440
   - path: .yidam/corpus/model/nts-2025-weekday-start-time-distribution.yml
     sha256: 0a9bbf87f6a7a5e5b5dd52e737b682a364a7ee9725fa16aa46879edece7dfcd4
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -1404,12 +1404,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: bd9bdb45c210f32a1becad0d5c880de0fb94c4a3430d6e7a3d31374314190d4f
+  resolved_graph_sha256: a69375854a5ac6346501a7ec53d1e22940a37132f6052dd2c26fef9848e338dc
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 701bcf9ce60b6a64fd02564ed9bf972313fbd81011f7b01a8b65ec0e12b5e34a
+  sha256: 67d367ca42c6cdf9df3246925137e8da2d3464cc8e78bf038e9ace9e32eccebb
 - path: .yidam/computed/engine-pack.json
-  sha256: 274e6a837669423c97a28d0de536c4c0935b0059032e2a90dd95a33ae518c0ab
+  sha256: 456ec26dd104b717b46eb252c7d32fcf3e5fadd90fb4c8ad4a5e5f9435a65e12

@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [person-trips.yml](activity-measure/person-trips.yml) | activity-measure | Person trips | 4 | 1v / 2i / 0o | 0v / 1i / 0o | 23 |
 | [share-of-population-engaged.yml](activity-measure/share-of-population-engaged.yml) | activity-measure | Share of the population engaged in an activity at a time of day | 5 | 3v / 2i / 1o | 0v / 1i / 0o | 34 |
-| [truck-trip-ends.yml](activity-measure/truck-trip-ends.yml) | activity-measure | Truck trip ends | 6 | 6v / 5i / 1o | 1v / 0i / 0o | 55 |
+| [truck-trip-ends.yml](activity-measure/truck-trip-ends.yml) | activity-measure | Truck trip ends | 7 | 6v / 6i / 1o | 1v / 1i / 0o | 63 |
 | [vehicle-miles-traveled.yml](activity-measure/vehicle-miles-traveled.yml) | activity-measure | Vehicle miles traveled | 3 | 1v / 2i / 0o | 0v / 1i / 0o | 21 |
 | [vehicle-trip-ends.yml](activity-measure/vehicle-trip-ends.yml) | activity-measure | Vehicle trip ends | 2 | 0v / 2i / 0o | 0v / 1i / 0o | 18 |
 | [december-shopping-peak.yml](activity-pattern/december-shopping-peak.yml) | activity-pattern | December shopping peak — shopping trips per day highest in December; February's low monthly count is its 28 days | 7 | 8v / 18i / 2o | 2v / 1i / 0o | 84 |
@@ -101,6 +101,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-684-pm-internal-capture-at-surveyed-developments.yml](finding/nchrp-684-pm-internal-capture-at-surveyed-developments.yml) | finding | NCHRP 684 — 36–48% of PM peak trips stayed on site at three integrated mixed-use developments, 7–8% at a pod-style one | 9 | 6v / 2i / 0o | 5v / 2i / 0o | 57 |
 | [nchrp-758-infill-method-below-ite-but-misses-counts.yml](finding/nchrp-758-infill-method-below-ite-but-misses-counts.yml) | finding | NCHRP 758 (2013) — counted infill vehicle trips fell well below ITE, and the person-trip method missed them both ways | 8 | 11v / 5i / 2o | 5v / 1i / 0o | 74 |
 | [nhts-2022-person-trip-rate-decline.yml](finding/nhts-2022-person-trip-rate-decline.yml) | finding | NHTS 2022 — US daily person trips fell from 3.37 to 2.28 per person between 2017 and 2022 | 5 | 7v / 4i / 2o | 2v / 1i / 0o | 52 |
+| [qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml](finding/qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml) | finding | QRFM 1996 — a household generates 0.137 heavy commercial vehicle trip destinations a day, 0.099 by single unit trucks of six or more tires and 0.038 by combinations, a Phoenix regional default | 9 | 5v / 9i / 3o | 0v / 7i / 0o | 88 |
 | [redmond-schools-afternoon-peak-before-four.yml](finding/redmond-schools-afternoon-peak-before-four.yml) | finding | Redmond 2023 and 2025 — at an elementary and a high school letting out at 3:20, the 3-to-4 p.m. hour carried 1.5 to 4 times the trips of the busiest hour between 4 and 6 | 7 | 6v / 7i / 2o | 0v / 4i / 0o | 67 |
 | [sf-2017-residential-person-trips-per-unit-near-ite.yml](finding/sf-2017-residential-person-trips-per-unit-near-ite.yml) | finding | SF Planning 2019 — at 19 San Francisco apartment buildings counted at every door, peak-hour person trips were about 0.4 to 0.5 per dwelling unit, near ITE's own suburban rates | 7 | 8v / 9i / 1o | 3v / 1i / 0o | 93 |
 | [stevens-2017-meta-regression.yml](finding/stevens-2017-meta-regression.yml) | finding | Stevens 2017 — compact development reduces driving, but the effect is fairly small; land-use mix turns positive once bias is controlled | 8 | 5v / 2i / 1o | 4v / 0i / 1o | 51 |
@@ -111,7 +112,7 @@ Sorted by: kind, then alphabetically.
 | [general-light-industrial.yml](land-use/general-light-industrial.yml) | land-use | General light industrial (ITE 110) | 5 | 5v / 6i / 1o | 0v / 1i / 0o | 54 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 47 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
-| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 6 | 4v / 6i / 1o | 0v / 1i / 0o | 55 |
+| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 6 | 5v / 12i / 1o | 0v / 1i / 0o | 73 |
 | [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 7 | 6v / 4i / 0o | 0v / 1i / 0o | 51 |
 | [multifamily-housing-low-rise.yml](land-use/multifamily-housing-low-rise.yml) | land-use | Multifamily housing, low-rise (ITE 220) | 5 | 5v / 3i / 2o | 0v / 1i / 0o | 42 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
@@ -122,10 +123,10 @@ Sorted by: kind, then alphabetically.
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 8v / 3i / 0o | 2v / 0i / 0o | 54 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 12 | 15v / 15i / 2o | — | 119 |
-| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 57 | 6v / 7i / 1o | — | 147 |
-| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 26v / 7i / 2o | 5v / 0i / 0o | 132 |
-| [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 8 | 17v / 9i / 2o | 5v / 0i / 0o | 107 |
+| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 12 | 15v / 16i / 2o | — | 122 |
+| [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 57 | 8v / 10i / 2o | — | 162 |
+| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 30v / 10i / 1o | 5v / 0i / 0o | 146 |
+| [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 8 | 18v / 12i / 2o | 5v / 0i / 0o | 117 |
 | [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 15v / 12i / 2o | — | 82 |
 | [clifton-2015-urban-context-adjustment-beta-std-activity-density.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_activity_density | 4 | 2v / 0i / 0o | — | 26 |
 | [clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_bike_facilities | 4 | 2v / 0i / 0o | — | 27 |

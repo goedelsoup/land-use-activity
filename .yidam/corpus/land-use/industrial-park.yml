@@ -28,6 +28,24 @@ description: |
   model](../model/ite-2022-weekday-vehicle-time-of-day.yml). So 110's shape comes nearer
   130's own peak hours. But no source the corpus holds names a shape for a park, so which,
   if either, stands in for 130 is [open].
+  **No blend of 110 and 140 fits.** Mixing the two shapes, a share w of the day's trips on
+  110's and the rest on 140's, the two tests 130's pages allow pull apart. [inference]
+  Arithmetic on the 48 clock-hour shares and the rate nodes, taking each use's peak-hour
+  split for its trips in the busier clock hour of each window.
+  - The ratio of the spread daily rate to 130's peak-hour rates rises with w, from 0.84 and
+    0.73 at w = 0 to 1.00 and 0.89 at w = 1. It is best with 110 alone. [inference]
+  - The entering splits match 130's 81% in the AM at w ≈ 0.4 and its 22% in the PM at w ≈
+    0.5, and miss them at w = 1, 88% and 14%. [inference]
+  So a blend that gets the splits right puts only 0.91 to 0.92 of 130's AM rate and 0.74 to
+  0.75 of its PM rate in the street-peak hour, and one that gets the peak hours nearest gets
+  the splits wrong. [inference] Nor can any mix of the two by floor area give 130's day. A
+  park makes 3.37 trip ends per 1,000 sq ft, below both 110's 4.87 and 140's 4.75, so its
+  space is not 110 and 140 alone. [inference] Arithmetic on the rate nodes; 110's daily
+  rate is Palm Beach County's. The definition names warehouse uses among a park's, and the
+  corpus holds no warehousing rate or shape. [verified] So the corpus names no mix, and
+  holds that 110 and 140 cannot be weighted into 130 from what it has: whatever an engine
+  takes for 130's day is its own choice, and the arithmetic above is what each choice costs.
+  [inference]
   ITE's 110 is "a free-standing facility devoted to a single use", with "an emphasis on
   activities other than manufacturing" and "typically" minimal office space: printing,
   material testing, the assembly of data processing equipment. Its sites were surveyed in the
