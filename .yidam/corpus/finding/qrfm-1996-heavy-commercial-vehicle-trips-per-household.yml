@@ -1,0 +1,88 @@
+class: finding
+label: QRFM 1996 — a household generates 0.137 heavy commercial vehicle trip destinations a day, 0.099 by single unit trucks of six or more tires and 0.038 by combinations, a Phoenix regional default
+description: |
+  FHWA's *Quick Response Freight Manual* gives default commercial vehicle trip rates for
+  building regional trip tables. For households they are 0.251 four-tire, 0.099 single unit
+  (6+ tires) and 0.038 combination trip destinations "per Unit per Day", 0.388 in all. They
+  are destinations, "which, on an average day, are equal to trip origins", taken from a 1992
+  truck model for Phoenix, Arizona, and raised "to account for under-reporting and the fact
+  that the survey did not cover trips with one end outside the region", combinations more
+  than the rest. [verified] Source: [QRFM](../../catalog/fhwa-1996-quick-response-freight-manual.md),
+  Table 4.1 and pp. 4-1 to 4-4.
+  Heavy vehicles, single units of six or more tires and combinations, make 0.099 + 0.038 =
+  0.137 destinations per household. With as many origins, that is about 0.27 heavy trip ends
+  per household per day. [inference] Arithmetic on the table, and on the report's statement
+  that origins equal destinations.
+  No ITE truck plot is held for 215, 220 or 221, and 210's is a single study's PM peak hour;
+  see [truck trip ends](../activity-measure/truck-trip-ends.yml). [verified] Set against ITE's
+  weekday vehicle rates per dwelling unit, 0.27 is about 2.9% of
+  [210's](../trip-generation-rate/ite-210-weekday-daily.yml) 9.43, 3.8% of
+  [215's](../trip-generation-rate/ite-215-weekday-daily.yml) 7.20, 4.1% of
+  [220's](../trip-generation-rate/ite-220-weekday-daily.yml) 6.74 and 6.0% of
+  [221's](../trip-generation-rate/ite-221-weekday-daily.yml) 4.54. [inference] The QRFM has
+  one rate for every household, so the shares differ only because ITE's rates do. They are a
+  ratio of a regional zone rate to driveway averages from other places and decades, not a
+  share counted at a site. [inference] 210's one PM-peak truck study, 0.03 of 0.94, is also
+  about 3%; see [the 210 truck rate](../trip-generation-rate/ite-210-weekday-pm-peak-truck.yml).
+  [inference] Two figures this far apart in kind agreeing says little.
+  The limits:
+  - The rate is a zone's, from a regression over traffic analysis zones' households and
+    employment. A heavy vehicle stopping in a residential zone was counted for its
+    households whether it served a dwelling or not, and a dwelling's own refuse or moving
+    truck is in it only as far as the zone model put it there. [inference] How the Phoenix
+    model attributed trips to households was not read. [open]
+  - The classes are not ITE's. The QRFM counts single units by tires and has no buses; ITE
+    counts "Heavy Duty Trucks and Buses" and names no class line. [verified] Sources: the QRFM,
+    p. 4-1, and the ITE data form via [truck trip ends](../activity-measure/truck-trip-ends.yml).
+    Whether a six-tire delivery van is one of ITE's trucks is [open].
+  - The rates were raised by factors the report does not give, combinations most. [verified]
+    So the 0.038 is not a count, and its part of the 0.137 is the less certain. [inference]
+  - It is one metropolitan area, around 1991, before parcel delivery by e-commerce. [inference]
+    Whether household truck trips have grown since is not tested by any source here. [open]
+  So the corpus holds a heavy-vehicle rate for housing of about 0.27 trip ends per dwelling a
+  day, in kind a planning default, and a share of 3 to 6% of ITE's daily rates only by
+  dividing across sources. [inference]
+properties:
+  measurement_method: household-travel-survey
+  effect_value: 0.137
+  effect_unit: heavy commercial vehicle trip destinations per household per day, single unit trucks of six or more tires plus combinations, QRFM Table 4.1
+  conditions: |
+    FHWA Quick Response Freight Manual (1996), Table 4.1, defaults taken from Ruiter's 1992
+    Phoenix urban truck travel model, adjusted upward for under-reporting and for trips with
+    one end outside the region. Rates per household of a traffic analysis zone, all housing
+    types together. [verified] The Phoenix data are commercial vehicle trip diaries, not a
+    household survey; household-travel-survey is the nearest travel-diary method the class
+    offers. [inference]
+  standing: inference
+links:
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: quantifies
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../trip-generation-rate/ite-220-weekday-daily.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../trip-generation-rate/ite-221-weekday-daily.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../trip-generation-rate/ite-215-weekday-daily.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../trip-generation-rate/ite-210-weekday-daily.yml
+    relationship: qualifies
+    claim_tag: inference
+    source: fhwa-1996-quick-response-freight-manual
+  - target: ../trip-generation-rate/ite-210-weekday-pm-peak-truck.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/fhwa-1996-quick-response-freight-manual.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -21,6 +21,11 @@ description: |
   ITE's 11th edition has truck plots for 7 of the 11 land uses this corpus rates: 110, 130,
   140, 210, 710, 820 and 945. It has none for 215, 220, 221 or 520. [verified] Source: [ITE
   truck plots](../../catalog/ite-2021-trip-generation-11-truck-data-plots.md), the list. For
+  housing the nearest the corpus holds is a regional planning default, not a driveway count:
+  the QRFM's 0.137 heavy commercial vehicle destinations per household a day, about 0.27
+  trip ends; see [the QRFM
+  finding](../finding/qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml).
+  [inference] For
   945 the plots are per employee, per 1,000 sq ft in subcategories by fueling positions, and
   per fueling position for peak hours only, so none matches this corpus's 945 weekday rate,
   per fueling position in the 2–4k sq ft subcategory. [verified] Same source, 900s pp.
@@ -40,6 +45,9 @@ properties:
   measure_family: trip-generation
   unit: truck trip ends per unit of land-use intensity per period
 links:
+  - target: ../finding/qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml
+    relationship: related-to
+    claim_tag: inference
   - target: vehicle-trip-ends.yml
     relationship: related-to
     claim_tag: verified
