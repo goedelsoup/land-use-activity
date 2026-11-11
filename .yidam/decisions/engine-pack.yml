@@ -332,6 +332,19 @@ decision: |
       [inference], and its parameter nodes keep the paper's "vehicles per 1000 sq. ft. area"
       because the paper never writes a rate per gross floor area. Rewriting the unit would
       put the inference into the quoted unit.
+  - Housing trucks, settled by the maintainer: the pack carries the QRFM rate under a model
+    of its own, qrfm-1996-commercial-vehicle-trip-generation. Its set is Table 4.1's household
+    row: household_four_tire_daily 0.251, household_single_unit_daily 0.099 and
+    household_combination_daily 0.038, in destinations as the source gives them, each
+    verified. The formulation doubles them to trip ends, since the report puts origins equal
+    to destinations, and names single unit plus combination, 0.274 trip ends, as the heavy
+    rate. That is at inference. It is still no share of ITE's 215, 220 or 221 rates, for the
+    reason given above. The schema has no per-household unit, so "per household" maps to
+    1/dwelling. This is a reading, not a conversion: a household occupies one dwelling, and the
+    model says that applying the rate to vacant dwellings overstates by the vacancy rate. It
+    is the one place the pack maps a unit on an inference. Clifton's area unit was not mapped
+    on its inference; the maintainer's call is what differs here. The employment rows of
+    Table 4.1 are per employee, which the schema does not carry, and stay in the catalog.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source
