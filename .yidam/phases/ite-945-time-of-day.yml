@@ -1,0 +1,9 @@
+format_version: 1
+phase: ite-945-time-of-day
+type: Investigation
+input:
+  commit: 3d91af8ce8d538b4a5db5c830613af1f904b523c
+  manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
