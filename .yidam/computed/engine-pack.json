@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "c3966a01fe5b935260428bc9980db90f03742456",
+  "corpus_commit": "f966ab0498eff15cb38c72b31b4a984f8440c5e5",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -8031,6 +8031,62 @@
                 "node": "parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml",
                 "span": "value: 8.9",
                 "tier_span": "distribution](../model/nts-2025-weekday-start-time-distribution.yml): 8.9 percent. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/qrfm-1996-commercial-vehicle-trip-generation.yml",
+      "label": "QRFM 1996 — commercial vehicle trip generation per household, by vehicle class, a regional default",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/qrfm-1996-commercial-vehicle-trip-generation.yml",
+        "span": "D_c(z) = r_c × H(z), for each class c in {four-tire, single unit, combination}, with H(z)",
+        "tier_span": "vehicle trip destinations per household per day. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "fhwa-1996",
+          "label": "fhwa-1996-quick-response-freight-manual",
+          "parameters": [
+            {
+              "name": "household_combination_daily",
+              "symbol": "household_combination_daily",
+              "value": 0.038,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/qrfm-1996-commercial-vehicle-trip-generation-household-combination-daily.yml",
+                "span": "value: 0.038",
+                "tier_span": "generation](../model/qrfm-1996-commercial-vehicle-trip-generation.yml) model: 0.038 commercial vehicle trip destinations per household per day. [verified]"
+              }
+            },
+            {
+              "name": "household_four_tire_daily",
+              "symbol": "household_four_tire_daily",
+              "value": 0.251,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/qrfm-1996-commercial-vehicle-trip-generation-household-four-tire-daily.yml",
+                "span": "value: 0.251",
+                "tier_span": "generation](../model/qrfm-1996-commercial-vehicle-trip-generation.yml) model: 0.251 commercial vehicle trip destinations per household per day. [verified]"
+              }
+            },
+            {
+              "name": "household_single_unit_daily",
+              "symbol": "household_single_unit_daily",
+              "value": 0.099,
+              "unit": "1/dwelling",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/qrfm-1996-commercial-vehicle-trip-generation-household-single-unit-daily.yml",
+                "span": "value: 0.099",
+                "tier_span": "generation](../model/qrfm-1996-commercial-vehicle-trip-generation.yml) model: 0.099 commercial vehicle trip destinations per household per day. [verified]"
               }
             }
           ]

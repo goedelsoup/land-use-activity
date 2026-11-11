@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: ce53026f866bcd04fa2f69af0de7c4e05e648eab403033af0279e21e9ce36fb3
+input_state: c21480cf228fc5cab1700cec4a8396f5bbf1eabe26d3a189874c3e0c9e31705c
 input:
-  commit: c3966a01fe5b935260428bc9980db90f03742456
+  commit: f966ab0498eff15cb38c72b31b4a984f8440c5e5
   manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -31,7 +31,7 @@ input:
   - .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 8d4d16c950bd3a5475959964bdbbda0cc567db070d2bbdf0b1524edf1a6b8a99
+    sha256: 9f629ceb304d5516f5ae0aca152d4559f6ee69f9eb93b6a6dd6052e7f73aa6a1
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -72,6 +72,8 @@ input:
     sha256: 8393087011edea821c936ff47be11bee7640f362f52d889eb914f1672256e440
   - path: .yidam/corpus/model/nts-2025-weekday-start-time-distribution.yml
     sha256: 0a9bbf87f6a7a5e5b5dd52e737b682a364a7ee9725fa16aa46879edece7dfcd4
+  - path: .yidam/corpus/model/qrfm-1996-commercial-vehicle-trip-generation.yml
+    sha256: e6a37cd93f85f645c08bf098cdfbe11da29d756a3ea47a3d89b8f351d8fb3330
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: 76798a839857e6373e9bb1bc96f814816383bc4c1c9e5647e55aa8ec302c071f
   - path: .yidam/corpus/parameter/README.md
@@ -1442,6 +1444,12 @@ input:
     sha256: 1735a839395eefbd83e367659a345620efea88e8c26dcd1e70ca0b87e8d29807
   - path: .yidam/corpus/parameter/nts-2025-weekday-start-time-distribution-s-us-all-purposes-19-22.yml
     sha256: f84f9c157f41217f896c67194ff50a0480057bda205b3aaa759db3b1d14ff802
+  - path: .yidam/corpus/parameter/qrfm-1996-commercial-vehicle-trip-generation-household-combination-daily.yml
+    sha256: 9b2f6dffeec1c342bbb48dcc372eb71e34e9eea1d90434852374b5d097911b93
+  - path: .yidam/corpus/parameter/qrfm-1996-commercial-vehicle-trip-generation-household-four-tire-daily.yml
+    sha256: 8b63083c31ce96c69400e8b24cd1041630528cc2550a9ae56d2fca4a6dc7ee09
+  - path: .yidam/corpus/parameter/qrfm-1996-commercial-vehicle-trip-generation-household-single-unit-daily.yml
+    sha256: 27b7a9ee33f490f85dacdff9bac5e2a066a4659e624fe8419eee8c84a5208419
   - path: .yidam/corpus/pathway/density-reduces-vmt.yml
     sha256: 5263b2f4c0bee15be13b423236d801cb62dda978a8669cc23e16eb909947b0b2
   - path: .yidam/corpus/pathway/destination-accessibility-reduces-vmt.yml
@@ -1452,12 +1460,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: 557f97c82cda6cbeb3556b4e7ec69b155342c03d4578e43f74347a19dd27fb95
+  resolved_graph_sha256: 796e26d4171cb329d4007025e3d9c882e874e3f0a11ab7ff3de110be13e297b9
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 12bff47dc9d41dfd2be7fdc58457f30ed8551728b7158b404c48502b23c5d313
+  sha256: 1181bef49ab3874024258e7d7ef8e26485d0659f893c32d9d30dc8bf6a10a303
 - path: .yidam/computed/engine-pack.json
-  sha256: 4b6ae080b382a835d6f137de190eecb5348a818239b4a0b4f072457c1d678ffe
+  sha256: c38cd3bc95888f500952db2390c5457d68ec07b58a169ca4f7f3fa846c7ee70f

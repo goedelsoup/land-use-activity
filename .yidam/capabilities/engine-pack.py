@@ -60,6 +60,10 @@ UNITS = {
     "truck trip ends per 1,000 sq ft GFA": "1/(1000 ft^2 GFA)",
     "truck trip ends per 1,000 sq ft GLA": "1/(1000 ft^2 GLA)",
     "truck trip ends per dwelling unit": "1/dwelling",
+    # phase qrfm-household-trucks: the schema has no per-household unit. A household occupies
+    # one dwelling, so the rate is per occupied dwelling; the model node says applying it to
+    # vacant ones overstates. Destinations, not trip ends: the parameter keeps the source's.
+    "commercial vehicle trip destinations per household": "1/dwelling",
     "sq ft": "ft^2",
     "acres": "acre",
     "land uses": "count",
