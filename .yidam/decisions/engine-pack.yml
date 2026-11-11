@@ -304,6 +304,11 @@ decision: |
       Whether the pack should carry the QRFM rate as a parameter of a model of its own is for
       the maintainer;
     - Clifton's area unit and a generic city's time-of-day model stay as decided above.
+  - The ITE time-of-day set now carries 945 as well, from the GFA 2–4k column the corpus's 945
+    rates are for, as s_945_h00 to s_945_h23 in percent, with no change to the script. The
+    sheet's 4–10k column stays out, since no 945 rate of that size is held. ITE's pass-by
+    rates for 945, like 820's, are prose in the rate nodes and go out as no parameter: they
+    are grouped by fueling positions, and which group fits the rate's sites is open.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source
