@@ -1,6 +1,6 @@
 ---
 name: "ITE (2022) — Trip Generation Manual 11th edition, vehicle time-of-day distribution appendix"
-description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 215, 220, 221, 520, 525, 710, 820 and 945, General Urban/Suburban."
+description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 150, 210, 215, 220, 221, 520, 525, 710, 820 and 945, General Urban/Suburban."
 type: dataset
 obtained: true
 retrieved: 2026-10-20
@@ -334,6 +334,45 @@ Read again 2026-11-10 for LU 945, weekday, General Urban/Suburban, read the same
   which is also the day's largest clock hour. The GFA (4-10k) column sums to 100.2; its
   largest clock hours are 3:00 - 4:00 PM and 5:00 - 6:00 PM (6.8 each), and its largest
   windows in the two periods are 7:30 - 8:30 AM (6.6) and 4:45 - 5:45 PM (6.8).
+
+Read again 2026-11-11 for LU 150, weekday, General Urban/Suburban, from a copy fetched again
+whose hash matches the artifact, read the same way.
+- **LU 150 Warehousing**, weekday, 15 data sites, one column, not starred as revised:
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.3 | 0.2 | 0.4 |
+  | 1:00 - 2:00 AM | 0.5 | 0.2 | 0.8 |
+  | 2:00 - 3:00 AM | 0.3 | 0.2 | 0.4 |
+  | 3:00 - 4:00 AM | 0.5 | 0.5 | 0.5 |
+  | 4:00 - 5:00 AM | 1.2 | 1.2 | 1.2 |
+  | 5:00 - 6:00 AM | 3.0 | 3.9 | 2.2 |
+  | 6:00 - 7:00 AM | 5.9 | 9.0 | 2.8 |
+  | 7:00 - 8:00 AM | 6.5 | 8.6 | 4.6 |
+  | 8:00 - 9:00 AM | 6.2 | 7.6 | 4.9 |
+  | 9:00 - 10:00 AM | 7.2 | 8.8 | 5.7 |
+  | 10:00 - 11:00 AM | 6.0 | 6.0 | 6.0 |
+  | 11:00 - 12:00 PM | 7.3 | 7.2 | 7.4 |
+  | 12:00 - 1:00 PM | 8.7 | 9.6 | 7.8 |
+  | 1:00 - 2:00 PM | 6.2 | 6.7 | 5.6 |
+  | 2:00 - 3:00 PM | 7.1 | 7.9 | 6.2 |
+  | 3:00 - 4:00 PM | 9.0 | 6.4 | 11.4 |
+  | 4:00 - 5:00 PM | 7.4 | 5.0 | 9.7 |
+  | 5:00 - 6:00 PM | 6.8 | 4.7 | 8.8 |
+  | 6:00 - 7:00 PM | 3.8 | 1.9 | 5.6 |
+  | 7:00 - 8:00 PM | 1.3 | 1.0 | 1.5 |
+  | 8:00 - 9:00 PM | 0.8 | 0.8 | 0.9 |
+  | 9:00 - 10:00 PM | 2.3 | 0.7 | 3.8 |
+  | 10:00 - 11:00 PM | 0.9 | 1.3 | 0.5 |
+  | 11:00 - 12:00 AM | 0.9 | 0.6 | 1.2 |
+
+  Rounded so, the 24 totals sum to 100.1. The day's largest clock hour and window is 3:00 -
+  4:00 PM (9.0). The largest window total between 7 and 9 a.m. is 7:30 - 8:30 AM (7.1; 9.8
+  entering, 4.5 exiting), and between 4 and 6 p.m. it is 4:15 - 5:15 PM (8.4; 5.3, 11.4).
+  The truck workbook on the same page, "Truck Time of Day Distribution for ITETripGen
+  Appendices - Rev date 5-2022", fetched 2026-11-11 (sha256 038ed2ab…), lists 41 land uses
+  with truck time-of-day data. 110, 140 and 150 are among them; Industrial Park (130) is
+  not. It is not otherwise read here.
 
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.
