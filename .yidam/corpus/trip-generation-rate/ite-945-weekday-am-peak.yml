@@ -14,6 +14,12 @@ description: |
   rate, 18.42, is about 15% higher, and both hours split evenly. See the [PM
   rate](ite-945-weekday-pm-peak.yml). [inference] The AM hour is about 6% of the weekday
   rate of 265.12; the weekday study count is 46 or 48. [inference]
+  For the weekday AM peak period ITE gives a pass-by rate of 60% for 16 sites with 2 to 8
+  fueling positions and 76% for 28 with 9 to 20. [verified] Source: [ITE pass-by
+  tables](../../catalog/ite-2021-trip-generation-11-pass-by-tables.md). The 16 rows include
+  two that each appear twice, and their plain mean, 59.7, rounds to the 60%; without the
+  repeats it would be about 62. [inference] Which group fits this rate's sites is [open], as
+  for the [PM rate](ite-945-weekday-pm-peak.yml).
   The screenshots do not list the sites' locations, so the link to the United States below
   is an approximation. [inference]
 properties:
@@ -39,6 +45,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

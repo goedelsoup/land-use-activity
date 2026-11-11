@@ -19,9 +19,22 @@ description: |
   in the hour. [verified] Because every visit both enters and exits within minutes, that is
   about 74 vehicles calling. [inference]
   The even split at both peaks differs from housing, whose direction turns over between the
-  peaks. A station is a stop on the way, not a trip's origin or destination. [inference] How
-  many of these trips are pass-by, already on the street, is [open]: no ITE pass-by figure
-  for 945 has been read. Palm Beach County applies 61% pass-by to its own gas-station row.
+  peaks. A station is a stop on the way, not a trip's origin or destination. [inference]
+  **Pass-by.** ITE groups its pass-by surveys for this use by fueling positions, not floor
+  area. For the weekday PM peak period it gives 56% for 12 sites with 2 to 8 positions and
+  75% for 28 sites with 9 to 20, and no rate for the code as a whole. [verified] Source:
+  [ITE pass-by tables](../../catalog/ite-2021-trip-generation-11-pass-by-tables.md). The 2–8
+  sites are 2,100 to 4,200 sq ft, so their 56% is the one nearest this rate's subcategory;
+  the 9–20 sites are all 4,694 to 5,565 sq ft. [inference] Same source. But this rate's
+  sites average 8 positions, the top of that group, and how their positions spread is not
+  given, so which of the two rates fits them is [open]. The 56% sites were surveyed in 1992
+  and 1993 in Maryland, Indiana and Kentucky, and the 75% sites in 2000 in five
+  mid-Atlantic states, so size, decade and region move together and the difference cannot
+  be put on size alone. [inference] At 8 positions, 56% of the hour's 147 trip ends is about
+  82 already on the adjacent street, leaving about 65 that are not. [inference] Those 65
+  include diverted trips, which are on the network but on another street; at the 2–8 sites
+  diverted trips run from 16 to 49%, and primary ones 11 to 26%. [verified] Same source.
+  Palm Beach County applies 61% pass-by to its own gas-station row, which is no ITE figure.
   [verified] Source: [Palm Beach
   County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). A trip end counted
   at the driveway is not a new trip on the network. [inference]
@@ -52,6 +65,8 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
   - target: ../trip-generation-rate.ont.yml
     relationship: instance-of

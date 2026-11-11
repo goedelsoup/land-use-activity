@@ -5,9 +5,14 @@ description: |
   subcategories by the store's gross floor area. ITE files it under land use group
   "(900-999) Services". The subcategory read here is "GFA (2-4k)", meaning, by its label,
   stores of 2,000 to 4,000 sq ft. [verified] Source: [ITE 945
-  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23. What
-  other subcategories ITE gives, and how it defines a fueling position, are [open]: no ITE
-  description page for 945 has been read.
+  statistics](../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md), PDF p. 23. ITE's
+  time-of-day sheet has a second column, "GFA (4-10k)", so ITE gives that subcategory too;
+  its pass-by tables group the same use by fueling positions instead, 2–8 and 9–20.
+  [verified] Sources: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md); [ITE
+  pass-by tables](../../catalog/ite-2021-trip-generation-11-pass-by-tables.md). Whether it
+  gives more, and how it defines a fueling position, are [open]: no ITE description page
+  for 945 has been read.
   Palm Beach County does not repeat ITE here. Its "Gas Station w/Convenience Store" row uses
   an FDOT equation in fueling positions and store size. [verified] Source: [Palm Beach
   County](../../catalog/palm-beach-county-2022-trip-generation-rates.md). So the county's
@@ -26,6 +31,10 @@ links:
   - target: ../../catalog/spokane-2025-ite-11-lu210-tripgen-screenshots.md
     relationship: cites
   - target: ../../catalog/palm-beach-county-2022-trip-generation-rates.md
+    relationship: cites
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../../catalog/ite-2021-trip-generation-11-pass-by-tables.md
     relationship: cites
   - target: ../land-use.ont.yml
     relationship: instance-of
