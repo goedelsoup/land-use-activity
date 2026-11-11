@@ -1,0 +1,24 @@
+class: parameter
+label: "ITE weekday vehicle time-of-day s_945_h10"
+description: |
+  Share of the weekday vehicle trips at LU 945 Convenience Store/Gas Station, GFA 2–4k,
+  counted at the site's driveways in 10:00–10:59, a parameter of the [ITE weekday vehicle
+  time-of-day distribution](../model/ite-2022-weekday-vehicle-time-of-day.yml): 5.2 percent
+  of 24-hour vehicle trips, 5.2 of entering and 5.2 of exiting. [verified] Source: [ITE
+  time-of-day distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md),
+  LU 945 sheet, subcategory "GFA (2-4k)", "10:00 - 11:00 AM", General Urban/Suburban, 38 data sites.
+properties:
+  symbol: "s_945_h10"
+  value: 5.2
+  unit: "percent"
+  distribution: point
+  basis: derived
+  segment: "LU 945, GFA 2–4k, General Urban/Suburban, weekday, 10:00–10:59, total of entering and exiting"
+  standing: verified
+links:
+  - target: ../model/ite-2022-weekday-vehicle-time-of-day.yml
+    relationship: parameter-of
+  - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

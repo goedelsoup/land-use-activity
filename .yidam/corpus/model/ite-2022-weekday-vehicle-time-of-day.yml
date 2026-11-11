@@ -6,16 +6,19 @@ description: |
   shares, by land use and setting, as a percent of 24-hour vehicle trips, for the total and
   for entering and exiting trips apart. [verified] Source: [ITE time-of-day
   distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). The shares
-  held here are the weekday General Urban/Suburban totals for eight uses, all 24 hours each.
+  held here are the weekday General Urban/Suburban totals for nine uses, all 24 hours each.
   Four are housing: [210](../trip-generation-rate/ite-210-weekday-daily.yml) and
   [215](../trip-generation-rate/ite-215-weekday-daily.yml) from 7 data sites, and
   [220](../trip-generation-rate/ite-220-weekday-daily.yml) and
   [221](../trip-generation-rate/ite-221-weekday-daily.yml), both "Not Close to Rail Transit",
-  from 6. Four are not: 110 General Light Industrial from 27,
+  from 6. Five are not: 110 General Light Industrial from 27,
   [140](../trip-generation-rate/ite-140-weekday-daily-gfa.yml) Manufacturing from 20,
   [710](../trip-generation-rate/ite-710-weekday-daily.yml) General Office Building from 11,
-  and [820](../trip-generation-rate/ite-820-weekday-daily.yml) Shopping Center (>150k) from
-  24, its sheet starred as revised in May 2022. [verified] Same source. The corpus holds no
+  [820](../trip-generation-rate/ite-820-weekday-daily.yml) Shopping Center (>150k) from
+  24, its sheet starred as revised in May 2022, and
+  [945](../trip-generation-rate/ite-945-weekday-daily.yml) Convenience Store/Gas Station
+  from 38, in its GFA 2–4k column, the size the corpus's 945 rates are for. [verified] Same
+  source. The corpus holds no
   weekday rate node for 110, only the PM rate; Palm Beach County's 4.87 is in that node's
   prose. [verified] ITE has no sheet for Industrial Park (130), so this model gives no shape
   for it; see the [industrial park](../land-use/industrial-park.yml). [verified] Same source.
@@ -28,7 +31,7 @@ description: |
   shape is that of a few sites. [inference]
   Each share is a computed fraction the sheet displays to one decimal of a percent. Rounded
   so, the 24 totals sum to 100.2 for 210 and 220, 99.9 for 215, 100.0 for 221, 99.7 for 110,
-  99.8 for 140 and 710, and 100.1 for 820. [verified]
+  99.8 for 140 and 710, and 100.1 for 820 and 945. [verified]
   Same source. An engine that needs each day to sum to exactly 100 must rescale. [inference]
   The two-decimal fractions are in the workbook, not in this corpus. [verified]
   All four have their busiest hour in the afternoon, entering, and their morning hour
@@ -85,6 +88,20 @@ description: |
   match 130's splits, about 0.4 to 0.5 on 110, the blend gives 0.91 and 0.75 of 130's peak
   rates, and 130's daily rate is below both uses', so a park is not 110 and 140 alone; see
   the [industrial park](../land-use/industrial-park.yml). [inference]
+  **945, a stop on the way.** Its day is flat beside the others'. No clock hour carries more
+  than 7.1%, the 4:00–5:00 PM hour; 7:00–8:00 AM carries 6.2%, and every hour from 7:00 AM
+  to 8:00 PM carries 5.0 to 7.1. Entering and exiting differ by 0.2 or less in every hour,
+  and midnight to 5:00 AM carries 0.5 to 1.0 in each. [verified] Source: [ITE time-of-day
+  distributions](../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md). The
+  busiest windows inside the street-peak periods are 7:30–8:30 AM (6.3) and 4:00–5:00 PM
+  (7.1), so the nearest clock hours are 7:00–8:00 AM and 4:00–5:00 PM. [inference] On the
+  daily rate of 265.12 those give 16.4 and 18.8 trip ends per fueling position, 1.02 times
+  each of the AM and PM peak-hour rates, 16.06 and 18.42. [inference] This is the same
+  arithmetic as above. Unlike the workplaces', these 38 sites' shares reproduce ITE's
+  peak-hour rates, from 78 and 93 studies, to within a few percent. That is consistent with
+  a station's trips following the street's rather than a shift's. [inference] The
+  sheet's 4–10k column, from 5 sites, is not held as parameters, since the corpus holds no
+  rate for that size. [verified]
 properties:
   model_family: time-of-day-distribution
   formulation: |
@@ -111,6 +128,8 @@ links:
   - target: ../trip-generation-rate/ite-710-weekday-daily.yml
     relationship: applies
   - target: ../trip-generation-rate/ite-820-weekday-daily.yml
+    relationship: applies
+  - target: ../trip-generation-rate/ite-945-weekday-daily.yml
     relationship: applies
   - target: ../../catalog/ite-2022-trip-generation-11-vehicle-time-of-day.md
     relationship: cites
