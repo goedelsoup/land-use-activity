@@ -17,7 +17,9 @@ description: |
   daily traffic does not scale with its pumps. [inference] The standard deviation is over
   half the average, and the highest rate is eight to ten times the lowest. [inference] The
   [AM](ite-945-weekday-am-peak.yml) and [PM](ite-945-weekday-pm-peak.yml) street-peak hours
-  are about 6% and 7% of the weekday. [inference]
+  are about 6% and 7% of the weekday. [inference] ITE's driveway shares from 38 sites of this
+  size put 6.2% of the weekday at 7:00–8:00 AM and 7.1% at 4:00–5:00 PM, which agree; see the
+  [time-of-day model](../model/ite-2022-weekday-vehicle-time-of-day.yml). [inference]
   The screenshots do not list the sites' locations, so the link to the United States below
   is an approximation. [inference]
 properties:
