@@ -1,0 +1,24 @@
+class: parameter
+label: "QRFM 1996 commercial vehicle trip generation household_combination_daily"
+description: |
+  Household rate for combination trucks, a power unit and one or more trailing units, a parameter of the [QRFM commercial vehicle trip
+  generation](../model/qrfm-1996-commercial-vehicle-trip-generation.yml) model: 0.038 commercial vehicle trip destinations per household per day. [verified]
+  Source: [QRFM](../../catalog/fhwa-1996-quick-response-freight-manual.md), Table 4.1, p. 4-4.
+  A regional default from a 1992 Phoenix truck model, raised for under-reporting and for
+  trips with one end outside the region. [verified] Trip ends are twice the destinations,
+  since the report puts origins equal to destinations on an average day. [inference]
+properties:
+  symbol: "household_combination_daily"
+  value: 0.038
+  unit: "commercial vehicle trip destinations per household"
+  distribution: point
+  basis: derived
+  segment: "Combinations, households of a traffic analysis zone, all housing types, average day"
+  standing: verified
+links:
+  - target: ../model/qrfm-1996-commercial-vehicle-trip-generation.yml
+    relationship: parameter-of
+  - target: ../../catalog/fhwa-1996-quick-response-freight-manual.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
