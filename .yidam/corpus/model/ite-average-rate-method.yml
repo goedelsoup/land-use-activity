@@ -9,6 +9,21 @@ description: |
   It predicts vehicle trip ends for a typical site in the setting where the data were
   gathered. It contains no term for the built environment around the site, which is why the
   adjustment models exist. [inference]
+  **Which rates.** Every rate this method applies is ITE's 11th edition, read through the
+  local documents that reproduce its pages, among them a CEQA guide, Spokane's screenshots
+  and the Montgomery County, San Mateo and Palm Beach County documents. No exported rate is
+  given by two of them, so they are one edition's table split by where each page was read,
+  and none is to be preferred over another. [inference] Palm Beach County's 820 figures are
+  held as ITE's at [inference], since the county's table does not say so. See the rate
+  nodes. NCHRP
+  684 likewise leaves the choice of rates to the analyst and the reviewing agency; see the
+  [NCHRP 684 model](nchrp-684-internal-capture-estimator.yml). [verified]
+  The edition's sites were counted from the 1980s to the 2020s. [verified] Source: the rate
+  nodes, e.g. [LU 710](../trip-generation-rate/ite-710-weekday-pm-peak.yml). So most of its
+  counts predate 2020, and rates collected before 2020 may over-predict trips now, most of
+  all at retail land uses, by about a fifth on the ATUS evidence; see the [NHTS
+  finding](../finding/nhts-2022-person-trip-rate-decline.yml). [inference] No source here
+  tests that against site counts, and no later rate is held to prefer. [open]
 properties:
   model_family: rate-table
   formulation: |
