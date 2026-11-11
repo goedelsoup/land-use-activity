@@ -1,6 +1,6 @@
 ---
 name: "ITE (2022) — Trip Generation Manual 11th edition, vehicle time-of-day distribution appendix"
-description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 215, 220, 221, 520, 525, 710 and 820, General Urban/Suburban."
+description: "ITE's published Excel appendix, revised May 2022, giving for each of 86 land uses the hourly distribution of entering and exiting vehicle trips at the site's driveways, as a percent of 24-hour vehicle trips, in clock hours and in hour-long windows at 15-minute steps. Read here for LU 110, 140, 210, 215, 220, 221, 520, 525, 710, 820 and 945, General Urban/Suburban."
 type: dataset
 obtained: true
 retrieved: 2026-10-20
@@ -295,6 +295,45 @@ Urban/Suburban, read the same way. Rounded so, the 24 totals sum to 99.7 for 110
 - **LU 140, the hours not listed above:** 1:00 - 2:00 AM 0.9 / 0.3 / 1.4; 2:00 - 3:00 AM 0.7 / 0.3 / 1.0; 3:00 - 4:00 AM 0.5 / 0.4 / 0.7; 9:00 - 10:00 AM 3.4 / 3.9 / 3.0; 11:00 - 12:00 PM 5.6 / 6.3 / 4.9; 1:00 - 2:00 PM 6.7 / 6.7 / 6.7; 7:00 - 8:00 PM 1.3 / 1.1 / 1.5; 8:00 - 9:00 PM 1.2 / 1.0 / 1.5; 9:00 - 10:00 PM 1.6 / 1.2 / 2.1; 10:00 - 11:00 PM 2.0 / 1.7 / 2.4.
 - **LU 710, the hours not listed above:** 1:00 - 2:00 AM 0.0 / 0.0 / 0.1; 2:00 - 3:00 AM 0.0 / 0.0 / 0.0; 3:00 - 4:00 AM 0.1 / 0.0 / 0.1; 4:00 - 5:00 AM 0.2 / 0.2 / 0.2; 5:00 - 6:00 AM 0.3 / 0.4 / 0.1; 9:00 - 10:00 AM 5.3 / 6.3 / 4.4; 1:00 - 2:00 PM 7.8 / 9.0 / 6.6; 6:00 - 7:00 PM 2.1 / 1.7 / 2.6; 8:00 - 9:00 PM 1.0 / 0.7 / 1.3; 10:00 - 11:00 PM 1.2 / 0.3 / 2.1; 11:00 - 12:00 AM 0.3 / 0.4 / 0.2.
 - **LU 820, weekday, the hours not listed above:** 1:00 - 2:00 AM 0.1 / 0.1 / 0.1; 2:00 - 3:00 AM 0.1 / 0.1 / 0.1; 3:00 - 4:00 AM 0.1 / 0.1 / 0.1; 4:00 - 5:00 AM 0.1 / 0.1 / 0.1; 5:00 - 6:00 AM 0.4 / 0.4 / 0.5; 9:00 - 10:00 AM 3.9 / 4.8 / 3.0; 11:00 - 12:00 PM 7.5 / 8.2 / 7.0; 1:00 - 2:00 PM 8.5 / 8.4 / 8.6; 6:00 - 7:00 PM 7.4 / 7.4 / 7.5; 8:00 - 9:00 PM 5.1 / 4.1 / 6.1; 10:00 - 11:00 PM 3.6 / 3.2 / 4.0; 11:00 - 12:00 AM 1.8 / 1.6 / 2.1.
+
+Read again 2026-11-10 for LU 945, weekday, General Urban/Suburban, read the same way.
+- **LU 945 Convenience Store/Gas Station**. Two columns, both General Urban/Suburban,
+  weekday: subcategory "GFA (2-4k)", 38 data sites, and "GFA (4-10k)", 5 data sites. GFA
+  (2-4k):
+
+  | Hour | Total | Entering | Exiting |
+  |---|---|---|---|
+  | 12:00 - 1:00 AM | 0.9 | 0.9 | 0.9 |
+  | 1:00 - 2:00 AM | 0.5 | 0.5 | 0.5 |
+  | 2:00 - 3:00 AM | 0.5 | 0.4 | 0.5 |
+  | 3:00 - 4:00 AM | 0.5 | 0.5 | 0.6 |
+  | 4:00 - 5:00 AM | 1.0 | 1.0 | 1.1 |
+  | 5:00 - 6:00 AM | 2.3 | 2.3 | 2.2 |
+  | 6:00 - 7:00 AM | 4.6 | 4.7 | 4.5 |
+  | 7:00 - 8:00 AM | 6.2 | 6.2 | 6.1 |
+  | 8:00 - 9:00 AM | 5.9 | 5.8 | 5.9 |
+  | 9:00 - 10:00 AM | 5.0 | 5.0 | 5.1 |
+  | 10:00 - 11:00 AM | 5.2 | 5.2 | 5.2 |
+  | 11:00 - 12:00 PM | 5.3 | 5.3 | 5.2 |
+  | 12:00 - 1:00 PM | 5.8 | 5.8 | 5.8 |
+  | 1:00 - 2:00 PM | 5.4 | 5.4 | 5.3 |
+  | 2:00 - 3:00 PM | 5.9 | 6.1 | 5.8 |
+  | 3:00 - 4:00 PM | 6.5 | 6.5 | 6.4 |
+  | 4:00 - 5:00 PM | 7.1 | 7.2 | 7.1 |
+  | 5:00 - 6:00 PM | 6.9 | 7.0 | 6.9 |
+  | 6:00 - 7:00 PM | 6.5 | 6.5 | 6.6 |
+  | 7:00 - 8:00 PM | 5.3 | 5.3 | 5.3 |
+  | 8:00 - 9:00 PM | 4.4 | 4.3 | 4.5 |
+  | 9:00 - 10:00 PM | 3.7 | 3.7 | 3.7 |
+  | 10:00 - 11:00 PM | 2.8 | 2.7 | 2.8 |
+  | 11:00 - 12:00 AM | 1.9 | 1.8 | 1.9 |
+
+  Rounded so, the 24 totals sum to 100.1. Entering and exiting differ by 0.2 or less in
+  every hour. The largest window total between 7 and 9 a.m. is 7:30 - 8:30 AM (6.3; 6.3
+  entering, 6.3 exiting), and between 4 and 6 p.m. it is 4:00 - 5:00 PM (7.1; 7.2, 7.1),
+  which is also the day's largest clock hour. The GFA (4-10k) column sums to 100.2; its
+  largest clock hours are 3:00 - 4:00 PM and 5:00 - 6:00 PM (6.8 each), and its largest
+  windows in the two periods are 7:30 - 8:30 AM (6.6) and 4:45 - 5:45 PM (6.8).
 
 **Redistribution.** ITE material, © ITE; the page gives no licence for reuse, so
 `redistributable: false`. No vault is configured, so `vault: none`.
