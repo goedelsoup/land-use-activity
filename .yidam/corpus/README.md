@@ -112,7 +112,7 @@ Sorted by: kind, then alphabetically.
 | [general-light-industrial.yml](land-use/general-light-industrial.yml) | land-use | General light industrial (ITE 110) | 5 | 5v / 6i / 1o | 0v / 1i / 0o | 54 |
 | [general-office-building.yml](land-use/general-office-building.yml) | land-use | General office building (ITE 710) | 6 | 5v / 3i / 1o | 0v / 1i / 0o | 47 |
 | [high-school.yml](land-use/high-school.yml) | land-use | High school (ITE 525) | 6 | 5v / 2i / 2o | 0v / 1i / 0o | 42 |
-| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 6 | 5v / 12i / 1o | 0v / 1i / 0o | 73 |
+| [industrial-park.yml](land-use/industrial-park.yml) | land-use | Industrial park (ITE 130) | 7 | 6v / 16i / 1o | 0v / 1i / 0o | 94 |
 | [manufacturing.yml](land-use/manufacturing.yml) | land-use | Manufacturing (ITE 140) | 7 | 6v / 4i / 0o | 0v / 1i / 0o | 51 |
 | [multifamily-housing-low-rise.yml](land-use/multifamily-housing-low-rise.yml) | land-use | Multifamily housing, low-rise (ITE 220) | 5 | 5v / 3i / 2o | 0v / 1i / 0o | 42 |
 | [multifamily-housing-mid-rise.yml](land-use/multifamily-housing-mid-rise.yml) | land-use | Multifamily housing, mid-rise (ITE 221) | 5 | 4v / 3i / 1o | 0v / 1i / 0o | 38 |
@@ -123,9 +123,9 @@ Sorted by: kind, then alphabetically.
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 5 | 8v / 3i / 0o | 2v / 0i / 0o | 54 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 13 | 17v / 19i / 2o | — | 141 |
+| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 13 | 17v / 21i / 2o | — | 146 |
 | [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 57 | 8v / 10i / 2o | — | 162 |
-| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 11 | 30v / 10i / 1o | 5v / 0i / 0o | 146 |
+| [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 12 | 35v / 13i / 1o | 5v / 0i / 0o | 168 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 8 | 18v / 12i / 2o | 5v / 0i / 0o | 117 |
 | [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 15v / 12i / 2o | — | 82 |
 | [clifton-2015-urban-context-adjustment-beta-std-activity-density.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_activity_density | 4 | 2v / 0i / 0o | — | 26 |
