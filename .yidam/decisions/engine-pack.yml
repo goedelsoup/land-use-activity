@@ -309,6 +309,29 @@ decision: |
     sheet's 4–10k column stays out, since no 945 rate of that size is held. ITE's pass-by
     rates for 945, like 820's, are prose in the rate nodes and go out as no parameter: they
     are grouped by fueling positions, and which group fits the rate's sites is open.
+  - From city-engine's list at 5a50200c (against pack f3e8e5b), what changed in the corpus
+    and what the pack does with it:
+    - 130's shape: the industrial park node now tests warehousing (150) as well. A floor-area
+      mix with 46 to 48% warehousing reaches 130's day, but it misses 130's peak hours in
+      both directions: mixed ITE peak rates are 1.3 to 1.4 times 130's, and the mixed shape
+      gives 0.73 to 0.92 of them. 130 still has no shape, and no mix goes out. 150's hourly
+      shares are catalogued but held as no parameter, since the corpus holds 150 only as a
+      test of 130 and no game land use reads it;
+    - a generic city's time-of-day model: unchanged. The corpus holds ITE's shares as
+      driveway vehicle trips by land use and NTS's as English residents' person-trip start
+      times by purpose. It names neither as a generic city's weekday, and that remains the
+      engine's choice;
+    - the NCHRP 684 cap's order: the model now says the report sets none, and that the
+      authors' NCHRP 8-51 tool caps the line with the largest excess first, at total less one
+      trip, re-ranking for five passes, with two cells that read as slips. This is prose in
+      the formulation; nothing typed changes;
+    - housing trucks: unchanged. The QRFM rate stays a finding at standing inference. Whether
+      the pack should carry it under a model of its own is still for the maintainer, and
+      this phase does not decide it;
+    - Clifton's area unit: unchanged, deliberately. The model's area is gross floor area at
+      [inference], and its parameter nodes keep the paper's "vehicles per 1000 sq. ft. area"
+      because the paper never writes a rate per gross floor area. Rewriting the unit would
+      put the inference into the quoted unit.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source

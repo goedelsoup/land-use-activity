@@ -37,6 +37,24 @@ description: |
   as much. [inference] The partner's total trip generation does not change, since it is the
   single-use ITE estimate of step 2. [inference] The report gives no worked case of the cap,
   so this is how its tables compose, not a step it prints. [verified]
+  **When a row cap and a column cap both bind.** The report states the cap for one use and
+  does not say what happens when several uses' rows or columns exceed their totals at once,
+  or in what order they are reduced. [verified] Source: [NCHRP
+  684](../../catalog/nchrp-684-2011-internal-trip-capture.md), pp. 102–103. The NCHRP 8-51
+  estimation tool from the authors' institute, TTI, does settle it. It compares each row's
+  sum against its use's exiting trips minus one, and each column's against its entering
+  trips minus one. It ranks all twelve overages together, scales only the line with the
+  largest overage by limit over sum, then recomputes and re-ranks. It does this five times,
+  and its internal matrix is the fifth pass, rounded. [verified] Source: [the estimation
+  tool](../../catalog/fdot-nchrp-684-internal-trip-capture-estimation-tool.md), Page 2-A and
+  2-P formulas. So in the tool, the larger excess goes first. A cell on both a capped row and
+  a capped column is scaled twice, and a line can go back over its limit after another
+  line's pass. [inference] The tool also has two cells that read as slips, both written into
+  its AM and PM sheets. In the first pass, office's column is triggered by the hotel row's
+  rank. From the second pass on, residential's column is scaled by its sum over one cell, not
+  by its limit over its sum. [verified] Same source. That these are errors is [inference]. So
+  the tool's rule is the authors' practice, not the report's text. Its minus-one limit and
+  its five-pass stop are its own. [inference]
   **Which rates go in.** The report says to use ITE's rates, equations and data as the ITE
   *Trip Generation Handbook* describes, or local rates the reviewing agency accepts, and that
   "The choice of trip generation rates/equations should be discussed with the review
@@ -110,7 +128,9 @@ properties:
     Step 4a's I_ij × (Total_i / Σ_j I_ij) is how this corpus writes "proportionally
     reduced". [inference] The cap acts for one use in one direction, exiting over row i or
     entering over column j, and the reduced I_ij is the one value step 5 here subtracts at both ends.
-    [inference]
+    [inference] When several rows and columns exceed their totals, the report sets no order.
+    [verified] The NCHRP 8-51 tool caps the row or column with the largest excess first, at
+    total − 1, re-ranks, and stops after five passes. [verified]
 links:
   - target: ../activity-measure/vehicle-trip-ends.yml
     relationship: predicts
@@ -137,6 +157,8 @@ links:
   - target: ../../catalog/vtrc-2021-incorporating-ite-10th-edition-into-vdot-guidelines.md
     relationship: cites
   - target: ../../catalog/ite-trip-generation-internal-capture-resources.md
+    relationship: cites
+  - target: ../../catalog/fdot-nchrp-684-internal-trip-capture-estimation-tool.md
     relationship: cites
   - target: ../finding/nchrp-684-estimator-validation-against-cordon-counts.yml
     relationship: validated-by
