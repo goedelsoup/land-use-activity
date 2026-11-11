@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-defaults-b1993c8
+type: Investigation
+input:
+  commit: e8684464188364e18ba3886b8f630a16deab0cd2
+  manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
