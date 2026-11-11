@@ -140,3 +140,18 @@ vault is configured, so `vault: none`.
   interacting land uses be proportionally reduced. This would not yield a total internal
   capture of 100 percent; rather, it would be one interchange and one direction that would
   be estimated to be 100%." The passage speaks of internal trips, not rates.
+
+**Steps 5 and 6, re-read 2026-11-10** from the same copy, fetched again and matching the hash
+above.
+- **Balancing, pp. 99–100.** Step 5 compares "the corresponding cells of sub Tables 8-A(O)
+  and 8-A(D) for each land use pair" and selects "the lower value", entered in Table 103, sub
+  Table 4-A. It is done for two reasons, the second: "The total trips sent internally (i.e.,
+  captured trips) from one use to another must equal the number being received at the other
+  end of the trip. Both numbers must be the same."
+- **Totals from the matrix, p. 100.** Step 6: "Column 2 of sub Table 9-A(D) is computed by
+  summing the office column of sub Table 4-A of Table 103"; the exiting table 9-A(O) is
+  filled the same way from 4-A's rows. "The external trips in Column 3 are the difference
+  between the total and internal person trips in each row." Vehicle trips are then
+  (external − transit − non-motorized) / occupancy.
+- Neither step mentions the 100% cap of pp. 102–103, and the report gives no worked case in
+  which the cap acts.
