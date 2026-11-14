@@ -345,6 +345,34 @@ decision: |
     is the one place the pack maps a unit on an inference. Clifton's area unit was not mapped
     on its inference; the maintainer's call is what differs here. The employment rows of
     Table 4.1 are per employee, which the schema does not carry, and stay in the catalog.
+  - From city-engine's prompt on design's effects and Model I (against pack f966ab04), what
+    changed in the corpus and what the pack does with it:
+    - design's effects: design now has two pathways, design-reduces-vmt and
+      design-increases-walking, and walking is an activity measure. Walking is held as Ewing
+      and Cervero pool it, walk trip counts in some studies and the probability or share of
+      walking in others. Four effects go out by the elasticity rule above.
+      design-decreases-vmt goes out by sign only. design-decreases-vmt-ewing-cervero-2010 is
+      −0.12, the 2010 weighted average of 6 studies, none controlling for self-selection.
+      design-decreases-vmt-stevens-2017 is −0.14, the 2017 column D. The two are close, but they
+      are two estimates and the pathway holds neither as governing, so they split as density's
+      do. design-increases-walking is 0.39 over 7 studies, 2 controlling for self-selection,
+      with measure activity-measure/walking.yml; it is the only walking estimate the corpus
+      holds, so it is not a choice between estimates. Its basis says the outcome is pooled. The
+      four-way share is not exported: its VMT estimates are −0.12 and −0.06, its walking
+      estimate is −0.06, and the engine counts intersections, not their legs' share;
+    - Model I: the model node now says the models are for applying to ITE's weekday 5 to 6 p.m.
+      vehicle trip rate at LU 851, 925 and 932, within Table 5's range of each measure, and to
+      nothing else, since there is no dummy for another use. β0 to β3 are what is applied.
+      They stay out on the area unit, as decided above; that is unchanged and is still for the
+      maintainer and city-engine. beta_std_intersection_density still goes out. It is a
+      verified dimensionless parameter, and the model node now says it ranks the measures and
+      adjusts nothing. The model and design's elasticities are not two estimates of one effect;
+    - what counts as an intersection: the design node now says that neither Ewing and Cervero
+      nor Clifton et al. state it. Clifton et al. count from the TIGER 2009 Lines file in a
+      straight-line half-mile buffer. Whether a count of three or more legs matches the studies
+      is [open] in the node, so nothing typed goes out. The engine's intersection-legs stays its
+      own choice.
+    At input commit f4f05c1 the pack exports 9 models and 12 effects.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source
