@@ -1,0 +1,39 @@
+class: pathway
+label: A finer street network reduces vehicle miles traveled
+description: |
+  Where intersections are closer together, routes are more direct and nearby destinations are
+  reachable on foot, so fewer miles are driven. [inference]
+  The sign is agreed for intersection density. Ewing and Cervero's weighted average across 6
+  studies, none controlling for self-selection, is −0.12. [verified] Source: [Ewing and
+  Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md)
+  Table 3. Stevens's meta-regression, controlling for self-selection and publication bias,
+  gives −0.14. [verified] Source: [Stevens 2017](../finding/stevens-2017-meta-regression.yml)
+  as reprinted in [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md)
+  Table 1, column D. The two are close, but they are different estimates from different
+  samples, and the corpus holds neither as governing. [inference]
+  For the share of intersections that are four-way the two give −0.12 (3 studies, 1
+  controlling for self-selection) and −0.06. [verified] Same sources. So the corrected
+  figure halves for that measure, where for intersection density it grows slightly.
+  [inference]
+  Both figures are elasticities of household or individual VMT against the household's own
+  surroundings, as for the other Ds. [verified] Source: [the
+  finding](../finding/ewing-cervero-2010-vmt-elasticities.yml). What counts as an intersection
+  in the underlying studies is not stated by either source; see [design](../built-environment-dimension/design.yml).
+  [verified]
+properties:
+  mechanism: |
+    More intersections per area shorten network distances and make walking to nearby
+    destinations practical, so some car trips become shorter and some are replaced on foot.
+    [inference]
+  standing: verified
+links:
+  - target: ../built-environment-dimension/design.yml
+    relationship: originates-in
+  - target: ../activity-measure/vehicle-miles-traveled.yml
+    relationship: shifts
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

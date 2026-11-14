@@ -1,0 +1,24 @@
+class: effect-estimate
+label: "A finer street network reduces vehicle miles traveled: -0.12, weighted average, 6 studies (none controlling for self-selection)"
+description: |
+  An estimate of the [a finer street network reduces vehicle miles traveled
+  pathway](../pathway/design-reduces-vmt.yml): -0.12, elasticity of VMT with respect to
+  intersection/street density, for weighted average, 6 studies (none controlling for
+  self-selection). [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 3. It
+  is reported in [the finding](../finding/ewing-cervero-2010-vmt-elasticities.yml).
+properties:
+  sign: negative
+  magnitude: -0.12
+  unit: "elasticity of VMT with respect to intersection/street density"
+  segment: "weighted average, 6 studies (none controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/design-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of
