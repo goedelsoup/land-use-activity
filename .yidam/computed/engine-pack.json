@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "f966ab0498eff15cb38c72b31b4a984f8440c5e5",
+  "corpus_commit": "f4f05c166a0634ce2c498c65bf36d394911637d1",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -8165,6 +8165,78 @@
         "span": "Stevens's corrected meta-regression gives −0.20",
         "tier_span": "for job access by auto, the same figure. [verified]",
         "note": "Job accessibility by auto, not distance to downtown. For distance to downtown the two disagree, −0.22 and −0.63, and the second rests on 3 studies; neither is exported."
+      }
+    },
+    {
+      "id": "design-decreases-vmt",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "The sign is agreed for intersection density.",
+        "tier_span": "studies, none controlling for self-selection, is −0.12. [verified]",
+        "note": "The magnitude is in design-decreases-vmt-ewing-cervero-2010 and -stevens-2017, −0.12 and −0.14, which the corpus holds as two estimates and neither as governing."
+      }
+    },
+    {
+      "id": "design-decreases-vmt-ewing-cervero-2010",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.12,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to intersection/street density; weighted average of 6 studies, none controlling for self-selection (Ewing and Cervero 2010, Table 3)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "studies, none controlling for self-selection, is −0.12. [verified]",
+        "note": "Intersection density, not the four-way share. The corpus holds neither this nor the meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017."
+      }
+    },
+    {
+      "id": "design-decreases-vmt-stevens-2017",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.14,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to intersection/street density; meta-regression controlling for self-selection and publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "gives −0.14. [verified]",
+        "note": "Read through Ewing and Cervero's reprint, not Stevens's own tables. The corpus holds neither this nor the 2010 average as governing; see design-decreases-vmt-ewing-cervero-2010."
+      }
+    },
+    {
+      "id": "design-increases-walking",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-increases-walking.yml",
+      "measure": "activity-measure/walking.yml",
+      "sign": "increase",
+      "magnitude": {
+        "value": 0.39,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of walking with respect to intersection/street density, walking being walk trip counts in some studies and the probability or share of walking in others, pooled; weighted average of 7 studies, 2 controlling for self-selection (Ewing and Cervero 2010, Table 4)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-increases-walking.yml",
+        "span": "intersection/street density is 0.39 over 7 studies, 2 controlling for",
+        "tier_span": "largest of any variable in their Table 4. [verified]",
+        "note": "The one walking estimate the corpus holds. It is not an elasticity of walk trips alone. The four-way share has the opposite sign, −0.06 over 5 studies, and is not exported."
       }
     },
     {

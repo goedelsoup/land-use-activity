@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c21480cf228fc5cab1700cec4a8396f5bbf1eabe26d3a189874c3e0c9e31705c
+input_state: 2e10f0ed16bf93c7528bf53f2600efcdf1b8f8c9ea13915f782022814f5abe90
 input:
-  commit: f966ab0498eff15cb38c72b31b4a984f8440c5e5
-  manifest_sha256: a1e9d5b052e7833f3cc84a8223fd3efa3b664068878b697918bafc8db404a846
+  commit: f4f05c166a0634ce2c498c65bf36d394911637d1
+  manifest_sha256: 1f4495329b777911d7b4c0b711cf48cf5a2e52af5e45e1c7747ade9d78b0365f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -19,25 +19,36 @@ input:
   - .yidam/corpus/pathway/land-use-mix-reduces-vmt.yml
   - .yidam/corpus/pathway/mixed-uses-internalize-trips.yml
   - .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
+  - .yidam/corpus/pathway/design-reduces-vmt.yml
+  - .yidam/corpus/pathway/design-increases-walking.yml
   - .yidam/corpus/built-environment-dimension/density.yml
   - .yidam/corpus/built-environment-dimension/destination-accessibility.yml
   - .yidam/corpus/built-environment-dimension/diversity.yml
   - .yidam/corpus/built-environment-dimension/distance-to-transit.yml
+  - .yidam/corpus/built-environment-dimension/design.yml
   - .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
   - .yidam/corpus/activity-measure/vehicle-trip-ends.yml
+  - .yidam/corpus/activity-measure/walking.yml
   - .yidam/corpus/effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml
   - .yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml
   - .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml
   - .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml
+  - .yidam/corpus/effect-estimate/design-reduces-vmt-ec2010-intersection-street-density.yml
+  - .yidam/corpus/effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml
+  - .yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 9f629ceb304d5516f5ae0aca152d4559f6ee69f9eb93b6a6dd6052e7f73aa6a1
+    sha256: 58d9b20a891189db7f70c11e6e4e938fb377284c97e52019ab3bc78553336f52
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
     sha256: 900a8f1ba79615a685f0f80e31306e9b81f98d42d311670ad1e57f1326f97fc4
+  - path: .yidam/corpus/activity-measure/walking.yml
+    sha256: ee9b1ffa22f6f2dc1f2fd25cd1a1cf988d38f8bb8d37bb0ef361e6707d1a5c5f
   - path: .yidam/corpus/built-environment-dimension/density.yml
     sha256: 42509c49042134049fc7af978571c50f256572f5e0962a4ab8dff20ed6a6a88b
+  - path: .yidam/corpus/built-environment-dimension/design.yml
+    sha256: f5c86545e4fc5f544a055840b975b33407a2d78f09be1a8419cf4fbe1b09d090
   - path: .yidam/corpus/built-environment-dimension/destination-accessibility.yml
     sha256: 3722a1ff519846ba96ae6f92884232a6211a79a41eb6e9bd3d895eb25b714057
   - path: .yidam/corpus/built-environment-dimension/distance-to-transit.yml
@@ -48,6 +59,12 @@ input:
     sha256: f163019411017462f7808a040476d51c605980b3ce987ecf527042a8de8a37bc
   - path: .yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml
     sha256: ab2f0659606ea0593ccbfa471ddeb75ac359a1c8a4683b2e0f4ee69c924eb1b3
+  - path: .yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml
+    sha256: 87af9e1ae56adf396aaea173c32298e3249749506be040894753b7446aa52916
+  - path: .yidam/corpus/effect-estimate/design-reduces-vmt-ec2010-intersection-street-density.yml
+    sha256: 8327ceb8a9fa8f265aa6fed76aa57d488a9754068d7756d1fded80743b90cd3b
+  - path: .yidam/corpus/effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml
+    sha256: c6a15489f4ad7d29384cd5d5e5bb2d57154a4b7760cfb6ac38de69db80cfd055
   - path: .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml
     sha256: 16a1189a8da0e8490c99408bb1927efd87f16317d9d7a4817832d1fb907fba17
   - path: .yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml
@@ -57,7 +74,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: a75deb12eaa268490aa3ced3d10e81e63635dd5d95fa990dcc6f7ed3507808f5
   - path: .yidam/corpus/model/clifton-2015-urban-context-adjustment.yml
-    sha256: 65bea69220e64b82dde8f4329eb5fac866892660b92f1bb082d111676d53a0e3
+    sha256: 3f2b70e99f76954b3615b6f2ae0832ad23fa9c33b1e2ec57b364929d43fcc10d
   - path: .yidam/corpus/model/handy-2013-re-estimated-pm-adjustment.yml
     sha256: 08a1063cb49e5c72ff3fbb9a7ead5ca66ead445ed6d231a99f476ca3bb3130cb
   - path: .yidam/corpus/model/handy-2013-smart-growth-adjustment.yml
@@ -1452,6 +1469,10 @@ input:
     sha256: 27b7a9ee33f490f85dacdff9bac5e2a066a4659e624fe8419eee8c84a5208419
   - path: .yidam/corpus/pathway/density-reduces-vmt.yml
     sha256: 5263b2f4c0bee15be13b423236d801cb62dda978a8669cc23e16eb909947b0b2
+  - path: .yidam/corpus/pathway/design-increases-walking.yml
+    sha256: 9b0d3f3cb31df00c62287dbf23762eef70564e728635fc8e2d8e1382aff414b8
+  - path: .yidam/corpus/pathway/design-reduces-vmt.yml
+    sha256: 111f74b794fa2f5f7211910db9d2f86a1a9e85b18ff8a517805f63988fd920fe
   - path: .yidam/corpus/pathway/destination-accessibility-reduces-vmt.yml
     sha256: f0fc88c16e58828d15a9decc6ada1f9a4d2ce5c24cac9bcd895c3588692986eb
   - path: .yidam/corpus/pathway/land-use-mix-reduces-vmt.yml
@@ -1460,12 +1481,12 @@ input:
     sha256: bfdbcb6184679a0d6fd6aba241b965a270484f4643b1014d565ab58e3f881761
   - path: .yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml
     sha256: 9f14fc60ce272b62ba2e7713f015e8c7b897a34985bbd3c09038163c61587fd5
-  resolved_graph_sha256: 796e26d4171cb329d4007025e3d9c882e874e3f0a11ab7ff3de110be13e297b9
+  resolved_graph_sha256: 9c3f0be362493be55ed67d23c57e1e64d72a823f9cbc1617bba824a0f05e24c4
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 1181bef49ab3874024258e7d7ef8e26485d0659f893c32d9d30dc8bf6a10a303
+  sha256: ab66ef7927ee0ac58c90d59e34ab7b999b272a4f81ab2da593a75cae880839f7
 - path: .yidam/computed/engine-pack.json
-  sha256: c38cd3bc95888f500952db2390c5457d68ec07b58a169ca4f7f3fa846c7ee70f
+  sha256: 2a3b49f3c0aa7116e778ebdef31b6b715f9f30ca82b3e0b9f4393d7e676e1992
