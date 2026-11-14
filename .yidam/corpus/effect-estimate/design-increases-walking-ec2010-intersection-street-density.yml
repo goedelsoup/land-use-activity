@@ -1,0 +1,25 @@
+class: effect-estimate
+label: "A finer street network increases walking: 0.39, weighted average, 7 studies (2 controlling for self-selection)"
+description: |
+  An estimate of the [a finer street network increases walking
+  pathway](../pathway/design-increases-walking.yml): 0.39, elasticity of walking with respect to
+  intersection/street density, for weighted average, 7 studies (2 controlling for
+  self-selection). [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 4. It
+  is reported in [the finding](../finding/ewing-cervero-2010-walking-elasticities.yml). The
+  walking outcome pools walk trip counts with the probability or share of walking. [verified]
+properties:
+  sign: positive
+  magnitude: 0.39
+  unit: "elasticity of walking (walk trips, or the probability or share of walking) with respect to intersection/street density"
+  segment: "weighted average, 7 studies (2 controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/design-increases-walking.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-walking-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

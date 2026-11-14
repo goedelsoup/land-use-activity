@@ -1,0 +1,25 @@
+class: effect-estimate
+label: "A finer street network reduces vehicle miles traveled: -0.14, meta-regression controlling for self-selection and publication bias"
+description: |
+  An estimate of the [a finer street network reduces vehicle miles traveled
+  pathway](../pathway/design-reduces-vmt.yml): -0.14, elasticity of VMT with respect to
+  intersection/street density, for meta-regression controlling for self-selection and
+  publication bias. [verified] Source: [Ewing and Cervero
+  2017](../../catalog/ewing-cervero-2017-answer-is-yes.md), Table 1, column D. It is reported in
+  [the finding](../finding/stevens-2017-meta-regression.yml). Column C, controlling for
+  self-selection alone, gives no figure for this measure. [verified]
+properties:
+  sign: negative
+  magnitude: -0.14
+  unit: "elasticity of VMT with respect to intersection/street density"
+  segment: "meta-regression controlling for self-selection and publication bias"
+  standing: verified
+links:
+  - target: ../pathway/design-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/stevens-2017-meta-regression.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

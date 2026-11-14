@@ -99,7 +99,9 @@ DENSITY = "built-environment-dimension/density.yml"
 ACCESS = "built-environment-dimension/destination-accessibility.yml"
 DIVERSITY = "built-environment-dimension/diversity.yml"
 TRANSIT = "built-environment-dimension/distance-to-transit.yml"
+DESIGN = "built-environment-dimension/design.yml"
 VMT = "activity-measure/vehicle-miles-traveled.yml"
+WALKING = "activity-measure/walking.yml"
 TRIP_ENDS = "activity-measure/vehicle-trip-ends.yml"
 
 
@@ -217,6 +219,11 @@ DENSITY_VMT = "pathway/density-reduces-vmt.yml"
 ACCESS_VMT = "pathway/destination-accessibility-reduces-vmt.yml"
 DENSITY_UNIT = "elasticity of household or individual VMT with respect to household/population density"
 SIGN_ONLY = "The magnitude is in density-decreases-vmt-ewing-cervero-2010 and -stevens-2017, which disagree."
+DESIGN_VMT = "pathway/design-reduces-vmt.yml"
+DESIGN_WALK = "pathway/design-increases-walking.yml"
+DESIGN_UNIT = "elasticity of household or individual VMT with respect to intersection/street density"
+DESIGN_SIGN_ONLY = ("The magnitude is in design-decreases-vmt-ewing-cervero-2010 and -stevens-2017, −0.12 and "
+                    "−0.14, which the corpus holds as two estimates and neither as governing.")
 
 
 def elasticity(value, basis):
@@ -258,6 +265,39 @@ EFFECTS = [
                    "for job access by auto, the same figure. [verified]",
                    "Job accessibility by auto, not distance to downtown. For distance to downtown the two "
                    "disagree, −0.22 and −0.63, and the second rests on 3 studies; neither is exported.")},
+    {"id": "design-decreases-vmt", "cause": DESIGN, "mechanism": DESIGN_VMT,
+     "measure": VMT, "sign": "decrease", "tier": "verified",
+     "source": src(DESIGN_VMT, "The sign is agreed for intersection density.",
+                   "studies, none controlling for self-selection, is −0.12. [verified]", DESIGN_SIGN_ONLY)},
+    {"id": "design-decreases-vmt-ewing-cervero-2010", "cause": DESIGN, "mechanism": DESIGN_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.12, f"{DESIGN_UNIT}; weighted average of 6 studies, none controlling for "
+                                    "self-selection (Ewing and Cervero 2010, Table 3)"),
+     "tier": "verified",
+     "source": src(DESIGN_VMT, "studies, none controlling for self-selection, is −0.12. [verified]",
+                   note="Intersection density, not the four-way share. The corpus holds neither this nor the "
+                        "meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017.")},
+    {"id": "design-decreases-vmt-stevens-2017", "cause": DESIGN, "mechanism": DESIGN_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.14, f"{DESIGN_UNIT}; meta-regression controlling for self-selection and "
+                                    "publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, "
+                                    "Table 1, column D)"),
+     "tier": "verified",
+     "source": src(DESIGN_VMT, "gives −0.14. [verified]",
+                   note="Read through Ewing and Cervero's reprint, not Stevens's own tables. The corpus holds "
+                        "neither this nor the 2010 average as governing; see "
+                        "design-decreases-vmt-ewing-cervero-2010.")},
+    {"id": "design-increases-walking", "cause": DESIGN, "mechanism": DESIGN_WALK,
+     "measure": WALKING, "sign": "increase",
+     "magnitude": elasticity(0.39, "elasticity of walking with respect to intersection/street density, walking "
+                                   "being walk trip counts in some studies and the probability or share of "
+                                   "walking in others, pooled; weighted average of 7 studies, 2 controlling for "
+                                   "self-selection (Ewing and Cervero 2010, Table 4)"),
+     "tier": "verified",
+     "source": src(DESIGN_WALK, "intersection/street density is 0.39 over 7 studies, 2 controlling for",
+                   "largest of any variable in their Table 4. [verified]",
+                   "The one walking estimate the corpus holds. It is not an elasticity of walk trips alone. "
+                   "The four-way share has the opposite sign, −0.06 over 5 studies, and is not exported.")},
     {"id": "land-use-mix-vmt-sign-disputed", "cause": DIVERSITY, "mechanism": "pathway/land-use-mix-reduces-vmt.yml",
      "measure": VMT, "sign": "mixed", "tier": "verified",
      "source": src("pathway/land-use-mix-reduces-vmt.yml",
@@ -289,6 +329,12 @@ ESTIMATES = {
         ["effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml"],
     "density-decreases-vmt-stevens-2017":
         ["effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml"],
+    "design-decreases-vmt-ewing-cervero-2010":
+        ["effect-estimate/design-reduces-vmt-ec2010-intersection-street-density.yml"],
+    "design-decreases-vmt-stevens-2017":
+        ["effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml"],
+    "design-increases-walking":
+        ["effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml"],
     "destination-accessibility-decreases-vmt":
         ["effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml",
          "effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml"],

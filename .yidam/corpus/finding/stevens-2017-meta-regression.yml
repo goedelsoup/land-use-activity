@@ -7,7 +7,8 @@ description: |
   strategy". [verified] Source: [the abstract of Stevens 2017](../../catalog/repec-2017-stevens-compact-development-abstract.md).
   The figures come from Table 1 of Ewing and Cervero's reply, not from Stevens's own text.
   Controlling for both biases, the elasticity is −0.22 for density, −0.20 for job access by
-  auto, −0.63 for distance to downtown and +0.11 for land-use mix. [verified] Source:
+  auto, −0.63 for distance to downtown, −0.14 for intersection/street density and +0.11 for
+  land-use mix. [verified] Source:
   [Ewing and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1, column D. The sample is 37 studies, 10 of which
   control for self-selection. [verified] Source: the same reply.
   It contests a large effect, not a sign. On density it finds more than the 2010 average,
@@ -32,6 +33,10 @@ links:
     claim_tag: verified
     source: ewing-cervero-2017-answer-is-yes
   - target: ../pathway/destination-accessibility-reduces-vmt.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2017-answer-is-yes
+  - target: ../pathway/design-reduces-vmt.yml
     relationship: supports
     claim_tag: verified
     source: ewing-cervero-2017-answer-is-yes

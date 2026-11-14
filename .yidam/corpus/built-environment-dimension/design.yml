@@ -6,7 +6,24 @@ description: |
   [Ewing and Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Tables 3–4.
   Of all the Ds, design has the strongest association with walking: an elasticity of 0.39 for
   intersection density, across 7 studies. [verified] It is second only to destination
-  accessibility for VMT, at −0.12. [verified] Source: Tables 3–4.
+  accessibility for VMT, at −0.12. [verified] Source: Tables 3–4. Those effects are the
+  pathways [design reduces VMT](../pathway/design-reduces-vmt.yml) and [design increases
+  walking](../pathway/design-increases-walking.yml).
+  What counts as an intersection. Ewing and Cervero name design's measures as "average block
+  size, proportion of four-way intersections, and number of intersections per square mile" and
+  say no more. [verified] Source: [Ewing and
+  Cervero 2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md),
+  PDF p. 4. Clifton et al. count intersections per acre from the TIGER 2009 Lines file, within
+  a straight-line 0.8 km (0.5 mile) buffer of each site. [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 5 and §3.4. Neither
+  says how many legs make an intersection, or whether a dead end, a bend between two segments
+  or a street's end at the edge of the data is one. [verified] So the elasticities are averages
+  over studies that may each have counted differently, and the corpus has no definition to
+  give. [inference] Whether a count of junctions of three or more legs matches what the studies
+  behind the averages counted is [open].
+  The four-way share is a different measure with a different result: it lowers VMT like
+  intersection density, −0.12 over 3 studies, but its elasticity of walking is −0.06, against
+  0.39. [verified] Source: Tables 3–4.
 properties:
   d_family: design
   operationalization: |
@@ -18,7 +35,13 @@ links:
     relationship: estimated-in
     claim_tag: verified
     source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../finding/ewing-cervero-2010-walking-elasticities.yml
+    relationship: estimated-in
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
   - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
     relationship: cites
   - target: ../built-environment-dimension.ont.yml
     relationship: instance-of

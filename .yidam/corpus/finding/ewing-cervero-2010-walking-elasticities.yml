@@ -1,0 +1,40 @@
+class: finding
+label: Ewing and Cervero 2010 — walking is most elastic to intersection density, at 0.39 over 7 studies
+description: |
+  The same meta-analysis as [the VMT elasticities](ewing-cervero-2010-vmt-elasticities.yml)
+  averages elasticities of walking wherever at least three studies were available. [verified]
+  Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 4.
+  Intersection/street density has the largest, 0.39 over 7 studies, 2 of which control for
+  self-selection. Distance to a store is 0.25, jobs–housing balance 0.19, land-use mix 0.15 and
+  household/population density 0.07. The share of four-way intersections is −0.06 over 5
+  studies. [verified] Source: Table 4.
+  The authors read it as "mode share and likelihood of walk trips are most strongly associated
+  with the design and diversity dimensions", and "intersection density more strongly sways the
+  decision to walk than does street connectivity". [verified] Source: PDF pp. 12–13.
+  The two design measures disagree in sign, so the finding supports a street network with many
+  intersections, not one with many four-way intersections. [inference]
+  Table 4 pools walk trip counts with walk mode choice, so the finding quantifies
+  [walking](../activity-measure/walking.yml) in the pooled sense that node describes. [verified]
+properties:
+  measurement_method: meta-analysis
+  effect_value: 0.39
+  effect_unit: weighted average elasticity of walking with respect to intersection/street density (7 studies)
+  conditions: |
+    Weighted averages of published elasticities, mostly from US household travel surveys.
+    [inference] The walking outcome is a count of walk trips in some studies and a probability
+    or share of walking in others. [verified] Source: PDF p. 9.
+  standing: verified
+links:
+  - target: ../pathway/design-increases-walking.yml
+    relationship: supports
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../activity-measure/walking.yml
+    relationship: quantifies
+    claim_tag: verified
+    source: ewing-cervero-2010-travel-built-environment-meta-analysis
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

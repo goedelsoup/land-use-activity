@@ -1,0 +1,26 @@
+class: activity-measure
+label: Walking
+description: |
+  How much people walk for travel, as the built-environment literature pools it: the number of
+  walk trips in some studies, the probability of choosing to walk, or walking's mode share, in
+  others. [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), PDF p. 9,
+  where an elasticity of a count is "the percent change in the outcome variable" and of a choice
+  "the percent change in the probability of choosing that alternative (or the percent change in
+  that alternative's market share)". Table 4 averages both kinds together. [verified]
+  So an elasticity of walking is unit-free, but it is not an elasticity of one quantity: a 1%
+  rise in walk trips and a 1% rise in the share of trips walked are different things where the
+  total number of trips also changes. [inference]
+  Walk trips are part of [person trips](person-trips.yml), which count every mode, and none of
+  [vehicle trip ends](vehicle-trip-ends.yml). [inference]
+properties:
+  measure_family: trip-generation
+  unit: walk trips, or the probability or share of trips made on foot, as each source study states it
+links:
+  - target: person-trips.yml
+    relationship: related-to
+    claim_tag: inference
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../activity-measure.ont.yml
+    relationship: instance-of

@@ -1,0 +1,30 @@
+class: pathway
+label: A finer street network increases walking
+description: |
+  More intersections per area give shorter, more direct walking routes, so more trips are
+  made on foot. [inference]
+  Ewing and Cervero's weighted average elasticity of walking with respect to
+  intersection/street density is 0.39 over 7 studies, 2 controlling for self-selection, the
+  largest of any variable in their Table 4. [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) Table 4.
+  No second meta-analysis the corpus holds gives a figure; Stevens's covers VMT only.
+  [verified] Source: [Stevens 2017](../finding/stevens-2017-meta-regression.yml).
+  The share of four-way intersections has the opposite sign, −0.06 over 5 studies. [verified]
+  Same source. So the pathway is carried by intersection density, not by grid-like
+  connectivity, and the authors say so. [inference]
+  The measure is [walking](../activity-measure/walking.yml) as Table 4 pools it, walk trip
+  counts and walk mode choice together. [verified]
+properties:
+  mechanism: |
+    Short blocks and frequent junctions shorten network distance on foot and offer more route
+    choices, so destinations within walking distance are reached by walking. [inference]
+  standing: verified
+links:
+  - target: ../built-environment-dimension/design.yml
+    relationship: originates-in
+  - target: ../activity-measure/walking.yml
+    relationship: shifts
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of
