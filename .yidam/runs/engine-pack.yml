@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 2e10f0ed16bf93c7528bf53f2600efcdf1b8f8c9ea13915f782022814f5abe90
+input_state: 58fd03a2fb7f42677122f795cd1c16f5077c98921d144a94c0ea4edbaef93939
 input:
-  commit: f4f05c166a0634ce2c498c65bf36d394911637d1
+  commit: 3a58d626e2d09e0172118f5bc2e079462921fc47
   manifest_sha256: 1f4495329b777911d7b4c0b711cf48cf5a2e52af5e45e1c7747ade9d78b0365f
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -38,7 +38,7 @@ input:
   - .yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 58d9b20a891189db7f70c11e6e4e938fb377284c97e52019ab3bc78553336f52
+    sha256: 1572b697cbb6499c907550455d4f111a1ecae2ec2ac093b5aa737cbd5f751947
   - path: .yidam/corpus/activity-measure/vehicle-miles-traveled.yml
     sha256: 19666f9da7c961f69ca293bbaaeb381f32e7054ddbda82802a1eeafa41109040
   - path: .yidam/corpus/activity-measure/vehicle-trip-ends.yml
@@ -1487,6 +1487,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: ab66ef7927ee0ac58c90d59e34ab7b999b272a4f81ab2da593a75cae880839f7
+  sha256: 886e2f1134cbc0071d44efd17c89731b79c75f8fb396ad0598cc5d7021eb8edd
 - path: .yidam/computed/engine-pack.json
-  sha256: 2a3b49f3c0aa7116e778ebdef31b6b715f9f30ca82b3e0b9f4393d7e676e1992
+  sha256: b1b0f10f81028b1a7e8be001b4b057fc35c8cffff6a7916f2de4d01bae05e144
