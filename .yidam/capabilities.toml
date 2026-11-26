@@ -92,15 +92,22 @@ reads  = [".yidam/capabilities/engine-pack.py", ".yidam/corpus/parameter/**", ".
           ".yidam/corpus/pathway/land-use-mix-reduces-vmt.yml",
           ".yidam/corpus/pathway/mixed-uses-internalize-trips.yml",
           ".yidam/corpus/pathway/urban-context-reduces-vehicle-trip-generation.yml",
+          ".yidam/corpus/pathway/design-reduces-vmt.yml",
+          ".yidam/corpus/pathway/design-increases-walking.yml",
           ".yidam/corpus/built-environment-dimension/density.yml",
           ".yidam/corpus/built-environment-dimension/destination-accessibility.yml",
           ".yidam/corpus/built-environment-dimension/diversity.yml",
           ".yidam/corpus/built-environment-dimension/distance-to-transit.yml",
+          ".yidam/corpus/built-environment-dimension/design.yml",
           ".yidam/corpus/activity-measure/vehicle-miles-traveled.yml",
           ".yidam/corpus/activity-measure/vehicle-trip-ends.yml",
+          ".yidam/corpus/activity-measure/walking.yml",
           ".yidam/corpus/effect-estimate/density-reduces-vmt-ec2010-household-population-density.yml",
           ".yidam/corpus/effect-estimate/density-reduces-vmt-ec2017-household-population-density.yml",
           ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml",
-          ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml"]
+          ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml",
+          ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2010-intersection-street-density.yml",
+          ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml",
+          ".yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml"]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

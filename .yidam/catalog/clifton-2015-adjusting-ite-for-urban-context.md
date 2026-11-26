@@ -93,6 +93,24 @@ Generation Handbook for urban context", *Journal of Transport and Land Use* 8(1)
   - G, the 1-to-5 retail and service index, averaged over the buffer: average 2.1, range 1.0 to 4.2.
   - H, a rail station within the buffer: 45%, No to Yes.
   - I, intersections per acre: average 0.22, range 0.01 to 0.56.
+
+  Read again on 2026-11-13, from the hashed PDF. Table 5's data source for intersection density
+  is the "Lines file (TIGER 2009)". The buffer is "a buffer area of 0.8-kilometer (0.5-mile)
+  radius (Euclidean distance) from each establishment" (§3.4, p. 14), and "our analysis is
+  limited to the range of characteristics of the observations in our sample, and thus the
+  subsequent findings may not be valid for locations with values exceeding those in Table 5."
+  The paper calls most of the measures "straightforward calculations from archived spatial
+  data". It does not say what counts as an intersection: how many legs, or whether a dead end
+  or a street's end is one.
+- **Table 10, the 34 verification sites** (p. 23): intersection density averages 0.37, range
+  0.09 to 0.64. That range runs above Table 5's 0.56.
+- **The land uses and where the models are meant to apply** (pp. 10–11 and 25). The land uses
+  are "(a) high-turnover (sit-down) restaurants (LU 932), (b) convenience markets (open
+  24-hours) without gas stations (LU 851) and (c) drinking places (LU 925)", chosen "because they
+  can be found in all area types". The discussion says: "Although this work is limited to only a
+  few land-use types, the approach outlined here can be further verified or validated in other
+  communities around the country and the approach expanded to include additional land-use
+  types." It estimates no model for any other land use or hour.
 - **Table 7, study against ITE rates.** The study's mean rates are 20.8, 4.9 and 12.3 for
   convenience markets (LU 851, N = 26), drinking places (LU 925, N = 13) and high-turnover
   restaurants (LU 932, N = 39). ITE's are 52.4, 11.3 and 11.2, so the differences are −31.6,

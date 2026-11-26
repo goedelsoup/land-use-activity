@@ -35,6 +35,14 @@ Rows read:
   "1000 S.F.": daily 37.01; pass-by 24%; AM in/out 62/38, rate 0.84; PM in/out 48/52, rate
   "3.4".
 
+Read again 2026-11-11, from a copy fetched again whose hash matches the artifact, for the
+industrial rows. Columns: daily rate, pass-by, AM in/out and rate, PM in/out and rate, all
+per "1000 S.F.":
+- **110, General Light Industrial.** 4.87; 10%; 88/12, 0.74; 14/86, 0.65.
+- **140, Manufacturing.** 4.75; 10%; 76/24, 0.68; 31/69, 0.74.
+- **150, Warehouse.** 1.71; 10%; 77/23, 0.17; 28/72, 0.18.
+The table has no row for 130.
+
 Read again 2026-10-20 for the institutional rows, rates per student (daily; AM peak hour with
 in/out split; PM peak hour with in/out split), pass-by 0%:
 - **520, Elementary School.** 2.27; 0.74, 54/46; 0.16, 46/54.

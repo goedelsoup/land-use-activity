@@ -23,6 +23,24 @@ description: |
   for single-storey establishments, rather than measured. [verified] Same source, p. 11.
   The unit below stays in the paper's words, since the paper never writes a rate per gross
   floor area.
+  Where the models apply. Each adjusts one thing: ITE's weekday p.m. peak-hour (5 to 6 p.m.)
+  vehicle trip rate at a convenience market without gas (LU 851), a drinking place (LU 925) or
+  a high-turnover sit-down restaurant (LU 932). [verified] Source: [Clifton et al.
+  2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), pp. 10–11. The paper
+  proposes extending the approach to other land uses and estimates no model for any.
+  [verified] Same source, p. 25. Its land-use dummies are its largest terms, and there is no
+  dummy for any other use, so a model has no adjustment to give at a use outside the three, or
+  at another hour or a daily rate. [inference] Each model is limited to Table 5's range of its
+  measure; for Model I that is 0.01 to 0.56 intersections an acre. [verified] The 34
+  verification sites ran from 0.09 to 0.64 (Table 10), a little past that range. [verified]
+  Same source, p. 23.
+  So the corpus holds the models to be applied, within those limits and nowhere else.
+  [inference] Each model's β0 to β3 are what is applied. The standardized coefficients rank
+  the nine measures against each other and adjust nothing. [verified] Source: Table 9.
+  Model I and the design dimension's elasticities are not two estimates of one effect. Model
+  I adjusts a vehicle trip rate at three uses in one peak hour. The elasticities are of a
+  household's VMT, or of its walking, against its surroundings. [inference] See
+  [design](../built-environment-dimension/design.yml).
 properties:
   model_family: fitted-equation
   formulation: |
@@ -50,5 +68,8 @@ links:
     source: clifton-2015-adjusting-ite-for-urban-context
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
     relationship: cites
+  - target: ../built-environment-dimension/design.yml
+    relationship: related-to
+    claim_tag: inference
   - target: ../model.ont.yml
     relationship: instance-of

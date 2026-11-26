@@ -1,13 +1,13 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: f3e8e5bb120d417aea9dfd4925572cb4f6255847
+input_commit: f4f05c166a0634ce2c498c65bf36d394911637d1
 exported:
-  models: 8
-  parameter_sets: 28
-  parameters: 645
+  models: 9
+  parameter_sets: 29
+  parameters: 648
   scenarios: 5
   fixtures: 6
-  effects: 8
+  effects: 12
 omitted:
   models: 0
   parameters: 45
@@ -28,6 +28,8 @@ models:
     sets: [table-5-1, table-4-3]
   - model: model/nts-2025-weekday-start-time-distribution.yml
     sets: [dft-nts-2025, fhwa-nhts-2022]
+  - model: model/qrfm-1996-commercial-vehicle-trip-generation.yml
+    sets: [fhwa-1996]
 omitted_models: []
 omitted_parameters:
   - node: parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml

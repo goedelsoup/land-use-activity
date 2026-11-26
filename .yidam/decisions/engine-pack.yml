@@ -309,6 +309,70 @@ decision: |
     sheet's 4–10k column stays out, since no 945 rate of that size is held. ITE's pass-by
     rates for 945, like 820's, are prose in the rate nodes and go out as no parameter: they
     are grouped by fueling positions, and which group fits the rate's sites is open.
+  - From city-engine's list at 5a50200c (against pack f3e8e5b), what changed in the corpus
+    and what the pack does with it:
+    - 130's shape: the industrial park node now tests warehousing (150) as well. A floor-area
+      mix with 46 to 48% warehousing reaches 130's day, but it misses 130's peak hours in
+      both directions: mixed ITE peak rates are 1.3 to 1.4 times 130's, and the mixed shape
+      gives 0.73 to 0.92 of them. 130 still has no shape, and no mix goes out. 150's hourly
+      shares are catalogued but held as no parameter, since the corpus holds 150 only as a
+      test of 130 and no game land use reads it;
+    - a generic city's time-of-day model: unchanged. The corpus holds ITE's shares as
+      driveway vehicle trips by land use and NTS's as English residents' person-trip start
+      times by purpose. It names neither as a generic city's weekday, and that remains the
+      engine's choice;
+    - the NCHRP 684 cap's order: the model now says the report sets none, and that the
+      authors' NCHRP 8-51 tool caps the line with the largest excess first, at total less one
+      trip, re-ranking for five passes, with two cells that read as slips. This is prose in
+      the formulation; nothing typed changes;
+    - housing trucks: unchanged. The QRFM rate stays a finding at standing inference. Whether
+      the pack should carry it under a model of its own is still for the maintainer, and
+      this phase does not decide it;
+    - Clifton's area unit: unchanged, deliberately. The model's area is gross floor area at
+      [inference], and its parameter nodes keep the paper's "vehicles per 1000 sq. ft. area"
+      because the paper never writes a rate per gross floor area. Rewriting the unit would
+      put the inference into the quoted unit.
+  - Housing trucks, settled by the maintainer: the pack carries the QRFM rate under a model
+    of its own, qrfm-1996-commercial-vehicle-trip-generation. Its set is Table 4.1's household
+    row: household_four_tire_daily 0.251, household_single_unit_daily 0.099 and
+    household_combination_daily 0.038, in destinations as the source gives them, each
+    verified. The formulation doubles them to trip ends, since the report puts origins equal
+    to destinations, and names single unit plus combination, 0.274 trip ends, as the heavy
+    rate. That is at inference. It is still no share of ITE's 215, 220 or 221 rates, for the
+    reason given above. The schema has no per-household unit, so "per household" maps to
+    1/dwelling. This is a reading, not a conversion: a household occupies one dwelling, and the
+    model says that applying the rate to vacant dwellings overstates by the vacancy rate. It
+    is the one place the pack maps a unit on an inference. Clifton's area unit was not mapped
+    on its inference; the maintainer's call is what differs here. The employment rows of
+    Table 4.1 are per employee, which the schema does not carry, and stay in the catalog.
+  - From city-engine's prompt on design's effects and Model I (against pack f966ab04), what
+    changed in the corpus and what the pack does with it:
+    - design's effects: design now has two pathways, design-reduces-vmt and
+      design-increases-walking, and walking is an activity measure. Walking is held as Ewing
+      and Cervero pool it, walk trip counts in some studies and the probability or share of
+      walking in others. Four effects go out by the elasticity rule above.
+      design-decreases-vmt goes out by sign only. design-decreases-vmt-ewing-cervero-2010 is
+      −0.12, the 2010 weighted average of 6 studies, none controlling for self-selection.
+      design-decreases-vmt-stevens-2017 is −0.14, the 2017 column D. The two are close, but they
+      are two estimates and the pathway holds neither as governing, so they split as density's
+      do. design-increases-walking is 0.39 over 7 studies, 2 controlling for self-selection,
+      with measure activity-measure/walking.yml; it is the only walking estimate the corpus
+      holds, so it is not a choice between estimates. Its basis says the outcome is pooled. The
+      four-way share is not exported: its VMT estimates are −0.12 and −0.06, its walking
+      estimate is −0.06, and the engine counts intersections, not their legs' share;
+    - Model I: the model node now says the models are for applying to ITE's weekday 5 to 6 p.m.
+      vehicle trip rate at LU 851, 925 and 932, within Table 5's range of each measure, and to
+      nothing else, since there is no dummy for another use. β0 to β3 are what is applied.
+      They stay out on the area unit, as decided above; that is unchanged and is still for the
+      maintainer and city-engine. beta_std_intersection_density still goes out. It is a
+      verified dimensionless parameter, and the model node now says it ranks the measures and
+      adjusts nothing. The model and design's elasticities are not two estimates of one effect;
+    - what counts as an intersection: the design node now says that neither Ewing and Cervero
+      nor Clifton et al. state it. Clifton et al. count from the TIGER 2009 Lines file in a
+      straight-line half-mile buffer. Whether a count of three or more legs matches the studies
+      is [open] in the node, so nothing typed goes out. The engine's intersection-legs stays its
+      own choice.
+    At input commit f4f05c1 the pack exports 9 models and 12 effects.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source

@@ -1,0 +1,50 @@
+class: model
+label: QRFM 1996 — commercial vehicle trip generation per household, by vehicle class, a regional default
+description: |
+  FHWA's *Quick Response Freight Manual* builds regional commercial vehicle trip tables. It
+  multiplies the households and employees of each traffic analysis zone by default trip rates
+  "per Unit per Day" for three classes: four-tire commercial vehicles, single unit trucks of
+  six or more tires, and combinations. The rates are destinations, "which, on an average day,
+  are equal to trip origins". [verified] Source:
+  [QRFM](../../catalog/fhwa-1996-quick-response-freight-manual.md), Table 4.1 and pp. 4-1 to
+  4-4.
+  This node holds only the household row of Table 4.1: 0.251 four-tire, 0.099 single unit and
+  0.038 combination destinations per household per day. [verified] Same source, p. 4-4. The
+  employment rows are per employee, a unit the pack does not carry, and no corpus land use is
+  counted in employees; they stay in the catalog entry. [inference]
+  The rates come from a 1992 Phoenix truck model. They were raised for under-reporting and
+  for trips with one end outside the region, combinations most, by factors the report does
+  not give. [verified] Same source, p. 4-4. They are zone rates: a vehicle stopping in a zone
+  is counted against the zone's households and jobs, not counted at a dwelling's driveway.
+  [inference] The [QRFM household finding](../finding/qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml)
+  sets out the limits. It also explains why the corpus holds no share of ITE's housing
+  rates made from these rates. [verified]
+  **What the rate is applied to.** The QRFM counts households, and a household occupies one
+  dwelling. A dwelling with no household generates no household trip in this table, so a rate
+  applied to every dwelling, vacant ones included, overstates by the vacancy rate.
+  [inference] Applying it per occupied dwelling avoids that. [inference]
+  **Heavy vehicles.** The single unit and combination classes together are 0.137
+  destinations, about 0.27 trip ends, per household per day. [inference] This is arithmetic on
+  the table and the report's statement that origins equal destinations. ITE counts "Heavy Duty
+  Trucks and Buses" and names no class line, so whether a six-tire delivery van counts as one
+  of ITE's trucks is [open]; see [truck trip ends](../activity-measure/truck-trip-ends.yml).
+  The four-tire class is delivery and service vehicles below the truck classes. It is held
+  here because it is the table's, and no ITE truck count is known to include it. [inference]
+properties:
+  model_family: rate-table
+  formulation: |
+    D_c(z) = r_c × H(z), for each class c in {four-tire, single unit, combination}, with H(z)
+    the households in zone or site z and r_c the household rate of Table 4.1, in commercial
+    vehicle trip destinations per household per day. [verified]
+    O_c(z) = D_c(z) on an average day, so trip ends TE_c(z) = 2 × r_c × H(z). [inference]
+    Heavy trip ends are TE_single unit + TE_combination, 2 × 0.137 = 0.274 per household per
+    day. [inference]
+links:
+  - target: ../activity-measure/truck-trip-ends.yml
+    relationship: predicts
+  - target: ../finding/qrfm-1996-heavy-commercial-vehicle-trips-per-household.yml
+    relationship: related-to
+  - target: ../../catalog/fhwa-1996-quick-response-freight-manual.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
