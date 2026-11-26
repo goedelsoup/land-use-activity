@@ -45,7 +45,9 @@ decision: |
   .yidam/computed/engine-pack.json (corpus "land-use-activity", corpus_commit the input
   commit, produced_by kind "capability") and .yidam/computed/engine-pack-omissions.yml,
   which lists every parameter node and model left out, with the reason. It uses only the
-  Python standard library, and its output depends only on the input tree.
+  Python standard library. Its output depends on the input tree, plus the input commit,
+  which it writes as engine-pack.json's corpus_commit and nowhere else. The omissions file
+  no longer records the commit: the receipt in .yidam/runs/engine-pack.yml does.
   Generated part:
   - A parameter is exported when its standing is verified or inference, its unit maps
     exactly, its distribution is one the schema carries (point, normal, uniform, or swept
@@ -382,7 +384,25 @@ decision: |
 rationale: |
   The corpus publishes its own pack. As in traffic-design, the pack is a computed view of
   the corpus at one commit, held to the corpus by its spans. It is not a second record of
-  the numbers. Engine output is never evidence here: a fixture the engine passes or fails
+  the numbers.
+  The pack keeps its commit stamp, and `yidam doctor` warns about it. Since cli/v0.27.0,
+  doctor's run-output-stamps-input-commit check warns on any committed output that holds
+  its receipt's input commit: such an output is new bytes at every run, so a re-run can
+  never reproduce its receipt. The prelude says not to write $YIDAM_INPUT_COMMIT into an
+  output. The pack has to anyway. city-engine's schema/engine-pack.schema.json requires
+  corpus_commit, a full 40-hex commit described as "the corpus commit every span was read
+  at", and city-engine's crates/pack/tests/load.rs requires each pin's pack_commit in
+  corpora.toml to equal it. Removing the stamp would break that contract, and the check
+  cannot be declined: `[doctor.declined]` takes only offer ids, and this check is not an
+  offer. So the warning stays on engine-pack.json alone. The omissions file was stamped
+  too, and nothing read its input_commit, so that stamp is gone.
+  Stamping the last commit that touched the step's reads was considered and not taken. It
+  meets the schema, and it would let a later re-run reproduce. But this corpus runs compute
+  straight after the implement: commit that changed the script, so the two commits are
+  usually the same one, and doctor would warn all the same. It would also make corpus_commit
+  mean something city-engine's schema does not say. [inference] The fix belongs upstream:
+  either yidam lets a manifest declare an output whose commit stamp a consumer's schema
+  requires, or city-engine's pack takes the commit from the receipt. Both are [open]. Engine output is never evidence here: a fixture the engine passes or fails
   says something about the engine, not about land use.
   Generated where typed, curated where prose. Parameters are typed nodes, so the script
   reads them. Fixtures and effects are claims in model and pathway prose, so each curated
