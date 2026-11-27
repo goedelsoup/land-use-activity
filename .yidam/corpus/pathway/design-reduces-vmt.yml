@@ -15,6 +15,10 @@ description: |
   controlling for self-selection) and −0.06. [verified] Same sources. So the corrected
   figure halves for that measure, where for intersection density it grows slightly.
   [inference]
+  Each four-way figure is an estimate of its own, [Ewing and Cervero's
+  2010](../effect-estimate/design-reduces-vmt-ec2010-four-way-intersection-share.yml) and
+  [Stevens's](../effect-estimate/design-reduces-vmt-ec2017-four-way-intersection-share.yml),
+  and the corpus holds neither as governing. [inference]
   Both figures are elasticities of household or individual VMT against the household's own
   surroundings, as for the other Ds. [verified] Source: [the
   finding](../finding/ewing-cervero-2010-vmt-elasticities.yml). What counts as an intersection

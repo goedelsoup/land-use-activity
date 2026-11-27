@@ -1,0 +1,29 @@
+class: effect-estimate
+label: "A finer street network reduces vehicle miles traveled: -0.12 against the four-way share, weighted average, 3 studies (1 controlling for self-selection)"
+description: |
+  An estimate of the [a finer street network reduces vehicle miles traveled
+  pathway](../pathway/design-reduces-vmt.yml): -0.12, elasticity of VMT with respect to the
+  percentage of intersections that are four-way, for weighted average, 3 studies (1 controlling
+  for self-selection). [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 3,
+  row "% 4-way intersections". It is reported in [the
+  finding](../finding/ewing-cervero-2010-vmt-elasticities.yml).
+  The measure is the second of design's three, not intersection density, whose own −0.12 over
+  6 studies is [another estimate](design-reduces-vmt-ec2010-intersection-street-density.yml).
+  [verified] Neither source says how many legs make an intersection, so what the denominator of
+  the share counts is not stated. [verified] Source: [design](../built-environment-dimension/design.yml).
+properties:
+  sign: negative
+  magnitude: -0.12
+  unit: "elasticity of VMT with respect to the percentage of intersections that are four-way"
+  segment: "weighted average, 3 studies (1 controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/design-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-vmt-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

@@ -1,0 +1,29 @@
+class: effect-estimate
+label: "A finer street network reduces vehicle miles traveled: -0.06 against the four-way share, meta-regression controlling for self-selection and publication bias"
+description: |
+  An estimate of the [a finer street network reduces vehicle miles traveled
+  pathway](../pathway/design-reduces-vmt.yml): -0.06, elasticity of VMT with respect to the
+  percentage of intersections that are four-way, for meta-regression controlling for
+  self-selection and publication bias. [verified] Source: [Ewing and Cervero
+  2017](../../catalog/ewing-cervero-2017-answer-is-yes.md), Table 1, column D, row "% 4-way
+  intersections". It is reported in [the finding](../finding/stevens-2017-meta-regression.yml).
+  Column C, controlling for self-selection alone, gives no figure for this measure, and column
+  B, the weighted average over Stevens's sample, is also −0.06. [verified]
+  Against the 2010 weighted average of −0.12 over 3 studies ([that
+  estimate](design-reduces-vmt-ec2010-four-way-intersection-share.yml)) the corrected figure
+  halves; the corpus holds neither as governing. [inference]
+properties:
+  sign: negative
+  magnitude: -0.06
+  unit: "elasticity of VMT with respect to the percentage of intersections that are four-way"
+  segment: "meta-regression controlling for self-selection and publication bias"
+  standing: verified
+links:
+  - target: ../pathway/design-reduces-vmt.yml
+    relationship: estimate-of
+  - target: ../finding/stevens-2017-meta-regression.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of
