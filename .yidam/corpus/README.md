@@ -44,7 +44,7 @@ Sorted by: kind, then alphabetically.
 | [who-owns-activity-scheduling.yml](activity-type/who-owns-activity-scheduling.yml) | activity-type | ? Who owns activity scheduling — when a person does an activity, as against when a place hosts it | 5 | 1v / 3i / 2o | 0v / 0i / 2o | 34 |
 | [work.yml](activity-type/work.yml) | activity-type | Work | 4 | 3v / 3i / 0o | 1v / 0i / 0o | 29 |
 | [density.yml](built-environment-dimension/density.yml) | built-environment-dimension | Density | 3 | 1v / 2i / 1o | 1v / 0i / 0o | 25 |
-| [design.yml](built-environment-dimension/design.yml) | built-environment-dimension | Design (street-network connectivity) | 5 | 7v / 1i / 1o | 2v / 0i / 0o | 47 |
+| [design.yml](built-environment-dimension/design.yml) | built-environment-dimension | Design (street-network connectivity) | 6 | 10v / 2i / 2o | 2v / 0i / 0o | 60 |
 | [destination-accessibility.yml](built-environment-dimension/destination-accessibility.yml) | built-environment-dimension | Destination accessibility | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 25 |
 | [distance-to-transit.yml](built-environment-dimension/distance-to-transit.yml) | built-environment-dimension | Distance to transit | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 24 |
 | [diversity.yml](built-environment-dimension/diversity.yml) | built-environment-dimension | Diversity (land-use mix) | 3 | 2v / 3i / 0o | 1v / 0i / 0o | 26 |
@@ -131,11 +131,11 @@ Sorted by: kind, then alphabetically.
 | [clifton-2015-urban-context-adjustment.yml](model/clifton-2015-urban-context-adjustment.yml) | model | Clifton et al. 2015 — single-measure built-environment adjustment of ITE vehicle trip rates | 6 | 13v / 8i / 0o | 2v / 1i / 0o | 77 |
 | [handy-2013-re-estimated-pm-adjustment.yml](model/handy-2013-re-estimated-pm-adjustment.yml) | model | Handy et al. 2013 follow-up — PM smart-growth adjustment re-estimated on 114 California and Portland sites | 7 | 6v / 3i / 1o | 3v / 1i / 0o | 53 |
 | [handy-2013-smart-growth-adjustment.yml](model/handy-2013-smart-growth-adjustment.yml) | model | Handy et al. 2013 — two-stage smart-growth adjustment of ITE vehicle trip rates | 6 | 9v / 1i / 0o | 3v / 0i / 0o | 55 |
-| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 13 | 17v / 21i / 2o | — | 146 |
+| [ite-2022-weekday-vehicle-time-of-day.yml](model/ite-2022-weekday-vehicle-time-of-day.yml) | model | ITE 11th edition — weekday vehicle trips at a site's driveways by clock hour, by land use (General Urban/Suburban) | 13 | 19v / 23i / 3o | — | 162 |
 | [ite-average-rate-method.yml](model/ite-average-rate-method.yml) | model | ITE average-rate method — trip ends = average rate × units of intensity | 57 | 8v / 10i / 2o | — | 162 |
 | [nchrp-684-internal-capture-estimator.yml](model/nchrp-684-internal-capture-estimator.yml) | model | NCHRP 684 (2011) — internal trip capture estimator for mixed-use developments | 12 | 35v / 13i / 1o | 5v / 0i / 0o | 168 |
 | [nchrp-758-person-trip-conversion-adjustment.yml](model/nchrp-758-person-trip-conversion-adjustment.yml) | model | NCHRP 758 (2013) — infill adjustment of ITE vehicle trips through person trips | 8 | 18v / 12i / 2o | 5v / 0i / 0o | 117 |
-| [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 15v / 12i / 2o | — | 82 |
+| [nts-2025-weekday-start-time-distribution.yml](model/nts-2025-weekday-start-time-distribution.yml) | model | NTS 2025 — weekday trip start-time distribution by purpose, with day-of-week factors (England) | 5 | 15v / 13i / 3o | — | 85 |
 | [qrfm-1996-commercial-vehicle-trip-generation.yml](model/qrfm-1996-commercial-vehicle-trip-generation.yml) | model | QRFM 1996 — commercial vehicle trip generation per household, by vehicle class, a regional default | 4 | 5v / 8i / 1o | — | 50 |
 | [clifton-2015-urban-context-adjustment-beta-std-activity-density.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-activity-density.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_activity_density | 4 | 2v / 0i / 0o | — | 26 |
 | [clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml](parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml) | parameter | Clifton 2015 urban-context adjustment beta_std_bike_facilities | 4 | 2v / 0i / 0o | — | 27 |
