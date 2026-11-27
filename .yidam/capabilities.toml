@@ -108,6 +108,9 @@ reads  = [".yidam/capabilities/engine-pack.py", ".yidam/corpus/parameter/**", ".
           ".yidam/corpus/effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml",
           ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2010-intersection-street-density.yml",
           ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml",
-          ".yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml"]
+          ".yidam/corpus/effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml",
+          ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2010-four-way-intersection-share.yml",
+          ".yidam/corpus/effect-estimate/design-reduces-vmt-ec2017-four-way-intersection-share.yml",
+          ".yidam/corpus/effect-estimate/design-increases-walking-ec2010-four-way-intersection-share.yml"]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
