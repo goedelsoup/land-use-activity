@@ -24,6 +24,17 @@ description: |
   The four-way share is a different measure with a different result: it lowers VMT like
   intersection density, −0.12 over 3 studies, but its elasticity of walking is −0.06, against
   0.39. [verified] Source: Tables 3–4.
+  **Average block size.** Ewing and Cervero name it as a design measure, but none of their
+  Tables 3–5 has a row for it, so the corpus holds no elasticity of VMT, walking or transit
+  use to block size. [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md) PDF p. 4
+  and Tables 3–5. Their 2017 table of VMT elasticities, Stevens's among them, has design rows
+  only for intersection or street density and the four-way share. [verified] Source: [Ewing
+  and Cervero 2017](../../catalog/ewing-cervero-2017-answer-is-yes.md) Table 1. No source held
+  here says whether a block's size is an area or a side's length, or whether it runs to street
+  centrelines, kerbs or lot lines. [verified] An elasticity to block size, and the measure it
+  would be on, are [open]. Reading one off intersection density, of which block size is
+  roughly a reciprocal, would rest on a geometry the studies do not state. [inference]
 properties:
   d_family: design
   operationalization: |
@@ -42,6 +53,8 @@ links:
   - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
     relationship: cites
   - target: ../../catalog/clifton-2015-adjusting-ite-for-urban-context.md
+    relationship: cites
+  - target: ../../catalog/ewing-cervero-2017-answer-is-yes.md
     relationship: cites
   - target: ../built-environment-dimension.ont.yml
     relationship: instance-of
