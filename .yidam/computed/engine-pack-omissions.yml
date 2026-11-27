@@ -7,7 +7,7 @@ exported:
   parameters: 648
   scenarios: 5
   fixtures: 6
-  effects: 12
+  effects: 15
 omitted:
   models: 0
   parameters: 45

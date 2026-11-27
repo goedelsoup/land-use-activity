@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "3a58d626e2d09e0172118f5bc2e079462921fc47",
+  "corpus_commit": "e018b52dcf04cec89be1fdc98bf7c98ac9bcd21f",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -8197,7 +8197,7 @@
       "source": {
         "node": "pathway/design-reduces-vmt.yml",
         "span": "studies, none controlling for self-selection, is −0.12. [verified]",
-        "note": "Intersection density, not the four-way share. The corpus holds neither this nor the meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017."
+        "note": "Intersection density, not the four-way share, whose effects are design-four-way-share-decreases-vmt-*. The corpus holds neither this nor the meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017."
       }
     },
     {
@@ -8236,7 +8236,65 @@
         "node": "pathway/design-increases-walking.yml",
         "span": "intersection/street density is 0.39 over 7 studies, 2 controlling for",
         "tier_span": "largest of any variable in their Table 4. [verified]",
-        "note": "The one walking estimate the corpus holds. It is not an elasticity of walk trips alone. The four-way share has the opposite sign, −0.06 over 5 studies, and is not exported."
+        "note": "The walking estimate against intersection density. It is not an elasticity of walk trips alone. The four-way share has the opposite sign, −0.06 over 5 studies; see design-four-way-share-decreases-walking."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-vmt-ewing-cervero-2010",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.12,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to the percentage of intersections that are four-way; weighted average of 3 studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 3)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "For the share of intersections that are four-way the two give −0.12 (3 studies, 1",
+        "tier_span": "controlling for self-selection) and −0.06. [verified]",
+        "note": "The four-way share, not intersection density. Neither source says how many legs make an intersection. The corpus holds neither this nor the meta-regression's −0.06 as governing; see design-four-way-share-decreases-vmt-stevens-2017."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-vmt-stevens-2017",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.06,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to the percentage of intersections that are four-way; meta-regression controlling for self-selection and publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "controlling for self-selection) and −0.06. [verified]",
+        "note": "Read through Ewing and Cervero's reprint, not Stevens's own tables. Against the 2010 average the corrected figure halves; the corpus holds neither as governing. See design-four-way-share-decreases-vmt-ewing-cervero-2010."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-walking",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-increases-walking.yml",
+      "measure": "activity-measure/walking.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.06,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of walking with respect to the percentage of intersections that are four-way, walking being walk trip counts in some studies and the probability or share of walking in others, pooled; weighted average of 5 studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 4)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-increases-walking.yml",
+        "span": "The share of four-way intersections has the opposite sign, −0.06 over 5 studies. [verified]",
+        "note": "The sign is the opposite of the pathway's: the pathway is carried by intersection density, and a larger four-way share goes with slightly less walking."
       }
     },
     {
