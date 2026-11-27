@@ -8,12 +8,12 @@ description: |
   2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. It is
   the adjustment for a drinking place, the base case, with the measure at zero. [verified]
   Table 9 writes no unit for the coefficient. The unit here is the adjustment's, the study's
-  vehicle trip rate less ITE's, both in vehicles per 1000 sq. ft. area (Table 7). [inference]
+  vehicle trip rate less ITE's, both in vehicle trip ends per 1,000 sq ft gross floor area. Table 7 writes "vehicles per 1000 sq. ft. area"; the vehicles are trip ends, since the adjustment is added to ITE's rate, and the area is gross floor area, as the model node reads it. [inference]
 properties:
   symbol: "beta_0"
   parameter_set: "Model C"
   value: -3.62
-  unit: "vehicles per 1000 sq. ft. area"
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area"
   distribution: point
   basis: fitted
   segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"
