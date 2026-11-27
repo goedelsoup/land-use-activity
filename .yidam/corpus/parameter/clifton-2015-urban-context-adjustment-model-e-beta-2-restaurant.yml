@@ -13,7 +13,7 @@ properties:
   symbol: "beta_2_restaurant"
   parameter_set: "Model E"
   value: 6.97
-  unit: "vehicles per 1000 sq. ft. area"
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area"
   distribution: point
   basis: fitted
   segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"

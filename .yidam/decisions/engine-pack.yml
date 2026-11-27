@@ -375,6 +375,33 @@ decision: |
       is [open] in the node, so nothing typed goes out. The engine's intersection-legs stays its
       own choice.
     At input commit f4f05c1 the pack exports 9 models and 12 effects.
+  - From city-engine's outstanding questions (against pack 3a58d62), what changed in the
+    corpus and what the pack does with it:
+    - the four-way share: the engine now measures each block's share of four-way
+      intersections, so the reason given above for not exporting it has lapsed. Its three
+      estimates are now effect-estimate nodes and go out by the elasticity rule:
+      design-four-way-share-decreases-vmt-ewing-cervero-2010 is −0.12 over 3 studies, 1
+      controlling for self-selection; design-four-way-share-decreases-vmt-stevens-2017 is
+      −0.06, the 2017 column D; design-four-way-share-decreases-walking is −0.06 over 5
+      studies, 1 controlling, with sign decrease, the opposite of the pathway's. Each basis
+      names the four-way share, so none reads as intersection density;
+    - Clifton's area unit, settled by the maintainer: the 36 parameter nodes now write
+      "vehicle trip ends per 1,000 sq ft gross floor area", and the model node gives the two
+      readings this rests on, trip ends because the adjustment is added to ITE's rate and
+      gross floor area as Table 7's area, each at [inference]. This supersedes the decision
+      above to keep the paper's words. β0 to β2 of Models A to I now go out on "1" and
+      "1/(1000 ft^2 GFA)". The 9 β3 slopes, per 1,000 sq ft per unit of their measure, stay out on
+      a unit the schema lacks;
+    - a generic city's time-of-day model: both model nodes now say the corpus holds neither
+      as a generic city's weekday, which question each answers, and that a whole city's shape
+      is [open]. Nothing typed changes, and the choice stays the engine's;
+    - block size: the design node now says no source held gives an elasticity to average
+      block size, nor whether it is an area or a length, or to what line. Nothing goes out.
+      The engine's block measures and its probe's elasticities against them are about the
+      engine and are not written in the corpus;
+    - electrical demand: declined as outside the domain, in
+      [electrical-demand](electrical-demand.yml). The pack carries none.
+    At input commit c7e0890 the pack exports 9 models and 15 effects.
   - The target unit of every fixture is "1". Each target is a ratio of adjusted to ITE
     vehicle trips, a count over a like count, and the node says so. The scenarios read
     units the nodes do not write in the same way: the SGF as "index", since the source

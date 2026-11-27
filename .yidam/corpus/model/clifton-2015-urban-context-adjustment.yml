@@ -21,8 +21,10 @@ description: |
   2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), pp. 13 and 20. So the
   area is gross floor area. [inference] Some of it was estimated from a building's footprint,
   for single-storey establishments, rather than measured. [verified] Same source, p. 11.
-  The unit below stays in the paper's words, since the paper never writes a rate per gross
-  floor area.
+  The vehicles are vehicle trip ends, since the adjustment is added to ITE's rate, which is
+  in vehicle trip ends. [inference] So the parameter nodes write the unit as vehicle trip ends
+  per 1,000 sq ft gross floor area, on these two readings, although the paper never writes a
+  rate per gross floor area. [inference] Until 2026-11-27 they kept the paper's words.
   Where the models apply. Each adjusts one thing: ITE's weekday p.m. peak-hour (5 to 6 p.m.)
   vehicle trip rate at a convenience market without gas (LU 851), a drinking place (LU 925) or
   a high-turnover sit-down restaurant (LU 932). [verified] Source: [Clifton et al.

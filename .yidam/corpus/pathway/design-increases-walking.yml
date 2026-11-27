@@ -12,6 +12,9 @@ description: |
   The share of four-way intersections has the opposite sign, −0.06 over 5 studies. [verified]
   Same source. So the pathway is carried by intersection density, not by grid-like
   connectivity, and the authors say so. [inference]
+  That −0.06 is held as [an estimate of its
+  own](../effect-estimate/design-increases-walking-ec2010-four-way-intersection-share.yml),
+  whose sign is the opposite of this pathway's. [verified]
   The measure is [walking](../activity-measure/walking.yml) as Table 4 pools it, walk trip
   counts and walk mode choice together. [verified]
 properties:

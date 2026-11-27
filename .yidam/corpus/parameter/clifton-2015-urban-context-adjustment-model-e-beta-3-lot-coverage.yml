@@ -7,7 +7,8 @@ description: |
   2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. Each
   unit of the measure moves the adjustment, the study's vehicle trip rate less ITE's, by this
   much. [verified] Table 9 writes no unit for the coefficient. The unit here is the
-  adjustment's, vehicles per 1000 sq. ft. area (Table 7), per unit of the measure as Table 9
+  adjustment's, vehicle trip ends per 1,000 sq ft gross floor area (as the model node reads
+  Table 7's "vehicles per 1000 sq. ft. area"), per unit of the measure as Table 9
   writes it. [inference] Over the 78 sites the measure ranges from 9% to 67% (Table 5), and
   the paper says the model may not be valid outside that range. [verified] Table 9 writes the
   measure's unit as %, and the paper does not say whether a lot coverage of 28% enters as 28
@@ -20,7 +21,8 @@ description: |
   assumes Table 9's standardized coefficient is β3 × SD(measure) / SD(adjustment), which the
   paper does not state. Working back, Model E's −0.131 and −0.17 give lot coverage an SD of
   about 13 (12.9 to 13.6 within the rounding of β3). On a measure from 9 to 67 that is
-  plausible. A share from 0.09 to 0.67 cannot have an SD of 13. The same arithmetic gives every other
+  plausible. A share from 0.09 to 0.67 cannot have an SD of 13. The same arithmetic gives
+  every other
   measure an SD that fits its Table 5 range, such as 0.74 for the retail and service index
   (1.0 to 4.2) and 0.14 for intersections per acre (0.01 to 0.56). [inference] So a lot coverage
   of 28% enters as 28, and −0.17 is per percentage point. [inference] At the mean of 28 the
@@ -29,7 +31,7 @@ properties:
   symbol: "beta_3_lot_coverage"
   parameter_set: "Model E"
   value: -0.17
-  unit: "vehicles per 1000 sq. ft. area per unit of lot coverage (%)"
+  unit: "vehicle trip ends per 1,000 sq ft gross floor area per unit of lot coverage (%)"
   distribution: point
   basis: fitted
   segment: "Portland establishments, weekday PM peak hour (5 to 6 p.m.), pooled, N = 78"

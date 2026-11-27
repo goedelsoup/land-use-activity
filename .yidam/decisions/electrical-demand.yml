@@ -1,0 +1,45 @@
+id: electrical-demand
+summary: this corpus does not hold a land use's electrical demand; demand per customer belongs beside the transformer's peak load in civic-infrastructure, with the dwelling or floor area it is per reached here
+context: |
+  city-engine asked two things. Would this corpus hold a land use's electrical demand: a peak
+  or diversified kW per dwelling by housing type, and a peak or annual demand per square
+  metre of floor for the non-residential uses it rates, with the hour of the peak? If not,
+  should civic-infrastructure hold demand per customer beside its distribution-transformer
+  peak-load node?
+  That node, `load-condition/distribution-transformer-peak-load.yml` at civic-infrastructure
+  `d8b44cf`, says "Customer demand belongs to land-use-activity; the transformer's loading
+  against its rating is owned here", and its `owned_by` repeats the split. Read, not written.
+  This corpus's domain is what people-presence and trip generation a land use or urban form
+  produces, by time of day, day of week and season. Its activity measures are person trips,
+  vehicle and truck trip ends, vehicle miles travelled, walking and the share of population
+  engaged. None is electrical or energy demand. No source in its catalog gives kW, kVA or kWh
+  per dwelling or per unit of floor, a diversity or coincidence factor, or the hour of an
+  electrical peak. [verified] The only electrical figures either corpus holds are
+  civic-infrastructure's peak kW over nameplate kVA per transformer (DOE's assumed
+  distribution; Dominion's, Toronto Hydro's, Duke's and Kissimmee's measurements), which are
+  per unit, not per customer.
+decision: |
+  This corpus does not hold electrical demand, and its engine-pack does not export it. No
+  activity measure, rate or model for it is added. The first question is declined, not
+  [open]: it is outside the domain this corpus declares, not a gap in it.
+  The answer to the second is a recommendation to civic-infrastructure's maintainer, not a
+  claim this corpus makes there. Demand per customer (peak or diversified kW by customer
+  class, and its coincidence with the system or transformer peak) sits next to the
+  transformer loading it is summed into, and the meter and utility load-research sources it
+  would come from are the kind civic-infrastructure already reads. What this corpus can
+  supply across the boundary is the denominator: which land use stands on a block, and its
+  dwelling units or gross floor area in the units ITE's rates are given in. That is reached
+  by a `tonpa` dependency or a `gather` correspondence from there, not modelled again.
+  Until civic-infrastructure decides, its node's line on where demand belongs points at a
+  corpus that has declined it. That is for its maintainer, and city-engine's, to resolve.
+  city-engine's vehicle-trip-end load share, and its probe of how units' loads move as the
+  starter city grows, are evidence about the engine. Nothing in them is written here.
+rationale: |
+  Holding electrical demand would widen this corpus's domain from activity to energy on the
+  strength of a shared denominator. Dwelling units and floor area also carry water, waste
+  and parking demand, and a domain bounded by its denominators would hold all of them.
+  Trips and kW are both "how busy a block is", but nothing this corpus reads links the two,
+  so a node setting them side by side would invite exactly the substitution the engine
+  already says it makes without a source.
+  Proposed by the agent at city-engine's request. goedelsoup, the single elector, ratifies it
+  by merging, or declines it by not merging.

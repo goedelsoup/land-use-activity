@@ -58,6 +58,9 @@ description: |
   distribution. [inference] The comparison therefore sets US all days against English
   weekdays, and agreement across that mismatch does not show transfer. [inference] Whether
   the English distribution transfers to US land uses is [open].
+  Neither this model nor ITE's is held as the one for a generic city's weekday; which
+  question each answers, and what stays [open], is set out in the [ITE time-of-day
+  model](ite-2022-weekday-vehicle-time-of-day.yml). [inference]
 properties:
   model_family: time-of-day-distribution
   formulation: |

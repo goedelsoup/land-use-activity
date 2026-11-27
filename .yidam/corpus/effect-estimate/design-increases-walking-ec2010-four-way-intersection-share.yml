@@ -1,0 +1,31 @@
+class: effect-estimate
+label: "A finer street network increases walking: -0.06 against the four-way share, weighted average, 5 studies (1 controlling for self-selection)"
+description: |
+  An estimate of the [a finer street network increases walking
+  pathway](../pathway/design-increases-walking.yml): -0.06, elasticity of walking with respect
+  to the percentage of intersections that are four-way, for weighted average, 5 studies (1
+  controlling for self-selection). [verified] Source: [Ewing and Cervero
+  2010](../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md), Table 4,
+  row "% 4-way intersections", PDF p. 11. It is reported in [the
+  finding](../finding/ewing-cervero-2010-walking-elasticities.yml).
+  Its sign is the opposite of the pathway's: a larger four-way share goes with slightly less
+  walking, where more intersections per area go with more, 0.39 over 7 studies ([that
+  estimate](design-increases-walking-ec2010-intersection-street-density.yml)). [verified] So
+  the pathway is carried by intersection density and not by the four-way share. [inference]
+  The walking outcome pools walk trip counts with the probability or share of walking.
+  [verified] Source: PDF p. 9.
+properties:
+  sign: negative
+  magnitude: -0.06
+  unit: "elasticity of walking (walk trips, or the probability or share of walking) with respect to the percentage of intersections that are four-way"
+  segment: "weighted average, 5 studies (1 controlling for self-selection)"
+  standing: verified
+links:
+  - target: ../pathway/design-increases-walking.yml
+    relationship: estimate-of
+  - target: ../finding/ewing-cervero-2010-walking-elasticities.yml
+    relationship: reported-in
+  - target: ../../catalog/ewing-cervero-2010-travel-built-environment-meta-analysis.md
+    relationship: cites
+  - target: ../effect-estimate.ont.yml
+    relationship: instance-of

@@ -33,9 +33,10 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # and its parameter is omitted rather than passed through. The map renames; it converts
 # nothing, and the span stays the node's own text. Of the schema's units (city-engine
 # 17c6271), these are the ones this corpus writes. What a count counts (line-stops, residents,
-# jobs, land uses) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft.
-# area, whose area Clifton et al. do not name with the rate, its per-measure slopes, and trip
-# ends per employee, student or fueling position have none, and are left out.
+# jobs, land uses) stays in the parameter's name, not its unit. Clifton et al.'s rates come in
+# on the GFA spelling their nodes now write (the area read as gross floor area, [inference]).
+# Their per-measure slopes, a rate per unit of the measure, and trip ends per employee, student
+# or fueling position have none, and are left out.
 UNITS = {
     "dimensionless": "1",
     "percent": "%",
@@ -222,6 +223,8 @@ SIGN_ONLY = "The magnitude is in density-decreases-vmt-ewing-cervero-2010 and -s
 DESIGN_VMT = "pathway/design-reduces-vmt.yml"
 DESIGN_WALK = "pathway/design-increases-walking.yml"
 DESIGN_UNIT = "elasticity of household or individual VMT with respect to intersection/street density"
+FOUR_WAY_UNIT = ("elasticity of household or individual VMT with respect to the percentage of intersections "
+                 "that are four-way")
 DESIGN_SIGN_ONLY = ("The magnitude is in design-decreases-vmt-ewing-cervero-2010 and -stevens-2017, −0.12 and "
                     "−0.14, which the corpus holds as two estimates and neither as governing.")
 
@@ -275,7 +278,8 @@ EFFECTS = [
                                     "self-selection (Ewing and Cervero 2010, Table 3)"),
      "tier": "verified",
      "source": src(DESIGN_VMT, "studies, none controlling for self-selection, is −0.12. [verified]",
-                   note="Intersection density, not the four-way share. The corpus holds neither this nor the "
+                   note="Intersection density, not the four-way share, whose effects are "
+                        "design-four-way-share-decreases-vmt-*. The corpus holds neither this nor the "
                         "meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017.")},
     {"id": "design-decreases-vmt-stevens-2017", "cause": DESIGN, "mechanism": DESIGN_VMT,
      "measure": VMT, "sign": "decrease",
@@ -296,8 +300,39 @@ EFFECTS = [
      "tier": "verified",
      "source": src(DESIGN_WALK, "intersection/street density is 0.39 over 7 studies, 2 controlling for",
                    "largest of any variable in their Table 4. [verified]",
-                   "The one walking estimate the corpus holds. It is not an elasticity of walk trips alone. "
-                   "The four-way share has the opposite sign, −0.06 over 5 studies, and is not exported.")},
+                   "The walking estimate against intersection density. It is not an elasticity of walk trips "
+                   "alone. The four-way share has the opposite sign, −0.06 over 5 studies; see "
+                   "design-four-way-share-decreases-walking.")},
+    {"id": "design-four-way-share-decreases-vmt-ewing-cervero-2010", "cause": DESIGN, "mechanism": DESIGN_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.12, f"{FOUR_WAY_UNIT}; weighted average of 3 studies, 1 controlling for "
+                                    "self-selection (Ewing and Cervero 2010, Table 3)"),
+     "tier": "verified",
+     "source": src(DESIGN_VMT, "For the share of intersections that are four-way the two give −0.12 (3 studies, 1",
+                   "controlling for self-selection) and −0.06. [verified]",
+                   "The four-way share, not intersection density. Neither source says how many legs make an "
+                   "intersection. The corpus holds neither this nor the meta-regression's −0.06 as governing; "
+                   "see design-four-way-share-decreases-vmt-stevens-2017.")},
+    {"id": "design-four-way-share-decreases-vmt-stevens-2017", "cause": DESIGN, "mechanism": DESIGN_VMT,
+     "measure": VMT, "sign": "decrease",
+     "magnitude": elasticity(-0.06, f"{FOUR_WAY_UNIT}; meta-regression controlling for self-selection and "
+                                    "publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, "
+                                    "Table 1, column D)"),
+     "tier": "verified",
+     "source": src(DESIGN_VMT, "controlling for self-selection) and −0.06. [verified]",
+                   note="Read through Ewing and Cervero's reprint, not Stevens's own tables. Against the 2010 "
+                        "average the corrected figure halves; the corpus holds neither as governing. See "
+                        "design-four-way-share-decreases-vmt-ewing-cervero-2010.")},
+    {"id": "design-four-way-share-decreases-walking", "cause": DESIGN, "mechanism": DESIGN_WALK,
+     "measure": WALKING, "sign": "decrease",
+     "magnitude": elasticity(-0.06, "elasticity of walking with respect to the percentage of intersections that "
+                                    "are four-way, walking being walk trip counts in some studies and the "
+                                    "probability or share of walking in others, pooled; weighted average of 5 "
+                                    "studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 4)"),
+     "tier": "verified",
+     "source": src(DESIGN_WALK, "The share of four-way intersections has the opposite sign, −0.06 over 5 studies. [verified]",
+                   note="The sign is the opposite of the pathway's: the pathway is carried by intersection "
+                        "density, and a larger four-way share goes with slightly less walking.")},
     {"id": "land-use-mix-vmt-sign-disputed", "cause": DIVERSITY, "mechanism": "pathway/land-use-mix-reduces-vmt.yml",
      "measure": VMT, "sign": "mixed", "tier": "verified",
      "source": src("pathway/land-use-mix-reduces-vmt.yml",
@@ -335,6 +370,12 @@ ESTIMATES = {
         ["effect-estimate/design-reduces-vmt-ec2017-intersection-street-density.yml"],
     "design-increases-walking":
         ["effect-estimate/design-increases-walking-ec2010-intersection-street-density.yml"],
+    "design-four-way-share-decreases-vmt-ewing-cervero-2010":
+        ["effect-estimate/design-reduces-vmt-ec2010-four-way-intersection-share.yml"],
+    "design-four-way-share-decreases-vmt-stevens-2017":
+        ["effect-estimate/design-reduces-vmt-ec2017-four-way-intersection-share.yml"],
+    "design-four-way-share-decreases-walking":
+        ["effect-estimate/design-increases-walking-ec2010-four-way-intersection-share.yml"],
     "destination-accessibility-decreases-vmt":
         ["effect-estimate/destination-accessibility-reduces-vmt-ec2010-job-accessibility-by-auto.yml",
          "effect-estimate/destination-accessibility-reduces-vmt-ec2017-job-accessibility-by-auto.yml"],

@@ -107,6 +107,22 @@ description: |
   a station's trips following the street's rather than a shift's. [inference] The
   sheet's 4–10k column, from 5 sites, is not held as parameters, since the corpus holds no
   rate for that size. [verified]
+  **Which of the two models a generic city's weekday takes.** The corpus holds neither this
+  model nor the [NTS start-time distribution](nts-2025-weekday-start-time-distribution.yml) as
+  the one for a generic city. [inference] Each answers a different question. To spread a
+  weekday ITE vehicle trip rate over the clock at one of the nine uses held here, this model
+  is the one the corpus holds for it: its shares are vehicle trip ends counted at that use's
+  driveways, and the NTS shares would need a purpose assumption and a person-to-vehicle step
+  first, and are held to overstate the 08:00 hour of a vehicle rate. [inference] To spread
+  person trips by purpose, of all modes, the NTS model is the only one the corpus holds,
+  and it is England's. [verified] A city's weekday is neither one use's driveways nor
+  England's residents. Whether the shape of a whole US city's weekday is the sum of these
+  sheets over its uses, the NTS all-purpose shares, or something else is [open]: the corpus
+  holds no source that sets a whole city's hourly trips against either, NHTS's five bins
+  span all seven days and agree with England within about a point except before 9 a.m., and
+  the sheets cover nine uses from 6 to 38 sites each, with no shape for 130 or any use not
+  listed. [verified] Source: this node, the NTS node and [NHTS
+  2022](../../catalog/fhwa-nhts-2022-summary-of-travel-trends.md) Table 8-1.
 properties:
   model_family: time-of-day-distribution
   formulation: |

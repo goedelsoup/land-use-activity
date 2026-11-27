@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "3a58d626e2d09e0172118f5bc2e079462921fc47",
+  "corpus_commit": "c7e0890ece1432128e757dc4e0f2fd03707f7b8f",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -35,6 +35,42 @@
                 "span": "value: -0.149",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.149. [verified]"
               }
+            },
+            {
+              "name": "model_b_beta_0",
+              "symbol": "beta_0",
+              "value": -3.41,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-0.yml",
+                "span": "value: -3.41",
+                "tier_span": "significant at p ≤ 0.1. [verified]"
+              }
+            },
+            {
+              "name": "model_b_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-1-convenience.yml",
+                "span": "value: -26.19",
+                "tier_span": "p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_b_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-2-restaurant.yml",
+                "span": "value: 7.24",
+                "tier_span": "p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -52,6 +88,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml",
                 "span": "value: -0.131",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_f_beta_0",
+              "symbol": "beta_0",
+              "value": -0.75,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-0.yml",
+                "span": "value: -0.75",
+                "tier_span": "is the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_f_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-1-convenience.yml",
+                "span": "value: -26.24",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_f_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.55,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-2-restaurant.yml",
+                "span": "value: 7.55",
+                "tier_span": "facilities (miles): 7.55, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
@@ -71,6 +143,42 @@
                 "span": "value: -0.143",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.143. [verified]"
               }
+            },
+            {
+              "name": "model_d_beta_0",
+              "symbol": "beta_0",
+              "value": -4.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-0.yml",
+                "span": "value: -4.24",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_d_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.13,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-1-convenience.yml",
+                "span": "value: -26.13",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_d_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.15,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-2-restaurant.yml",
+                "span": "value: 7.15",
+                "tier_span": "[verified]"
+              }
             }
           ]
         },
@@ -88,6 +196,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml",
                 "span": "value: -0.150",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_0",
+              "symbol": "beta_0",
+              "value": -3.62,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-0.yml",
+                "span": "value: -3.62",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.07,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-1-convenience.yml",
+                "span": "value: -26.07",
+                "tier_span": "high-frequency bus routes (count): -26.07, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-2-restaurant.yml",
+                "span": "value: 7.19",
+                "tier_span": "high-frequency bus routes (count): 7.19, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
@@ -107,6 +251,42 @@
                 "span": "value: -0.117",
                 "tier_span": "[verified]"
               }
+            },
+            {
+              "name": "model_i_beta_0",
+              "symbol": "beta_0",
+              "value": -2.2,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-0.yml",
+                "span": "value: -2.20",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_i_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.85,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-1-convenience.yml",
+                "span": "value: -26.85",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_i_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 6.47,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-2-restaurant.yml",
+                "span": "value: 6.47",
+                "tier_span": "density (number per 4047 square meters (1 acre)): 6.47, significant at p ≤ 0.05. [verified]"
+              }
             }
           ]
         },
@@ -124,6 +304,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-lot-coverage.yml",
                 "span": "value: -0.131",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.131. [verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_0",
+              "symbol": "beta_0",
+              "value": -0.86,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-0.yml",
+                "span": "value: -0.86",
+                "tier_span": "(%): -0.86, not marked significant at p ≤ 0.1. [verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.6,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-1-convenience.yml",
+                "span": "value: -26.60",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 6.97,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-2-restaurant.yml",
+                "span": "value: 6.97",
+                "tier_span": "(%): 6.97, significant at p ≤ 0.05. [verified]"
               }
             }
           ]
@@ -143,6 +359,42 @@
                 "span": "value: -0.116",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.116. [verified]"
               }
+            },
+            {
+              "name": "model_h_beta_0",
+              "symbol": "beta_0",
+              "value": -5.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-0.yml",
+                "span": "value: -5.19",
+                "tier_span": "(binary): -5.19, significant at p ≤ 0.05. [verified]"
+              }
+            },
+            {
+              "name": "model_h_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -24.31,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-1-convenience.yml",
+                "span": "value: -24.31",
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_h_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 8.09,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-2-restaurant.yml",
+                "span": "value: 8.09",
+                "tier_span": "(binary): 8.09, significant at p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -161,6 +413,42 @@
                 "span": "value: -0.141",
                 "tier_span": "[verified]"
               }
+            },
+            {
+              "name": "model_g_beta_0",
+              "symbol": "beta_0",
+              "value": 0.64,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-0.yml",
+                "span": "value: 0.64",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_g_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.04,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-1-convenience.yml",
+                "span": "value: -26.04",
+                "tier_span": "service employment index (count): -26.04, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_g_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.41,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-2-restaurant.yml",
+                "span": "value: 7.41",
+                "tier_span": "service employment index (count): 7.41, significant at p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -178,6 +466,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml",
                 "span": "value: -0.153",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_0",
+              "symbol": "beta_0",
+              "value": -4.31,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml",
+                "span": "value: -4.31",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -25.48,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-1-convenience.yml",
+                "span": "value: -25.48",
+                "tier_span": "transit corridors (count): -25.48, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.62,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-2-restaurant.yml",
+                "span": "value: 7.62",
+                "tier_span": "transit corridors (count): 7.62, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
@@ -8197,7 +8521,7 @@
       "source": {
         "node": "pathway/design-reduces-vmt.yml",
         "span": "studies, none controlling for self-selection, is −0.12. [verified]",
-        "note": "Intersection density, not the four-way share. The corpus holds neither this nor the meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017."
+        "note": "Intersection density, not the four-way share, whose effects are design-four-way-share-decreases-vmt-*. The corpus holds neither this nor the meta-regression's −0.14 as governing; see design-decreases-vmt-stevens-2017."
       }
     },
     {
@@ -8236,7 +8560,65 @@
         "node": "pathway/design-increases-walking.yml",
         "span": "intersection/street density is 0.39 over 7 studies, 2 controlling for",
         "tier_span": "largest of any variable in their Table 4. [verified]",
-        "note": "The one walking estimate the corpus holds. It is not an elasticity of walk trips alone. The four-way share has the opposite sign, −0.06 over 5 studies, and is not exported."
+        "note": "The walking estimate against intersection density. It is not an elasticity of walk trips alone. The four-way share has the opposite sign, −0.06 over 5 studies; see design-four-way-share-decreases-walking."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-vmt-ewing-cervero-2010",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.12,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to the percentage of intersections that are four-way; weighted average of 3 studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 3)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "For the share of intersections that are four-way the two give −0.12 (3 studies, 1",
+        "tier_span": "controlling for self-selection) and −0.06. [verified]",
+        "note": "The four-way share, not intersection density. Neither source says how many legs make an intersection. The corpus holds neither this nor the meta-regression's −0.06 as governing; see design-four-way-share-decreases-vmt-stevens-2017."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-vmt-stevens-2017",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-reduces-vmt.yml",
+      "measure": "activity-measure/vehicle-miles-traveled.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.06,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of household or individual VMT with respect to the percentage of intersections that are four-way; meta-regression controlling for self-selection and publication bias (Stevens 2017, as reprinted in Ewing and Cervero 2017, Table 1, column D)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-reduces-vmt.yml",
+        "span": "controlling for self-selection) and −0.06. [verified]",
+        "note": "Read through Ewing and Cervero's reprint, not Stevens's own tables. Against the 2010 average the corrected figure halves; the corpus holds neither as governing. See design-four-way-share-decreases-vmt-ewing-cervero-2010."
+      }
+    },
+    {
+      "id": "design-four-way-share-decreases-walking",
+      "cause": "built-environment-dimension/design.yml",
+      "mechanism": "pathway/design-increases-walking.yml",
+      "measure": "activity-measure/walking.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -0.06,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of walking with respect to the percentage of intersections that are four-way, walking being walk trip counts in some studies and the probability or share of walking in others, pooled; weighted average of 5 studies, 1 controlling for self-selection (Ewing and Cervero 2010, Table 4)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/design-increases-walking.yml",
+        "span": "The share of four-way intersections has the opposite sign, −0.06 over 5 studies. [verified]",
+        "note": "The sign is the opposite of the pathway's: the pathway is carried by intersection density, and a larger four-way share goes with slightly less walking."
       }
     },
     {
