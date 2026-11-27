@@ -7,7 +7,8 @@ description: |
   2015](../../catalog/clifton-2015-adjusting-ite-for-urban-context.md), Table 9, p. 23. It is
   a convenience market's adjustment less a drinking place's at the same value of the measure.
   [verified] Table 9 writes no unit for the coefficient. The unit here is the adjustment's,
-  the study's vehicle trip rate less ITE's, both in vehicle trip ends per 1,000 sq ft gross floor area. Table 7 writes "vehicles per 1000 sq. ft. area"; the vehicles are trip ends, since the adjustment is added to ITE's rate, and the area is gross floor area, as the model node reads it.
+  the study's vehicle trip rate less ITE's, both in vehicle trip ends per 1,000 sq ft gross
+  floor area, as the model node reads Table 7's "vehicles per 1000 sq. ft. area".
   [inference]
 properties:
   symbol: "beta_1_convenience"
