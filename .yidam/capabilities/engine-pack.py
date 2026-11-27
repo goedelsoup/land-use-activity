@@ -33,9 +33,10 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # and its parameter is omitted rather than passed through. The map renames; it converts
 # nothing, and the span stays the node's own text. Of the schema's units (city-engine
 # 17c6271), these are the ones this corpus writes. What a count counts (line-stops, residents,
-# jobs, land uses) stays in the parameter's name, not its unit. Vehicles per 1000 sq. ft.
-# area, whose area Clifton et al. do not name with the rate, its per-measure slopes, and trip
-# ends per employee, student or fueling position have none, and are left out.
+# jobs, land uses) stays in the parameter's name, not its unit. Clifton et al.'s rates come in
+# on the GFA spelling their nodes now write (the area read as gross floor area, [inference]).
+# Their per-measure slopes, a rate per unit of the measure, and trip ends per employee, student
+# or fueling position have none, and are left out.
 UNITS = {
     "dimensionless": "1",
     "percent": "%",
