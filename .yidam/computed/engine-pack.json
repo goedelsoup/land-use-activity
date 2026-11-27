@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "cb8433a2e84b8dbfe2a27e30a00ad620ad2e8c10",
+  "corpus_commit": "915f82064d47eef9b0aca3304c3f0c7dfa66a393",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -45,7 +45,19 @@
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-0.yml",
                 "span": "value: -3.41",
-                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+                "tier_span": "significant at p ≤ 0.1. [verified]"
+              }
+            },
+            {
+              "name": "model_b_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-1-convenience.yml",
+                "span": "value: -26.19",
+                "tier_span": "p ≤ 0.01. [verified]"
               }
             },
             {
@@ -91,6 +103,18 @@
               }
             },
             {
+              "name": "model_f_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-1-convenience.yml",
+                "span": "value: -26.24",
+                "tier_span": "[verified]"
+              }
+            },
+            {
               "name": "model_f_beta_2_restaurant",
               "symbol": "beta_2_restaurant",
               "value": 7.55,
@@ -129,7 +153,19 @@
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-0.yml",
                 "span": "value: -4.24",
-                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_d_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.13,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-1-convenience.yml",
+                "span": "value: -26.13",
+                "tier_span": "[verified]"
               }
             },
             {
@@ -225,7 +261,19 @@
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-0.yml",
                 "span": "value: -2.20",
-                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+                "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_i_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.85,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-1-convenience.yml",
+                "span": "value: -26.85",
+                "tier_span": "[verified]"
               }
             },
             {
@@ -267,7 +315,19 @@
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-0.yml",
                 "span": "value: -0.86",
-                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+                "tier_span": "(%): -0.86, not marked significant at p ≤ 0.1. [verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.6,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-1-convenience.yml",
+                "span": "value: -26.60",
+                "tier_span": "[verified]"
               }
             },
             {
@@ -309,7 +369,19 @@
               "source": {
                 "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-0.yml",
                 "span": "value: -5.19",
-                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+                "tier_span": "(binary): -5.19, significant at p ≤ 0.05. [verified]"
+              }
+            },
+            {
+              "name": "model_h_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -24.31,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-1-convenience.yml",
+                "span": "value: -24.31",
+                "tier_span": "[verified]"
               }
             },
             {
