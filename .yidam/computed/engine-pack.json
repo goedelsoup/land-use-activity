@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "land-use-activity",
-  "corpus_commit": "e018b52dcf04cec89be1fdc98bf7c98ac9bcd21f",
+  "corpus_commit": "cb8433a2e84b8dbfe2a27e30a00ad620ad2e8c10",
   "produced_by": {
     "kind": "capability",
     "name": "land-use-activity/.yidam/capabilities/engine-pack.py",
@@ -35,6 +35,30 @@
                 "span": "value: -0.149",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.149. [verified]"
               }
+            },
+            {
+              "name": "model_b_beta_0",
+              "symbol": "beta_0",
+              "value": -3.41,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-0.yml",
+                "span": "value: -3.41",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_b_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-b-beta-2-restaurant.yml",
+                "span": "value: 7.24",
+                "tier_span": "p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -52,6 +76,30 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-bike-facilities.yml",
                 "span": "value: -0.131",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_f_beta_0",
+              "symbol": "beta_0",
+              "value": -0.75,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-0.yml",
+                "span": "value: -0.75",
+                "tier_span": "is the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_f_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.55,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-f-beta-2-restaurant.yml",
+                "span": "value: 7.55",
+                "tier_span": "facilities (miles): 7.55, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
@@ -71,6 +119,30 @@
                 "span": "value: -0.143",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.143. [verified]"
               }
+            },
+            {
+              "name": "model_d_beta_0",
+              "symbol": "beta_0",
+              "value": -4.24,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-0.yml",
+                "span": "value: -4.24",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_d_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.15,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-d-beta-2-restaurant.yml",
+                "span": "value: 7.15",
+                "tier_span": "[verified]"
+              }
             }
           ]
         },
@@ -88,6 +160,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-high-frequency-bus.yml",
                 "span": "value: -0.150",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_0",
+              "symbol": "beta_0",
+              "value": -3.62,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-0.yml",
+                "span": "value: -3.62",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.07,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-1-convenience.yml",
+                "span": "value: -26.07",
+                "tier_span": "high-frequency bus routes (count): -26.07, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_c_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-c-beta-2-restaurant.yml",
+                "span": "value: 7.19",
+                "tier_span": "high-frequency bus routes (count): 7.19, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
@@ -107,6 +215,30 @@
                 "span": "value: -0.117",
                 "tier_span": "[verified]"
               }
+            },
+            {
+              "name": "model_i_beta_0",
+              "symbol": "beta_0",
+              "value": -2.2,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-0.yml",
+                "span": "value: -2.20",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_i_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 6.47,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-i-beta-2-restaurant.yml",
+                "span": "value: 6.47",
+                "tier_span": "density (number per 4047 square meters (1 acre)): 6.47, significant at p ≤ 0.05. [verified]"
+              }
             }
           ]
         },
@@ -124,6 +256,30 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-lot-coverage.yml",
                 "span": "value: -0.131",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.131. [verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_0",
+              "symbol": "beta_0",
+              "value": -0.86,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-0.yml",
+                "span": "value: -0.86",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_e_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 6.97,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-e-beta-2-restaurant.yml",
+                "span": "value: 6.97",
+                "tier_span": "(%): 6.97, significant at p ≤ 0.05. [verified]"
               }
             }
           ]
@@ -143,6 +299,30 @@
                 "span": "value: -0.116",
                 "tier_span": "adjustment](../model/clifton-2015-urban-context-adjustment.yml): -0.116. [verified]"
               }
+            },
+            {
+              "name": "model_h_beta_0",
+              "symbol": "beta_0",
+              "value": -5.19,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-0.yml",
+                "span": "value: -5.19",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_h_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 8.09,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-h-beta-2-restaurant.yml",
+                "span": "value: 8.09",
+                "tier_span": "(binary): 8.09, significant at p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -161,6 +341,42 @@
                 "span": "value: -0.141",
                 "tier_span": "[verified]"
               }
+            },
+            {
+              "name": "model_g_beta_0",
+              "symbol": "beta_0",
+              "value": 0.64,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-0.yml",
+                "span": "value: 0.64",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_g_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -26.04,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-1-convenience.yml",
+                "span": "value: -26.04",
+                "tier_span": "service employment index (count): -26.04, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_g_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.41,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-g-beta-2-restaurant.yml",
+                "span": "value: 7.41",
+                "tier_span": "service employment index (count): 7.41, significant at p ≤ 0.01. [verified]"
+              }
             }
           ]
         },
@@ -178,6 +394,42 @@
                 "node": "parameter/clifton-2015-urban-context-adjustment-beta-std-transit-corridors.yml",
                 "span": "value: -0.153",
                 "tier_span": "[verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_0",
+              "symbol": "beta_0",
+              "value": -4.31,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-0.yml",
+                "span": "value: -4.31",
+                "tier_span": "the adjustment for a drinking place, the base case, with the measure at zero. [verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_1_convenience",
+              "symbol": "beta_1_convenience",
+              "value": -25.48,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-1-convenience.yml",
+                "span": "value: -25.48",
+                "tier_span": "transit corridors (count): -25.48, significant at p ≤ 0.01. [verified]"
+              }
+            },
+            {
+              "name": "model_a_beta_2_restaurant",
+              "symbol": "beta_2_restaurant",
+              "value": 7.62,
+              "unit": "1/(1000 ft^2 GFA)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/clifton-2015-urban-context-adjustment-model-a-beta-2-restaurant.yml",
+                "span": "value: 7.62",
+                "tier_span": "transit corridors (count): 7.62, significant at p ≤ 0.01. [verified]"
               }
             }
           ]
