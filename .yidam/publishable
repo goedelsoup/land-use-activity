@@ -1,0 +1,20 @@
+Who may read this corpus: anyone.
+
+It is published to be read at https://tonpa.rigp.ai/goedelsoup/land-use-activity, and as a bundle that other corpora can install.
+The bundle is attached to a release here when a `v*` tag is pushed.
+
+Why that is acceptable:
+
+- This repository is already public, so publishing shows nothing that was not already readable.
+- It is about how much activity and how many trips a place's land use produces. The people it names are the authors of
+  work it cites.
+- The reports and manuals it studies are not included. What is published is notes on them: figures, page references and
+  short quotations. The Institute of Transportation Engineers sells its Trip Generation Manual, which was not obtained:
+  the rates quoted from it were read in documents that public agencies published.
+- The repository, though not the bundle, carries unchanged files from the American Time Use Survey. The Bureau of Labor
+  Statistics releases them for public use, without names, and says that what it publishes is in the public domain.
+
+The repository's MIT licence covers what was written here. It does not cover the sources studied, and many of them may
+not be redistributed.
+
+Published copies cannot be recalled.
